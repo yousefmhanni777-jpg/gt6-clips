@@ -56205,6 +56205,44 @@
    "login": "rubius",
    "views": 3,
    "duration": 30
+  },
+  "AlertBillowingBadgerKeepo-s5c04gFxlKj1HVHF": {
+   "t": 1795907723.544873,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/AlertBillowingBadgerKeepo-s5c04gFxlKj1HVHF",
+   "login": "rubius",
+   "views": 3,
+   "duration": 29.9
+  },
+  "TangentialColorfulPheasantFailFish-SLsaJlvDNJNvQAXT": {
+   "t": 1795907760.9641666,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius sorprendido por aliens en GTA VI",
+   "url": "https://www.twitch.tv/rubius/clip/TangentialColorfulPheasantFailFish-SLsaJlvDNJNvQAXT",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OutstandingSpoopyDelicataStinkyCheese-bOTMIK2dCA4x6Ds8": {
+   "t": 1795907812.4471874,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡JuansGuarnizo en modo loco! 😜",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/OutstandingSpoopyDelicataStinkyCheese-bOTMIK2dCA4x6Ds8",
+   "login": "juansguarnizo",
+   "views": 126,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
