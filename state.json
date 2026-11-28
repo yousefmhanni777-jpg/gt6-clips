@@ -56076,7 +56076,21 @@
    "duration": 60,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ConcernedBlitheBubbleteaNotLikeThis-56rPgK8f1zlDWlPL",
-   "tiktok_t": 1795905825.6799865
+   "tiktok_t": 1795905825.6799865,
+   "tiktok_status": "publicado"
+  },
+  "ColdbloodedResoluteSwallowMoreCowbell-b9cFnPjjcrhKGUer": {
+   "t": 1795906062.6666532,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Juansguarnizo se ríe de la rata Raúl!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ColdbloodedResoluteSwallowMoreCowbell-b9cFnPjjcrhKGUer",
+   "login": "juansguarnizo",
+   "views": 129,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
