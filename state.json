@@ -55604,7 +55604,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_FunPluckyGrassFreakinStinkin-ep8f9eBt7ymoxv2f",
-   "tiktok_t": 1795900955.916388
+   "tiktok_t": 1795900955.916388,
+   "tiktok_status": "publicado"
   },
   "RelentlessTiredCrocodilePMSTwin-8K0gQCArCuugL5jj": {
    "t": 1795901012.2627668,
@@ -55657,6 +55658,31 @@
    "views": 129,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SavagePlumpNostrilNotLikeThis-E3vftt4hOqTkhyxC": {
+   "t": 1795901356.5546305,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "TheGrefg descubre easter eggs en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/SavagePlumpNostrilNotLikeThis-E3vftt4hOqTkhyxC",
+   "login": "thegrefg",
+   "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "NimbleDignifiedClintM4xHeh-FgVxUrYo2pTiw52K": {
+   "t": 1795901359.0802581,
+   "streamer": "Cristinini",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Cristinini enloquece con GTA 6",
+   "url": "https://www.twitch.tv/cristinini/clip/NimbleDignifiedClintM4xHeh-FgVxUrYo2pTiw52K",
+   "login": "cristinini",
+   "views": 28,
+   "duration": 24.9
   }
  }
 }
