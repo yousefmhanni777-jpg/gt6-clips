@@ -56344,6 +56344,44 @@
    "views": 132,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "PrettyBumblingSamosaBibleThump-LoZQ3Hu4HRp5jbzX": {
+   "t": 1795909192.044366,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo se vuelve loco al disparar",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PrettyBumblingSamosaBibleThump-LoZQ3Hu4HRp5jbzX",
+   "login": "juansguarnizo",
+   "views": 131,
+   "duration": 35.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IgnorantHumbleIguanaPastaThat-DTXVVeunnvR3q8vV": {
+   "t": 1795909195.2373126,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/mictia00/clip/IgnorantHumbleIguanaPastaThat-DTXVVeunnvR3q8vV",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 58.9
+  },
+  "HeartlessMotionlessHippoCopyThis-pIYR7m4RYNDp4EjM": {
+   "t": 1795909256.5367675,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Mictia00 canta pirata en GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/HeartlessMotionlessHippoCopyThis-pIYR7m4RYNDp4EjM",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 40.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
