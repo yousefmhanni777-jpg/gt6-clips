@@ -55873,6 +55873,31 @@
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "MushyMildDotterelBrokeBack-a54CUD5AQD69MMA-": {
+   "t": 1795903545.0243597,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/MushyMildDotterelBrokeBack-a54CUD5AQD69MMA-",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ResilientThirstyDunlinFUNgineer-rP5hdYfVGJlTroFq": {
+   "t": 1795903547.3848457,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo se enoja con GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ResilientThirstyDunlinFUNgineer-rP5hdYfVGJlTroFq",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 56.4
   }
  }
 }
