@@ -56243,6 +56243,43 @@
    "views": 126,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "SucculentAdventurousRhinocerosGivePLZ-eCCjHd6niPAxcPw1": {
+   "t": 1795907949.2457983,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius reacciona a la locura de GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/SucculentAdventurousRhinocerosGivePLZ-eCCjHd6niPAxcPw1",
+   "login": "rubius",
+   "views": 89,
+   "duration": 21,
+   "formato": "normal: sin cámara detectada"
+  },
+  "NurturingSlickBillFreakinStinkin-juNQ_sq5ojXO5wYJ": {
+   "t": 1795907951.2017663,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Clip sin audio, nada que ver",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NurturingSlickBillFreakinStinkin-juNQ_sq5ojXO5wYJ",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 30
+  },
+  "NurturingObedientDragonflySoBayed-hoKKvKmNDtfTmbYf": {
+   "t": 1795907953.0233006,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": ".",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NurturingObedientDragonflySoBayed-hoKKvKmNDtfTmbYf",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 30
   }
  }
 }
