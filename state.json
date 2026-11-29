@@ -59783,6 +59783,31 @@
    "views": 2,
    "duration": 15.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "DeterminedOptimisticLapwingM4xHeh-afnSSzd6o5Ipaatf": {
+   "t": 1795989162.973054,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius grita 'flautista' y el chat se vuelve loco",
+   "url": "https://www.twitch.tv/rubius/clip/DeterminedOptimisticLapwingM4xHeh-afnSSzd6o5Ipaatf",
+   "login": "rubius",
+   "views": 7,
+   "duration": 53.8,
+   "formato": "cara arriba"
+  },
+  "FamousAntediluvianPidgeonDxCat-ZYmOXHwCGdzJeC_B": {
+   "t": 1795989165.1208029,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/FamousAntediluvianPidgeonDxCat-ZYmOXHwCGdzJeC_B",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 17.8
   }
  }
 }
