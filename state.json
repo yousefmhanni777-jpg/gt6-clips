@@ -59576,6 +59576,31 @@
    "login": "imantado",
    "views": 3,
    "duration": 30
+  },
+  "DelightfulFurtiveSowYouWHY-UAJys5oJZ3K8tLZs": {
+   "t": 1795982938.493459,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/DelightfulFurtiveSowYouWHY-UAJys5oJZ3K8tLZs",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "EvilSneakyBibimbapPanicVis-LMBoD_LaYp2EjeqA": {
+   "t": 1795983032.0818622,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Imantado se queda sin control",
+   "url": "https://www.twitch.tv/imantado/clip/EvilSneakyBibimbapPanicVis-LMBoD_LaYp2EjeqA",
+   "login": "imantado",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
