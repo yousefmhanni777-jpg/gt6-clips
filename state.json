@@ -56560,6 +56560,30 @@
    "views": 129,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "VictoriousWealthyHerbsDuDudu-RRZc60_EZFSqM8AP": {
+   "t": 1795910756.2521684,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/VictoriousWealthyHerbsDuDudu-RRZc60_EZFSqM8AP",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 58
+  },
+  "RichGeniusBubbleteaDansGame-rJPuQMkjUBrNIF3s": {
+   "t": 1795910759.6901507,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Mictia00 reacciona a GTA VI",
+   "url": "https://www.twitch.tv/mictia00/clip/RichGeniusBubbleteaDansGame-rJPuQMkjUBrNIF3s",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 59.9
   }
  }
 }
