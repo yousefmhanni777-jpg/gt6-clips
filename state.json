@@ -59677,6 +59677,18 @@
    "views": 27,
    "duration": 22.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "SpoopyExcitedGarageJonCarnage-QNGPIbMgMzZqdcUH": {
+   "t": 1795984518.5080714,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a algo…",
+   "url": "https://www.twitch.tv/rubius/clip/SpoopyExcitedGarageJonCarnage-QNGPIbMgMzZqdcUH",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30
   }
  }
 }
