@@ -59349,6 +59349,31 @@
    "views": 44,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TsundereWimpyYogurtAMPEnergy-o6ANtTlFn2sBqk2Q": {
+   "t": 1795980251.5832458,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a GTA 6 en vivo",
+   "url": "https://www.twitch.tv/rubius/clip/TsundereWimpyYogurtAMPEnergy-o6ANtTlFn2sBqk2Q",
+   "login": "rubius",
+   "views": 27,
+   "duration": 20.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BumblingTubularBorkCeilingCat-Kb12UQ7Ta5_-zSzk": {
+   "t": 1795980256.540411,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Reacción loca de imantado en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/BumblingTubularBorkCeilingCat-Kb12UQ7Ta5_-zSzk",
+   "login": "imantado",
+   "views": 55,
+   "duration": 50.2
   }
  }
 }
