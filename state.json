@@ -59613,6 +59613,31 @@
    "login": "imantado",
    "views": 46,
    "duration": 30
+  },
+  "HelplessHungryJayPMSTwin-TQVShudT-K8zXY9r": {
+   "t": 1795983597.0807374,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "Rubius descubre el secreto de los neumáticos en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/HelplessHungryJayPMSTwin-TQVShudT-K8zXY9r",
+   "login": "rubius",
+   "views": 42,
+   "duration": 23.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HeadstrongStrangeAubergineKreygasm-9DRr68k_ls7jWHyw": {
+   "t": 1795983599.439231,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Rubius responde a tu apoyo",
+   "url": "https://www.twitch.tv/rubius/clip/HeadstrongStrangeAubergineKreygasm-9DRr68k_ls7jWHyw",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30
   }
  }
 }
