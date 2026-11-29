@@ -57051,6 +57051,31 @@
    "views": 3,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "EsteemedSmoothClamYouWHY-h6jLuEIA8VOR9GBG": {
+   "t": 1795918638.231871,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Mictia00 se vuelve loco con el mayor robo del siglo",
+   "url": "https://www.twitch.tv/mictia00/clip/EsteemedSmoothClamYouWHY-h6jLuEIA8VOR9GBG",
+   "login": "mictia00",
+   "views": 25,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PolishedSpinelessGarbageNinjaGrumpy-tT-du4NsN74-hnh5": {
+   "t": 1795918642.4124746,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 sorprende con su reacción",
+   "url": "https://www.twitch.tv/mictia00/clip/PolishedSpinelessGarbageNinjaGrumpy-tT-du4NsN74-hnh5",
+   "login": "mictia00",
+   "views": 25,
+   "duration": 59.9
   }
  }
 }
