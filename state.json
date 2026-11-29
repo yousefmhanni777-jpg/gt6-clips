@@ -59162,6 +59162,43 @@
    "views": 367,
    "duration": 31.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "RoughConsiderateMouseHoneyBadger-8oJTN78M-jMIo6Rh": {
+   "t": 1795978724.5138469,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve loco con la aim de las pistolas",
+   "url": "https://www.twitch.tv/rubius/clip/RoughConsiderateMouseHoneyBadger-8oJTN78M-jMIo6Rh",
+   "login": "rubius",
+   "views": 448,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CoweringAgileMushroomRalpherZ-pB2S3KCvgjGlh-RL": {
+   "t": 1795978727.0007718,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius se enfada con GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/CoweringAgileMushroomRalpherZ-pB2S3KCvgjGlh-RL",
+   "login": "rubius",
+   "views": 6,
+   "duration": 40.8
+  },
+  "CorrectAssiduousLemurCurseLit-JRfZFX9way2F5G_J": {
+   "t": 1795978730.6822698,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan: ¡Confusión total!",
+   "url": "https://www.twitch.tv/illojuan/clip/CorrectAssiduousLemurCurseLit-JRfZFX9way2F5G_J",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 53.2
   }
  }
 }
