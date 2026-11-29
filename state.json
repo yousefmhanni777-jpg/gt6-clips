@@ -56509,6 +56509,44 @@
    "views": 132,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyCarefulWaspBudStar-OLt3CxcQ9edVs9t5": {
+   "t": 1795910478.1455865,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "12 horas de GTA VI con juansguarnizo: ¡robo y risas!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ArtsyCarefulWaspBudStar-OLt3CxcQ9edVs9t5",
+   "login": "juansguarnizo",
+   "views": 135,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentUgliestOstrichItsBoshyTime-dmKgl4q6GiZU-3gc": {
+   "t": 1795910501.6001825,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Mictia00 se enfada con un coche en GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/ConfidentUgliestOstrichItsBoshyTime-dmKgl4q6GiZU-3gc",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 15.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CovertWiseOstrichGOWSkull-qgZpq3Pi3sIY4eqz": {
+   "t": 1795910504.724608,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 se pierde en GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/CovertWiseOstrichGOWSkull-qgZpq3Pi3sIY4eqz",
+   "login": "mictia00",
+   "views": 3,
+   "duration": 53.3
   }
  }
 }
