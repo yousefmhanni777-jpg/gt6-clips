@@ -59948,6 +59948,42 @@
    "login": "rubius",
    "views": 3,
    "duration": 30
+  },
+  "CleanPluckyPorpoiseBatChest-fc9DS3ek5h80xsfT": {
+   "t": 1795990831.1402676,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta un comentario inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/CleanPluckyPorpoiseBatChest-fc9DS3ek5h80xsfT",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9
+  },
+  "ProtectiveTacitFalconBIRB-cza_Pc6D4f6nKZbn": {
+   "t": 1795990832.9258397,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius solta un 'facto' inesperado",
+   "url": "https://www.twitch.tv/rubius/clip/ProtectiveTacitFalconBIRB-cza_Pc6D4f6nKZbn",
+   "login": "rubius",
+   "views": 3,
+   "duration": 20.1
+  },
+  "ExcitedAlertShrewTF2John-_zAoBFlzMPzdC6u1": {
+   "t": 1795990834.9892893,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/ExcitedAlertShrewTF2John-_zAoBFlzMPzdC6u1",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
