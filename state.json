@@ -57732,6 +57732,18 @@
    "views": 50,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "SolidSpotlessDaikonVoteYea-Pnfh923tDtp2wCo5": {
+   "t": 1795931609.1334848,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Staryuuki sin palabras: ¿qué pasa?",
+   "url": "https://www.twitch.tv/staryuuki/clip/SolidSpotlessDaikonVoteYea-Pnfh923tDtp2wCo5",
+   "login": "staryuuki",
+   "views": 50,
+   "duration": 20.9
   }
  }
 }
