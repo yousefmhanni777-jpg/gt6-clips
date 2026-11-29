@@ -59873,6 +59873,44 @@
    "views": 24,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "KawaiiConsiderateDiamondDeIlluminati-igiZffE7WliGbeCY": {
+   "t": 1795990449.9324014,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona en vivo a GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/KawaiiConsiderateDiamondDeIlluminati-igiZffE7WliGbeCY",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtisticUninterestedFriseeFunRun-jBEr5cVxQLoSZKkh": {
+   "t": 1795990566.7670047,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius enloquece con el caos de GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ArtisticUninterestedFriseeFunRun-jBEr5cVxQLoSZKkh",
+   "login": "rubius",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SplendidHeadstrongCarrotPunchTrees-5mGozpYgShBmwxXq": {
+   "t": 1795990568.8372488,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a GTA VI",
+   "url": "https://www.twitch.tv/rubius/clip/SplendidHeadstrongCarrotPunchTrees-5mGozpYgShBmwxXq",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30
   }
  }
 }
