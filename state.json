@@ -59031,6 +59031,33 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "LuckyMuddyThymeBatChest-K7Uic-57w9vRXM-j": {
+   "t": 1795976944.3122842,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona y avisa al chat",
+   "url": "https://www.twitch.tv/imantado/clip/LuckyMuddyThymeBatChest-K7Uic-57w9vRXM-j",
+   "login": "imantado",
+   "views": 71,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_LuckyMuddyThymeBatChest-K7Uic-57w9vRXM-j",
+   "tiktok_t": 1795976888.1259115
+  },
+  "SwissCaringBibimbapDoritosChip-oY4ssbSqPm-7kj5r": {
+   "t": 1795976947.5389047,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Imantado y su confusa pizarra en GTA VI",
+   "url": "https://www.twitch.tv/imantado/clip/SwissCaringBibimbapDoritosChip-oY4ssbSqPm-7kj5r",
+   "login": "imantado",
+   "views": 71,
+   "duration": 30
   }
  }
 }
