@@ -59601,6 +59601,18 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "BenevolentFaithfulRabbitFrankerZ-r-9BTjvjA0mivcP4": {
+   "t": 1795983238.9808865,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Imantado sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/imantado/clip/BenevolentFaithfulRabbitFrankerZ-r-9BTjvjA0mivcP4",
+   "login": "imantado",
+   "views": 46,
+   "duration": 30
   }
  }
 }
