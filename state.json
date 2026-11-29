@@ -59236,6 +59236,43 @@
    "login": "rubius",
    "views": 480,
    "duration": 43.9
+  },
+  "ObservantFitLatteOMGScoots-k05mNFuSTLoD_3xP": {
+   "t": 1795979313.638243,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Rubius habla del crowex en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ObservantFitLatteOMGScoots-k05mNFuSTLoD_3xP",
+   "login": "rubius",
+   "views": 550,
+   "duration": 15.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AliveBreakableCobraYee-z8wTOO70kmUs2dNu": {
+   "t": 1795979316.593389,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius en GTA 6: ¿qué pasa?",
+   "url": "https://www.twitch.tv/rubius/clip/AliveBreakableCobraYee-z8wTOO70kmUs2dNu",
+   "login": "rubius",
+   "views": 550,
+   "duration": 30
+  },
+  "PolishedAwkwardPuffinDerp-yDxHWGc6eJYE76Hs": {
+   "t": 1795979319.1386673,
+   "streamer": "paache_",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con paache_?",
+   "url": "https://www.twitch.tv/paache_/clip/PolishedAwkwardPuffinDerp-yDxHWGc6eJYE76Hs",
+   "login": "paache_",
+   "views": 68,
+   "duration": 30
   }
  }
 }
