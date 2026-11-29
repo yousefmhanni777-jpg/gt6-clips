@@ -59769,7 +59769,8 @@
    "duration": 20,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_RelievedLongJellyfishOSkomodo--SVdEiu3aEBqZakW",
-   "tiktok_t": 1795988952.0065782
+   "tiktok_t": 1795988952.0065782,
+   "tiktok_status": "publicado"
   },
   "CarefulRefinedShrimpJonCarnage-sr-SEmRxwrycFy__": {
    "t": 1795988983.5766642,
@@ -59808,6 +59809,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 17.8
+  },
+  "KindNastyCroissantLitFam-1SXEr6tvWvA5jIWr": {
+   "t": 1795989312.121108,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Rubius reacciona sorprendido en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/KindNastyCroissantLitFam-1SXEr6tvWvA5jIWr",
+   "login": "rubius",
+   "views": 4,
+   "duration": 18,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
