@@ -63297,6 +63297,32 @@
    "views": 99,
    "duration": 36.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "PatientFunnyWheelVoHiYo-vj0Wb3hOhtvjLUm3": {
+   "t": 1796074720.1311312,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "JuanSguarnizo se vuelve loco con un bug en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PatientFunnyWheelVoHiYo-vj0Wb3hOhtvjLUm3",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FancyTransparentTurtleDBstyle-iZfjBlmkXpPiZQQC": {
+   "t": 1796074760.1854737,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSGuarnizo reacciona a la 'mama' del coche",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FancyTransparentTurtleDBstyle-iZfjBlmkXpPiZQQC",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
