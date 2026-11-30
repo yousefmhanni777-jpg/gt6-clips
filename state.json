@@ -63047,6 +63047,43 @@
    "views": 91,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "KitschyCorrectJamDerp-BmYqGrEO5H-E2joH": {
+   "t": 1796072928.825976,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se vuelve pendejo en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/KitschyCorrectJamDerp-BmYqGrEO5H-E2joH",
+   "login": "juansguarnizo",
+   "views": 161,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CallousSparklingOryxDatBoi-pgtLfN1fIw9BbyYP": {
+   "t": 1796072931.0454013,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Clip sin sentido",
+   "url": "https://www.twitch.tv/carola/clip/CallousSparklingOryxDatBoi-pgtLfN1fIw9BbyYP",
+   "login": "carola",
+   "views": 92,
+   "duration": 42.6
+  },
+  "CrunchyAthleticLobsterYouWHY--MYJXG-wR3z9RMGr": {
+   "t": 1796072933.6978343,
+   "streamer": "alejandrovillamizar",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Chat aleatorio sin acción de juego",
+   "url": "https://www.twitch.tv/alejandrovillamizar/clip/CrunchyAthleticLobsterYouWHY--MYJXG-wR3z9RMGr",
+   "login": "alejandrovillamizar",
+   "views": 24,
+   "duration": 30
   }
  }
 }
