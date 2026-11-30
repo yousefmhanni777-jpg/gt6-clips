@@ -61570,7 +61570,8 @@
    "duration": 47.3,
    "formato": "cara arriba",
    "tiktok_req": "tt_PlacidBenevolentOtterM4xHeh-b16kYmL5vSw1nH1q",
-   "tiktok_t": 1796054354.1896737
+   "tiktok_t": 1796054354.1896737,
+   "tiktok_status": "publicado"
   },
   "CautiousDaintyAniseKippa-0tw8MSXtA-2D3z6t": {
    "t": 1796054378.6485057,
@@ -61599,10 +61600,10 @@
    "formato": "cara arriba"
   },
   "EnergeticColdHawkBCouch-uxcnu7zjlVzL7YJs": {
-   "t": 1796054524.5716019,
+   "t": 1796054629.6563575,
    "streamer": "IlloJuan",
    "status": "error",
-   "tries": 1,
+   "tries": 2,
    "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
   }
  }
