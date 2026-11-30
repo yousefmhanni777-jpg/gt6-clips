@@ -63614,6 +63614,31 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_FreezingKindWebAMPEnergy-k13hOLbN_EyehDSW",
    "tiktok_t": 1796078125.1264653
+  },
+  "TardyBloodyWitchGrammarKing-VRSICh6Yojai0myF": {
+   "t": 1796078291.5214546,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se vuelve loco con \"Estallion no gasi\"",
+   "url": "https://www.twitch.tv/djmariio/clip/TardyBloodyWitchGrammarKing-VRSICh6Yojai0myF",
+   "login": "djmariio",
+   "views": 87,
+   "duration": 55.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LuckySassyHabaneroKappa-Gn0IjedmxpM4KZTE": {
+   "t": 1796078294.4605017,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con juansguarnizo?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/LuckySassyHabaneroKappa-Gn0IjedmxpM4KZTE",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 60
   }
  }
 }
