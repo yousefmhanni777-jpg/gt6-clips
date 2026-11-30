@@ -62133,6 +62133,31 @@
    "views": 53,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AmorphousFineTitanBlargNaut-0OyckIBB7uwrxw9C": {
+   "t": 1796059871.0005896,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/AmorphousFineTitanBlargNaut-0OyckIBB7uwrxw9C",
+   "login": "carola",
+   "views": 65,
+   "duration": 39.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArbitraryArborealHummingbirdPartyTime-7sZoH_XxXjuA9gUA": {
+   "t": 1796059873.4310224,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "n",
+   "url": "https://www.twitch.tv/imantado/clip/ArbitraryArborealHummingbirdPartyTime-7sZoH_XxXjuA9gUA",
+   "login": "imantado",
+   "views": 49,
+   "duration": 30
   }
  }
 }
