@@ -62315,6 +62315,39 @@
    "views": 39,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "BigEncouragingChimpanzeeBleedPurple-vNbtpsvuxCnJsgHf": {
+   "t": 1796062578.190511,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se siente vacilado por el chat",
+   "url": "https://www.twitch.tv/djmariio/clip/BigEncouragingChimpanzeeBleedPurple-vNbtpsvuxCnJsgHf",
+   "login": "djmariio",
+   "views": 45,
+   "duration": 14,
+   "formato": "cara arriba"
+  },
+  "HappyCheerfulSoybeanPMSTwin-fMSn-ANILS3ysXRh": {
+   "t": 1796062799.608144,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Deusamir se pregunta: ¿lovebird o cimbrón?",
+   "url": "https://www.twitch.tv/deusamir/clip/HappyCheerfulSoybeanPMSTwin-fMSn-ANILS3ysXRh",
+   "login": "deusamir",
+   "views": 41,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "EasyFlirtyMonkeyCurseLit-yuOV6Om8q9vGyFml": {
+   "t": 1796063152.7881553,
+   "streamer": "deusamir",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
