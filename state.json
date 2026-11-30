@@ -61862,6 +61862,18 @@
    "views": 2,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "CalmBombasticUdonCoolCat-u-eAVlxnQUaloIY8": {
+   "t": 1796057318.9910924,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "gtVI",
+   "url": "https://www.twitch.tv/imantado/clip/CalmBombasticUdonCoolCat-u-eAVlxnQUaloIY8",
+   "login": "imantado",
+   "views": 47,
+   "duration": 30
   }
  }
 }
