@@ -62271,6 +62271,13 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "TenaciousSlipperyDaikonSoBayed-WaqVegll8kHC_gnn": {
+   "t": 1796061751.5114963,
+   "streamer": "DjMaRiiO",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
