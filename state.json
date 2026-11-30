@@ -60697,6 +60697,31 @@
    "views": 95,
    "duration": 20,
    "formato": "normal: sin cámara detectada"
+  },
+  "SweetDeafDadTBTacoRight-TAeeXOZ0RW0OPzt2": {
+   "t": 1796003684.6752572,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/thegrefg/clip/SweetDeafDadTBTacoRight-TAeeXOZ0RW0OPzt2",
+   "login": "thegrefg",
+   "views": 110,
+   "duration": 60
+  },
+  "HonestMildCrowDxCat-bh3ZJ_7QlBGrgADr": {
+   "t": 1796003768.4976356,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con la poli en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/HonestMildCrowDxCat-bh3ZJ_7QlBGrgADr",
+   "login": "thegrefg",
+   "views": 110,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
