@@ -60596,6 +60596,43 @@
    "views": 3,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "StormyDeafCrabPeoplesChamp-1D9tETq8Ecg7kjcB": {
+   "t": 1796002023.5025933,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "TheGrefg sin audio",
+   "url": "https://www.twitch.tv/thegrefg/clip/StormyDeafCrabPeoplesChamp-1D9tETq8Ecg7kjcB",
+   "login": "thegrefg",
+   "views": 87,
+   "duration": 20
+  },
+  "KindEnergeticClipzUWot-gxZX9W-bRNPX7Pmx": {
+   "t": 1796002025.897513,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/KindEnergeticClipzUWot-gxZX9W-bRNPX7Pmx",
+   "login": "thegrefg",
+   "views": 87,
+   "duration": 19.9
+  },
+  "FurtiveDeliciousDotterelDendiFace-JELGTEocrKRcStQb": {
+   "t": 1796002065.3896089,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan: ¿VIP 1000 euros?",
+   "url": "https://www.twitch.tv/illojuan/clip/FurtiveDeliciousDotterelDendiFace-JELGTEocrKRcStQb",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 35.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
