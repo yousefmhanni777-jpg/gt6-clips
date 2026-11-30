@@ -60824,6 +60824,31 @@
    "login": "thegrefg",
    "views": 135,
    "duration": 29.9
+  },
+  "PlayfulBrightPastaBatChest-qvrRcsAnoGm2iF8a": {
+   "t": 1796007249.951745,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "TheGrefg descubre un easter egg épico",
+   "url": "https://www.twitch.tv/thegrefg/clip/PlayfulBrightPastaBatChest-qvrRcsAnoGm2iF8a",
+   "login": "thegrefg",
+   "views": 126,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GleamingFlirtyGarlicFloof-J36s7IFU9HP2Dgd2": {
+   "t": 1796007252.9645762,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin sentido",
+   "url": "https://www.twitch.tv/thegrefg/clip/GleamingFlirtyGarlicFloof-J36s7IFU9HP2Dgd2",
+   "login": "thegrefg",
+   "views": 126,
+   "duration": 30
   }
  }
 }
