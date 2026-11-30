@@ -63814,6 +63814,43 @@
    "views": 170,
    "duration": 22.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "IgnorantFunBeeAMPTropPunch-t2dRPy_G7IVQ_ha5": {
+   "t": 1796080137.2922335,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO descubre todos los Easter Eggs de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/IgnorantFunBeeAMPTropPunch-t2dRPy_G7IVQ_ha5",
+   "login": "djmariio",
+   "views": 89,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "SpeedyDistinctEmuJKanStyle-fnNMTVpxl3Pq1tbX": {
+   "t": 1796080139.6060357,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO intenta algo raro",
+   "url": "https://www.twitch.tv/djmariio/clip/SpeedyDistinctEmuJKanStyle-fnNMTVpxl3Pq1tbX",
+   "login": "djmariio",
+   "views": 89,
+   "duration": 30
+  },
+  "CorrectEasyJaguarTBCheesePull-o0qNk2e24Gyf8RjC": {
+   "t": 1796080142.065982,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con este clip?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CorrectEasyJaguarTBCheesePull-o0qNk2e24Gyf8RjC",
+   "login": "juansguarnizo",
+   "views": 167,
+   "duration": 59.5
   }
  }
 }
