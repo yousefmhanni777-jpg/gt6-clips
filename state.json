@@ -62678,6 +62678,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 56.5
+  },
+  "SpeedyGrossOcelotM4xHeh-WAt6hp6EjzF0UBF5": {
+   "t": 1796070045.9349558,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre el código misterioso en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/SpeedyGrossOcelotM4xHeh-WAt6hp6EjzF0UBF5",
+   "login": "djmariio",
+   "views": 111,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "BoredBoredDumplingsBabyRage-57gepkW_hqJ4LvzX": {
+   "t": 1796070049.8214543,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "DjMaRiiO habla de hacer Easter Eggs en secreto",
+   "url": "https://www.twitch.tv/djmariio/clip/BoredBoredDumplingsBabyRage-57gepkW_hqJ4LvzX",
+   "login": "djmariio",
+   "views": 111,
+   "duration": 60
+  },
+  "AlluringLightJalapenoYouWHY-4XJX5yixLUJWf0wn": {
+   "t": 1796070123.7981956,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Carola descubre un bug loco en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/AlluringLightJalapenoYouWHY-4XJX5yixLUJWf0wn",
+   "login": "carola",
+   "views": 90,
+   "duration": 48.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
