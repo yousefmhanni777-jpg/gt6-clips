@@ -61600,11 +61600,24 @@
    "formato": "cara arriba"
   },
   "EnergeticColdHawkBCouch-uxcnu7zjlVzL7YJs": {
-   "t": 1796054629.6563575,
+   "t": 1796054786.3948808,
    "streamer": "IlloJuan",
    "status": "error",
-   "tries": 2,
+   "tries": 3,
    "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
+  },
+  "ProductiveTangibleBaboonDoggo-xNjSO54dYurtcMIl": {
+   "t": 1796054785.80185,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO busca todos los Easter Eggs de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/ProductiveTangibleBaboonDoggo-xNjSO54dYurtcMIl",
+   "login": "djmariio",
+   "views": 43,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
