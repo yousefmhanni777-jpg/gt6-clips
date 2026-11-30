@@ -62027,7 +62027,8 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_JoyousFamousDonutShadyLulu--EGtocPtzuhhAapU",
-   "tiktok_t": 1796058761.1358604
+   "tiktok_t": 1796058761.1358604,
+   "tiktok_status": "publicado"
   },
   "CloudyBelovedBibimbapPRChase-7sKBAzrSsr6EN_Qb": {
    "t": 1796058833.568547,
@@ -62066,6 +62067,32 @@
    "login": "djmariio",
    "views": 88,
    "duration": 34.3,
+   "formato": "cara arriba"
+  },
+  "ResilientModernMouseDuDudu-GKunoK-FqGCfmhqF": {
+   "t": 1796059157.1248715,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO pierde la cabeza con sus perros en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/ResilientModernMouseDuDudu-GKunoK-FqGCfmhqF",
+   "login": "djmariio",
+   "views": 83,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "PopularArtisticChamoisAMPEnergy-9t6YzssEcQUZiPLb": {
+   "t": 1796059211.5200076,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO busca todos los Easter Eggs de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/PopularArtisticChamoisAMPEnergy-9t6YzssEcQUZiPLb",
+   "login": "djmariio",
+   "views": 83,
+   "duration": 60,
    "formato": "cara arriba"
   }
  }
