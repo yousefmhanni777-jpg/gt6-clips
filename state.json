@@ -62496,11 +62496,17 @@
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   "IronicBoldAlpacaSmoocherZ-DUYybAplRCF5w-wO": {
-   "t": 1796068068.0906847,
+   "t": 1796069317.5186257,
    "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 2,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO busca todos los Easter Egg de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/IronicBoldAlpacaSmoocherZ-DUYybAplRCF5w-wO",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba"
   },
   "HomelyVastHerdNinjaGrumpy-onzeyAN0Sf5HTaaN": {
    "t": 1796068237.9561605,
@@ -62569,6 +62575,32 @@
    "views": 121,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "EndearingOddStingrayMcaT-cfinUSRUxP0Ymbfz": {
+   "t": 1796069251.6337492,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO flipa con GTA 6: ¡no te lo pierdas!",
+   "url": "https://www.twitch.tv/djmariio/clip/EndearingOddStingrayMcaT-cfinUSRUxP0Ymbfz",
+   "login": "djmariio",
+   "views": 11,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PeacefulExuberantKuduRickroll-FjL2lz5FP-P-w7CN": {
+   "t": 1796069368.0356495,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/PeacefulExuberantKuduRickroll-FjL2lz5FP-P-w7CN",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 42,
+   "formato": "cara arriba"
   }
  }
 }
