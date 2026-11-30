@@ -62981,6 +62981,31 @@
    "views": 90,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AliveCulturedAlmondSwiftRage-sSyieNhD4rtpXjJK": {
+   "t": 1796072369.7821376,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sin nada relevante",
+   "url": "https://www.twitch.tv/djmariio/clip/AliveCulturedAlmondSwiftRage-sSyieNhD4rtpXjJK",
+   "login": "djmariio",
+   "views": 116,
+   "duration": 60
+  },
+  "ProtectiveShortCattleBuddhaBar-UGUufhnuUT-qoEqJ": {
+   "t": 1796072415.462983,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Deusamir reacciona al GTA 6 con esta locura",
+   "url": "https://www.twitch.tv/deusamir/clip/ProtectiveShortCattleBuddhaBar-UGUufhnuUT-qoEqJ",
+   "login": "deusamir",
+   "views": 23,
+   "duration": 37.1,
+   "formato": "cara arriba"
   }
  }
 }
