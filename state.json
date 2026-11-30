@@ -63438,6 +63438,30 @@
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ColdFairCrocodileNomNom-C4HrR3GnKZz64DG8": {
+   "t": 1796076217.6231415,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola en medio de un monólogo inesperado",
+   "url": "https://www.twitch.tv/carola/clip/ColdFairCrocodileNomNom-C4HrR3GnKZz64DG8",
+   "login": "carola",
+   "views": 83,
+   "duration": 50
+  },
+  "DependableTacitPuppyHeyGirl-GUUTCYfcJMhsb421": {
+   "t": 1796076219.83901,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo sorprende con su reacción",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DependableTacitPuppyHeyGirl-GUUTCYfcJMhsb421",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30
   }
  }
 }
