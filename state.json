@@ -62278,6 +62278,43 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "WrongLongArtichokeCoolStoryBro-1o9l1zM2_HU7ZLXh": {
+   "t": 1796062059.551427,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "GTA VI seguimos",
+   "url": "https://www.twitch.tv/carola/clip/WrongLongArtichokeCoolStoryBro-1o9l1zM2_HU7ZLXh",
+   "login": "carola",
+   "views": 76,
+   "duration": 29.9
+  },
+  "BlazingBombasticStrawberryKreygasm-i5Fv5lhtOi5j_lpW": {
+   "t": 1796062062.4875305,
+   "streamer": "deusamir",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Deusamir reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/deusamir/clip/BlazingBombasticStrawberryKreygasm-i5Fv5lhtOi5j_lpW",
+   "login": "deusamir",
+   "views": 39,
+   "duration": 30
+  },
+  "DarlingSwissChipmunkGrammarKing-nejeibU6wUT7U6a-": {
+   "t": 1796062366.102777,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Deusamir suelta su mejor lenguaje en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/DarlingSwissChipmunkGrammarKing-nejeibU6wUT7U6a-",
+   "login": "deusamir",
+   "views": 39,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
