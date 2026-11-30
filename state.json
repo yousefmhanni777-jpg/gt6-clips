@@ -62000,6 +62000,47 @@
    "login": "imantado",
    "views": 53,
    "duration": 60
+  },
+  "SassySaltyCiderVoteYea-JKfhcUbzMp0gE8Es": {
+   "t": 1796058729.1508124,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO revela todos los Easter Egg de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/SassySaltyCiderVoteYea-JKfhcUbzMp0gE8Es",
+   "login": "djmariio",
+   "views": 82,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "JoyousFamousDonutShadyLulu--EGtocPtzuhhAapU": {
+   "t": 1796058764.0196724,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO no puede guardar en GTA 6, ¡mira el bug!",
+   "url": "https://www.twitch.tv/djmariio/clip/JoyousFamousDonutShadyLulu--EGtocPtzuhhAapU",
+   "login": "djmariio",
+   "views": 82,
+   "duration": 30,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_JoyousFamousDonutShadyLulu--EGtocPtzuhhAapU",
+   "tiktok_t": 1796058761.1358604
+  },
+  "CloudyBelovedBibimbapPRChase-7sKBAzrSsr6EN_Qb": {
+   "t": 1796058833.568547,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona a un momento loco en GTA VI",
+   "url": "https://www.twitch.tv/imantado/clip/CloudyBelovedBibimbapPRChase-7sKBAzrSsr6EN_Qb",
+   "login": "imantado",
+   "views": 53,
+   "duration": 41.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
