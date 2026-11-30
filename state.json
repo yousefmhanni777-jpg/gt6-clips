@@ -62343,10 +62343,10 @@
    "formato": "cara arriba"
   },
   "EasyFlirtyMonkeyCurseLit-yuOV6Om8q9vGyFml": {
-   "t": 1796063152.7881553,
+   "t": 1796065824.165057,
    "streamer": "deusamir",
    "status": "error",
-   "tries": 1,
+   "tries": 2,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   "BillowingEagerJackalBudStar-OZvBgqiBMkNj7r8e": {
@@ -62416,6 +62416,31 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "PlainWealthySwanUWot-kXOj4hSjYuVaZ4Hz": {
+   "t": 1796065456.6379678,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Imantado se vuelve loco en GTA VI 🤪",
+   "url": "https://www.twitch.tv/imantado/clip/PlainWealthySwanUWot-kXOj4hSjYuVaZ4Hz",
+   "login": "imantado",
+   "views": 40,
+   "duration": 46.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CourteousEndearingTitanNotATK-IOzZR5CHbhtpI6yB": {
+   "t": 1796065460.679498,
+   "streamer": "deusamir",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Deusamir se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/CourteousEndearingTitanNotATK-IOzZR5CHbhtpI6yB",
+   "login": "deusamir",
+   "views": 3,
+   "duration": 60
   }
  }
 }
