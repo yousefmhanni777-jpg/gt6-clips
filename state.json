@@ -63033,7 +63033,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_LivelyAbstemiousSandstormMoreCowbell-iuqJ_MX1BFbqKCcM",
-   "tiktok_t": 1796072708.760443
+   "tiktok_t": 1796072708.760443,
+   "tiktok_status": "publicado"
   },
   "ApatheticEvilAntSmoocherZ-LtqfKFpyfx1F-c4F": {
    "t": 1796072749.2296066,
@@ -63083,6 +63084,44 @@
    "url": "https://www.twitch.tv/alejandrovillamizar/clip/CrunchyAthleticLobsterYouWHY--MYJXG-wR3z9RMGr",
    "login": "alejandrovillamizar",
    "views": 24,
+   "duration": 30
+  },
+  "TameFreezingKaleHoneyBadger-PObmz1L7vgYxYlGP": {
+   "t": 1796073110.5649142,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/TameFreezingKaleHoneyBadger-PObmz1L7vgYxYlGP",
+   "login": "carola",
+   "views": 95,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaintFurtiveClamRalpherZ-RP6pOpM-RGgJ-Rv_": {
+   "t": 1796073149.913392,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/FaintFurtiveClamRalpherZ-RP6pOpM-RGgJ-Rv_",
+   "login": "carola",
+   "views": 95,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AntsyHonorableDragonflyThunBeast-Qo20MmqUABQJVVpo": {
+   "t": 1796073152.003768,
+   "streamer": "deusamir",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Clip sin audio, no hay contenido",
+   "url": "https://www.twitch.tv/deusamir/clip/AntsyHonorableDragonflyThunBeast-Qo20MmqUABQJVVpo",
+   "login": "deusamir",
+   "views": 22,
    "duration": 30
   }
  }
