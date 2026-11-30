@@ -63613,7 +63613,8 @@
    "duration": 59.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_FreezingKindWebAMPEnergy-k13hOLbN_EyehDSW",
-   "tiktok_t": 1796078125.1264653
+   "tiktok_t": 1796078125.1264653,
+   "tiktok_status": "publicado"
   },
   "TardyBloodyWitchGrammarKing-VRSICh6Yojai0myF": {
    "t": 1796078291.5214546,
@@ -63639,6 +63640,31 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 60
+  },
+  "TenderKnottyTrayNinjaGrumpy-AUARRSCBUgNm5LjS": {
+   "t": 1796078454.6357872,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TenderKnottyTrayNinjaGrumpy-AUARRSCBUgNm5LjS",
+   "login": "juansguarnizo",
+   "views": 4,
+   "duration": 58.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RockyPleasantOtterTheThing-H4Tvpvjmc9AEKI1x": {
+   "t": 1796078456.4907568,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA VI?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RockyPleasantOtterTheThing-H4Tvpvjmc9AEKI1x",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30
   }
  }
 }
