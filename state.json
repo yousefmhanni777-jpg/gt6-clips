@@ -64116,6 +64116,31 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 30
+  },
+  "VastShinyPotVoteYea-CjYxp3aDOMHIBpdD": {
+   "t": 1796082768.961472,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Jason Duval reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/VastShinyPotVoteYea-CjYxp3aDOMHIBpdD",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 60
+  },
+  "FrigidSpinelessBeaverVoteYea-jUuWpG2eBhYzWKyf": {
+   "t": 1796082809.510298,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Qué misión tan loca! Reacción de juansguarnizo",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FrigidSpinelessBeaverVoteYea-jUuWpG2eBhYzWKyf",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 40.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
