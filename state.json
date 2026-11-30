@@ -61597,6 +61597,13 @@
    "views": 96,
    "duration": 58.9,
    "formato": "cara arriba"
+  },
+  "EnergeticColdHawkBCouch-uxcnu7zjlVzL7YJs": {
+   "t": 1796054524.5716019,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
   }
  }
 }
