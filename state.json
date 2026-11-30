@@ -62441,6 +62441,45 @@
    "login": "deusamir",
    "views": 3,
    "duration": 60
+  },
+  "EmpathicFamousSheepTTours-Fl9LdabwJtTVV6-v": {
+   "t": 1796066024.8742325,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo cierra el stream con una explosión de gritos",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EmpathicFamousSheepTTours-Fl9LdabwJtTVV6-v",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmokyOptimisticPlumberArgieB8-g0Ii8qQqQcZW1FdH": {
+   "t": 1796066280.4760442,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona a GTA VI: ¿Qué pasa?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmokyOptimisticPlumberArgieB8-g0Ii8qQqQcZW1FdH",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpicyCrunchyOcelotUWot-dtx0glsmdOUSd4T6": {
+   "t": 1796066432.020151,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a la polémica de GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/SpicyCrunchyOcelotUWot-dtx0glsmdOUSd4T6",
+   "login": "carola",
+   "views": 80,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
