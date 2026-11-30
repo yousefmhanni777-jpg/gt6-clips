@@ -60887,6 +60887,31 @@
    "views": 129,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "AverageTiredQuail4Head-3wGVb1OSFmaYLxaZ": {
+   "t": 1796007670.8050246,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "TheGrefg se asusta en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/AverageTiredQuail4Head-3wGVb1OSFmaYLxaZ",
+   "login": "thegrefg",
+   "views": 128,
+   "duration": 34.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HomelyDarlingAppleMingLee-42aU3c5li8GoklV9": {
+   "t": 1796007673.1966004,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/HomelyDarlingAppleMingLee-42aU3c5li8GoklV9",
+   "login": "thegrefg",
+   "views": 128,
+   "duration": 19
   }
  }
 }
