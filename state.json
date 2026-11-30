@@ -63900,6 +63900,18 @@
    "views": 22,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "InterestingCredulousHyenaBlargNaut-Jq9z7UZ06ayyyLPV": {
+   "t": 1796080498.1810842,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO descubre easter eggs",
+   "url": "https://www.twitch.tv/djmariio/clip/InterestingCredulousHyenaBlargNaut-Jq9z7UZ06ayyyLPV",
+   "login": "djmariio",
+   "views": 97,
+   "duration": 30
   }
  }
 }
