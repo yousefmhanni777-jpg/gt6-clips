@@ -60633,6 +60633,31 @@
    "views": 2,
    "duration": 35.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "BluePlumpFinchStinkyCheese-rlPgC6ChxUs0hBkl": {
+   "t": 1796002195.6609757,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "TheGrefg se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BluePlumpFinchStinkyCheese-rlPgC6ChxUs0hBkl",
+   "login": "thegrefg",
+   "views": 88,
+   "duration": 19.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SplendidPricklyDugongNotATK-9DoBUpxJT15i2SQz": {
+   "t": 1796002198.8097255,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius highlight",
+   "url": "https://www.twitch.tv/rubius/clip/SplendidPricklyDugongNotATK-9DoBUpxJT15i2SQz",
+   "login": "rubius",
+   "views": 3,
+   "duration": 60
   }
  }
 }
