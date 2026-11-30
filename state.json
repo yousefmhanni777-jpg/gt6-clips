@@ -61709,6 +61709,44 @@
    "views": 45,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ObservantSucculentCougarChefFrank-mK1tJnbO13tfySeX": {
+   "t": 1796055962.6793723,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO suelta una frase épica en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/ObservantSucculentCougarChefFrank-mK1tJnbO13tfySeX",
+   "login": "djmariio",
+   "views": 56,
+   "duration": 42.7,
+   "formato": "cara arriba"
+  },
+  "RamshackleSmallCockroachSuperVinlin-IYcFB1Ftf1NPC3MG": {
+   "t": 1796055964.865781,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "DjMaRiiO suelta una frase inesperada en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/RamshackleSmallCockroachSuperVinlin-IYcFB1Ftf1NPC3MG",
+   "login": "djmariio",
+   "views": 56,
+   "duration": 30
+  },
+  "CogentCheerfulBoarOMGScoots-rIlYkCgLgnKodqE_": {
+   "t": 1796056019.687158,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Imantado se vuelve loco con cámara lenta en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/CogentCheerfulBoarOMGScoots-rIlYkCgLgnKodqE_",
+   "login": "imantado",
+   "views": 44,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
