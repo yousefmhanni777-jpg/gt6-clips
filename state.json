@@ -62496,11 +62496,39 @@
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   "IronicBoldAlpacaSmoocherZ-DUYybAplRCF5w-wO": {
-   "t": 1796067606.4828665,
+   "t": 1796068068.0906847,
    "streamer": "DjMaRiiO",
    "status": "error",
-   "tries": 1,
+   "tries": 2,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "HomelyVastHerdNinjaGrumpy-onzeyAN0Sf5HTaaN": {
+   "t": 1796068237.9561605,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan lucha con 30 FPS y 4K en GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/HomelyVastHerdNinjaGrumpy-onzeyAN0Sf5HTaaN",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RenownedCourageousEndiveFreakinStinkin-khIonzyCStPVfcwg": {
+   "t": 1796068625.6726828,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RenownedCourageousEndiveFreakinStinkin-khIonzyCStPVfcwg",
+   "login": "juansguarnizo",
+   "views": 155,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_RenownedCourageousEndiveFreakinStinkin-khIonzyCStPVfcwg",
+   "tiktok_t": 1796068332.3569202
   }
  }
 }
