@@ -63875,6 +63875,31 @@
    "login": "deusamir",
    "views": 21,
    "duration": 30
+  },
+  "DeadAntsyPlumVoteNay-vHrOZnXU10Q-mLT_": {
+   "t": 1796080357.656476,
+   "streamer": "ItsMidnaa",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ItsMidnaa sin sentido, ¿qué pasó?",
+   "url": "https://www.twitch.tv/itsmidnaa/clip/DeadAntsyPlumVoteNay-vHrOZnXU10Q-mLT_",
+   "login": "itsmidnaa",
+   "views": 22,
+   "duration": 30
+  },
+  "GrossTameOrangeWow-lgp23ln9Sli4VhVA": {
+   "t": 1796080391.7916512,
+   "streamer": "ItsMidnaa",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "ItsMidnaa reacciona a GTA VI en 2K 60Fps",
+   "url": "https://www.twitch.tv/itsmidnaa/clip/GrossTameOrangeWow-lgp23ln9Sli4VhVA",
+   "login": "itsmidnaa",
+   "views": 22,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
