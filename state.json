@@ -68895,6 +68895,31 @@
    "views": 125,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "RichInspiringBobaLitFam-TZs_C-b3ARKhTbn6": {
+   "t": 1796163265.376691,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO reacciona a la polémica de la canción",
+   "url": "https://www.twitch.tv/djmariio/clip/RichInspiringBobaLitFam-TZs_C-b3ARKhTbn6",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AdventurousProductiveDonutBrokeBack-WLDeDzivn9kbg7lg": {
+   "t": 1796163268.2331865,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AdventurousProductiveDonutBrokeBack-WLDeDzivn9kbg7lg",
+   "login": "juansguarnizo",
+   "views": 121,
+   "duration": 59.9
   }
  }
 }
