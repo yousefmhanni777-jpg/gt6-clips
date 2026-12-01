@@ -66780,6 +66780,44 @@
    "views": 46,
    "duration": 37.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentTolerantHamsterTheTarFu-8UyElAxr2vjZFWYU": {
+   "t": 1796147773.619592,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "AuronPlay y la misión del alien: risas garantizadas",
+   "url": "https://www.twitch.tv/auronplay/clip/ConfidentTolerantHamsterTheTarFu-8UyElAxr2vjZFWYU",
+   "login": "auronplay",
+   "views": 579,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "DarlingAgreeableTirePunchTrees-UJIzN6WRKXsAc5YX": {
+   "t": 1796147776.6730158,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/DarlingAgreeableTirePunchTrees-UJIzN6WRKXsAc5YX",
+   "login": "djmariio",
+   "views": 49,
+   "duration": 59.9
+  },
+  "BoringProtectivePotPanicBasket-4wNEk9EMamy6BBQk": {
+   "t": 1796147877.292495,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se vuelve loco en el helicóptero",
+   "url": "https://www.twitch.tv/djmariio/clip/BoringProtectivePotPanicBasket-4wNEk9EMamy6BBQk",
+   "login": "djmariio",
+   "views": 49,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
