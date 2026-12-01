@@ -64760,6 +64760,43 @@
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "BenevolentApatheticBunnyTBTacoLeft-PUreX6Xhl7obbhH3": {
+   "t": 1796088107.9658587,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo termina el Capítulo 3 y se sorprende",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BenevolentApatheticBunnyTBTacoLeft-PUreX6Xhl7obbhH3",
+   "login": "juansguarnizo",
+   "views": 152,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SingleCoyMacaroniJebaited-dFnFw-_RSLrxUhEW": {
+   "t": 1796088110.0154858,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "la locura",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SingleCoyMacaroniJebaited-dFnFw-_RSLrxUhEW",
+   "login": "juansguarnizo",
+   "views": 152,
+   "duration": 30
+  },
+  "AdorableTacitSnoodUncleNox-V-o_6PeUTE2EosTQ": {
+   "t": 1796088113.2004464,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo se enoja en GTA 6",
+   "url": "https://www.twitch.tv/elfedelobo/clip/AdorableTacitSnoodUncleNox-V-o_6PeUTE2EosTQ",
+   "login": "elfedelobo",
+   "views": 31,
+   "duration": 46.2
   }
  }
 }
