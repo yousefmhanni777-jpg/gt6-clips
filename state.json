@@ -64582,6 +64582,43 @@
    "views": 81,
    "duration": 43.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "FriendlyShakingGaurSoBayed-92R7QbK6gC9qvr_7": {
+   "t": 1796087117.3844285,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se descontrola en GTA VI",
+   "url": "https://www.twitch.tv/roier/clip/FriendlyShakingGaurSoBayed-92R7QbK6gC9qvr_7",
+   "login": "roier",
+   "views": 81,
+   "duration": 36.3
+  },
+  "SpunkyPreciousSaladPJSalt-0KBLkn54-XzXO3bd": {
+   "t": 1796087120.2558107,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Lo que pasó con el scooter en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/SpunkyPreciousSaladPJSalt-0KBLkn54-XzXO3bd",
+   "login": "roier",
+   "views": 81,
+   "duration": 29.9
+  },
+  "BovinePeppyBaconAllenHuhu-3flvsE5GPQyl2aNP": {
+   "t": 1796087147.2500517,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "ElFedelobo dice que me ama",
+   "url": "https://www.twitch.tv/elfedelobo/clip/BovinePeppyBaconAllenHuhu-3flvsE5GPQyl2aNP",
+   "login": "elfedelobo",
+   "views": 25,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
