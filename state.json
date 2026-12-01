@@ -69503,6 +69503,44 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 60
+  },
+  "BreakableAltruisticSwanFeelsBadMan-bOQ5T82H1wdZ_VA5": {
+   "t": 1796167723.8980656,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a GTA 6 con carcajadas",
+   "url": "https://www.twitch.tv/rubius/clip/BreakableAltruisticSwanFeelsBadMan-bOQ5T82H1wdZ_VA5",
+   "login": "rubius",
+   "views": 12,
+   "duration": 21.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ExuberantShinyAlmondKappaPride-QmAPc24OiRUjiWdm": {
+   "t": 1796167759.110573,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Deusamir reacciona a un pug en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/ExuberantShinyAlmondKappaPride-QmAPc24OiRUjiWdm",
+   "login": "deusamir",
+   "views": 20,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "GentleAcceptableMetalTwitchRPG-uDPO5KiDuRkiiAqA": {
+   "t": 1796167761.4209712,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en este clip?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/GentleAcceptableMetalTwitchRPG-uDPO5KiDuRkiiAqA",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30
   }
  }
 }
