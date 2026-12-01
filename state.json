@@ -68679,6 +68679,43 @@
    "views": 130,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SneakySpicyEyeballJonCarnage-BpDsVoTQpvVEDsKQ": {
+   "t": 1796161700.2721353,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sin palabras... ¿qué pasa?",
+   "url": "https://www.twitch.tv/djmariio/clip/SneakySpicyEyeballJonCarnage-BpDsVoTQpvVEDsKQ",
+   "login": "djmariio",
+   "views": 68,
+   "duration": 30
+  },
+  "ElatedCrunchyHerringDancingBaby-OaXDybZjtUdjfjUW": {
+   "t": 1796161702.7841651,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSguarnizo reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ElatedCrunchyHerringDancingBaby-OaXDybZjtUdjfjUW",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 30
+  },
+  "PleasantHonestDogeDuDudu-qLCgfhoG1gORC4ac": {
+   "t": 1796161777.0055523,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo se pone a tunear en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PleasantHonestDogeDuDudu-qLCgfhoG1gORC4ac",
+   "login": "juansguarnizo",
+   "views": 127,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
