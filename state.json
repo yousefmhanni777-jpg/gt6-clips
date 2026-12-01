@@ -67291,6 +67291,44 @@
    "login": "auronplay",
    "views": 3,
    "duration": 30
+  },
+  "DiligentNaivePenguinImGlitch-lrDNRwx5eGVM1tPv": {
+   "t": 1796151285.9210138,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius pierde su arma y se vuelve loco",
+   "url": "https://www.twitch.tv/rubius/clip/DiligentNaivePenguinImGlitch-lrDNRwx5eGVM1tPv",
+   "login": "rubius",
+   "views": 423,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "PhilanthropicProtectiveVampireKAPOW-H6OMQT8zCvt7RwSb": {
+   "t": 1796151352.7710943,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a la locura en Vice City",
+   "url": "https://www.twitch.tv/rubius/clip/PhilanthropicProtectiveVampireKAPOW-H6OMQT8zCvt7RwSb",
+   "login": "rubius",
+   "views": 423,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "TenderSplendidWoodpeckerAMPTropPunch-1L4q3cAWom1PFOD-": {
+   "t": 1796151355.882466,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius en GTA VI: ¿qué pasa?",
+   "url": "https://www.twitch.tv/rubius/clip/TenderSplendidWoodpeckerAMPTropPunch-1L4q3cAWom1PFOD-",
+   "login": "rubius",
+   "views": 423,
+   "duration": 59.9
   }
  }
 }
