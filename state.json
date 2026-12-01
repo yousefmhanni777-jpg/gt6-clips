@@ -69315,6 +69315,44 @@
    "views": 56,
    "duration": 57.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "EncouragingFamousNoodleDoritosChip-wfqYerNGoEv_v0WP": {
+   "t": 1796166800.922802,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "AuronPlay se vuelve loco con su selfie épica",
+   "url": "https://www.twitch.tv/auronplay/clip/EncouragingFamousNoodleDoritosChip-wfqYerNGoEv_v0WP",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "FuriousBashfulSnakeMcaT-RjKG-VZc6EbmOgwK": {
+   "t": 1796166880.484323,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a GTA 6: ¡qué pasa!",
+   "url": "https://www.twitch.tv/rubius/clip/FuriousBashfulSnakeMcaT-RjKG-VZc6EbmOgwK",
+   "login": "rubius",
+   "views": 4,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "SoftExcitedPistachioPunchTrees-thxVhb-meKSADREc": {
+   "t": 1796166883.1745713,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo: ¿qué pasó?",
+   "url": "https://www.twitch.tv/elfedelobo/clip/SoftExcitedPistachioPunchTrees-thxVhb-meKSADREc",
+   "login": "elfedelobo",
+   "views": 27,
+   "duration": 30
   }
  }
 }
