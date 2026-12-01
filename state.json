@@ -65169,6 +65169,44 @@
    "views": 144,
    "duration": 19.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "TolerantMushyPlumageRaccAttack-Bro13PNc7qCEZRYX": {
+   "t": 1796090688.9860165,
+   "streamer": "rivers_gg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rivers_gg se ríe con los cerdos en GTA 6",
+   "url": "https://www.twitch.tv/rivers_gg/clip/TolerantMushyPlumageRaccAttack-Bro13PNc7qCEZRYX",
+   "login": "rivers_gg",
+   "views": 179,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TenuousQuaintOrcaBigBrother-rGrTpsjSs4s7W9gm": {
+   "t": 1796090713.483807,
+   "streamer": "rivers_gg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rivers_gg reacciona a GTA 6 en vivo",
+   "url": "https://www.twitch.tv/rivers_gg/clip/TenuousQuaintOrcaBigBrother-rGrTpsjSs4s7W9gm",
+   "login": "rivers_gg",
+   "views": 179,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GiftedSuspiciousPeafowlOhMyDog-HHsqaEU4ZYMQV_tM": {
+   "t": 1796090715.193434,
+   "streamer": "rivers_gg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con Donnie?",
+   "url": "https://www.twitch.tv/rivers_gg/clip/GiftedSuspiciousPeafowlOhMyDog-HHsqaEU4ZYMQV_tM",
+   "login": "rivers_gg",
+   "views": 179,
+   "duration": 30
   }
  }
 }
