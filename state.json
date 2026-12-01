@@ -66969,6 +66969,44 @@
    "views": 2,
    "duration": 30.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "KawaiiAmericanSushiOhMyDog-35jdUEECf1r_Av2m": {
+   "t": 1796148855.4466865,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sin nada interesante",
+   "url": "https://www.twitch.tv/djmariio/clip/KawaiiAmericanSushiOhMyDog-35jdUEECf1r_Av2m",
+   "login": "djmariio",
+   "views": 46,
+   "duration": 59.1
+  },
+  "BitterDignifiedMangoPartyTime-HPDKZS1FuaRYxxkN": {
+   "t": 1796148904.3810232,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco en Vice City",
+   "url": "https://www.twitch.tv/djmariio/clip/BitterDignifiedMangoPartyTime-HPDKZS1FuaRYxxkN",
+   "login": "djmariio",
+   "views": 46,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "WanderingFineBibimbapAMPEnergyCherry-i7dEhNnW5YFUB4jk": {
+   "t": 1796148936.9625583,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "juansguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/WanderingFineBibimbapAMPEnergyCherry-i7dEhNnW5YFUB4jk",
+   "login": "juansguarnizo",
+   "views": 76,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
