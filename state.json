@@ -68834,6 +68834,30 @@
    "views": 10,
    "duration": 20.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "PlausibleFaintLasagnaShadyLulu-9cQ0USsL8nri8e0r": {
+   "t": 1796162746.2121496,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en GTA 6?",
+   "url": "https://www.twitch.tv/djmariio/clip/PlausibleFaintLasagnaShadyLulu-9cQ0USsL8nri8e0r",
+   "login": "djmariio",
+   "views": 63,
+   "duration": 30
+  },
+  "SmilingOutstandingDinosaurNomNom-sVFEl0fcL49MR0fW": {
+   "t": 1796162748.613582,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Chat: Camacho solo te he pedido al chat Camacho",
+   "url": "https://www.twitch.tv/djmariio/clip/SmilingOutstandingDinosaurNomNom-sVFEl0fcL49MR0fW",
+   "login": "djmariio",
+   "views": 63,
+   "duration": 30
   }
  }
 }
