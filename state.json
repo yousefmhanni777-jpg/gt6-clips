@@ -68026,6 +68026,43 @@
    "login": "rubius",
    "views": 12,
    "duration": 37.1
+  },
+  "ZealousExcitedFriseeMau5-hcNVm9KGjypfTeuM": {
+   "t": 1796155942.3999078,
+   "streamer": "FolagorLives",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "FolagorLives se descontrola con el roleplay",
+   "url": "https://www.twitch.tv/folagorlives/clip/ZealousExcitedFriseeMau5-hcNVm9KGjypfTeuM",
+   "login": "folagorlives",
+   "views": 35,
+   "duration": 30
+  },
+  "EntertainingSassyCarabeefOpieOP-ARGVbSS61TsIw-4l": {
+   "t": 1796155999.0375943,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius al 95% del modo historia",
+   "url": "https://www.twitch.tv/rubius/clip/EntertainingSassyCarabeefOpieOP-ARGVbSS61TsIw-4l",
+   "login": "rubius",
+   "views": 7,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnjoyableNiceCormorantBabyRage-DovPnMXuP_SEfVVp": {
+   "t": 1796156001.2892036,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay en GTA 6… ¿qué pasa?",
+   "url": "https://www.twitch.tv/auronplay/clip/EnjoyableNiceCormorantBabyRage-DovPnMXuP_SEfVVp",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
   }
  }
 }
