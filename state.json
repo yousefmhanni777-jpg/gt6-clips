@@ -68205,11 +68205,17 @@
    "duration": 22.3
   },
   "PoorGorgeousNigiriPeanutButterJellyTime-41q3wkUXBBJ0VtwI": {
-   "t": 1796157650.0406654,
+   "t": 1796162496.190163,
    "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO critica a Jason y Lucía",
+   "url": "https://www.twitch.tv/djmariio/clip/PoorGorgeousNigiriPeanutButterJellyTime-41q3wkUXBBJ0VtwI",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 48.3,
+   "formato": "cara arriba"
   },
   "AdventurousRamshackleWaspFreakinStinkin-pS4QWOtRZ_beEPWF": {
    "t": 1796157929.1491454,
