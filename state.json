@@ -64506,6 +64506,31 @@
    "views": 86,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "OptimisticAmericanWaspPanicVis-O1VJ6YHtrYHMdBbT": {
+   "t": 1796086190.4813983,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/OptimisticAmericanWaspPanicVis-O1VJ6YHtrYHMdBbT",
+   "login": "thegrefg",
+   "views": 90,
+   "duration": 12.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunBumblingNikudonAMPEnergy-pnmuef24j4OB-P2w": {
+   "t": 1796086193.4694214,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo: ¿Qué pasa?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FunBumblingNikudonAMPEnergy-pnmuef24j4OB-P2w",
+   "login": "juansguarnizo",
+   "views": 163,
+   "duration": 60
   }
  }
 }
