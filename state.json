@@ -69049,6 +69049,43 @@
    "views": 124,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "EnticingSpikyHyenaPicoMause-dKe5YOvC5fmsybWb": {
+   "t": 1796164994.7754002,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO habla de un misterioso 'Spurs' en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/EnticingSpikyHyenaPicoMause-dKe5YOvC5fmsybWb",
+   "login": "djmariio",
+   "views": 64,
+   "duration": 59.9
+  },
+  "UnsightlyAthleticGalagoVoteYea-GifYb6MyCNQr2l8o": {
+   "t": 1796165050.98286,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO revela 100% GTA 6 y Easter Eggs",
+   "url": "https://www.twitch.tv/djmariio/clip/UnsightlyAthleticGalagoVoteYea-GifYb6MyCNQr2l8o",
+   "login": "djmariio",
+   "views": 64,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "VivaciousRacyWoodpeckerRedCoat-COwogcZFs4UuPmYC": {
+   "t": 1796165053.3989675,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo dice: \"bonito\"",
+   "url": "https://www.twitch.tv/elfedelobo/clip/VivaciousRacyWoodpeckerRedCoat-COwogcZFs4UuPmYC",
+   "login": "elfedelobo",
+   "views": 23,
+   "duration": 30
   }
  }
 }
