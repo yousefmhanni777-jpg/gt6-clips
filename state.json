@@ -68203,6 +68203,38 @@
    "login": "rubius",
    "views": 3,
    "duration": 22.3
+  },
+  "PoorGorgeousNigiriPeanutButterJellyTime-41q3wkUXBBJ0VtwI": {
+   "t": 1796157650.0406654,
+   "streamer": "DjMaRiiO",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "AdventurousRamshackleWaspFreakinStinkin-pS4QWOtRZ_beEPWF": {
+   "t": 1796157929.1491454,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Auronplay intenta manejar un yate en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/AdventurousRamshackleWaspFreakinStinkin-pS4QWOtRZ_beEPWF",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 21,
+   "formato": "cara arriba"
+  },
+  "GorgeousHotNikudonDogFace--SJyLdtxCt23rrX0": {
+   "t": 1796157931.421942,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "AuronPlay y su 'Mejor robada histórica'",
+   "url": "https://www.twitch.tv/auronplay/clip/GorgeousHotNikudonDogFace--SJyLdtxCt23rrX0",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 33.3
   }
  }
 }
