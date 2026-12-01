@@ -68554,6 +68554,31 @@
    "login": "djmariio",
    "views": 63,
    "duration": 60
+  },
+  "WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr": {
+   "t": 1796160625.9279783,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius grita en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr",
+   "login": "rubius",
+   "views": 8,
+   "duration": 30
+  },
+  "VastEvilMooseCharlieBitMe-2RS4TmQvFzFnV2eN": {
+   "t": 1796160666.3971267,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "ElFedelobo se enfada con Rox",
+   "url": "https://www.twitch.tv/elfedelobo/clip/VastEvilMooseCharlieBitMe-2RS4TmQvFzFnV2eN",
+   "login": "elfedelobo",
+   "views": 25,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
