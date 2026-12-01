@@ -69353,6 +69353,43 @@
    "login": "elfedelobo",
    "views": 27,
    "duration": 30
+  },
+  "VastImpossibleMartenWutFace-W0m2TNFvQ-9HBrr1": {
+   "t": 1796166991.0805545,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Chat sin sentido de DjMaRiiO",
+   "url": "https://www.twitch.tv/djmariio/clip/VastImpossibleMartenWutFace-W0m2TNFvQ-9HBrr1",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60
+  },
+  "SuccessfulAmusedAlmondTinyFace-YlVzGrbnDAc1Ztna": {
+   "t": 1796166993.7025902,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué pasa con este clip?",
+   "url": "https://www.twitch.tv/djmariio/clip/SuccessfulAmusedAlmondTinyFace-YlVzGrbnDAc1Ztna",
+   "login": "djmariio",
+   "views": 3,
+   "duration": 30
+  },
+  "RacyEnticingKathySeemsGood-T1OgxMsxUnwaS4nX": {
+   "t": 1796167037.859655,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "juansguarnizo: taza flotante en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RacyEnticingKathySeemsGood-T1OgxMsxUnwaS4nX",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
