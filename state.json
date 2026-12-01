@@ -67353,6 +67353,32 @@
    "login": "auronplay",
    "views": 3,
    "duration": 20.5
+  },
+  "SpinelessClearGerbilHeyGuys-JFk07CuO7qWyc17u": {
+   "t": 1796151648.214405,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a un caos inesperado",
+   "url": "https://www.twitch.tv/rubius/clip/SpinelessClearGerbilHeyGuys-JFk07CuO7qWyc17u",
+   "login": "rubius",
+   "views": 451,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DistinctCrispyOpossumKappaWealth-HWswRBmkxITxIcn9": {
+   "t": 1796151710.5222485,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius se enfada con cuentas congeladas",
+   "url": "https://www.twitch.tv/rubius/clip/DistinctCrispyOpossumKappaWealth-HWswRBmkxITxIcn9",
+   "login": "rubius",
+   "views": 451,
+   "duration": 60,
+   "formato": "cara arriba"
   }
  }
 }
