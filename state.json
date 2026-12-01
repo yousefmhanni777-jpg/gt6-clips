@@ -65680,6 +65680,31 @@
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "MistyVictoriousChipmunkSmoocherZ-TzoVLDu4tp2ql-s8": {
+   "t": 1796095791.8442512,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "TheGrefg acelera a 50% en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/MistyVictoriousChipmunkSmoocherZ-TzoVLDu4tp2ql-s8",
+   "login": "thegrefg",
+   "views": 91,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AdventurousDepressedGrasshopperBatChest-QxEraPJS-z3hRfjb": {
+   "t": 1796095793.8113127,
+   "streamer": "rivers_gg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rivers_gg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/rivers_gg/clip/AdventurousDepressedGrasshopperBatChest-QxEraPJS-z3hRfjb",
+   "login": "rivers_gg",
+   "views": 129,
+   "duration": 30
   }
  }
 }
