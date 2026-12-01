@@ -67254,6 +67254,43 @@
    "views": 412,
    "duration": 21.2,
    "formato": "cara arriba"
+  },
+  "GlamorousClumsyPoultryDeIlluminati-XATLEuhIDNdDClOM": {
+   "t": 1796151069.6922176,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Rubius habla sin mostrar GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/GlamorousClumsyPoultryDeIlluminati-XATLEuhIDNdDClOM",
+   "login": "rubius",
+   "views": 12,
+   "duration": 30
+  },
+  "SoftGeniusDolphinLitFam-rm4uQSVPXBXeTtYI": {
+   "t": 1796151107.6340837,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius pregunta cuántos finales tiene GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/SoftGeniusDolphinLitFam-rm4uQSVPXBXeTtYI",
+   "login": "rubius",
+   "views": 5,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "ToughAmazingSkunkWholeWheat-pwFjBuhmkz-ZLjZk": {
+   "t": 1796151110.6371398,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "AuronPlay se enfada con una estafa",
+   "url": "https://www.twitch.tv/auronplay/clip/ToughAmazingSkunkWholeWheat-pwFjBuhmkz-ZLjZk",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 30
   }
  }
 }
