@@ -68346,7 +68346,8 @@
    "duration": 39.2,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_BovineSmoothWoodcockBudStar-cKlaWqj59QIzy4W0",
-   "tiktok_t": 1796159232.6196496
+   "tiktok_t": 1796159232.6196496,
+   "tiktok_status": "publicado"
   },
   "AthleticCalmHamKippa-VwdRyItXIP2ABduS": {
    "t": 1796159347.9079473,
@@ -68383,6 +68384,42 @@
    "login": "revenant",
    "views": 68,
    "duration": 30
+  },
+  "ComfortablePhilanthropicAubergineDxCat-RPKD1EZfb-ho6B2X": {
+   "t": 1796159458.9118743,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA 6?",
+   "url": "https://www.twitch.tv/djmariio/clip/ComfortablePhilanthropicAubergineDxCat-RPKD1EZfb-ho6B2X",
+   "login": "djmariio",
+   "views": 71,
+   "duration": 60
+  },
+  "AbstruseShyCardDuDudu-a7C4W78_Tnem9SEe": {
+   "t": 1796159461.0157921,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sorprendido",
+   "url": "https://www.twitch.tv/rubius/clip/AbstruseShyCardDuDudu-a7C4W78_Tnem9SEe",
+   "login": "rubius",
+   "views": 112,
+   "duration": 14.8
+  },
+  "DependableAbstruseSpaghettiDatBoi-WwL_CmjGWC5iaX_1": {
+   "t": 1796159463.6466553,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/auronplay/clip/DependableAbstruseSpaghettiDatBoi-WwL_CmjGWC5iaX_1",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 45
   }
  }
 }
