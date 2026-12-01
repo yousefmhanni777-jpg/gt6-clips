@@ -67177,6 +67177,31 @@
    "views": 45,
    "duration": 60,
    "formato": "cara arriba"
+  },
+  "DifficultTriumphantLaptopCorgiDerp-jxaC6u_ai55HpgRM": {
+   "t": 1796150555.617767,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Rubius se queda sin palabras con los NPCs locos",
+   "url": "https://www.twitch.tv/rubius/clip/DifficultTriumphantLaptopCorgiDerp-jxaC6u_ai55HpgRM",
+   "login": "rubius",
+   "views": 12,
+   "duration": 14.1,
+   "formato": "cara arriba"
+  },
+  "GrotesquePoisedNigiriSSSsss-TPl8OFvoVTnD3j0w": {
+   "t": 1796150557.974428,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "AuronPlay dice 'Buenas tardes'... ¿qué pasa?",
+   "url": "https://www.twitch.tv/auronplay/clip/GrotesquePoisedNigiriSSSsss-TPl8OFvoVTnD3j0w",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 30
   }
  }
 }
