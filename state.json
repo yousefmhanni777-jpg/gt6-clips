@@ -65245,6 +65245,18 @@
    "views": 42,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SmoothCrowdedSamosaCharlieBitMe-X8DkRKX82Kpt5t8l": {
+   "t": 1796091529.4267929,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo: ¿Qué pasa?",
+   "url": "https://www.twitch.tv/elfedelobo/clip/SmoothCrowdedSamosaCharlieBitMe-X8DkRKX82Kpt5t8l",
+   "login": "elfedelobo",
+   "views": 42,
+   "duration": 30
   }
  }
 }
