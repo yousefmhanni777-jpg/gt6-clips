@@ -66542,6 +66542,31 @@
    "login": "djmariio",
    "views": 13,
    "duration": 60
+  },
+  "BillowingSillyMoonDatSheffy-C_Rzl7H1cb3KcNmj": {
+   "t": 1796145025.820223,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO sufre una fractura en vivo, ¡no lo creerás!",
+   "url": "https://www.twitch.tv/djmariio/clip/BillowingSillyMoonDatSheffy-C_Rzl7H1cb3KcNmj",
+   "login": "djmariio",
+   "views": 19,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DeadSourDurianTooSpicy-f2tJ6xMohJUeNHF-": {
+   "t": 1796145028.7964768,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO habla de su fractura en vivo",
+   "url": "https://www.twitch.tv/djmariio/clip/DeadSourDurianTooSpicy-f2tJ6xMohJUeNHF-",
+   "login": "djmariio",
+   "views": 19,
+   "duration": 60
   }
  }
 }
