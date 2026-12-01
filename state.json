@@ -67494,6 +67494,43 @@
    "views": 32,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "SpineyDifficultJackalHoneyBadger-e5eQpyy1LdT_whpH": {
+   "t": 1796152644.9783652,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius en VICE CITY: ¿Qué pasa?",
+   "url": "https://www.twitch.tv/rubius/clip/SpineyDifficultJackalHoneyBadger-e5eQpyy1LdT_whpH",
+   "login": "rubius",
+   "views": 490,
+   "duration": 60
+  },
+  "AdventurousSolidTireFrankerZ-OMa4QTLVHiBfGcke": {
+   "t": 1796152678.3087704,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/AdventurousSolidTireFrankerZ-OMa4QTLVHiBfGcke",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 42.6,
+   "formato": "cara arriba"
+  },
+  "PlausibleSincereRhinocerosImGlitch-KG6n9mVAS2MiKlLn": {
+   "t": 1796152680.19138,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/PlausibleSincereRhinocerosImGlitch-KG6n9mVAS2MiKlLn",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
   }
  }
 }
