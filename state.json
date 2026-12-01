@@ -64930,6 +64930,44 @@
    "views": 84,
    "duration": 25.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CogentAlertLeopardArgieB8-uqlne9BYdQzG0QRy": {
+   "t": 1796089037.4742062,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo enloquece con GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CogentAlertLeopardArgieB8-uqlne9BYdQzG0QRy",
+   "login": "juansguarnizo",
+   "views": 152,
+   "duration": 53.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EncouragingArtsyPidgeonPermaSmug-He37fMMqpuHk59ax": {
+   "t": 1796089039.455522,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo enloquece con GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EncouragingArtsyPidgeonPermaSmug-He37fMMqpuHk59ax",
+   "login": "juansguarnizo",
+   "views": 152,
+   "duration": 30
+  },
+  "IcyFastFoxImGlitch-R10_FFqukf5I6OJv": {
+   "t": 1796089071.7466784,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier demuestra su destreza en moto",
+   "url": "https://www.twitch.tv/roier/clip/IcyFastFoxImGlitch-R10_FFqukf5I6OJv",
+   "login": "roier",
+   "views": 84,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
