@@ -66618,7 +66618,8 @@
    "duration": 59.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_HotBlindingBorkResidentSleeper-18WwSb4hhm6FYvRs",
-   "tiktok_t": 1796145824.0674927
+   "tiktok_t": 1796145824.0674927,
+   "tiktok_status": "publicado"
   },
   "ResilientAmazonianSwallowWoofer-Nx718etoHs7W2Z_i": {
    "t": 1796146023.8600137,
@@ -66632,6 +66633,18 @@
    "views": 38,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "VastSavoryCodDeIlluminati-1fLeYzAL-e9Z278r": {
+   "t": 1796146130.0115762,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Y voló",
+   "url": "https://www.twitch.tv/vegetta777/clip/VastSavoryCodDeIlluminati-1fLeYzAL-e9Z278r",
+   "login": "vegetta777",
+   "views": 3,
+   "duration": 12.4
   }
  }
 }
