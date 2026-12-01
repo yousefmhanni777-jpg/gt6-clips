@@ -68347,6 +68347,42 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_BovineSmoothWoodcockBudStar-cKlaWqj59QIzy4W0",
    "tiktok_t": 1796159232.6196496
+  },
+  "AthleticCalmHamKippa-VwdRyItXIP2ABduS": {
+   "t": 1796159347.9079473,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip de Rubius?",
+   "url": "https://www.twitch.tv/rubius/clip/AthleticCalmHamKippa-VwdRyItXIP2ABduS",
+   "login": "rubius",
+   "views": 21,
+   "duration": 24.3
+  },
+  "SweetGiftedOryxRiPepperonis-Urc5tpocSANyeNPH": {
+   "t": 1796159350.39834,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA VI",
+   "url": "https://www.twitch.tv/auronplay/clip/SweetGiftedOryxRiPepperonis-Urc5tpocSANyeNPH",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 41.6
+  },
+  "AstuteDeadHamburgerBuddhaBar-YT9W8JuuhuV-a26V": {
+   "t": 1796159352.2534764,
+   "streamer": "REVENANT",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA VI?",
+   "url": "https://www.twitch.tv/revenant/clip/AstuteDeadHamburgerBuddhaBar-YT9W8JuuhuV-a26V",
+   "login": "revenant",
+   "views": 68,
+   "duration": 30
   }
  }
 }
