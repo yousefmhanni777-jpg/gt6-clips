@@ -67990,6 +67990,42 @@
    "views": 5,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "EnchantingSnappyCatDendiFace-By7-sxjiEewwS0sY": {
+   "t": 1796155830.5036726,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/rubius/clip/EnchantingSnappyCatDendiFace-By7-sxjiEewwS0sY",
+   "login": "rubius",
+   "views": 83,
+   "duration": 22
+  },
+  "SpookyFlaccidChimpanzeeVoteYea-XKH8m-xXJXzkdACY": {
+   "t": 1796155833.1401105,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip?",
+   "url": "https://www.twitch.tv/djmariio/clip/SpookyFlaccidChimpanzeeVoteYea-XKH8m-xXJXzkdACY",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60
+  },
+  "RacySpicyGrassTwitchRaid-Z6P7WpDWjytfjsTH": {
+   "t": 1796155835.5523028,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip?",
+   "url": "https://www.twitch.tv/rubius/clip/RacySpicyGrassTwitchRaid-Z6P7WpDWjytfjsTH",
+   "login": "rubius",
+   "views": 12,
+   "duration": 37.1
   }
  }
 }
