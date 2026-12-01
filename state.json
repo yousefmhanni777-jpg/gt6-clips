@@ -64619,6 +64619,44 @@
    "views": 25,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ClumsyVainSpindleTBTacoLeft-Ed3dqcovJaQLGlAs": {
+   "t": 1796087253.272286,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Roier grita al descubrir un bug en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ClumsyVainSpindleTBTacoLeft-Ed3dqcovJaQLGlAs",
+   "login": "roier",
+   "views": 82,
+   "duration": 30
+  },
+  "MuddyAbrasiveTarsierYouDontSay-rZ9wcBrw6Qdub6On": {
+   "t": 1796087282.753162,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier reacciona al tráiler de GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/MuddyAbrasiveTarsierYouDontSay-rZ9wcBrw6Qdub6On",
+   "login": "roier",
+   "views": 82,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunScrumptiousZebraMikeHogu-xvMhXDlkZ5BzMXXf": {
+   "t": 1796087312.7916958,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier reacciona a GTA 6 en la oscuridad",
+   "url": "https://www.twitch.tv/roier/clip/FunScrumptiousZebraMikeHogu-xvMhXDlkZ5BzMXXf",
+   "login": "roier",
+   "views": 82,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
