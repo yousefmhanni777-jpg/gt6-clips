@@ -65882,6 +65882,43 @@
    "views": 3,
    "duration": 50,
    "formato": "normal: sin cámara detectada"
+  },
+  "EncouragingObservantQuailTF2John-jpVnuFbiFhwSEfea": {
+   "t": 1796100921.5415266,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg habla de GTA 6…",
+   "url": "https://www.twitch.tv/thegrefg/clip/EncouragingObservantQuailTF2John-jpVnuFbiFhwSEfea",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 30
+  },
+  "LuckyPeppyMonitorBIRB-iw-61R9Z0VI-u_rl": {
+   "t": 1796100995.4812632,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg enloquece con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/LuckyPeppyMonitorBIRB-iw-61R9Z0VI-u_rl",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AltruisticPiliableWatercressMVGame-l02ckfonkeduirzO": {
+   "t": 1796100998.1312993,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "Clip sin audio",
+   "url": "https://www.twitch.tv/thegrefg/clip/AltruisticPiliableWatercressMVGame-l02ckfonkeduirzO",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 29.9
   }
  }
 }
