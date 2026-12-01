@@ -68333,11 +68333,17 @@
    "duration": 33.1
   },
   "DoubtfulRelievedCardPraiseIt-DlWT1HO9siS1lGK9": {
-   "t": 1796159159.3643303,
+   "t": 1796166429.325138,
    "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO descubre Easter Eggs en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/DoubtfulRelievedCardPraiseIt-DlWT1HO9siS1lGK9",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba"
   },
   "BovineSmoothWoodcockBudStar-cKlaWqj59QIzy4W0": {
    "t": 1796159242.6338894,
@@ -69248,6 +69254,30 @@
    "views": 7,
    "duration": 15,
    "formato": "normal: sin cámara detectada"
+  },
+  "EvilSecretiveHerdOSfrog-0-j0p04dWvh8c0pf": {
+   "t": 1796166371.5045416,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sorprende con su reacción",
+   "url": "https://www.twitch.tv/djmariio/clip/EvilSecretiveHerdOSfrog-0-j0p04dWvh8c0pf",
+   "login": "djmariio",
+   "views": 3,
+   "duration": 60
+  },
+  "DistinctCoweringMallardVoteNay-SGHpbYpNs_AgpkRc": {
+   "t": 1796166432.1765492,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO reacciona a GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/DistinctCoweringMallardVoteNay-SGHpbYpNs_AgpkRc",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 30
   }
  }
 }
