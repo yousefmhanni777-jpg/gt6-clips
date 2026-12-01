@@ -67762,6 +67762,44 @@
    "views": 6,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "EsteemedBraveBarracudaCorgiDerp-Dhetd_MO7QGR7Wqq": {
+   "t": 1796154031.1736321,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin sentido en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/EsteemedBraveBarracudaCorgiDerp-Dhetd_MO7QGR7Wqq",
+   "login": "rubius",
+   "views": 20,
+   "duration": 30
+  },
+  "AttractivePeppyCockroachTooSpicy-NdPMyR2KKVfAOxgT": {
+   "t": 1796154056.7233987,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "bug",
+   "hook": "Auronplay reacciona al bug de Jason",
+   "url": "https://www.twitch.tv/auronplay/clip/AttractivePeppyCockroachTooSpicy-NdPMyR2KKVfAOxgT",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 28.8,
+   "formato": "cara arriba"
+  },
+  "DreamyTubularSheepDoritosChip-0mBfacsyZqYdeupM": {
+   "t": 1796154084.3450658,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "AuronPlay sorprende con una moto voladora en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/DreamyTubularSheepDoritosChip-0mBfacsyZqYdeupM",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
