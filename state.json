@@ -68184,6 +68184,25 @@
    "views": 129,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "PlausibleFrigidTapirCoolCat-aSXuxwWputKHwgjy": {
+   "t": 1796157190.7485998,
+   "streamer": "DjMaRiiO",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "ScrumptiousSwissFalconBatChest-Nu8yvARP87vn8Ru4": {
+   "t": 1796157193.0378854,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Rubius con acento italiano: ¡qué locura!",
+   "url": "https://www.twitch.tv/rubius/clip/ScrumptiousSwissFalconBatChest-Nu8yvARP87vn8Ru4",
+   "login": "rubius",
+   "views": 3,
+   "duration": 22.3
   }
  }
 }
