@@ -67417,6 +67417,44 @@
    "views": 466,
    "duration": 13.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ArborealTemperedOrcaOpieOP-zxb__my_FGiOxkYr": {
+   "t": 1796152286.4845426,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/rubius/clip/ArborealTemperedOrcaOpieOP-zxb__my_FGiOxkYr",
+   "login": "rubius",
+   "views": 474,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CogentFastPlumberVoteYea-CyRaIi2L7fa7CPHc": {
+   "t": 1796152289.1707125,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/CogentFastPlumberVoteYea-CyRaIi2L7fa7CPHc",
+   "login": "rubius",
+   "views": 474,
+   "duration": 30
+  },
+  "VivaciousGorgeousMartenDendiFace-b1yJ-FWm5b2n2i16": {
+   "t": 1796152322.654496,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/VivaciousGorgeousMartenDendiFace-b1yJ-FWm5b2n2i16",
+   "login": "rubius",
+   "views": 474,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
