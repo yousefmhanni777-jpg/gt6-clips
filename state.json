@@ -68420,6 +68420,43 @@
    "login": "auronplay",
    "views": 3,
    "duration": 45
+  },
+  "ColdPhilanthropicHyenaOSkomodo-20Moqo7WvNdw7uK7": {
+   "t": 1796159726.1257303,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay recibe un puñetazo épico",
+   "url": "https://www.twitch.tv/auronplay/clip/ColdPhilanthropicHyenaOSkomodo-20Moqo7WvNdw7uK7",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 33.9,
+   "formato": "cara arriba"
+  },
+  "SuspiciousAwkwardSushiHumbleLife-J_gjL40Nsc2CJns7": {
+   "t": 1796159728.6645794,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Clip sin relación con GTA",
+   "url": "https://www.twitch.tv/auronplay/clip/SuspiciousAwkwardSushiHumbleLife-J_gjL40Nsc2CJns7",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
+  },
+  "AmericanAwkwardGrassGingerPower-ze-xfuhMU8GMiYUq": {
+   "t": 1796159732.3917854,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AmericanAwkwardGrassGingerPower-ze-xfuhMU8GMiYUq",
+   "login": "juansguarnizo",
+   "views": 125,
+   "duration": 60
   }
  }
 }
