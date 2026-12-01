@@ -69123,6 +69123,44 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "SoftCuriousTeaFunRun-dpaGvw_j7pqBpTuQ": {
+   "t": 1796165629.580977,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DJMaRiiO sin más que decir",
+   "url": "https://www.twitch.tv/djmariio/clip/SoftCuriousTeaFunRun-dpaGvw_j7pqBpTuQ",
+   "login": "djmariio",
+   "views": 60,
+   "duration": 59.9
+  },
+  "BillowingColdGrasshopperLeeroyJenkins-2tAMkmKVb5yRpvKZ": {
+   "t": 1796165664.432793,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO descubre 100% GTA 6 y Easter Eggs",
+   "url": "https://www.twitch.tv/djmariio/clip/BillowingColdGrasshopperLeeroyJenkins-2tAMkmKVb5yRpvKZ",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "HedonisticShinyPelicanPupper-dvPlhhtnbYGR0fmn": {
+   "t": 1796165708.0540278,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona al mito de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HedonisticShinyPelicanPupper-dvPlhhtnbYGR0fmn",
+   "login": "juansguarnizo",
+   "views": 117,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
