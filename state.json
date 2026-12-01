@@ -67531,6 +67531,44 @@
    "login": "auronplay",
    "views": 2,
    "duration": 30
+  },
+  "TawdrySneakySalmonPJSugar-zG0L8MkPPQ7zZRTp": {
+   "t": 1796152806.2769542,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "AuronPlay se vuelve loco con este momento épico",
+   "url": "https://www.twitch.tv/auronplay/clip/TawdrySneakySalmonPJSugar-zG0L8MkPPQ7zZRTp",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "InquisitiveOptimisticPassionfruitGOWSkull-n_UPW3OLmsZv-p0S": {
+   "t": 1796152808.4378839,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "¡Auronplay soluciona el bug!",
+   "url": "https://www.twitch.tv/auronplay/clip/InquisitiveOptimisticPassionfruitGOWSkull-n_UPW3OLmsZv-p0S",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 16.6
+  },
+  "SlipperyCoweringTildePicoMause-hgr83e9en99R0vlK": {
+   "t": 1796152842.603551,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/SlipperyCoweringTildePicoMause-hgr83e9en99R0vlK",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 43,
+   "formato": "cara arriba"
   }
  }
 }
