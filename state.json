@@ -66681,6 +66681,31 @@
    "login": "auronplay",
    "views": 3,
    "duration": 44.3
+  },
+  "HotAmusedOrangeCmonBruh-en1DUrKiQwU_I7hQ": {
+   "t": 1796146699.5274055,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO desbloquea llantas nuevas en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/HotAmusedOrangeCmonBruh-en1DUrKiQwU_I7hQ",
+   "login": "djmariio",
+   "views": 43,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IcyScrumptiousSpiderEleGiggle-Wef-__UIB_6pzVId": {
+   "t": 1796146701.6920226,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO y un misterio en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/IcyScrumptiousSpiderEleGiggle-Wef-__UIB_6pzVId",
+   "login": "djmariio",
+   "views": 43,
+   "duration": 30
   }
  }
 }
