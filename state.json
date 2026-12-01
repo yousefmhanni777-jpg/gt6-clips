@@ -69161,6 +69161,30 @@
    "views": 117,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "PlumpShinyWolfPunchTrees-sPHdd4DJKXcAE6Qz": {
+   "t": 1796165815.3424134,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "Auronplay suelta una frase épica y polémica",
+   "url": "https://www.twitch.tv/auronplay/clip/PlumpShinyWolfPunchTrees-sPHdd4DJKXcAE6Qz",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 42.3
+  },
+  "RelentlessAbnegateMeerkatBrainSlug-BVCygvNL8dOTx8bG": {
+   "t": 1796165819.2782562,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo se enfada con GTA 6",
+   "url": "https://www.twitch.tv/elfedelobo/clip/RelentlessAbnegateMeerkatBrainSlug-BVCygvNL8dOTx8bG",
+   "login": "elfedelobo",
+   "views": 26,
+   "duration": 47.7
   }
  }
 }
