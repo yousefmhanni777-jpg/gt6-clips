@@ -64468,6 +64468,44 @@
    "views": 80,
    "duration": 44,
    "formato": "normal: sin cámara detectada"
+  },
+  "PlainPluckyPancakeFrankerZ-6Cu4IQTlWGmB2CS5": {
+   "t": 1796086000.1375887,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg sin nada interesante",
+   "url": "https://www.twitch.tv/thegrefg/clip/PlainPluckyPancakeFrankerZ-6Cu4IQTlWGmB2CS5",
+   "login": "thegrefg",
+   "views": 86,
+   "duration": 59.9
+  },
+  "FrailPiliableCoyotePastaThat-iXw9YTMRb3jpXxhL": {
+   "t": 1796086033.1751223,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "TheGrefg revela cómo clonar llaves en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/FrailPiliableCoyotePastaThat-iXw9YTMRb3jpXxhL",
+   "login": "thegrefg",
+   "views": 86,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BusyTemperedApeMrDestructoid-lh23SGP_w4lbAWCt": {
+   "t": 1796086070.8514693,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se enfrenta a bots en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BusyTemperedApeMrDestructoid-lh23SGP_w4lbAWCt",
+   "login": "thegrefg",
+   "views": 86,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
