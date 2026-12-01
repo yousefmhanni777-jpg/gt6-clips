@@ -67569,6 +67569,44 @@
    "views": 2,
    "duration": 43,
    "formato": "cara arriba"
+  },
+  "BitterRoughBorkDxCat-UR3R3BrkOgY0oQmZ": {
+   "t": 1796153003.0140097,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO: ¿qué pasa con ese NPC?",
+   "url": "https://www.twitch.tv/djmariio/clip/BitterRoughBorkDxCat-UR3R3BrkOgY0oQmZ",
+   "login": "djmariio",
+   "views": 48,
+   "duration": 58.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ResilientReliableBaboonBrainSlug-L-8-ouhbSTvxuz-E": {
+   "t": 1796153006.269153,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con DjMaRiiO en GTA 6?",
+   "url": "https://www.twitch.tv/djmariio/clip/ResilientReliableBaboonBrainSlug-L-8-ouhbSTvxuz-E",
+   "login": "djmariio",
+   "views": 48,
+   "duration": 59.9
+  },
+  "ElatedMuddyLampNotATK-KX31QhCyva_jeVG6": {
+   "t": 1796153030.0745316,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO descubre Easter Eggs en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/ElatedMuddyLampNotATK-KX31QhCyva_jeVG6",
+   "login": "djmariio",
+   "views": 48,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
