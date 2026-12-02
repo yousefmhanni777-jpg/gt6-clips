@@ -1,92 +1,5 @@
 {
  "processed": {
-  "CuriousCrackyFriseeSuperVinlin-d96FamrNUymJqJTG": {
-   "t": 1795025465.3342366,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "BysTaXx reacciona a GTA 6 en directo",
-   "url": "https://www.twitch.tv/bystaxx/clip/CuriousCrackyFriseeSuperVinlin-d96FamrNUymJqJTG",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 29.7,
-   "formato": "cara arriba"
-  },
-  "SpicyCoyFrogTheRinger-2Yyci1AhX9mQvwbq": {
-   "t": 1795025468.4098742,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "FolagorLives se pierde en su propio chat",
-   "url": "https://www.twitch.tv/folagorlives/clip/SpicyCoyFrogTheRinger-2Yyci1AhX9mQvwbq",
-   "login": "folagorlives",
-   "views": 7,
-   "duration": 30
-  },
-  "CleanAstuteCatAliens-ReyjWB8jCmUI6LxO": {
-   "t": 1795025538.9950802,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "FolagorLives en plena pelea callejera",
-   "url": "https://www.twitch.tv/folagorlives/clip/CleanAstuteCatAliens-ReyjWB8jCmUI6LxO",
-   "login": "folagorlives",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "CuteCallousSwanPJSugar-HLQ4XyTeedl0uT6W": {
-   "t": 1795025637.690397,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius se lava la cara en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/CuteCallousSwanPJSugar-HLQ4XyTeedl0uT6W",
-   "login": "rubius",
-   "views": 93,
-   "duration": 21.2
-  },
-  "ArtisticAthleticWolfFutureMan--oOrquAr0VrClqlW": {
-   "t": 1795025642.5927575,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "deusamir habla de su música favorita",
-   "url": "https://www.twitch.tv/deusamir/clip/ArtisticAthleticWolfFutureMan--oOrquAr0VrClqlW",
-   "login": "deusamir",
-   "views": 84,
-   "duration": 60
-  },
-  "CulturedHomelyMeerkatBleedPurple-qe3bk1mvXMdU_jv6": {
-   "t": 1795025648.2258365,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando?",
-   "url": "https://www.twitch.tv/deusamir/clip/CulturedHomelyMeerkatBleedPurple-qe3bk1mvXMdU_jv6",
-   "login": "deusamir",
-   "views": 84,
-   "duration": 56.6
-  },
-  "TemperedIronicGoblinUWot-L-lbVHwjgN7Zojgf": {
-   "t": 1795025676.117319,
-   "streamer": "ElAbrahaham",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "ElAbrahaham: ¡Simio cochino y GTA VI!",
-   "url": "https://www.twitch.tv/elabrahaham/clip/TemperedIronicGoblinUWot-L-lbVHwjgN7Zojgf",
-   "login": "elabrahaham",
-   "views": 75,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "BovineEasyDolphinCclamChamp-8yNvuILdnTsWPVSc": {
    "t": 1795025735.4399843,
    "streamer": "ElAbrahaham",
@@ -68371,6 +68284,42 @@
    "login": "illojuan",
    "views": 853,
    "duration": 59.9
+  },
+  "RoughCrowdedPartridgeCmonBruh-Vecv8ETeGYwJAana": {
+   "t": 1796235325.67855,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan en Marruecos, ¿qué pasó?",
+   "url": "https://www.twitch.tv/illojuan/clip/RoughCrowdedPartridgeCmonBruh-Vecv8ETeGYwJAana",
+   "login": "illojuan",
+   "views": 901,
+   "duration": 50
+  },
+  "ThirstyModernBeeDancingBaby-kNOozX0wUbvVv1YB": {
+   "t": 1796235331.0938537,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se confunde en el escenario",
+   "url": "https://www.twitch.tv/illojuan/clip/ThirstyModernBeeDancingBaby-kNOozX0wUbvVv1YB",
+   "login": "illojuan",
+   "views": 901,
+   "duration": 59.8
+  },
+  "VastLightSamosaSpicyBoy-rml1ieCxBIGqhjeq": {
+   "t": 1796235333.9536786,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/VastLightSamosaSpicyBoy-rml1ieCxBIGqhjeq",
+   "login": "illojuan",
+   "views": 901,
+   "duration": 40.6
   }
  }
 }
