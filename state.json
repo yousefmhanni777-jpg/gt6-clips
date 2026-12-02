@@ -1,31 +1,5 @@
 {
  "processed": {
-  "InspiringArbitraryMoonCmonBruh-6om5vkFYfOUkT9Qo": {
-   "t": 1795021008.4804587,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO en plena pelea callejera en GTA VI",
-   "url": "https://www.twitch.tv/djmariio/clip/InspiringArbitraryMoonCmonBruh-6om5vkFYfOUkT9Qo",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "AuspiciousLovelyGrassArsonNoSexy-G8CLITUrd42CaFPM": {
-   "t": 1795021055.3747933,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "¡VEGETTA777 y su Ferrari inesperado!",
-   "url": "https://www.twitch.tv/vegetta777/clip/AuspiciousLovelyGrassArsonNoSexy-G8CLITUrd42CaFPM",
-   "login": "vegetta777",
-   "views": 363,
-   "duration": 31.7,
-   "formato": "normal: sin cámara detectada"
-  },
   "ApatheticIcyWatermelonRlyTho-S0Bql7h6Kk-b-QFD": {
    "t": 1795021084.3193965,
    "streamer": "deusamir",
@@ -69137,6 +69111,19 @@
    "login": "imantado",
    "views": 37,
    "duration": 20
+  },
+  "VastJazzyHippoFrankerZ-IM29VsdT9bCBx3yG": {
+   "t": 1796230705.74072,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Imantado se vuelve loco con GTA VI!",
+   "url": "https://www.twitch.tv/imantado/clip/VastJazzyHippoFrankerZ-IM29VsdT9bCBx3yG",
+   "login": "imantado",
+   "views": 37,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
