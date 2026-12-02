@@ -70420,6 +70420,31 @@
    "login": "agentemaxo",
    "views": 20,
    "duration": 29.9
+  },
+  "AntediluvianGlutenFreeRamenSuperVinlin-b4AzFVVdnE-Afpb5": {
+   "t": 1796176097.124641,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sorprende con easter eggs",
+   "url": "https://www.twitch.tv/djmariio/clip/AntediluvianGlutenFreeRamenSuperVinlin-b4AzFVVdnE-Afpb5",
+   "login": "djmariio",
+   "views": 50,
+   "duration": 59.9
+  },
+  "ExuberantOriginalKangarooAliens-u9XOwWEvuvSmKFpH": {
+   "t": 1796176192.0615141,
+   "streamer": "AgenteMaxo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AgenteMaxo revela secretos de GTA 6",
+   "url": "https://www.twitch.tv/agentemaxo/clip/ExuberantOriginalKangarooAliens-u9XOwWEvuvSmKFpH",
+   "login": "agentemaxo",
+   "views": 20,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
