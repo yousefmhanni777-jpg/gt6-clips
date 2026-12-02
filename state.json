@@ -1,53 +1,5 @@
 {
  "processed": {
-  "BigDelightfulMoonKAPOW-_cG0E8mU2FJvk1Qe": {
-   "t": 1795029248.748747,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "CHOXO",
-   "url": "https://www.twitch.tv/illojuan/clip/BigDelightfulMoonKAPOW-_cG0E8mU2FJvk1Qe",
-   "login": "illojuan",
-   "views": 2140,
-   "duration": 30
-  },
-  "OnerousTardyKangarooWOOP-bSUbG9QvThMgSfxj": {
-   "t": 1795029251.0027807,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan solo hablando",
-   "url": "https://www.twitch.tv/illojuan/clip/OnerousTardyKangarooWOOP-bSUbG9QvThMgSfxj",
-   "login": "illojuan",
-   "views": 2140,
-   "duration": 20
-  },
-  "SavoryRoughMochaSoonerLater-WtRlSmy4LT4rMR3a": {
-   "t": 1795029253.5411239,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin GTA, ¿qué pasa?",
-   "url": "https://www.twitch.tv/illojuan/clip/SavoryRoughMochaSoonerLater-WtRlSmy4LT4rMR3a",
-   "login": "illojuan",
-   "views": 2140,
-   "duration": 30
-  },
-  "LivelyProudWombatTinyFace-Lk9CLOnriYKI0YQi": {
-   "t": 1795029258.6680493,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan empieza su stream de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/LivelyProudWombatTinyFace-Lk9CLOnriYKI0YQi",
-   "login": "illojuan",
-   "views": 2140,
-   "duration": 59.9
-  },
   "ShortBreakableTapirCurseLit-SaS5X1NSZ6d7ngLp": {
    "t": 1795029351.4669378,
    "streamer": "IlloJuan",
@@ -68035,6 +67987,43 @@
    "login": "rubius",
    "views": 6,
    "duration": 30
+  },
+  "GiftedGlamorousSandwichShazBotstix-ib7_nDeBLcPM5IF2": {
+   "t": 1796239040.8524268,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a un caos épico en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/GiftedGlamorousSandwichShazBotstix-ib7_nDeBLcPM5IF2",
+   "login": "rubius",
+   "views": 549,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObliviousPlacidBisonWow-qj5A-vjYl-sDFwuf": {
+   "t": 1796239043.6678698,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué pasó en GTA 6?",
+   "url": "https://www.twitch.tv/vegetta777/clip/ObliviousPlacidBisonWow-qj5A-vjYl-sDFwuf",
+   "login": "vegetta777",
+   "views": 3,
+   "duration": 30
+  },
+  "SpicyMushyBulgogiTheTarFu-3Yj-MRWcjjHUr1aC": {
+   "t": 1796239047.240185,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SpicyMushyBulgogiTheTarFu-3Yj-MRWcjjHUr1aC",
+   "login": "juansguarnizo",
+   "views": 96,
+   "duration": 59.9
   }
  }
 }
