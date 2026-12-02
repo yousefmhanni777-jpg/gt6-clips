@@ -1,66 +1,5 @@
 {
  "processed": {
-  "CulturedRepleteTurtleAllenHuhu-GFQUTLW8dv5lMfyf": {
-   "t": 1795019372.447666,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "VEGETTA777 charla sin acción en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/CulturedRepleteTurtleAllenHuhu-GFQUTLW8dv5lMfyf",
-   "login": "vegetta777",
-   "views": 242,
-   "duration": 47.3
-  },
-  "NaiveCredulousReindeerKeyboardCat-y2_RMiuJswSVLPfh": {
-   "t": 1795019375.4240103,
-   "streamer": "aXoZer",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "aXoZer sin voz: ¿qué pasa?",
-   "url": "https://www.twitch.tv/axozer/clip/NaiveCredulousReindeerKeyboardCat-y2_RMiuJswSVLPfh",
-   "login": "axozer",
-   "views": 149,
-   "duration": 30
-  },
-  "WittyBlindingDogPhilosoraptor--sb2NFpNZ97iA7WR": {
-   "t": 1795019377.6892004,
-   "streamer": "aXoZer",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "aXoZer sin palabras, solo música",
-   "url": "https://www.twitch.tv/axozer/clip/WittyBlindingDogPhilosoraptor--sb2NFpNZ97iA7WR",
-   "login": "axozer",
-   "views": 149,
-   "duration": 30
-  },
-  "GrotesquePunchyBork4Head-suGXHmZRXpgfwXtf": {
-   "t": 1795019443.0678427,
-   "streamer": "QuackityToo",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "QuackityToo se vuelve loco robando en México",
-   "url": "https://www.twitch.tv/quackitytoo/clip/GrotesquePunchyBork4Head-suGXHmZRXpgfwXtf",
-   "login": "quackitytoo",
-   "views": 139,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PoisedRudeRutabagaTriHard-mBFj4xmUv6rAL9sV": {
-   "t": 1795019445.2480578,
-   "streamer": "QuackityToo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "QuackityToo sin nada que decir...",
-   "url": "https://www.twitch.tv/quackitytoo/clip/PoisedRudeRutabagaTriHard-mBFj4xmUv6rAL9sV",
-   "login": "quackitytoo",
-   "views": 139,
-   "duration": 30
-  },
   "SpicyTubularArugulaTinyFace-AULfEHdKifUW-U4S": {
    "t": 1795019569.1821275,
    "streamer": "DjMaRiiO",
@@ -69450,6 +69389,45 @@
    "views": 2,
    "duration": 20.7,
    "formato": "cara arriba"
+  },
+  "MoistResourcefulSwordCclamChamp-DX9Or3yBtcWMHEVZ": {
+   "t": 1796229162.6420007,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Vegetta777 reacciona a lo inesperado en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/MoistResourcefulSwordCclamChamp-DX9Or3yBtcWMHEVZ",
+   "login": "vegetta777",
+   "views": 57,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "AffluentVictoriousChamoisAliens-nwUY5qXtfv3nuFv6": {
+   "t": 1796229192.2717977,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "AuronPlay y el misterioso McDonald's",
+   "url": "https://www.twitch.tv/auronplay/clip/AffluentVictoriousChamoisAliens-nwUY5qXtfv3nuFv6",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 33.1,
+   "formato": "cara arriba"
+  },
+  "OddNaiveTrayStinkyCheese-27moMv3rjoXkNCXl": {
+   "t": 1796229248.5764148,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "MenosTrece se vuelve loco con el helicóptero en Vice City",
+   "url": "https://www.twitch.tv/menostrece/clip/OddNaiveTrayStinkyCheese-27moMv3rjoXkNCXl",
+   "login": "menostrece",
+   "views": 31,
+   "duration": 37.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
