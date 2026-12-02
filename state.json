@@ -1,31 +1,5 @@
 {
  "processed": {
-  "GrotesqueInterestingWolverineSquadGoals-fQUUg4-1twcpeDIy": {
-   "t": 1795020787.9804227,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a GTA 6 y se descontrola",
-   "url": "https://www.twitch.tv/rubius/clip/GrotesqueInterestingWolverineSquadGoals-fQUUg4-1twcpeDIy",
-   "login": "rubius",
-   "views": 10,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "OddAverageAirGuitarSMOrc-MLLowNoG8aiMNjFO": {
-   "t": 1795020858.0053744,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a GTA 6 y se lleva la risa",
-   "url": "https://www.twitch.tv/rubius/clip/OddAverageAirGuitarSMOrc-MLLowNoG8aiMNjFO",
-   "login": "rubius",
-   "views": 7,
-   "duration": 59,
-   "formato": "normal: sin cámara detectada"
-  },
   "InspiringArbitraryMoonCmonBruh-6om5vkFYfOUkT9Qo": {
    "t": 1795021008.4804587,
    "streamer": "DjMaRiiO",
@@ -69138,6 +69112,31 @@
    "views": 37,
    "duration": 46.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "CourteousSpotlessPlumEagleEye-jS21DDYQjuxf1k6M": {
+   "t": 1796230562.3724895,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Imantado pierde la voz en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/CourteousSpotlessPlumEagleEye-jS21DDYQjuxf1k6M",
+   "login": "imantado",
+   "views": 37,
+   "duration": 26.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GlamorousBloodyTroutDatBoi-qsfxiuqne7Sc4gRy": {
+   "t": 1796230564.7004519,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Imantado suelta una frase épica en vivo",
+   "url": "https://www.twitch.tv/imantado/clip/GlamorousBloodyTroutDatBoi-qsfxiuqne7Sc4gRy",
+   "login": "imantado",
+   "views": 37,
+   "duration": 20
   }
  }
 }
