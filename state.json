@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SplendidFlaccidSandstormTwitchRPG-LVNuau14idywY2n_": {
-   "t": 1795036949.600522,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/SplendidFlaccidSandstormTwitchRPG-LVNuau14idywY2n_",
-   "login": "rubius",
-   "views": 81,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "VastSmellyInternJebaited-_Jh63OV-z-OqJErb": {
-   "t": 1795037051.477003,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "FolagorLives habla de tatuajes en GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/VastSmellyInternJebaited-_Jh63OV-z-OqJErb",
-   "login": "folagorlives",
-   "views": 115,
-   "duration": 30
-  },
   "TrustworthyYummyRutabagaMrDestructoid-IzOKE_jsOuFWQ_YF": {
    "t": 1795037449.0408227,
    "streamer": "TheGrefg",
@@ -67993,6 +67968,19 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AmusedGiftedRadishChocolateRain-WclvuagibFWEFbaj",
    "tiktok_t": 1796246564.6755335
+  },
+  "BashfulBraveFalconTakeNRG-hU16ZLaJtvT-l31_": {
+   "t": 1796246709.8198762,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Mictia00 reacciona al frenazo inesperado",
+   "url": "https://www.twitch.tv/mictia00/clip/BashfulBraveFalconTakeNRG-hU16ZLaJtvT-l31_",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 37.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
