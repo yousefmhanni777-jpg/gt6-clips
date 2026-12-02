@@ -1,29 +1,5 @@
 {
  "processed": {
-  "SuaveImportantMageCclamChamp-UEQP6Vd7yJyW3oaK": {
-   "t": 1795045683.0915027,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Clip sin sentido de DjMaRiiO",
-   "url": "https://www.twitch.tv/djmariio/clip/SuaveImportantMageCclamChamp-UEQP6Vd7yJyW3oaK",
-   "login": "djmariio",
-   "views": 7,
-   "duration": 30
-  },
-  "CovertSavorySnailPoooound-pq7h2XSU3Mv3X6Rw": {
-   "t": 1795045781.7684262,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "FolagorLives sin nada interesante",
-   "url": "https://www.twitch.tv/folagorlives/clip/CovertSavorySnailPoooound-pq7h2XSU3Mv3X6Rw",
-   "login": "folagorlives",
-   "views": 88,
-   "duration": 30
-  },
   "TentativeElatedYakinikuOSkomodo-MBRzHtUfjEAJ9-ve": {
    "t": 1795046071.6904135,
    "streamer": "DjMaRiiO",
@@ -68155,6 +68131,19 @@
    "login": "juansguarnizo",
    "views": 120,
    "duration": 59.9
+  },
+  "ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C": {
+   "t": 1796255425.379127,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al Easter egg de Scarface",
+   "url": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
+   "login": "illojuan",
+   "views": 1108,
+   "duration": 26.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
