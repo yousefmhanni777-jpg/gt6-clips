@@ -1,31 +1,5 @@
 {
  "processed": {
-  "GleamingObeseCrowAllenHuhu-IJ2EQba_KbRO8SN9": {
-   "t": 1795029671.2277014,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6: ¡BRONCANO??",
-   "url": "https://www.twitch.tv/djmariio/clip/GleamingObeseCrowAllenHuhu-IJ2EQba_KbRO8SN9",
-   "login": "djmariio",
-   "views": 1138,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "GrotesqueDepressedDugongCeilingCat-5X-frWISYDAzvrLF": {
-   "t": 1795029717.3262265,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6 y ¡súper sorpresa!",
-   "url": "https://www.twitch.tv/djmariio/clip/GrotesqueDepressedDugongCeilingCat-5X-frWISYDAzvrLF",
-   "login": "djmariio",
-   "views": 898,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "PleasantExpensiveRingFailFish-GmStKz7NdVtECdja": {
    "t": 1795029749.0396006,
    "streamer": "DjMaRiiO",
@@ -67986,6 +67960,42 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "BlueSmallBurritoFailFish-rD0c3JCCM9EO43Z2": {
+   "t": 1796239359.1630342,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a algo…",
+   "url": "https://www.twitch.tv/auronplay/clip/BlueSmallBurritoFailFish-rD0c3JCCM9EO43Z2",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 42
+  },
+  "NurturingEmpathicPanRitzMitz-VcTefWq3DCYp9cTm": {
+   "t": 1796239363.1365306,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/NurturingEmpathicPanRitzMitz-VcTefWq3DCYp9cTm",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "PiliableOnerousTortoiseTebowing-Qx5VNKKSTaku2_jH": {
+   "t": 1796239367.1470933,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PiliableOnerousTortoiseTebowing-Qx5VNKKSTaku2_jH",
+   "login": "juansguarnizo",
+   "views": 97,
+   "duration": 59.9
   }
  }
 }
