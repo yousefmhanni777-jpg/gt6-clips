@@ -1,30 +1,5 @@
 {
  "processed": {
-  "GrotesqueSolidLattePJSalt-1KHe_bNO24r1bnTB": {
-   "t": 1795026072.745301,
-   "streamer": "aXoZer",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "JUGANDO A GTA 6 POR PRIMERA VEZ",
-   "url": "https://www.twitch.tv/axozer/clip/GrotesqueSolidLattePJSalt-1KHe_bNO24r1bnTB",
-   "login": "axozer",
-   "views": 101,
-   "duration": 44.9
-  },
-  "ToughHyperBeanFreakinStinkin-9NgLWPdeWDwPTzyH": {
-   "t": 1795026121.5823894,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Deusamir se descontrola con el drop de GTA VI",
-   "url": "https://www.twitch.tv/deusamir/clip/ToughHyperBeanFreakinStinkin-9NgLWPdeWDwPTzyH",
-   "login": "deusamir",
-   "views": 86,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
   "SourAmusedHamANELE-_iVoCIiYcE2faPFx": {
    "t": 1795026166.9003735,
    "streamer": "bysTaXx",
@@ -68319,6 +68294,44 @@
    "login": "illojuan",
    "views": 919,
    "duration": 50
+  },
+  "LivelyAverageBurritoDoubleRainbow-tuttyTwq_T0oIuVg": {
+   "t": 1796235780.4240668,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/LivelyAverageBurritoDoubleRainbow-tuttyTwq_T0oIuVg",
+   "login": "illojuan",
+   "views": 932,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FreezingUnsightlyRadishKappa-ICMTSLp0yVpxIFgj": {
+   "t": 1796235784.2612336,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un comentario inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/FreezingUnsightlyRadishKappa-ICMTSLp0yVpxIFgj",
+   "login": "illojuan",
+   "views": 932,
+   "duration": 30
+  },
+  "ExcitedTriumphantTrayStoneLightning-frTNMqN1XNA0Zphx": {
+   "t": 1796235810.4691768,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a GTA 6: ¡porchu!",
+   "url": "https://www.twitch.tv/illojuan/clip/ExcitedTriumphantTrayStoneLightning-frTNMqN1XNA0Zphx",
+   "login": "illojuan",
+   "views": 9,
+   "duration": 16,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
