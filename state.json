@@ -1,42 +1,5 @@
 {
  "processed": {
-  "SourAmusedHamANELE-_iVoCIiYcE2faPFx": {
-   "t": 1795026166.9003735,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "¡BysTaXx se emociona con el primer paso de GTA 6!",
-   "url": "https://www.twitch.tv/bystaxx/clip/SourAmusedHamANELE-_iVoCIiYcE2faPFx",
-   "login": "bystaxx",
-   "views": 85,
-   "duration": 44.9,
-   "formato": "cara arriba"
-  },
-  "RamshackleSlipperyClipzDatSheffy-tooy6x7txdh90ZX4": {
-   "t": 1795026169.775955,
-   "streamer": "ElAbrahaham",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ElAbrahaham reacciona a algo…",
-   "url": "https://www.twitch.tv/elabrahaham/clip/RamshackleSlipperyClipzDatSheffy-tooy6x7txdh90ZX4",
-   "login": "elabrahaham",
-   "views": 81,
-   "duration": 30
-  },
-  "KnottyAmorphousBasenjiRaccAttack-hWFDRiPqi7elvAbq": {
-   "t": 1795026174.9983141,
-   "streamer": "ElAbrahaham",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ElAbrahaham reacciona a la música de GTA",
-   "url": "https://www.twitch.tv/elabrahaham/clip/KnottyAmorphousBasenjiRaccAttack-hWFDRiPqi7elvAbq",
-   "login": "elabrahaham",
-   "views": 81,
-   "duration": 59.9
-  },
   "CoweringHardWalrusPanicVis-GzsXftEpbd_3cTdL": {
    "t": 1795026303.4498765,
    "streamer": "deusamir",
@@ -68332,6 +68295,44 @@
    "views": 9,
    "duration": 16,
    "formato": "normal: sin cámara detectada"
+  },
+  "CrunchyInterestingSnoodPJSalt-L0srDuJGpZVIHYs6": {
+   "t": 1796235916.5178623,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO reacciona al caos",
+   "url": "https://www.twitch.tv/djmariio/clip/CrunchyInterestingSnoodPJSalt-L0srDuJGpZVIHYs6",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 24.9
+  },
+  "CrackyDignifiedDillDAESuppy-KYgpqCPdVJtil4W9": {
+   "t": 1796235938.0616348,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se enoja con los NPCs en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/CrackyDignifiedDillDAESuppy-KYgpqCPdVJtil4W9",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 19.2,
+   "formato": "cara arriba"
+  },
+  "AcceptablePunchyYogurtTBTacoLeft-Z4ojS-qT6NVeA1vw": {
+   "t": 1796235965.1824446,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "DjMaRiiO descubre física loca en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/AcceptablePunchyYogurtTBTacoLeft-Z4ojS-qT6NVeA1vw",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 21.3,
+   "formato": "cara arriba"
   }
  }
 }
