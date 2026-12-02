@@ -1,143 +1,5 @@
 {
  "processed": {
-  "GoldenGlamorousAntBleedPurple-49eGaJy8f6w0wj7F": {
-   "t": 1795024622.4570453,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "VEGETTA777 reacciona a un choque inesperado",
-   "url": "https://www.twitch.tv/vegetta777/clip/GoldenGlamorousAntBleedPurple-49eGaJy8f6w0wj7F",
-   "login": "vegetta777",
-   "views": 7,
-   "duration": 13.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AgreeablePlausiblePancakeItsBoshyTime-By1evTBDBQqkJGtP": {
-   "t": 1795024624.7493718,
-   "streamer": "bysTaXx",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con la policía en GTA 6?",
-   "url": "https://www.twitch.tv/bystaxx/clip/AgreeablePlausiblePancakeItsBoshyTime-By1evTBDBQqkJGtP",
-   "login": "bystaxx",
-   "views": 5,
-   "duration": 29.7
-  },
-  "HilariousInnocentBulgogiCeilingCat-_SS-_tsq_Gh3AH7N": {
-   "t": 1795024674.3159204,
-   "streamer": "LaMejorClase",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "LaMejorClase intenta entrar y... ¡qué drama!",
-   "url": "https://www.twitch.tv/lamejorclase/clip/HilariousInnocentBulgogiCeilingCat-_SS-_tsq_Gh3AH7N",
-   "login": "lamejorclase",
-   "views": 6,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "MuddyEphemeralAsteriskFunRun-r6TRLBxNPuom7ay8": {
-   "t": 1795024797.6930048,
-   "streamer": "aXoZer",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "aXoZer prueba GTA 6 por primera vez",
-   "url": "https://www.twitch.tv/axozer/clip/MuddyEphemeralAsteriskFunRun-r6TRLBxNPuom7ay8",
-   "login": "axozer",
-   "views": 109,
-   "duration": 30
-  },
-  "BloodyStylishOrcaPunchTrees-f4McyGa68PA2lgsd": {
-   "t": 1795024801.1474423,
-   "streamer": "SrSerpiente",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "SrSerpiente se pierde en GTA 6",
-   "url": "https://www.twitch.tv/srserpiente/clip/BloodyStylishOrcaPunchTrees-f4McyGa68PA2lgsd",
-   "login": "srserpiente",
-   "views": 11,
-   "duration": 40.7
-  },
-  "MuddyMistyPorpoiseWholeWheat-iH8T7Ypq3poQd4oq": {
-   "t": 1795024804.402178,
-   "streamer": "bysTaXx",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "byStaxx en GTA 6: ¿qué pasa con las armas?",
-   "url": "https://www.twitch.tv/bystaxx/clip/MuddyMistyPorpoiseWholeWheat-iH8T7Ypq3poQd4oq",
-   "login": "bystaxx",
-   "views": 8,
-   "duration": 30
-  },
-  "HonestSpinelessOtterKappaRoss-zr9C4IIy7-FPd2it": {
-   "t": 1795024826.4735212,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "FolagorLives descubre un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/HonestSpinelessOtterKappaRoss-zr9C4IIy7-FPd2it",
-   "login": "folagorlives",
-   "views": 11,
-   "duration": 14.1,
-   "formato": "cara arriba"
-  },
-  "PlausibleHandsomeLegOhMyDog-2VNvYYMLRKM3YfdZ": {
-   "t": 1795024829.915866,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "FolagorLives se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/PlausibleHandsomeLegOhMyDog-2VNvYYMLRKM3YfdZ",
-   "login": "folagorlives",
-   "views": 3,
-   "duration": 30.9
-  },
-  "SingleRealEyeballPartyTime-R3hJRYWFqfVQC0AK": {
-   "t": 1795024972.692725,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "aXoZer reacciona a GTA 6 por primera vez",
-   "url": "https://www.twitch.tv/axozer/clip/SingleRealEyeballPartyTime-R3hJRYWFqfVQC0AK",
-   "login": "axozer",
-   "views": 109,
-   "duration": 44.9,
-   "formato": "cara arriba"
-  },
-  "RespectfulSavoryDiscBCouch-XHgEMrXV0cNV6d7v": {
-   "t": 1795024996.8947387,
-   "streamer": "ElAbrahaham",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "ElAbrahaham reacciona al bug más grande",
-   "url": "https://www.twitch.tv/elabrahaham/clip/RespectfulSavoryDiscBCouch-XHgEMrXV0cNV6d7v",
-   "login": "elabrahaham",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "VastHilariousDogeKippa-tSc0PB4B0CewBTov": {
-   "t": 1795025025.323754,
-   "streamer": "ElAbrahaham",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "ElAbrahaham reacciona a un bug INJUGABLE en GTA 6",
-   "url": "https://www.twitch.tv/elabrahaham/clip/VastHilariousDogeKippa-tSc0PB4B0CewBTov",
-   "login": "elabrahaham",
-   "views": 9,
-   "duration": 27.1,
-   "formato": "cara arriba"
-  },
   "ArbitraryFriendlyFerretCopyThis-ifdzqvzyHCDGBv0i": {
    "t": 1795025064.5104601,
    "streamer": "AgenteMaxo",
@@ -68521,6 +68383,44 @@
    "login": "rubius",
    "views": 396,
    "duration": 60
+  },
+  "PlayfulSpunkyMosquitoYee-NEqFnNT6pVH5f6_X": {
+   "t": 1796234687.3586814,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "VEGETTA777 al máximo nivel de musculación en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/PlayfulSpunkyMosquitoYee-NEqFnNT6pVH5f6_X",
+   "login": "vegetta777",
+   "views": 65,
+   "duration": 40,
+   "formato": "cara arriba"
+  },
+  "SpineyHorribleLatteCoolStoryBob-ExR329Ern4XOfdga": {
+   "t": 1796234690.0856059,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una explosión de palabras",
+   "url": "https://www.twitch.tv/illojuan/clip/SpineyHorribleLatteCoolStoryBob-ExR329Ern4XOfdga",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 35.2
+  },
+  "SuperShortConsoleDendiFace-KpoGX2fXrXbrUTOT": {
+   "t": 1796234756.7195199,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "MenosTrece pierde el control de su McLaren Senna",
+   "url": "https://www.twitch.tv/menostrece/clip/SuperShortConsoleDendiFace-KpoGX2fXrXbrUTOT",
+   "login": "menostrece",
+   "views": 22,
+   "duration": 37.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
