@@ -71805,6 +71805,19 @@
    "views": 60,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ThankfulEvilJamWow-zqI7tGEVy9kqrzyk": {
+   "t": 1796199607.241056,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Auronplay reacciona a un lag épico",
+   "url": "https://www.twitch.tv/auronplay/clip/ThankfulEvilJamWow-zqI7tGEVy9kqrzyk",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
