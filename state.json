@@ -1,42 +1,5 @@
 {
  "processed": {
-  "LazyImpossibleGoldfishMau5-sHI0DzFxvRhhbzN2": {
-   "t": 1795021519.614159,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius habla de dinero en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/LazyImpossibleGoldfishMau5-sHI0DzFxvRhhbzN2",
-   "login": "rubius",
-   "views": 22,
-   "duration": 23.9
-  },
-  "WildBreakableBaconCoolCat-fHZybK2kQaGUrgBj": {
-   "t": 1795021523.7090914,
-   "streamer": "AgenteMaxo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "AgenteMaxo en GTA 6: ¿qué pasa?",
-   "url": "https://www.twitch.tv/agentemaxo/clip/WildBreakableBaconCoolCat-fHZybK2kQaGUrgBj",
-   "login": "agentemaxo",
-   "views": 9,
-   "duration": 38.3
-  },
-  "UnusualSmoothDeerWoofer-wwv5aXgCr1nzk128": {
-   "t": 1795021578.4782481,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Rubius enloquece con GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/UnusualSmoothDeerWoofer-wwv5aXgCr1nzk128",
-   "login": "rubius",
-   "views": 9,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "RefinedHedonisticKumquatRuleFive-6BLwuQNYxhIqJpAG": {
    "t": 1795021722.7072902,
    "streamer": "VEGETTA777",
@@ -69063,6 +69026,32 @@
    "views": 89,
    "duration": 39.2,
    "formato": "cara arriba"
+  },
+  "LivelyFunMushroomTheRinger-creZWJgkTr_8PVW_": {
+   "t": 1796231378.8253036,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay pierde la cabeza con el lag de GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/LivelyFunMushroomTheRinger-creZWJgkTr_8PVW_",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 36.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnergeticPlayfulTruffleRaccAttack-BMnm8cPQ2f2ehTGd": {
+   "t": 1796231456.4543846,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona a su fail épico en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/EnergeticPlayfulTruffleRaccAttack-BMnm8cPQ2f2ehTGd",
+   "login": "imantado",
+   "views": 40,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
