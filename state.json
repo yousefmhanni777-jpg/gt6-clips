@@ -67967,6 +67967,31 @@
    "login": "mictia00",
    "views": 22,
    "duration": 60
+  },
+  "PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB": {
+   "t": 1796246110.4302998,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "¡Rubius reacciona a un momento inesperado!",
+   "url": "https://www.twitch.tv/rubius/clip/PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB",
+   "login": "rubius",
+   "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SecretiveGiftedPeafowlRedCoat-INStGfaurNr2g-im": {
+   "t": 1796246115.4907877,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 reacciona a GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/SecretiveGiftedPeafowlRedCoat-INStGfaurNr2g-im",
+   "login": "mictia00",
+   "views": 22,
+   "duration": 59.9
   }
  }
 }
