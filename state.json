@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BovineEasyDolphinCclamChamp-8yNvuILdnTsWPVSc": {
-   "t": 1795025735.4399843,
-   "streamer": "ElAbrahaham",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "ElAbrahaham reacciona al GTA VI",
-   "url": "https://www.twitch.tv/elabrahaham/clip/BovineEasyDolphinCclamChamp-8yNvuILdnTsWPVSc",
-   "login": "elabrahaham",
-   "views": 75,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "BusyDeterminedNightingaleBibleThump-cvgLs39NYY-giUi5": {
    "t": 1795025898.7902615,
    "streamer": "deusamir",
@@ -68320,6 +68307,43 @@
    "login": "illojuan",
    "views": 901,
    "duration": 40.6
+  },
+  "CautiousPuzzledPuffinHassaanChop-pPh2Lu8_SnIBQ_tL": {
+   "t": 1796235442.9558108,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius dice 'Baby girl' en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/CautiousPuzzledPuffinHassaanChop-pPh2Lu8_SnIBQ_tL",
+   "login": "rubius",
+   "views": 452,
+   "duration": 30
+  },
+  "AwkwardTiredAnteaterFeelsBadMan-v9pyRkFL5-wUQwf0": {
+   "t": 1796235445.9853632,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin rumbo en GTA VI",
+   "url": "https://www.twitch.tv/rubius/clip/AwkwardTiredAnteaterFeelsBadMan-v9pyRkFL5-wUQwf0",
+   "login": "rubius",
+   "views": 452,
+   "duration": 30
+  },
+  "TalentedLitigiousPineappleSpicyBoy-GsNtligbIrgqiunU": {
+   "t": 1796235483.0213878,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "VEGETTA777 descubre un submarino en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/TalentedLitigiousPineappleSpicyBoy-GsNtligbIrgqiunU",
+   "login": "vegetta777",
+   "views": 62,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
