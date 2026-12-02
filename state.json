@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CrowdedLongGaurKappaPride-4NDzou6n6Xk525q3": {
-   "t": 1795025402.428213,
-   "streamer": "bysTaXx",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "bysTaXx en su primer paso de GTA 6",
-   "url": "https://www.twitch.tv/bystaxx/clip/CrowdedLongGaurKappaPride-4NDzou6n6Xk525q3",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 35
-  },
-  "ObliviousConfidentBobaDBstyle-_ezZw1bOZOWGhf95": {
-   "t": 1795025433.713206,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "bysTaXx reacciona a GTA 6",
-   "url": "https://www.twitch.tv/bystaxx/clip/ObliviousConfidentBobaDBstyle-_ezZw1bOZOWGhf95",
-   "login": "bystaxx",
-   "views": 6,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "CuriousCrackyFriseeSuperVinlin-d96FamrNUymJqJTG": {
    "t": 1795025465.3342366,
    "streamer": "bysTaXx",
@@ -68358,6 +68333,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 12.4
+  },
+  "ProtectivePoisedOrangeCurseLit-tTGqYqvxO50BJ9Kf": {
+   "t": 1796235103.3471663,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se lanza al caos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ProtectivePoisedOrangeCurseLit-tTGqYqvxO50BJ9Kf",
+   "login": "illojuan",
+   "views": 853,
+   "duration": 14.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CourteousAgreeableBasenjiFunRun-r6Fy-T9aotJvnSAX": {
+   "t": 1796235185.9007301,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan descubre un bug raro en GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/CourteousAgreeableBasenjiFunRun-r6Fy-T9aotJvnSAX",
+   "login": "illojuan",
+   "views": 853,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TameHelpfulStarPJSugar-2lwGdMZpBOrBZE6O": {
+   "t": 1796235191.5410101,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "aa",
+   "url": "https://www.twitch.tv/illojuan/clip/TameHelpfulStarPJSugar-2lwGdMZpBOrBZE6O",
+   "login": "illojuan",
+   "views": 853,
+   "duration": 59.9
   }
  }
 }
