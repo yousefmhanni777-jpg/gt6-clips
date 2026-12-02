@@ -67967,7 +67967,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AmusedGiftedRadishChocolateRain-WclvuagibFWEFbaj",
-   "tiktok_t": 1796246564.6755335
+   "tiktok_t": 1796246564.6755335,
+   "tiktok_status": "publicado"
   },
   "BashfulBraveFalconTakeNRG-hU16ZLaJtvT-l31_": {
    "t": 1796246709.8198762,
@@ -67980,6 +67981,19 @@
    "login": "mictia00",
    "views": 21,
    "duration": 37.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PrettyGiantLapwingKappa-g9vRQHsdy2m5Xx7Z": {
+   "t": 1796246879.7112644,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Mictia00 reacciona a GTA 6 y se vuelve loco",
+   "url": "https://www.twitch.tv/mictia00/clip/PrettyGiantLapwingKappa-g9vRQHsdy2m5Xx7Z",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
