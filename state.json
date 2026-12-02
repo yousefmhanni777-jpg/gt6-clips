@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ResourcefulEasyCucumberKappaPride-9Dh2t9ngYmSCEvG4": {
-   "t": 1795037654.8486176,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "FolagorLives sin sentido, ¿qué pasó?",
-   "url": "https://www.twitch.tv/folagorlives/clip/ResourcefulEasyCucumberKappaPride-9Dh2t9ngYmSCEvG4",
-   "login": "folagorlives",
-   "views": 116,
-   "duration": 44.9
-  },
   "WealthyPleasantOcelotDatBoi-uVra763X4Q5ZpbRh": {
    "t": 1795037852.4617968,
    "streamer": "deusamir",
@@ -67994,6 +67982,19 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/AgitatedImportantEggnogDerp-RFLyN-mawiPCVh9C",
    "login": "juansguarnizo",
    "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbrasiveBloodyMeerkatYouDontSay-J_z7DRHzjjJhTsiT": {
+   "t": 1796247404.7966657,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo prueba la moto para atracar en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AbrasiveBloodyMeerkatYouDontSay-J_z7DRHzjjJhTsiT",
+   "login": "juansguarnizo",
+   "views": 105,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
