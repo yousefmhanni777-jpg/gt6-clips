@@ -70748,6 +70748,31 @@
    "views": 2,
    "duration": 56.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "AdventurousRelentlessPineapplePlanking-6P2w8vCrdA7sIAOV": {
+   "t": 1796182142.021678,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Informacion del Token Dorado de Fortnite",
+   "url": "https://www.twitch.tv/thegrefg/clip/AdventurousRelentlessPineapplePlanking-6P2w8vCrdA7sIAOV",
+   "login": "thegrefg",
+   "views": 103,
+   "duration": 60
+  },
+  "FitAcceptableMeerkatDxCat-Xx5VfQuX8c_mn0ZX": {
+   "t": 1796182244.5903385,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al gran atraco de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/FitAcceptableMeerkatDxCat-Xx5VfQuX8c_mn0ZX",
+   "login": "thegrefg",
+   "views": 103,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
