@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EvilObeseSalamanderMoreCowbell-8MlVomNCsGB4n31n": {
-   "t": 1795042569.9985824,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO en su primer GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/EvilObeseSalamanderMoreCowbell-8MlVomNCsGB4n31n",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
   "TawdryPowerfulMangoRickroll-XzWjvhAGoej-e7Vf": {
    "t": 1795042719.0519977,
    "streamer": "FolagorLives",
@@ -67968,7 +67956,33 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SullenEnjoyableAdminMoreCowbell-Kv15PX3WOzIokRHr",
-   "tiktok_t": 1796252003.8567297
+   "tiktok_t": 1796252003.8567297,
+   "tiktok_status": "publicado"
+  },
+  "UnusualDependableTortoiseLitty-PciQW0-qDzbckabs": {
+   "t": 1796252250.3857803,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "epico",
+   "hook": "Rubius esquiva minas como un pro",
+   "url": "https://www.twitch.tv/rubius/clip/UnusualDependableTortoiseLitty-PciQW0-qDzbckabs",
+   "login": "rubius",
+   "views": 4,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "AuspiciousPeppyLouseNomNom-7M5aMhMLN-J_-b_M": {
+   "t": 1796252252.941768,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo suelta una canción inesperada en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AuspiciousPeppyLouseNomNom-7M5aMhMLN-J_-b_M",
+   "login": "juansguarnizo",
+   "views": 107,
+   "duration": 30
   }
  }
 }
