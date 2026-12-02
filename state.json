@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BadSpotlessWoodcockHassaanChop-r27r6iLa7XDnVyw5": {
-   "t": 1795042186.3067238,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO se quita la cámara… ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/BadSpotlessWoodcockHassaanChop-r27r6iLa7XDnVyw5",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 27.3
-  },
   "EvilObeseSalamanderMoreCowbell-8MlVomNCsGB4n31n": {
    "t": 1795042569.9985824,
    "streamer": "DjMaRiiO",
@@ -67954,6 +67942,18 @@
    "login": "illojuan",
    "views": 4,
    "duration": 13.9
+  },
+  "PeppyCloudyLardKAPOW-k7_baCXpFbIaz94R": {
+   "t": 1796251847.1714537,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan sin nada sorprendente",
+   "url": "https://www.twitch.tv/illojuan/clip/PeppyCloudyLardKAPOW-k7_baCXpFbIaz94R",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 30
   }
  }
 }
