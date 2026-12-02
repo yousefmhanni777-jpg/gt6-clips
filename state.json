@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ExuberantBoldSnoodArsonNoSexy-kY-c-VsQhxeE-Ib0": {
-   "t": 1795040292.4448452,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz: ¿qué pasó?",
-   "url": "https://www.twitch.tv/djmariio/clip/ExuberantBoldSnoodArsonNoSexy-kY-c-VsQhxeE-Ib0",
-   "login": "djmariio",
-   "views": 8,
-   "duration": 30
-  },
   "ResourcefulSpunkyAardvarkPJSalt-jjDLTEB8TJXXNxgZ": {
    "t": 1795040518.0200133,
    "streamer": "DjMaRiiO",
@@ -68029,6 +68017,43 @@
    "views": 106,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "EnticingOpenWitchMingLee-Cy_rR4SvF9maEA8s": {
+   "t": 1796250079.0935204,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius y su \"chula cola\" inesperada",
+   "url": "https://www.twitch.tv/rubius/clip/EnticingOpenWitchMingLee-Cy_rR4SvF9maEA8s",
+   "login": "rubius",
+   "views": 5,
+   "duration": 30
+  },
+  "LovelyInnocentMangoDeIlluminati-FZz8LZQYJMtQsf05": {
+   "t": 1796250153.705624,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre bug de traducción en GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/LovelyInnocentMangoDeIlluminati-FZz8LZQYJMtQsf05",
+   "login": "illojuan",
+   "views": 6,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentCourteousMarrowDBstyle-EfqezP-yS1n1UGRX": {
+   "t": 1796250155.9506629,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "XD",
+   "url": "https://www.twitch.tv/illojuan/clip/ConfidentCourteousMarrowDBstyle-EfqezP-yS1n1UGRX",
+   "login": "illojuan",
+   "views": 6,
+   "duration": 20.5
   }
  }
 }
