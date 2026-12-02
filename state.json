@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TentativeElatedYakinikuOSkomodo-MBRzHtUfjEAJ9-ve": {
-   "t": 1795046071.6904135,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "cc",
-   "url": "https://www.twitch.tv/djmariio/clip/TentativeElatedYakinikuOSkomodo-MBRzHtUfjEAJ9-ve",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30
-  },
   "ScrumptiousAbstruseArmadilloShazBotstix-XXQF0caIbwPJKBUn": {
    "t": 1795046284.4885616,
    "streamer": "DjMaRiiO",
@@ -68157,6 +68145,18 @@
    "views": 2,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "PlainGiftedAsparagusTheThing-ecsgt8SNwQk0hoyQ": {
+   "t": 1796255707.682873,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan habla de Mustang en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/PlainGiftedAsparagusTheThing-ecsgt8SNwQk0hoyQ",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9
   }
  }
 }
