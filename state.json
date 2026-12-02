@@ -1,17 +1,5 @@
 {
  "processed": {
-  "RelievedImpartialMangoPoooound-BJ-dxiYkGYHmAh8R": {
-   "t": 1795038706.6753201,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "FolagorLives habla sin sentido, ¿qué ocurre?",
-   "url": "https://www.twitch.tv/folagorlives/clip/RelievedImpartialMangoPoooound-BJ-dxiYkGYHmAh8R",
-   "login": "folagorlives",
-   "views": 104,
-   "duration": 44.9
-  },
   "StormyAlluringRatPipeHype-fU-ve5KMzddY7SHv": {
    "t": 1795039043.907256,
    "streamer": "DjMaRiiO",
@@ -68024,6 +68012,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 30
+  },
+  "FunBadBarracudaFailFish-cZhQpmNqwRsmQmGl": {
+   "t": 1796248489.1757715,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Aliens atacan en GTA 6! Reacción de juansguarnizo",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FunBadBarracudaFailFish-cZhQpmNqwRsmQmGl",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
