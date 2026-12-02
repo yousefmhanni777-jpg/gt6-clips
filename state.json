@@ -1,50 +1,5 @@
 {
  "processed": {
-  "CarefulVenomousSushiArsonNoSexy--nj9QUJJAKfSewEf": {
-   "t": 1795023715.4902444,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "deusamir reacciona a GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/CarefulVenomousSushiArsonNoSexy--nj9QUJJAKfSewEf",
-   "login": "deusamir",
-   "views": 84,
-   "duration": 59.9
-  },
-  "AggressivePolitePieBloodTrail-TCOcGe9ibfrLlC2g": {
-   "t": 1795023778.2313564,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "deusamir busca a Lucía en GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/AggressivePolitePieBloodTrail-TCOcGe9ibfrLlC2g",
-   "login": "deusamir",
-   "views": 84,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
-  "FlaccidVibrantVampireRitzMitz-blok_8e3776x1OkA": {
-   "t": 1795023821.175043,
-   "streamer": "deusamir",
-   "status": "error",
-   "tries": 1,
-   "error": "HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8634686115:AAFV1vc6EJmLx-y6nE2cJuk_NFGMl7hdep0/sendVideo (Caused by NewConnectionError(\"HTTPSConnection(host="
-  },
-  "BoredUnusualCroissantCeilingCat-X108k9FC-Ys6Zqav": {
-   "t": 1795023881.2114763,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "deusamir reacciona a GTA 6 en vivo",
-   "url": "https://www.twitch.tv/deusamir/clip/BoredUnusualCroissantCeilingCat-X108k9FC-Ys6Zqav",
-   "login": "deusamir",
-   "views": 84,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "TubularSleepyPeppermintBlargNaut-mFgHJ4fDGcaWTSS8": {
    "t": 1795023979.6992939,
    "streamer": "DjMaRiiO",
@@ -68637,6 +68592,32 @@
    "login": "illojuan",
    "views": 525,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PatientSingleVanillaDogFace-dRUoQ9QTTRCAmZIc": {
+   "t": 1796233592.1861618,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en Marruecos",
+   "url": "https://www.twitch.tv/illojuan/clip/PatientSingleVanillaDogFace-dRUoQ9QTTRCAmZIc",
+   "login": "illojuan",
+   "views": 629,
+   "duration": 45,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RichRamshackleLemurBCWarrior-rEgO1Bx9Pe_AmmGw": {
+   "t": 1796233674.5363307,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con un gift inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/RichRamshackleLemurBCWarrior-rEgO1Bx9Pe_AmmGw",
+   "login": "illojuan",
+   "views": 629,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
