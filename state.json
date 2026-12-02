@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SpotlessChillySalmonPogChamp-z2Z561Rb2vfFB2zC": {
-   "t": 1795031798.3686466,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "No le quieren dar cebo🤣",
-   "url": "https://www.twitch.tv/rubius/clip/SpotlessChillySalmonPogChamp-z2Z561Rb2vfFB2zC",
-   "login": "rubius",
-   "views": 58,
-   "duration": 30
-  },
   "CreativeCoyMilkSmoocherZ-gFqzJRa-yl1zlTi_": {
    "t": 1795032090.562407,
    "streamer": "DjMaRiiO",
@@ -67874,6 +67862,43 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/PlausibleColorfulGooseGrammarKing-zGDgtCB-_-jdEnx7",
    "login": "juansguarnizo",
    "views": 100,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TardyElegantGoblinTBTacoLeft-Rqs5OPz9n6Xfjqg7": {
+   "t": 1796241499.2012677,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo inicia GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TardyElegantGoblinTBTacoLeft-Rqs5OPz9n6Xfjqg7",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 42.7
+  },
+  "FaintSpicyTomatoFutureMan-oDeCFwFQJU9m9ayx": {
+   "t": 1796241502.0071669,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FaintSpicyTomatoFutureMan-oDeCFwFQJU9m9ayx",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 60
+  },
+  "ObliviousRefinedCarrotPeanutButterJellyTime-JC9B9X_mv_TgMzni": {
+   "t": 1796241531.192478,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡JuansGuarnizo reacciona a GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ObliviousRefinedCarrotPeanutButterJellyTime-JC9B9X_mv_TgMzni",
+   "login": "juansguarnizo",
+   "views": 102,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
