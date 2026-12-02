@@ -1,43 +1,5 @@
 {
  "processed": {
-  "CooperativeQuaintSandstormBabyRage-vm_svFCiDhPiNsEE": {
-   "t": 1795028591.178366,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco en una pelea épica",
-   "url": "https://www.twitch.tv/djmariio/clip/CooperativeQuaintSandstormBabyRage-vm_svFCiDhPiNsEE",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "AnimatedCrowdedJayKreygasm-vpM5Hl7K-VPRZZqF": {
-   "t": 1795028645.7259407,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "aXoZer reacciona a la línea más loca de GTA 6",
-   "url": "https://www.twitch.tv/axozer/clip/AnimatedCrowdedJayKreygasm-vpM5Hl7K-VPRZZqF",
-   "login": "axozer",
-   "views": 95,
-   "duration": 49.9,
-   "formato": "cara arriba"
-  },
-  "BloodyMistyOpossumLitty-R4h5BOB1QMp3gaWq": {
-   "t": 1795028648.3483732,
-   "streamer": "bysTaXx",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "by... sin audio",
-   "url": "https://www.twitch.tv/bystaxx/clip/BloodyMistyOpossumLitty-R4h5BOB1QMp3gaWq",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 21.3
-  },
   "IncredulousEagerMeatloafJonCarnage-o6BdRbuIvY6HX32w": {
    "t": 1795028713.5589662,
    "streamer": "bysTaXx",
@@ -68101,6 +68063,31 @@
    "login": "auronplay",
    "views": 2,
    "duration": 19.9
+  },
+  "VictoriousModernPigPastaThat-xoawzxPhcQVNFhvc": {
+   "t": 1796238337.0367708,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Auronplay reacciona a un insulto de 1 dólar",
+   "url": "https://www.twitch.tv/auronplay/clip/VictoriousModernPigPastaThat-xoawzxPhcQVNFhvc",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 54.1,
+   "formato": "cara arriba"
+  },
+  "SucculentSuperClintmullinsTooSpicy-vStHxwFZkPGRK6H8": {
+   "t": 1796238340.7972248,
+   "streamer": "REVENANT",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Revenant lanza insultos en GTA 6",
+   "url": "https://www.twitch.tv/revenant/clip/SucculentSuperClintmullinsTooSpicy-vStHxwFZkPGRK6H8",
+   "login": "revenant",
+   "views": 42,
+   "duration": 30
   }
  }
 }
