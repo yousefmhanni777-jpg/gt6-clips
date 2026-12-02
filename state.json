@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TsundereSmoggyRaccoonPermaSmug-zUq7va1zP5OLv98f": {
-   "t": 1795043583.1294644,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "IlloJuan pierde GTA 6 y lo borra",
-   "url": "https://www.twitch.tv/illojuan/clip/TsundereSmoggyRaccoonPermaSmug-zUq7va1zP5OLv98f",
-   "login": "illojuan",
-   "views": 6376,
-   "duration": 23.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "FrailVastChimpanzeeCharlietheUnicorn-fsX3wxOdLMxtesVM": {
    "t": 1795043850.356145,
    "streamer": "DjMaRiiO",
@@ -68033,6 +68020,18 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "ElegantFaithfulVultureBlargNaut-zaqWkcD8cqqo-0ku": {
+   "t": 1796253332.9357421,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué sucede en GTA VI?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ElegantFaithfulVultureBlargNaut-zaqWkcD8cqqo-0ku",
+   "login": "juansguarnizo",
+   "views": 111,
+   "duration": 30
   }
  }
 }
