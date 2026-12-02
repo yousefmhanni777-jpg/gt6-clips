@@ -1,30 +1,5 @@
 {
  "processed": {
-  "EasyAlluringKleeCeilingCat-XAHPl_OVdhk2Q1_C": {
-   "t": 1795032451.591427,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "[DROPS ✅] GTA VI YA ESTA AQUÍ - SORTEO GTA VI - OGRO FELIZ",
-   "url": "https://www.twitch.tv/deusamir/clip/EasyAlluringKleeCeilingCat-XAHPl_OVdhk2Q1_C",
-   "login": "deusamir",
-   "views": 110,
-   "duration": 30
-  },
-  "RockySneakyArtichokePlanking-OQRYGQxVHykHvYz_": {
-   "t": 1795032492.5500107,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "aXoZer reacciona al GTA 6 por primera vez",
-   "url": "https://www.twitch.tv/axozer/clip/RockySneakyArtichokePlanking-OQRYGQxVHykHvYz_",
-   "login": "axozer",
-   "views": 86,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
   "DirtyWiseAnteaterCoolStoryBro-yKqc7AYnMxMgTrNc": {
    "t": 1795032825.856944,
    "streamer": "Rubius",
@@ -67918,6 +67893,32 @@
    "views": 2,
    "duration": 60,
    "formato": "cara arriba"
+  },
+  "BeautifulSuperButterflyFreakinStinkin-qShhjz3bqT_bn0Zh": {
+   "t": 1796242144.902542,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la escopeta voladora",
+   "url": "https://www.twitch.tv/illojuan/clip/BeautifulSuperButterflyFreakinStinkin-qShhjz3bqT_bn0Zh",
+   "login": "illojuan",
+   "views": 30,
+   "duration": 18.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HardWrongPotatoSmoocherZ-7dJDjKnjIAsf0UHt": {
+   "t": 1796242178.1374402,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo: ¡Reacción a GTA VI con 100$ de atracos!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HardWrongPotatoSmoocherZ-7dJDjKnjIAsf0UHt",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
