@@ -71153,6 +71153,30 @@
    "views": 97,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "InquisitiveUninterestedEagleNerfRedBlaster-R2ZHi1bk4ZpoDgEj": {
+   "t": 1796187514.2743683,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/InquisitiveUninterestedEagleNerfRedBlaster-R2ZHi1bk4ZpoDgEj",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 30
+  },
+  "ThoughtfulLachrymoseAlmondPipeHype-GlFlBMJWKJGO7maK": {
+   "t": 1796187516.1616552,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo habla de su maratón de 9h",
+   "url": "https://www.twitch.tv/elfedelobo/clip/ThoughtfulLachrymoseAlmondPipeHype-GlFlBMJWKJGO7maK",
+   "login": "elfedelobo",
+   "views": 37,
+   "duration": 30
   }
  }
 }
