@@ -1,104 +1,5 @@
 {
  "processed": {
-  "SpicyTubularArugulaTinyFace-AULfEHdKifUW-U4S": {
-   "t": 1795019569.1821275,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con el \"tiburón\"",
-   "url": "https://www.twitch.tv/djmariio/clip/SpicyTubularArugulaTinyFace-AULfEHdKifUW-U4S",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 38,
-   "formato": "cara arriba"
-  },
-  "SassySpunkyAxeOhMyDog-JxEr2Q5EbxtGq9vX": {
-   "t": 1795019571.3976681,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada interesante",
-   "url": "https://www.twitch.tv/djmariio/clip/SassySpunkyAxeOhMyDog-JxEr2Q5EbxtGq9vX",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
-  "ResourcefulFunRaccoonAsianGlow-Gzy3dwhFlMoBWjKN": {
-   "t": 1795019573.461083,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO busca algo sin éxito",
-   "url": "https://www.twitch.tv/djmariio/clip/ResourcefulFunRaccoonAsianGlow-Gzy3dwhFlMoBWjKN",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 19
-  },
-  "ObliviousPolishedBadgerFeelsBadMan-wAlceL_92j-qAa_r": {
-   "t": 1795019611.7512014,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO persigue al ciervo y se vuelve cómico",
-   "url": "https://www.twitch.tv/djmariio/clip/ObliviousPolishedBadgerFeelsBadMan-wAlceL_92j-qAa_r",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 50.3,
-   "formato": "cara arriba"
-  },
-  "MushySteamyMinkDuDudu-6p-7Jz2xglsZnXgL": {
-   "t": 1795019634.5163753,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el rodillo en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/MushySteamyMinkDuDudu-6p-7Jz2xglsZnXgL",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "SpineyBadFungusCurseLit-DliCizRpM_tQkdUu": {
-   "t": 1795019731.7523103,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMariio reglala el gta VI un segidor",
-   "url": "https://www.twitch.tv/djmariio/clip/SpineyBadFungusCurseLit-DliCizRpM_tQkdUu",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
-  "CredulousGrotesqueBillLeeroyJenkins-PD5Pw1ZVbzD3xEuN": {
-   "t": 1795019734.9872994,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO intenta levantar pesas en GTA6",
-   "url": "https://www.twitch.tv/djmariio/clip/CredulousGrotesqueBillLeeroyJenkins-PD5Pw1ZVbzD3xEuN",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 57.1
-  },
-  "SlickManlyLionHoneyBadger-970v-6UF-y3mYpe-": {
-   "t": 1795019738.109784,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin sentido",
-   "url": "https://www.twitch.tv/djmariio/clip/SlickManlyLionHoneyBadger-970v-6UF-y3mYpe-",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 60
-  },
   "EasySnappyPlumHeyGuys-dKSmp0PWTkjnR7it": {
    "t": 1795019771.9585123,
    "streamer": "VEGETTA777",
@@ -69427,6 +69328,32 @@
    "login": "menostrece",
    "views": 31,
    "duration": 37.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PatientFriendlyHamburgerPoooound-mRJIPqkOmgPTKCIw": {
+   "t": 1796229387.5238662,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Vegetta777 encuentra una habitación extraña en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/PatientFriendlyHamburgerPoooound-mRJIPqkOmgPTKCIw",
+   "login": "vegetta777",
+   "views": 64,
+   "duration": 40,
+   "formato": "cara arriba"
+  },
+  "MagnificentBelovedClipzPanicVis-nOdOnnjCG5qqb_xl": {
+   "t": 1796229432.3053696,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 5,
+   "cat": "bug",
+   "hook": "MenosTrece descubre un bug loco en Vice City",
+   "url": "https://www.twitch.tv/menostrece/clip/MagnificentBelovedClipzPanicVis-nOdOnnjCG5qqb_xl",
+   "login": "menostrece",
+   "views": 29,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
