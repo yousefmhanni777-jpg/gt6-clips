@@ -1,54 +1,5 @@
 {
  "processed": {
-  "FunnyStupidFishSmoocherZ-iON4fa37xmtL4UHK": {
-   "t": 1795029861.234851,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "deusamir sorprende en GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/FunnyStupidFishSmoocherZ-iON4fa37xmtL4UHK",
-   "login": "deusamir",
-   "views": 97,
-   "duration": 59.9
-  },
-  "TawdryOddShingleCurseLit-5R-HyEWVz2l-AUwX": {
-   "t": 1795029881.7361338,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "bysTaXx reacciona a GTA 6",
-   "url": "https://www.twitch.tv/bystaxx/clip/TawdryOddShingleCurseLit-5R-HyEWVz2l-AUwX",
-   "login": "bystaxx",
-   "views": 21,
-   "duration": 13.9,
-   "formato": "cara arriba"
-  },
-  "TrustworthyArborealMangetoutEleGiggle-Pro010O3L8rUuCdP": {
-   "t": 1795029885.6982546,
-   "streamer": "zyrpesland",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/zyrpesland/clip/TrustworthyArborealMangetoutEleGiggle-Pro010O3L8rUuCdP",
-   "login": "zyrpesland",
-   "views": 15,
-   "duration": 60
-  },
-  "TardyDeadSlothCoolCat-f8wPBwWdPP2ZXYXr": {
-   "t": 1795029984.454644,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio, no hay contenido visible",
-   "url": "https://www.twitch.tv/illojuan/clip/TardyDeadSlothCoolCat-f8wPBwWdPP2ZXYXr",
-   "login": "illojuan",
-   "views": 2849,
-   "duration": 30
-  },
   "RichIncredulousSandpiperMoreCowbell-TbzgUHrmF1LVd3gU": {
    "t": 1795030020.1365345,
    "streamer": "deusamir",
@@ -67972,6 +67923,43 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "BloodyTiredOysterPunchTrees-r6JHUQx9mslVOMDp": {
+   "t": 1796239627.11062,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/BloodyTiredOysterPunchTrees-r6JHUQx9mslVOMDp",
+   "login": "rubius",
+   "views": 556,
+   "duration": 60
+  },
+  "BoredDeadBisonHoneyBadger-IdWetQM0Esv4Z_NS": {
+   "t": 1796239629.6702015,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona a GTA 6 en 2h7m22s",
+   "url": "https://www.twitch.tv/rubius/clip/BoredDeadBisonHoneyBadger-IdWetQM0Esv4Z_NS",
+   "login": "rubius",
+   "views": 556,
+   "duration": 30
+  },
+  "FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z": {
+   "t": 1796239675.4185,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a GTA 6 y grita '¡Hostia, Rockstar!'",
+   "url": "https://www.twitch.tv/illojuan/clip/FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z",
+   "login": "illojuan",
+   "views": 34,
+   "duration": 43.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
