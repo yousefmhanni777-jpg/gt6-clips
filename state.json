@@ -1,57 +1,5 @@
 {
  "processed": {
-  "SingleUnsightlyGaurThunBeast-6U5p57XxU_I-7OvP": {
-   "t": 1795020405.728829,
-   "streamer": "LaMejorClase",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "LaMejorClase se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/lamejorclase/clip/SingleUnsightlyGaurThunBeast-6U5p57XxU_I-7OvP",
-   "login": "lamejorclase",
-   "views": 74,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ElegantRespectfulLocustTTours-A4rCFEQ7qa235ixW": {
-   "t": 1795020425.5377374,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Rubius reacciona a la primera troleada de GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ElegantRespectfulLocustTTours-A4rCFEQ7qa235ixW",
-   "login": "rubius",
-   "views": 42,
-   "duration": 14.1,
-   "formato": "normal: sin cámara detectada"
-  },
-  "JazzySaltyApeTooSpicy-Qdqc1Niu6PL-dE6k": {
-   "t": 1795020454.989598,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius intenta robar un coche y la reacción es pura",
-   "url": "https://www.twitch.tv/rubius/clip/JazzySaltyApeTooSpicy-Qdqc1Niu6PL-dE6k",
-   "login": "rubius",
-   "views": 8,
-   "duration": 23.1,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PlumpPlainCoffeePraiseIt-aD9jcdbCKz-v57ts": {
-   "t": 1795020475.8814979,
-   "streamer": "Kestico",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Kestico se queda sin palabras con el bug del jabalí",
-   "url": "https://www.twitch.tv/kestico/clip/PlumpPlainCoffeePraiseIt-aD9jcdbCKz-v57ts",
-   "login": "kestico",
-   "views": 13,
-   "duration": 22,
-   "formato": "cara arriba"
-  },
   "FlaccidReliablePoxKlappa-MMKxdu0y2elYjfb_": {
    "t": 1795020511.860116,
    "streamer": "Rubius",
@@ -69215,6 +69163,19 @@
    "views": 66,
    "duration": 40,
    "formato": "cara arriba"
+  },
+  "DreamyBusyLyrebirdHassanChop-tlCNqxq9EJr6yn9i": {
+   "t": 1796230158.99365,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Imantado se enfrenta a un cocodrilo en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/DreamyBusyLyrebirdHassanChop-tlCNqxq9EJr6yn9i",
+   "login": "imantado",
+   "views": 37,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
