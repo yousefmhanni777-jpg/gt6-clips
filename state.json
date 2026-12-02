@@ -1,30 +1,5 @@
 {
  "processed": {
-  "OutstandingDullHorseKappaClaus-QKhgHrrCBw5-8lGn": {
-   "t": 1795018991.4113207,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el rodillo en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/OutstandingDullHorseKappaClaus-QKhgHrrCBw5-8lGn",
-   "login": "djmariio",
-   "views": 6,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "SavoryArtisticHamburgerTheThing-WUcka8SXG35dKhcT": {
-   "t": 1795018993.7560153,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO y el misterioso gimnasio de GTA VI",
-   "url": "https://www.twitch.tv/djmariio/clip/SavoryArtisticHamburgerTheThing-WUcka8SXG35dKhcT",
-   "login": "djmariio",
-   "views": 6,
-   "duration": 30
-  },
   "SincereCoyDogeThisIsSparta-6-KXikeFZj6xQWEg": {
    "t": 1795019013.819627,
    "streamer": "aXoZer",
@@ -69499,6 +69474,32 @@
    "login": "imantado",
    "views": 39,
    "duration": 59.9
+  },
+  "OptimisticColdbloodedButterRalpherZ-WJ0N4d3rW--oJ19o": {
+   "t": 1796228649.4006894,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 busca el cuarto del maestro!",
+   "url": "https://www.twitch.tv/vegetta777/clip/OptimisticColdbloodedButterRalpherZ-WJ0N4d3rW--oJ19o",
+   "login": "vegetta777",
+   "views": 42,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "DaintyRamshackleAubergineTakeNRG-SVGc-gY7hUbRLlfT": {
+   "t": 1796228696.9455514,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Vegeta777 al máximo nivel de musculación!",
+   "url": "https://www.twitch.tv/vegetta777/clip/DaintyRamshackleAubergineTakeNRG-SVGc-gY7hUbRLlfT",
+   "login": "vegetta777",
+   "views": 42,
+   "duration": 55,
+   "formato": "cara arriba"
   }
  }
 }
