@@ -1,66 +1,5 @@
 {
  "processed": {
-  "SpicySassyOpossumPanicBasket-4DkiXN9uQRXY4k2z": {
-   "t": 1795029108.0417783,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a la puerta #1",
-   "url": "https://www.twitch.tv/djmariio/clip/SpicySassyOpossumPanicBasket-4DkiXN9uQRXY4k2z",
-   "login": "djmariio",
-   "views": 529,
-   "duration": 26.4
-  },
-  "NaiveResilientYogurtJebaited-O5RjjQidqs4cZePG": {
-   "t": 1795029143.6432343,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al misterioso caminante",
-   "url": "https://www.twitch.tv/djmariio/clip/NaiveResilientYogurtJebaited-O5RjjQidqs4cZePG",
-   "login": "djmariio",
-   "views": 429,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "ComfortableConsiderateHumanDuDudu-HNBdJMFkVMzwtl9_": {
-   "t": 1795029145.7158234,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ComfortableConsiderateHumanDuDudu-HNBdJMFkVMzwtl9_",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 25.4
-  },
-  "WrongAntediluvianRhinocerosPraiseIt-AudshCHvcpWKMLHJ": {
-   "t": 1795029147.511217,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al trailer de GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/WrongAntediluvianRhinocerosPraiseIt-AudshCHvcpWKMLHJ",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 22
-  },
-  "FineSpunkyPigJonCarnage-c_Yr4lFfeZiNu0Pl": {
-   "t": 1795029149.6637526,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "JAJAJAJAJAJ",
-   "url": "https://www.twitch.tv/illojuan/clip/FineSpunkyPigJonCarnage-c_Yr4lFfeZiNu0Pl",
-   "login": "illojuan",
-   "views": 2140,
-   "duration": 30
-  },
   "BigDelightfulMoonKAPOW-_cG0E8mU2FJvk1Qe": {
    "t": 1795029248.748747,
    "streamer": "IlloJuan",
@@ -68071,6 +68010,30 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/SnappyGlutenFreePigeonBlargNaut-0wGgFWVa8VGJIKsc",
    "login": "juansguarnizo",
    "views": 96,
+   "duration": 30
+  },
+  "HorribleCharmingClintmullinsAliens-FLxiedU_zJk1Q7MK": {
+   "t": 1796238827.2240613,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius en medio de un caos sin sentido",
+   "url": "https://www.twitch.tv/rubius/clip/HorribleCharmingClintmullinsAliens-FLxiedU_zJk1Q7MK",
+   "login": "rubius",
+   "views": 9,
+   "duration": 18.7
+  },
+  "AgreeableArbitrarySardineHassaanChop-Yn00X6sPYYqfUNRR": {
+   "t": 1796238829.8927355,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin sentido en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/AgreeableArbitrarySardineHassaanChop-Yn00X6sPYYqfUNRR",
+   "login": "rubius",
+   "views": 6,
    "duration": 30
   }
  }
