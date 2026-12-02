@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ClumsyCoweringSangANELE-ouUEREZBjWt1yKUk": {
-   "t": 1795029010.472918,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "bysTaXx reacciona a GTA 6 y se vuelve loco",
-   "url": "https://www.twitch.tv/bystaxx/clip/ClumsyCoweringSangANELE-ouUEREZBjWt1yKUk",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 50.8,
-   "formato": "cara arriba"
-  },
   "SpicySassyOpossumPanicBasket-4DkiXN9uQRXY4k2z": {
    "t": 1795029108.0417783,
    "streamer": "DjMaRiiO",
@@ -68048,6 +68035,42 @@
    "url": "https://www.twitch.tv/illojuan/clip/PerfectHandsomeCroissantRickroll-ollZuCLq2uGploW7",
    "login": "illojuan",
    "views": 2,
+   "duration": 30
+  },
+  "BlitheDarlingYogurtPeteZarollTie-Yg6ERJuyNXn-tFsq": {
+   "t": 1796238713.264595,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando?",
+   "url": "https://www.twitch.tv/vegetta777/clip/BlitheDarlingYogurtPeteZarollTie-Yg6ERJuyNXn-tFsq",
+   "login": "vegetta777",
+   "views": 50,
+   "duration": 30
+  },
+  "ShyMoldyCrowTakeNRG-_gQ8ic57E2J4W7Fk": {
+   "t": 1796238716.43528,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ShyMoldyCrowTakeNRG-_gQ8ic57E2J4W7Fk",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "SnappyGlutenFreePigeonBlargNaut-0wGgFWVa8VGJIKsc": {
+   "t": 1796238720.3296487,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con esta frase?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SnappyGlutenFreePigeonBlargNaut-0wGgFWVa8VGJIKsc",
+   "login": "juansguarnizo",
+   "views": 96,
    "duration": 30
   }
  }
