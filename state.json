@@ -1,54 +1,5 @@
 {
  "processed": {
-  "AbstemiousRockyToothEagleEye-HVEQiI89XOezri52": {
-   "t": 1795028308.718573,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO en directo: ¡Qué confusión!",
-   "url": "https://www.twitch.tv/djmariio/clip/AbstemiousRockyToothEagleEye-HVEQiI89XOezri52",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30
-  },
-  "PlainSingleTapirPeteZarollTie-pXBIPAIZwyNba6Lv": {
-   "t": 1795028311.8403254,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin GTA",
-   "url": "https://www.twitch.tv/djmariio/clip/PlainSingleTapirPeteZarollTie-pXBIPAIZwyNba6Lv",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30
-  },
-  "SaltyResilientFiddleheadsKevinTurtle-cmpT7cyxHzkDcJ31": {
-   "t": 1795028314.772216,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Rubius intenta selfie en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/SaltyResilientFiddleheadsKevinTurtle-cmpT7cyxHzkDcJ31",
-   "login": "rubius",
-   "views": 103,
-   "duration": 30.7
-  },
-  "SolidEmpathicVampireCorgiDerp-gBVipiTkPiig62C4": {
-   "t": 1795028364.5562873,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "aXoZer reacciona a GTA 6 por primera vez",
-   "url": "https://www.twitch.tv/axozer/clip/SolidEmpathicVampireCorgiDerp-gBVipiTkPiig62C4",
-   "login": "axozer",
-   "views": 100,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
   "MistyEsteemedAdminANELE-AdQ2SLg_aSm3ibMx": {
    "t": 1795028431.2913518,
    "streamer": "deusamir",
@@ -68102,6 +68053,43 @@
    "login": "auronplay",
    "views": 2,
    "duration": 60
+  },
+  "RudeSwissPheasantPRChase-903Gi2hLBpJkdejw": {
+   "t": 1796238025.1466954,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta un fuerte insulto en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/RudeSwissPheasantPRChase-903Gi2hLBpJkdejw",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 19.6
+  },
+  "OutstandingAlertDogePeteZarollTie-zYZMxVmnYWlsFR9e": {
+   "t": 1796238069.7463975,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Auronplay se enfada con GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/OutstandingAlertDogePeteZarollTie-zYZMxVmnYWlsFR9e",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 53.9,
+   "formato": "cara arriba"
+  },
+  "MoldyBoredKimchiJKanStyle-PtM895sDse9fRna_": {
+   "t": 1796238072.9932368,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/MoldyBoredKimchiJKanStyle-PtM895sDse9fRna_",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 57.1
   }
  }
 }
