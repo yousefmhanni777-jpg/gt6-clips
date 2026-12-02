@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PoliteInterestingEmuPicoMause-y10XnvprfQnmJrUb": {
-   "t": 1795031452.497477,
-   "streamer": "FolagorLives",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "(DROPS) GTA 6 en ESPAÑOL | Suscríbete con Twitch Prime para Sorteo de GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/PoliteInterestingEmuPicoMause-y10XnvprfQnmJrUb",
-   "login": "folagorlives",
-   "views": 142,
-   "duration": 30
-  },
   "ThirstyComfortableDragonflyNotLikeThis-wOlkO6gOwZulBJgz": {
    "t": 1795031697.2158055,
    "streamer": "IlloJuan",
@@ -67839,6 +67827,42 @@
    "login": "illojuan",
    "views": 3,
    "duration": 30
+  },
+  "TardyRefinedTigerHotPokket-5QvP12d6wmwb2yl7": {
+   "t": 1796241080.2809274,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Rubius reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/rubius/clip/TardyRefinedTigerHotPokket-5QvP12d6wmwb2yl7",
+   "login": "rubius",
+   "views": 584,
+   "duration": 30
+  },
+  "PlausibleIgnorantWerewolfResidentSleeper-Shzmrr0ZXO758V_r": {
+   "t": 1796241091.6332796,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Mictia00 sin voz",
+   "url": "https://www.twitch.tv/mictia00/clip/PlausibleIgnorantWerewolfResidentSleeper-Shzmrr0ZXO758V_r",
+   "login": "mictia00",
+   "views": 20,
+   "duration": 60
+  },
+  "GrossGrotesqueCattleYouDontSay-L7MqkhpUuSpQFoQp": {
+   "t": 1796241094.4909267,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00: ¡Solo chat sin GTA!",
+   "url": "https://www.twitch.tv/mictia00/clip/GrossGrotesqueCattleYouDontSay-L7MqkhpUuSpQFoQp",
+   "login": "mictia00",
+   "views": 20,
+   "duration": 60
   }
  }
 }
