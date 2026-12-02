@@ -1,30 +1,5 @@
 {
  "processed": {
-  "StormyAlluringRatPipeHype-fU-ve5KMzddY7SHv": {
-   "t": 1795039043.907256,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO inicia su primer GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/StormyAlluringRatPipeHype-fU-ve5KMzddY7SHv",
-   "login": "djmariio",
-   "views": 98,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "OutstandingPopularSheepKappaClaus-iwXELjcq18ZbpYX2": {
-   "t": 1795039046.1629536,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada interesante...",
-   "url": "https://www.twitch.tv/djmariio/clip/OutstandingPopularSheepKappaClaus-iwXELjcq18ZbpYX2",
-   "login": "djmariio",
-   "views": 6,
-   "duration": 30
-  },
   "ImportantStylishPorpoiseTheThing-faHE1yQf6Jm97nnm": {
    "t": 1795039439.421715,
    "streamer": "DjMaRiiO",
@@ -68024,6 +67999,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BitterUgliestGooseCopyThis-ac6tlihF0m5lKLKS": {
+   "t": 1796248743.9090073,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Mictia00 se queda sin control con un bug épico",
+   "url": "https://www.twitch.tv/mictia00/clip/BitterUgliestGooseCopyThis-ac6tlihF0m5lKLKS",
+   "login": "mictia00",
+   "views": 22,
+   "duration": 47.1,
    "formato": "normal: sin cámara detectada"
   }
  }
