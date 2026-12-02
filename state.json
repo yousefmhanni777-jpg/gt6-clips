@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SillyCrazyPicklesPeteZaroll-GqJfAKzkYJAfpops": {
-   "t": 1795034769.9810808,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/SillyCrazyPicklesPeteZaroll-GqJfAKzkYJAfpops",
-   "login": "thegrefg",
-   "views": 352,
-   "duration": 27
-  },
   "VivaciousColdbloodedSowUnSane--vR_j8zHXKRT0sZz": {
    "t": 1795035067.0981483,
    "streamer": "TheGrefg",
@@ -67942,6 +67930,31 @@
    "login": "rubius",
    "views": 3,
    "duration": 30
+  },
+  "BusyPlainFrogWoofer-znI5l0sEMicXPOac": {
+   "t": 1796244464.3336525,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin palabras: ¿qué pasó?",
+   "url": "https://www.twitch.tv/rubius/clip/BusyPlainFrogWoofer-znI5l0sEMicXPOac",
+   "login": "rubius",
+   "views": 52,
+   "duration": 16.8
+  },
+  "ColdbloodedFlaccidRaisinRedCoat-PIohicrrME-MblA8": {
+   "t": 1796244500.928758,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Rubius reacciona a física loca en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ColdbloodedFlaccidRaisinRedCoat-PIohicrrME-MblA8",
+   "login": "rubius",
+   "views": 7,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
