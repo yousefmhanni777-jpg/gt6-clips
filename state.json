@@ -1,66 +1,5 @@
 {
  "processed": {
-  "PleasantExpensiveRingFailFish-GmStKz7NdVtECdja": {
-   "t": 1795029749.0396006,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el Bigfoot en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PleasantExpensiveRingFailFish-GmStKz7NdVtECdja",
-   "login": "djmariio",
-   "views": 86,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "AmusedOutstandingWalrusTakeNRG-jXcNVcnnhTl3ReM4": {
-   "t": 1795029751.2860687,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "IlloJuan sin voz",
-   "url": "https://www.twitch.tv/illojuan/clip/AmusedOutstandingWalrusTakeNRG-jXcNVcnnhTl3ReM4",
-   "login": "illojuan",
-   "views": 2703,
-   "duration": 30
-  },
-  "DreamyMushyPancakeSoBayed-WnMLJrON9AX-XaqS": {
-   "t": 1795029753.7793992,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "PANTALLA DE CARGA DE ILLOJUAN",
-   "url": "https://www.twitch.tv/illojuan/clip/DreamyMushyPancakeSoBayed-WnMLJrON9AX-XaqS",
-   "login": "illojuan",
-   "views": 2703,
-   "duration": 30
-  },
-  "PlumpLightAnteaterBudStar-7LDiIZ5RrfFdfgxm": {
-   "t": 1795029852.5060933,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "badbunny",
-   "url": "https://www.twitch.tv/illojuan/clip/PlumpLightAnteaterBudStar-7LDiIZ5RrfFdfgxm",
-   "login": "illojuan",
-   "views": 2703,
-   "duration": 30
-  },
-  "SucculentAuspiciousGullNotLikeThis-ah2-juAXJTL6gg0Q": {
-   "t": 1795029856.5521128,
-   "streamer": "deusamir",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "deusamir reacciona a GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/SucculentAuspiciousGullNotLikeThis-ah2-juAXJTL6gg0Q",
-   "login": "deusamir",
-   "views": 97,
-   "duration": 60
-  },
   "FunnyStupidFishSmoocherZ-iON4fa37xmtL4UHK": {
    "t": 1795029861.234851,
    "streamer": "deusamir",
@@ -67996,6 +67935,43 @@
    "login": "juansguarnizo",
    "views": 97,
    "duration": 59.9
+  },
+  "RichRespectfulJamOpieOP-7GZX8VZKwwL_pZLk": {
+   "t": 1796239512.237665,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "Rubius grita \"¡la bolsa!\" en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/RichRespectfulJamOpieOP-7GZX8VZKwwL_pZLk",
+   "login": "rubius",
+   "views": 13,
+   "duration": 23.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RoundWimpyShieldBigBrother-Wv3PZFwFBntboNOQ": {
+   "t": 1796239515.7180555,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a algo…",
+   "url": "https://www.twitch.tv/auronplay/clip/RoundWimpyShieldBigBrother-Wv3PZFwFBntboNOQ",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60
+  },
+  "AgileDelightfulYogurtAMPEnergy-5YloEvjhT-qd3EIj": {
+   "t": 1796239519.0976746,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan: ¿Qué está pasando?",
+   "url": "https://www.twitch.tv/illojuan/clip/AgileDelightfulYogurtAMPEnergy-5YloEvjhT-qd3EIj",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
