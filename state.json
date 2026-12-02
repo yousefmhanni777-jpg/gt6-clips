@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SassyOddSandpiperLitty-DB2wtxUS-pOcDdeJ": {
-   "t": 1795034036.3250408,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/thegrefg/clip/SassyOddSandpiperLitty-DB2wtxUS-pOcDdeJ",
-   "login": "thegrefg",
-   "views": 236,
-   "duration": 35
-  },
   "ShortStylishGarbagePoooound-QjslR8Lid41LdZlc": {
    "t": 1795034262.2935534,
    "streamer": "deusamir",
@@ -67931,6 +67919,44 @@
    "views": 13,
    "duration": 26.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "BraveLuckyRavenPoooound-gvYfEdXOmybCRYsH": {
+   "t": 1796243802.1911173,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo reacciona a un atraco épico!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BraveLuckyRavenPoooound-gvYfEdXOmybCRYsH",
+   "login": "juansguarnizo",
+   "views": 105,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AwkwardInventiveCarrotHoneyBadger-MsGce7TpqwVInYI5": {
+   "t": 1796243831.985457,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo se vuelve loco con el atraco en GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AwkwardInventiveCarrotHoneyBadger-MsGce7TpqwVInYI5",
+   "login": "juansguarnizo",
+   "views": 105,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB": {
+   "t": 1796243833.802264,
+   "streamer": "stableronaldo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando?",
+   "url": "https://www.twitch.tv/stableronaldo/clip/PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB",
+   "login": "stableronaldo",
+   "views": 6832,
+   "duration": 22.2
   }
  }
 }
