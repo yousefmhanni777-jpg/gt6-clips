@@ -70108,6 +70108,44 @@
    "login": "rubius",
    "views": 45,
    "duration": 31.7
+  },
+  "BravePoliteQueleaOSfrog-78VVR93iwdbgmJsQ": {
+   "t": 1796172935.1394212,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Auronplay se queda sin lag",
+   "url": "https://www.twitch.tv/auronplay/clip/BravePoliteQueleaOSfrog-78VVR93iwdbgmJsQ",
+   "login": "auronplay",
+   "views": 4,
+   "duration": 38,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ElegantAgileHerbsHeyGirl-FCeMrkAaKXoZTiLm": {
+   "t": 1796172938.1883717,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué está pasando?",
+   "url": "https://www.twitch.tv/auronplay/clip/ElegantAgileHerbsHeyGirl-FCeMrkAaKXoZTiLm",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
+  },
+  "BlightedFancyPineappleNerfBlueBlaster-YrVcfRHMXotEFbGY": {
+   "t": 1796172966.2609193,
+   "streamer": "pacodelmazo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Pacodelmazo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/BlightedFancyPineappleNerfBlueBlaster-YrVcfRHMXotEFbGY",
+   "login": "pacodelmazo",
+   "views": 28,
+   "duration": 46.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
