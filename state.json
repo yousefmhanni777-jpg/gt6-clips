@@ -1,57 +1,5 @@
 {
  "processed": {
-  "TangibleSilkyFriesHassanChop-cXuozzH-v-fRxtPd": {
-   "t": 1795028040.2001808,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "BysTaXx lanza tanques y paracaídas en GTA 6",
-   "url": "https://www.twitch.tv/bystaxx/clip/TangibleSilkyFriesHassanChop-cXuozzH-v-fRxtPd",
-   "login": "bystaxx",
-   "views": 14,
-   "duration": 30.1,
-   "formato": "cara arriba"
-  },
-  "LivelyPhilanthropicTomatoBabyRage-9pjdvI4p7H9VMJWF": {
-   "t": 1795028109.2105749,
-   "streamer": "AgenteMaxo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AgenteMaxo reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/agentemaxo/clip/LivelyPhilanthropicTomatoBabyRage-9pjdvI4p7H9VMJWF",
-   "login": "agentemaxo",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "ElatedRockyCoffeeMrDestructoid-M_BYbW0u2NtGuk0R": {
-   "t": 1795028169.2424927,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "bysTaXx reacciona al arranque de GTA 6",
-   "url": "https://www.twitch.tv/bystaxx/clip/ElatedRockyCoffeeMrDestructoid-M_BYbW0u2NtGuk0R",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
-  "CleanImportantNuggetsShazBotstix-20n6WSaY5n_BQMl-": {
-   "t": 1795028208.8959203,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡BysTaXx reacciona al coche que explota en GTA 6!",
-   "url": "https://www.twitch.tv/bystaxx/clip/CleanImportantNuggetsShazBotstix-20n6WSaY5n_BQMl-",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 34.9,
-   "formato": "cara arriba"
-  },
   "AbstemiousRockyToothEagleEye-HVEQiI89XOezri52": {
    "t": 1795028308.718573,
    "streamer": "DjMaRiiO",
@@ -68118,6 +68066,42 @@
    "views": 3,
    "duration": 12.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "CautiousCrazyGalagoTBTacoRight-twn_GZ4qw599nnCg": {
+   "t": 1796237912.069904,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando aquí?",
+   "url": "https://www.twitch.tv/rubius/clip/CautiousCrazyGalagoTBTacoRight-twn_GZ4qw599nnCg",
+   "login": "rubius",
+   "views": 529,
+   "duration": 30
+  },
+  "VibrantTrustworthySharkBIRB-Qb2IjfjSd5nhY09E": {
+   "t": 1796237914.7184026,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando?",
+   "url": "https://www.twitch.tv/rubius/clip/VibrantTrustworthySharkBIRB-Qb2IjfjSd5nhY09E",
+   "login": "rubius",
+   "views": 529,
+   "duration": 30
+  },
+  "WanderingPlacidGalagoSmoocherZ-JKxjGxx_CYPfrF0G": {
+   "t": 1796237918.2107534,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay en GTA 6: ¿qué pasa?",
+   "url": "https://www.twitch.tv/auronplay/clip/WanderingPlacidGalagoSmoocherZ-JKxjGxx_CYPfrF0G",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60
   }
  }
 }
