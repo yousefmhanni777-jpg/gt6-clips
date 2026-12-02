@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ImpartialAliveMangoCoolStoryBro-it59qefcj-2N-Fra": {
-   "t": 1795032983.1601846,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "FolagorLives se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/ImpartialAliveMangoCoolStoryBro-it59qefcj-2N-Fra",
-   "login": "folagorlives",
-   "views": 128,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
   "WonderfulAmazingDuckBCWarrior--HlefR-6zIe_sQlb": {
    "t": 1795033176.4374077,
    "streamer": "FolagorLives",
@@ -67955,6 +67942,19 @@
    "login": "rubius",
    "views": 13,
    "duration": 12.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AuspiciousShortDiamondPanicVis-TXHTx4LaDzOQRyxf": {
+   "t": 1796242655.0023983,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a furros en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AuspiciousShortDiamondPanicVis-TXHTx4LaDzOQRyxf",
+   "login": "illojuan",
+   "views": 13,
+   "duration": 16,
    "formato": "normal: sin cámara detectada"
   }
  }
