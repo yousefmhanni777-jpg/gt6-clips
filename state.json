@@ -1,68 +1,5 @@
 {
  "processed": {
-  "BlatantStrongHerdTakeNRG-kUY1GJFWMW1XCOP8": {
-   "t": 1795024189.4117618,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BlatantStrongHerdTakeNRG-kUY1GJFWMW1XCOP8",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "VastWittySnailYouDontSay-Lvi7C7VHCZEddidf": {
-   "t": 1795024222.98595,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "deusamir revela el drop de GTA VI",
-   "url": "https://www.twitch.tv/deusamir/clip/VastWittySnailYouDontSay-Lvi7C7VHCZEddidf",
-   "login": "deusamir",
-   "views": 88,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
-  "RefinedStylishPineappleHeyGirl-kKGyuN2Mg5FZwxit": {
-   "t": 1795024225.2291071,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 sin spoilers",
-   "url": "https://www.twitch.tv/vegetta777/clip/RefinedStylishPineappleHeyGirl-kKGyuN2Mg5FZwxit",
-   "login": "vegetta777",
-   "views": 6,
-   "duration": 30
-  },
-  "InnocentSpoopySeahorseTheRinger-LBRUvTXbQHsjfU2n": {
-   "t": 1795024273.3443024,
-   "streamer": "LaMejorClase",
-   "status": "enviado",
-   "score": 7,
-   "cat": "curiosidad",
-   "hook": "LaMejorClase descubre meteorito en GTA 6",
-   "url": "https://www.twitch.tv/lamejorclase/clip/InnocentSpoopySeahorseTheRinger-LBRUvTXbQHsjfU2n",
-   "login": "lamejorclase",
-   "views": 8,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DaintyCredulousSowBabyRage-hAc8alWvQdJP8v-2": {
-   "t": 1795024276.058737,
-   "streamer": "vicesat",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ViceSat: ¿Qué pasa con la Irene?",
-   "url": "https://www.twitch.tv/vicesat/clip/DaintyCredulousSowBabyRage-hAc8alWvQdJP8v-2",
-   "login": "vicesat",
-   "views": 8,
-   "duration": 30
-  },
   "BillowingSavorySnailFeelsBadMan-dX8aL8u1kP4sPhIP": {
    "t": 1795024376.2496927,
    "streamer": "DjMaRiiO",
@@ -68595,6 +68532,44 @@
    "login": "rubius",
    "views": 363,
    "duration": 30
+  },
+  "TameHyperHareTheTarFu-1cRLYO8aqgu2at4E": {
+   "t": 1796234027.9537654,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el chat",
+   "url": "https://www.twitch.tv/illojuan/clip/TameHyperHareTheTarFu-1cRLYO8aqgu2at4E",
+   "login": "illojuan",
+   "views": 708,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DelightfulUgliestFrogStrawBeary-q1e9BZV1Xk7YwLX9": {
+   "t": 1796234031.7060666,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el 'clover'!",
+   "url": "https://www.twitch.tv/illojuan/clip/DelightfulUgliestFrogStrawBeary-q1e9BZV1Xk7YwLX9",
+   "login": "illojuan",
+   "views": 708,
+   "duration": 30
+  },
+  "TenderConfidentElkSaltBae-wMQM1BF76Tyqayys": {
+   "t": 1796234120.5796404,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius se vuelve loco con el 'cocoteo' en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/TenderConfidentElkSaltBae-wMQM1BF76Tyqayys",
+   "login": "rubius",
+   "views": 409,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
