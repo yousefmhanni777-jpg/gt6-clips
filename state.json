@@ -1,43 +1,5 @@
 {
  "processed": {
-  "ArbitraryFriendlyFerretCopyThis-ifdzqvzyHCDGBv0i": {
-   "t": 1795025064.5104601,
-   "streamer": "AgenteMaxo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "AgenteMaxo prueba 60 FPS vs 30 FPS en GTA 6",
-   "url": "https://www.twitch.tv/agentemaxo/clip/ArbitraryFriendlyFerretCopyThis-ifdzqvzyHCDGBv0i",
-   "login": "agentemaxo",
-   "views": 6,
-   "duration": 29.9,
-   "formato": "cara arriba"
-  },
-  "PolishedVictoriousPotatoFeelsBadMan-fHPpVolsO-hg1bNo": {
-   "t": 1795025068.2297068,
-   "streamer": "ElAbrahaham",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "ElAbrahaham reacciona a GTA 6",
-   "url": "https://www.twitch.tv/elabrahaham/clip/PolishedVictoriousPotatoFeelsBadMan-fHPpVolsO-hg1bNo",
-   "login": "elabrahaham",
-   "views": 8,
-   "duration": 30
-  },
-  "CoweringTolerantJayWOOP-0YG_nIeuPXN2QobA": {
-   "t": 1795025204.6779838,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡BysTaXx se enoja en GTA 6!",
-   "url": "https://www.twitch.tv/bystaxx/clip/CoweringTolerantJayWOOP-0YG_nIeuPXN2QobA",
-   "login": "bystaxx",
-   "views": 86,
-   "duration": 43.2,
-   "formato": "cara arriba"
-  },
   "ObliqueBetterEggnogEagleEye--AL8wLZwUMZRJI3R": {
    "t": 1795025292.5345795,
    "streamer": "Padexxx_",
@@ -68421,6 +68383,18 @@
    "views": 22,
    "duration": 37.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "HungryCheerfulEggCmonBruh-qG4n-MH4dZ9FElwX": {
+   "t": 1796234863.8902605,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/HungryCheerfulEggCmonBruh-qG4n-MH4dZ9FElwX",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 12.1
   }
  }
 }
