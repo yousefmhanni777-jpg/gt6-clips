@@ -70071,6 +70071,43 @@
    "views": 68,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "DeterminedTacitReubenBloodTrail-_4Bo-ssWvGEABT8J": {
+   "t": 1796172785.641039,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO descubre un Easter Egg épico en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/DeterminedTacitReubenBloodTrail-_4Bo-ssWvGEABT8J",
+   "login": "djmariio",
+   "views": 44,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LightObliqueAlpacaDatSheffy-i_En72bA4DL1vARG": {
+   "t": 1796172791.1829681,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sorprende con su reacción",
+   "url": "https://www.twitch.tv/djmariio/clip/LightObliqueAlpacaDatSheffy-i_En72bA4DL1vARG",
+   "login": "djmariio",
+   "views": 44,
+   "duration": 59.9
+  },
+  "FrigidTenderWrenHotPokket-5_co0IaPcygNjE-U": {
+   "t": 1796172794.0295253,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a GTA 6 con insultos",
+   "url": "https://www.twitch.tv/rubius/clip/FrigidTenderWrenHotPokket-5_co0IaPcygNjE-U",
+   "login": "rubius",
+   "views": 45,
+   "duration": 31.7
   }
  }
 }
