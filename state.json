@@ -1,42 +1,5 @@
 {
  "processed": {
-  "AltruisticRockyTireTinyFace-xsnTl7sOfx4E8VTn": {
-   "t": 1795021416.3747797,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "FolagorLives reacciona a GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/AltruisticRockyTireTinyFace-xsnTl7sOfx4E8VTn",
-   "login": "folagorlives",
-   "views": 30,
-   "duration": 49.7,
-   "formato": "cara arriba"
-  },
-  "TalentedMushyGazelleYee-ULHLWxLilON10mLh": {
-   "t": 1795021514.5727599,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO en directo: ¡Vamos!",
-   "url": "https://www.twitch.tv/djmariio/clip/TalentedMushyGazelleYee-ULHLWxLilON10mLh",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
-  "CreativeSourPterodactylCopyThis-v9XYKoXx2I1yAISX": {
-   "t": 1795021517.027277,
-   "streamer": "QuackityToo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando?",
-   "url": "https://www.twitch.tv/quackitytoo/clip/CreativeSourPterodactylCopyThis-v9XYKoXx2I1yAISX",
-   "login": "quackitytoo",
-   "views": 131,
-   "duration": 30
-  },
   "LazyImpossibleGoldfishMau5-sHI0DzFxvRhhbzN2": {
    "t": 1795021519.614159,
    "streamer": "Rubius",
@@ -69060,6 +69023,45 @@
    "login": "vegetta777",
    "views": 85,
    "duration": 41.6,
+   "formato": "cara arriba"
+  },
+  "OriginalSmokyClamFeelsBadMan-SwuYSzKwTGrs6Wd0": {
+   "t": 1796231157.8867369,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Vegetta777 se vuelve musculoso en GTA 6 #15",
+   "url": "https://www.twitch.tv/vegetta777/clip/OriginalSmokyClamFeelsBadMan-SwuYSzKwTGrs6Wd0",
+   "login": "vegetta777",
+   "views": 89,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "SpikyScaryCaribouPoooound-ShsfBF6ayTkG65W6": {
+   "t": 1796231191.6055415,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "VEGETTA777 se vuelve musculoso en GTA 6 #15",
+   "url": "https://www.twitch.tv/vegetta777/clip/SpikyScaryCaribouPoooound-ShsfBF6ayTkG65W6",
+   "login": "vegetta777",
+   "views": 89,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "SeductiveCharmingAlmondPogChamp-wzlz79xDWeZZKdgG": {
+   "t": 1796231228.3856335,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Vegetta777 y el gym imposible con Jason",
+   "url": "https://www.twitch.tv/vegetta777/clip/SeductiveCharmingAlmondPogChamp-wzlz79xDWeZZKdgG",
+   "login": "vegetta777",
+   "views": 89,
+   "duration": 39.2,
    "formato": "cara arriba"
   }
  }
