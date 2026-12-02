@@ -70647,6 +70647,31 @@
    "views": 23,
    "duration": 59.9,
    "formato": "cara arriba"
+  },
+  "AttractiveKawaiiPanTinyFace-7ykEYtHMJAeGEwd2": {
+   "t": 1796179530.1821048,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al dinero en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/AttractiveKawaiiPanTinyFace-7ykEYtHMJAeGEwd2",
+   "login": "thegrefg",
+   "views": 105,
+   "duration": 50.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "YawningSpunkyAirGuitarEagleEye-LadVkfvjGA7Z9NsI": {
+   "t": 1796179534.321996,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/thegrefg/clip/YawningSpunkyAirGuitarEagleEye-LadVkfvjGA7Z9NsI",
+   "login": "thegrefg",
+   "views": 105,
+   "duration": 29.9
   }
  }
 }
