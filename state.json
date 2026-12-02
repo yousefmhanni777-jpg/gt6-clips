@@ -70184,6 +70184,30 @@
    "views": 32,
    "duration": 52.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "AbrasiveTenaciousHummingbirdTheTarFu-Jfode0ppfhNQHsAX": {
+   "t": 1796173590.5680275,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan grita: ¿Dónde está el hijo de puta?",
+   "url": "https://www.twitch.tv/illojuan/clip/AbrasiveTenaciousHummingbirdTheTarFu-Jfode0ppfhNQHsAX",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
+  },
+  "EasyYawningWatercressMingLee-74948aNBKpAR45X5": {
+   "t": 1796173593.6055737,
+   "streamer": "pacodelmazo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Pacodelmazo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/EasyYawningWatercressMingLee-74948aNBKpAR45X5",
+   "login": "pacodelmazo",
+   "views": 32,
+   "duration": 30
   }
  }
 }
