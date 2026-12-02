@@ -70270,6 +70270,43 @@
    "login": "djmariio",
    "views": 49,
    "duration": 30
+  },
+  "BovineCrypticPizzaNotATK-A-SAerR7oI7nwFw7": {
+   "t": 1796174626.6675215,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "DjMaRiiO y un misterio numérico en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/BovineCrypticPizzaNotATK-A-SAerR7oI7nwFw7",
+   "login": "djmariio",
+   "views": 49,
+   "duration": 60
+  },
+  "ObservantMuddySandpiperBlargNaut-QsJoKQjfo0FRAng_": {
+   "t": 1796174631.583934,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ObservantMuddySandpiperBlargNaut-QsJoKQjfo0FRAng_",
+   "login": "thegrefg",
+   "views": 108,
+   "duration": 59.9
+  },
+  "ReliableEmpathicKathyPoooound-gBPLxIyNS_14u3VS": {
+   "t": 1796174681.4733257,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al gran atraco GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ReliableEmpathicKathyPoooound-gBPLxIyNS_14u3VS",
+   "login": "thegrefg",
+   "views": 108,
+   "duration": 46.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
