@@ -70884,6 +70884,42 @@
    "views": 3,
    "duration": 59,
    "formato": "normal: sin cámara detectada"
+  },
+  "CarefulBillowingJamOSkomodo-l0z4dk0_vpxXEC2E": {
+   "t": 1796183504.484876,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg suelta un comentario inesperado",
+   "url": "https://www.twitch.tv/thegrefg/clip/CarefulBillowingJamOSkomodo-l0z4dk0_vpxXEC2E",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 12.8
+  },
+  "DepressedMiniatureHarePicoMause-LmUh8MnLmkjtKz0r": {
+   "t": 1796183508.995112,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/DepressedMiniatureHarePicoMause-LmUh8MnLmkjtKz0r",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 59.9
+  },
+  "PerfectFastBananaRalpherZ-s-xQ7TacGMW5SxJ0": {
+   "t": 1796183511.9658334,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg comenta sobre la racismo en los videojuegos",
+   "url": "https://www.twitch.tv/thegrefg/clip/PerfectFastBananaRalpherZ-s-xQ7TacGMW5SxJ0",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 29.9
   }
  }
 }
