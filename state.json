@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MistyEsteemedAdminANELE-AdQ2SLg_aSm3ibMx": {
-   "t": 1795028431.2913518,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "deusamir en GTA 6: ¡lo que dice el chat!",
-   "url": "https://www.twitch.tv/deusamir/clip/MistyEsteemedAdminANELE-AdQ2SLg_aSm3ibMx",
-   "login": "deusamir",
-   "views": 97,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "CooperativeQuaintSandstormBabyRage-vm_svFCiDhPiNsEE": {
    "t": 1795028591.178366,
    "streamer": "DjMaRiiO",
@@ -68090,6 +68077,30 @@
    "login": "auronplay",
    "views": 2,
    "duration": 57.1
+  },
+  "AmazingFaithfulSnailPeteZarollTie-fIXvyhcX3Ni0NtZm": {
+   "t": 1796238180.1868594,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "AuronPlay sin contexto",
+   "url": "https://www.twitch.tv/auronplay/clip/AmazingFaithfulSnailPeteZarollTie-fIXvyhcX3Ni0NtZm",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 26.5
+  },
+  "FilthyBrainyMochaDuDudu-hgyMa7q9rJzGmTdW": {
+   "t": 1796238182.439307,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/FilthyBrainyMochaDuDudu-hgyMa7q9rJzGmTdW",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 19.9
   }
  }
 }
