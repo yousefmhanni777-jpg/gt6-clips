@@ -70445,6 +70445,31 @@
    "views": 20,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ComfortableBlightedChoughDeIlluminati-jqfmEkLM6VvlcfDD": {
+   "t": 1796176299.8960476,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a un caos inesperado",
+   "url": "https://www.twitch.tv/thegrefg/clip/ComfortableBlightedChoughDeIlluminati-jqfmEkLM6VvlcfDD",
+   "login": "thegrefg",
+   "views": 104,
+   "duration": 59.9
+  },
+  "MotionlessPolishedEggVoteNay-kpaqr8dMN7fSOD3I": {
+   "t": 1796176325.3668814,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay se queda sin lag en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/MotionlessPolishedEggVoteNay-kpaqr8dMN7fSOD3I",
+   "login": "auronplay",
+   "views": 6,
+   "duration": 15.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
