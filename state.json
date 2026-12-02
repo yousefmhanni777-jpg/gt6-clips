@@ -1,30 +1,5 @@
 {
  "processed": {
-  "IncredulousEagerMeatloafJonCarnage-o6BdRbuIvY6HX32w": {
-   "t": 1795028713.5589662,
-   "streamer": "bysTaXx",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "¡BysTaXx consigue las 6 estrellas!",
-   "url": "https://www.twitch.tv/bystaxx/clip/IncredulousEagerMeatloafJonCarnage-o6BdRbuIvY6HX32w",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 59,
-   "formato": "cara arriba"
-  },
-  "SlipperyCharmingWoodcockPhilosoraptor-ab38ru5CM6uuZf0d": {
-   "t": 1795028716.3069906,
-   "streamer": "bysTaXx",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio",
-   "url": "https://www.twitch.tv/bystaxx/clip/SlipperyCharmingWoodcockPhilosoraptor-ab38ru5CM6uuZf0d",
-   "login": "bystaxx",
-   "views": 3,
-   "duration": 30
-  },
   "SullenGoodHorseradishYouDontSay-frC64hNeXTUqNcqj": {
    "t": 1795028850.4285424,
    "streamer": "Alexby11",
@@ -68088,6 +68063,31 @@
    "login": "revenant",
    "views": 42,
    "duration": 30
+  },
+  "EphemeralBlueNoodleShadyLulu-jK4kdtJTGkQuhw3F": {
+   "t": 1796238448.4941914,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "VEGETTA777 reacciona a GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/EphemeralBlueNoodleShadyLulu-jK4kdtJTGkQuhw3F",
+   "login": "vegetta777",
+   "views": 51,
+   "duration": 30
+  },
+  "TallHeartlessHamDendiFace-E8UEdVfyCdhVJPxG": {
+   "t": 1796238492.581834,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a un atraco épico en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TallHeartlessHamDendiFace-E8UEdVfyCdhVJPxG",
+   "login": "juansguarnizo",
+   "views": 98,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
