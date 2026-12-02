@@ -68131,6 +68131,31 @@
    "views": 115,
    "duration": 58.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "LaconicCrowdedChickenPhilosoraptor-qnVRq_AVILn3m7Rc": {
+   "t": 1796254768.8161557,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "GTA VI: día de atracos PER FEC TOS 💸💰🤑💲",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/LaconicCrowdedChickenPhilosoraptor-qnVRq_AVILn3m7Rc",
+   "login": "juansguarnizo",
+   "views": 113,
+   "duration": 30
+  },
+  "BrainyBadPorcupineStoneLightning-TjVNZszPxG5A8Xk5": {
+   "t": 1796254805.1154191,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Aldo_geo reacciona al bug del helicóptero",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BrainyBadPorcupineStoneLightning-TjVNZszPxG5A8Xk5",
+   "login": "aldo_geo",
+   "views": 67,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
