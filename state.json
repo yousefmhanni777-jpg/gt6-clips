@@ -1,30 +1,5 @@
 {
  "processed": {
-  "EnticingSteamyDoveKeyboardCat-FxrdNY6MLBsd4q7k": {
-   "t": 1795018723.2613075,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Vegetta777 sin nada interesante",
-   "url": "https://www.twitch.tv/vegetta777/clip/EnticingSteamyDoveKeyboardCat-FxrdNY6MLBsd4q7k",
-   "login": "vegetta777",
-   "views": 211,
-   "duration": 27.2
-  },
-  "ObeseClearCockroachAllenHuhu-qD3ocQs1lMS3pyWL": {
-   "t": 1795018748.9057467,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "aXoZer suelta una \"Cachetada masiva\" épica",
-   "url": "https://www.twitch.tv/axozer/clip/ObeseClearCockroachAllenHuhu-qD3ocQs1lMS3pyWL",
-   "login": "axozer",
-   "views": 161,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ArtsyHonorableStingraySeemsGood-dNr9rEDSfERbhAA_": {
    "t": 1795018803.8850677,
    "streamer": "QuackityToo",
@@ -69549,7 +69524,20 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_TenuousShinyFalconKappaPride-6Kgz0SwFgFa7UN-3",
-   "tiktok_t": 1796228201.2088056
+   "tiktok_t": 1796228201.2088056,
+   "tiktok_status": "publicado"
+  },
+  "ModernCoweringWatercressMoreCowbell-intO9bBcEIDe92qp": {
+   "t": 1796228415.9588778,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "[DROPS de KEYS] 🏝️ GTA VI #13 🏝️ SECUNDARIAS y ROBOS 💦 Sorteo de GTA entre SUBS 💦 Gana dinero haciendo !clips",
+   "url": "https://www.twitch.tv/imantado/clip/ModernCoweringWatercressMoreCowbell-intO9bBcEIDe92qp",
+   "login": "imantado",
+   "views": 39,
+   "duration": 59.9
   }
  }
 }
