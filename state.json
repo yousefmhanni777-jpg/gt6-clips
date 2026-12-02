@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GiftedCrazyCarrotWow-CHe6ubls5VYYxfIb": {
-   "t": 1795034407.8598537,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "FolagorLives se descontrola con GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/GiftedCrazyCarrotWow-CHe6ubls5VYYxfIb",
-   "login": "folagorlives",
-   "views": 119,
-   "duration": 44.9,
-   "formato": "cara arriba"
-  },
   "AdventurousMistyTaroTriHard-6lABbPpApC0M272V": {
    "t": 1795034664.743553,
    "streamer": "TheGrefg",
@@ -67944,6 +67931,30 @@
    "login": "stableronaldo",
    "views": 6832,
    "duration": 22.2
+  },
+  "GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6": {
+   "t": 1796244045.2128906,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius y Lucia en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6",
+   "login": "rubius",
+   "views": 3,
+   "duration": 14.1
+  },
+  "JollyLovelyMetalOpieOP-M1rC18PfQHhiVdsN": {
+   "t": 1796244048.466412,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en este clip?",
+   "url": "https://www.twitch.tv/rubius/clip/JollyLovelyMetalOpieOP-M1rC18PfQHhiVdsN",
+   "login": "rubius",
+   "views": 3,
+   "duration": 30
   }
  }
 }
