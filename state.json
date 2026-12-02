@@ -70773,6 +70773,30 @@
    "views": 103,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExcitedIgnorantBearTBTacoLeft-8kh05-iL9OlvGLmK": {
+   "t": 1796182374.803744,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona al GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/ExcitedIgnorantBearTBTacoLeft-8kh05-iL9OlvGLmK",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 30
+  },
+  "WimpySillyAppleRedCoat-iN5V5bb0kTpI5bVh": {
+   "t": 1796182378.75228,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan en GTA 6: ¡qué locura!",
+   "url": "https://www.twitch.tv/illojuan/clip/WimpySillyAppleRedCoat-iN5V5bb0kTpI5bVh",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
   }
  }
 }
