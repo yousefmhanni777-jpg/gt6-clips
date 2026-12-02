@@ -1,55 +1,5 @@
 {
  "processed": {
-  "PlacidStrangeClintmullinsDatBoi-qfInbU3gPb0cTGGa": {
-   "t": 1795022595.759115,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "deusamir descubre un glitch inesperado en GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/PlacidStrangeClintmullinsDatBoi-qfInbU3gPb0cTGGa",
-   "login": "deusamir",
-   "views": 97,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
-  "LitigiousSteamyAirGuitarAMPEnergy-tbHV5_FAbnEYW_Fh": {
-   "t": 1795022694.0421286,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DJMaRiiO habla de la música en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/LitigiousSteamyAirGuitarAMPEnergy-tbHV5_FAbnEYW_Fh",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 39.8
-  },
-  "CourteousBelovedCucumberRalpherZ-Y_tVvOusL9VKZqJq": {
-   "t": 1795022696.512032,
-   "streamer": "aXoZer",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "aXoZer juega GTA 6",
-   "url": "https://www.twitch.tv/axozer/clip/CourteousBelovedCucumberRalpherZ-Y_tVvOusL9VKZqJq",
-   "login": "axozer",
-   "views": 115,
-   "duration": 29.9
-  },
-  "PlumpNurturingCiderDoritosChip-lzR7ZVBPnF4M9jec": {
-   "t": 1795022727.4371445,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "aXoZer reacciona a los controles de GTA 6",
-   "url": "https://www.twitch.tv/axozer/clip/PlumpNurturingCiderDoritosChip-lzR7ZVBPnF4M9jec",
-   "login": "axozer",
-   "views": 115,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "BusySparklingTitanPastaThat-XeykgsgvuzYOE82H": {
    "t": 1795022787.6059754,
    "streamer": "deusamir",
@@ -68787,6 +68737,47 @@
    "views": 37,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SingleInnocentSandwichBCWarrior-YPCArSQT1DXu2wbO": {
+   "t": 1796232391.708408,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Vegetta777 se vuelve loco con GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/SingleInnocentSandwichBCWarrior-YPCArSQT1DXu2wbO",
+   "login": "vegetta777",
+   "views": 87,
+   "duration": 50,
+   "formato": "cara arriba"
+  },
+  "AstuteBoringScallionPeteZaroll-ICqte9FURbFx_rmB": {
+   "t": 1796232442.4646065,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Imantado se vuelve loco con el chichi en GTA VI",
+   "url": "https://www.twitch.tv/imantado/clip/AstuteBoringScallionPeteZaroll-ICqte9FURbFx_rmB",
+   "login": "imantado",
+   "views": 36,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LightDignifiedMilkStrawBeary-zeD_QTTqeIVYO_46": {
+   "t": 1796232583.2860885,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Imantado se vuelve loco con el drop de keys",
+   "url": "https://www.twitch.tv/imantado/clip/LightDignifiedMilkStrawBeary-zeD_QTTqeIVYO_46",
+   "login": "imantado",
+   "views": 36,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_LightDignifiedMilkStrawBeary-zeD_QTTqeIVYO_46",
+   "tiktok_t": 1796232577.4573026
   }
  }
 }
