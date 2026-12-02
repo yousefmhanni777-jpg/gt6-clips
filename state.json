@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GeniusBumblingEmuPeteZaroll-6kA6Da5wbFbf4qiv": {
-   "t": 1795044527.1937075,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "FolagorLives descubre un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/GeniusBumblingEmuPeteZaroll-6kA6Da5wbFbf4qiv",
-   "login": "folagorlives",
-   "views": 83,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "AcceptableHedonisticSangBCWarrior-puCfCFbxqBzKcMm_": {
    "t": 1795044627.084289,
    "streamer": "DjMaRiiO",
@@ -68117,6 +68104,31 @@
    "login": "aldo_geo",
    "views": 62,
    "duration": 30
+  },
+  "SassyTastyKimchiNerfRedBlaster-Qp4Vq27vFCs5oEea": {
+   "t": 1796254169.7880952,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip?",
+   "url": "https://www.twitch.tv/illojuan/clip/SassyTastyKimchiNerfRedBlaster-Qp4Vq27vFCs5oEea",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30
+  },
+  "IgnorantVenomousEmuTheRinger-G8xN0F0M7RhY9uYK": {
+   "t": 1796254228.992544,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSGuarnizo rompe la lógica en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/IgnorantVenomousEmuTheRinger-G8xN0F0M7RhY9uYK",
+   "login": "juansguarnizo",
+   "views": 112,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
