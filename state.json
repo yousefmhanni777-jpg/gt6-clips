@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SlipperyStormyMilkHotPokket-CZbolD6A-D8wyCi7": {
-   "t": 1795043061.8382933,
-   "streamer": "Peereira7",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Peereira7 se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/peereira7/clip/SlipperyStormyMilkHotPokket-CZbolD6A-D8wyCi7",
-   "login": "peereira7",
-   "views": 33,
-   "duration": 24.2
-  },
   "ResourcefulInquisitiveWeaselUncleNox-OhStXzlUZJmHhaaC": {
    "t": 1795043256.1320283,
    "streamer": "DjMaRiiO",
@@ -67969,6 +67957,19 @@
    "login": "juansguarnizo",
    "views": 107,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BeautifulWiseNikudonMrDestructoid-W3mqQu5RU1wtWGLb": {
+   "t": 1796252764.5385833,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con un perro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BeautifulWiseNikudonMrDestructoid-W3mqQu5RU1wtWGLb",
+   "login": "illojuan",
+   "views": 37,
+   "duration": 24.7,
    "formato": "normal: sin cámara detectada"
   }
  }
