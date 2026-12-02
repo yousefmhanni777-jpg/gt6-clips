@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ResourcefulInquisitiveWeaselUncleNox-OhStXzlUZJmHhaaC": {
-   "t": 1795043256.1320283,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO: ¡Una frase loca en GTA 6!",
-   "url": "https://www.twitch.tv/djmariio/clip/ResourcefulInquisitiveWeaselUncleNox-OhStXzlUZJmHhaaC",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30.8
-  },
   "TsundereSmoggyRaccoonPermaSmug-zUq7va1zP5OLv98f": {
    "t": 1795043583.1294644,
    "streamer": "IlloJuan",
@@ -67971,6 +67959,31 @@
    "views": 37,
    "duration": 24.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "DirtySparklyMarrowANELE-pslp35VSMRN3ZhEO": {
+   "t": 1796252936.8841288,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius reacciona al truco más loco de GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/DirtySparklyMarrowANELE-pslp35VSMRN3ZhEO",
+   "login": "rubius",
+   "views": 31,
+   "duration": 43.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObliviousBusyCheesecakeTheRinger-PLnWu6ikXlXdBl4j": {
+   "t": 1796252939.2497325,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con Raúl?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ObliviousBusyCheesecakeTheRinger-PLnWu6ikXlXdBl4j",
+   "login": "juansguarnizo",
+   "views": 105,
+   "duration": 25.7
   }
  }
 }
