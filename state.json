@@ -1,67 +1,5 @@
 {
  "processed": {
-  "TubularSleepyPeppermintBlargNaut-mFgHJ4fDGcaWTSS8": {
-   "t": 1795023979.6992939,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO intenta canjear un código de GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TubularSleepyPeppermintBlargNaut-mFgHJ4fDGcaWTSS8",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
-  "SpicyDependableTeaSuperVinlin-ryckKOpmmtHvnsRX": {
-   "t": 1795024007.6637993,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se enfada con GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SpicyDependableTeaSuperVinlin-ryckKOpmmtHvnsRX",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "EagerTsundereRatMoreCowbell-5qe_fdjiwDDH96uo": {
-   "t": 1795024009.8979373,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "¿Qué pasa en GTA 6? Descúbrelo",
-   "url": "https://www.twitch.tv/djmariio/clip/EagerTsundereRatMoreCowbell-5qe_fdjiwDDH96uo",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30
-  },
-  "ResilientEntertainingStarlingBloodTrail-mHPywW7mwqdA1BYj": {
-   "t": 1795024031.8016226,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius reacciona a GTA 6: ¡GOLOSO!",
-   "url": "https://www.twitch.tv/rubius/clip/ResilientEntertainingStarlingBloodTrail-mHPywW7mwqdA1BYj",
-   "login": "rubius",
-   "views": 20,
-   "duration": 13,
-   "formato": "normal: sin cámara detectada"
-  },
-  "InquisitiveFastWaspBlargNaut-6-ppBF6dCdqdnaBl": {
-   "t": 1795024033.9343553,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Vegetta777 reacciona a GTA 6 en directo",
-   "url": "https://www.twitch.tv/vegetta777/clip/InquisitiveFastWaspBlargNaut-6-ppBF6dCdqdnaBl",
-   "login": "vegetta777",
-   "views": 7,
-   "duration": 18.6
-  },
   "BlatantStrongHerdTakeNRG-kUY1GJFWMW1XCOP8": {
    "t": 1795024189.4117618,
    "streamer": "DjMaRiiO",
@@ -68619,6 +68557,44 @@
    "views": 629,
    "duration": 50,
    "formato": "normal: sin cámara detectada"
+  },
+  "ColdbloodedKathishBananaPrimeMe-pr-m7GGQm_Ysfbwp": {
+   "t": 1796233842.834778,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con los presidentes",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdbloodedKathishBananaPrimeMe-pr-m7GGQm_Ysfbwp",
+   "login": "illojuan",
+   "views": 708,
+   "duration": 37.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DoubtfulObliviousEelPipeHype-yfhYuRDbeLNGa0ba": {
+   "t": 1796233870.7744868,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la locura de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DoubtfulObliviousEelPipeHype-yfhYuRDbeLNGa0ba",
+   "login": "illojuan",
+   "views": 708,
+   "duration": 15.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShortTenaciousConsoleDerp-jQY5a8O3cPsWIko1": {
+   "t": 1796233873.9570296,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Rubius sin palabras en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ShortTenaciousConsoleDerp-jQY5a8O3cPsWIko1",
+   "login": "rubius",
+   "views": 363,
+   "duration": 30
   }
  }
 }
