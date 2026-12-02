@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CreativeCoyMilkSmoocherZ-gFqzJRa-yl1zlTi_": {
-   "t": 1795032090.562407,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se pregunta si puede proceder",
-   "url": "https://www.twitch.tv/djmariio/clip/CreativeCoyMilkSmoocherZ-gFqzJRa-yl1zlTi_",
-   "login": "djmariio",
-   "views": 109,
-   "duration": 19.7
-  },
-  "BumblingAthleticPuppyBleedPurple-DmKMUysiljwCrirz": {
-   "t": 1795032142.593138,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "aXoZer reacciona a GTA 6 por primera vez",
-   "url": "https://www.twitch.tv/axozer/clip/BumblingAthleticPuppyBleedPurple-DmKMUysiljwCrirz",
-   "login": "axozer",
-   "views": 84,
-   "duration": 45,
-   "formato": "cara arriba"
-  },
   "EasyAlluringKleeCeilingCat-XAHPl_OVdhk2Q1_C": {
    "t": 1795032451.591427,
    "streamer": "deusamir",
@@ -67914,6 +67889,34 @@
    "views": 5,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8": {
+   "t": 1796241822.2840784,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius falla una ocasión",
+   "url": "https://www.twitch.tv/rubius/clip/BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
+   "login": "rubius",
+   "views": 7,
+   "duration": 21.6,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
+   "tiktok_t": 1796241819.9385107
+  },
+  "ObedientFamousMarjoramRuleFive-SoD7Em2Ie8GcNxuj": {
+   "t": 1796241909.6519794,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Auronplay sorprende con su banco en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/ObedientFamousMarjoramRuleFive-SoD7Em2Ie8GcNxuj",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba"
   }
  }
 }
