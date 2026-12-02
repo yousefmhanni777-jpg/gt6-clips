@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BoxyZanyGoshawkTwitchRaid-oa1O9Zyq-2gWIM6O": {
-   "t": 1795044076.2978165,
-   "streamer": "Peereira7",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Peereira7 reacciona a GTA 6",
-   "url": "https://www.twitch.tv/peereira7/clip/BoxyZanyGoshawkTwitchRaid-oa1O9Zyq-2gWIM6O",
-   "login": "peereira7",
-   "views": 175,
-   "duration": 26.2
-  },
   "ZanyTangibleMelonRiPepperonis-PazCjZFUrS2aCjDO": {
    "t": 1795044291.5600076,
    "streamer": "DjMaRiiO",
@@ -68055,6 +68043,43 @@
    "login": "aldo_geo",
    "views": 61,
    "duration": 30
+  },
+  "SmilingFlirtyZebraDoubleRainbow-isRkZIBveBiPr2O6": {
+   "t": 1796253692.3056378,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SmilingFlirtyZebraDoubleRainbow-isRkZIBveBiPr2O6",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 56
+  },
+  "NimblePoisedBeanTwitchRPG-CqHjTa8GTKhuuzEX": {
+   "t": 1796253715.5017898,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSGuarnizo aterriza como un pro",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NimblePoisedBeanTwitchRPG-CqHjTa8GTKhuuzEX",
+   "login": "juansguarnizo",
+   "views": 104,
+   "duration": 21.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrowdedHelplessSrirachaPermaSmug-unql6--53QotzXEs": {
+   "t": 1796253718.8010125,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con este clip?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrowdedHelplessSrirachaPermaSmug-unql6--53QotzXEs",
+   "login": "juansguarnizo",
+   "views": 104,
+   "duration": 60
   }
  }
 }
