@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PlayfulClearMallardCeilingCat-5NerhSUipWQScgJ2": {
-   "t": 1795040193.5902267,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "AuronPlay solo habla de su stream",
-   "url": "https://www.twitch.tv/djmariio/clip/PlayfulClearMallardCeilingCat-5NerhSUipWQScgJ2",
-   "login": "djmariio",
-   "views": 17,
-   "duration": 30
-  },
   "ExuberantBoldSnoodArsonNoSexy-kY-c-VsQhxeE-Ib0": {
    "t": 1795040292.4448452,
    "streamer": "DjMaRiiO",
@@ -68015,6 +68003,32 @@
    "login": "rubius",
    "views": 526,
    "duration": 20.5
+  },
+  "EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic": {
+   "t": 1796249909.1965988,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve el Diablo en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic",
+   "login": "rubius",
+   "views": 6,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmericanPrettyMuleShazBotstix-abyVPYARcjpUL0ac": {
+   "t": 1796249972.8744278,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo se descontrola en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AmericanPrettyMuleShazBotstix-abyVPYARcjpUL0ac",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
