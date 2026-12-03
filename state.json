@@ -1,17 +1,5 @@
 {
  "processed": {
-  "HungryBumblingAardvarkSuperVinlin-FLnzebJyqU1XurmX": {
-   "t": 1795062353.0833857,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Clip misterioso de Carola",
-   "url": "https://www.twitch.tv/carola/clip/HungryBumblingAardvarkSuperVinlin-FLnzebJyqU1XurmX",
-   "login": "carola",
-   "views": 162,
-   "duration": 27.9
-  },
   "IntelligentHorribleReubenStrawBeary-vZUAqYQizUUI-D9E": {
    "t": 1795062597.5406232,
    "streamer": "SrTumbao",
@@ -68409,6 +68397,43 @@
    "views": 77,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AmazingOptimisticKleeFutureMan-dQr6XcYQ4gCYUVEF": {
+   "t": 1796272193.309903,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con gimnasios vs casinos en GTA VI",
+   "url": "https://www.twitch.tv/thegrefg/clip/AmazingOptimisticKleeFutureMan-dQr6XcYQ4gCYUVEF",
+   "login": "thegrefg",
+   "views": 85,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DirtyHonorableWrenMikeHogu-QduafZ0Rp3vXcwhF": {
+   "t": 1796272196.4218574,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARRUECOS 🙏🏻 - Grand Theft Auto VI #8",
+   "url": "https://www.twitch.tv/illojuan/clip/DirtyHonorableWrenMikeHogu-QduafZ0Rp3vXcwhF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "JollyLuckyVanillaDendiFace-qke1YQUbjp4JClRW": {
+   "t": 1796272199.5053904,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "jjj",
+   "url": "https://www.twitch.tv/aldo_geo/clip/JollyLuckyVanillaDendiFace-qke1YQUbjp4JClRW",
+   "login": "aldo_geo",
+   "views": 76,
+   "duration": 30
   }
  }
 }
