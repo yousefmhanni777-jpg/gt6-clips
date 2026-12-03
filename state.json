@@ -1,30 +1,5 @@
 {
  "processed": {
-  "OriginalWonderfulDogDxCat-jrhavH8ZBgvhZNET": {
-   "t": 1795114678.8585544,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con \"ERA LUCIA\"",
-   "url": "https://www.twitch.tv/djmariio/clip/OriginalWonderfulDogDxCat-jrhavH8ZBgvhZNET",
-   "login": "djmariio",
-   "views": 101,
-   "duration": 27.1,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ResoluteFunGrassCoolStoryBro--iyV5NrMhYnEsHx1": {
-   "t": 1795114783.325102,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DJMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ResoluteFunGrassCoolStoryBro--iyV5NrMhYnEsHx1",
-   "login": "djmariio",
-   "views": 32,
-   "duration": 18.9
-  },
   "ObservantSquareJaguarBCouch-YF5zxyCF92SdRE4H": {
    "t": 1795115149.645348,
    "streamer": "DjMaRiiO",
@@ -66533,7 +66508,8 @@
    "duration": 60,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_TangentialLitigiousBaguetteFUNgineer-g-Kj-ZKgE-GBjkne",
-   "tiktok_t": 1796324088.8832638
+   "tiktok_t": 1796324088.8832638,
+   "tiktok_status": "publicado"
   },
   "SuaveCoweringChowderRedCoat-6iIn3hNvJo09OCE6": {
    "t": 1796324290.3346875,
