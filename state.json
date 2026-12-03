@@ -1,18 +1,5 @@
 {
  "processed": {
-  "WiseCoyWaterNinjaGrumpy-k9OWeiQjbWxJpwsk": {
-   "t": 1795128853.9351728,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO salva al Therian y se vuelve héroe",
-   "url": "https://www.twitch.tv/djmariio/clip/WiseCoyWaterNinjaGrumpy-k9OWeiQjbWxJpwsk",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ArborealCourageousSamosaBlargNaut-vSgd9-dQfaguLF7O": {
    "t": 1795128995.8676047,
    "streamer": "IlloJuan",
@@ -66485,6 +66472,30 @@
    "views": 22,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "EnchantingAntediluvianSoymilkRedCoat-xrebUiJjHaMnKlQl": {
+   "t": 1796338474.4459367,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo y su charla sin mucho drama",
+   "url": "https://www.twitch.tv/aldo_geo/clip/EnchantingAntediluvianSoymilkRedCoat-xrebUiJjHaMnKlQl",
+   "login": "aldo_geo",
+   "views": 63,
+   "duration": 60
+  },
+  "AggressiveCrowdedDotterelAliens-zsmWvCS6a13h4vmV": {
+   "t": 1796338477.0885491,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "JUEVES CON J DE JUANIQUILACOPA BUILD BATTLE 3 + GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AggressiveCrowdedDotterelAliens-zsmWvCS6a13h4vmV",
+   "login": "aldo_geo",
+   "views": 63,
+   "duration": 30
   }
  }
 }
