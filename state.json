@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SingleGrossHareRlyTho-YA7slXgKRIPLj7Os": {
-   "t": 1795047175.2802932,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Carola y su desayuno caótico",
-   "url": "https://www.twitch.tv/carola/clip/SingleGrossHareRlyTho-YA7slXgKRIPLj7Os",
-   "login": "carola",
-   "views": 117,
-   "duration": 29.7
-  },
   "ZanyRenownedTermiteJonCarnage-2p0R2iQI-hF7D91P": {
    "t": 1795047401.3463938,
    "streamer": "DjMaRiiO",
@@ -68256,6 +68244,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 19.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CleanResourcefulTortoiseTwitchRPG-7KwURlqqTHIPDITd": {
+   "t": 1796256823.9692822,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Jason, no te derribo! 😂",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CleanResourcefulTortoiseTwitchRPG-7KwURlqqTHIPDITd",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
