@@ -1,18 +1,5 @@
 {
  "processed": {
-  "KawaiiBoredPlumagePMSTwin-uNuC0ntomqWYSE_M": {
-   "t": 1795052771.4241517,
-   "streamer": "AgenteMaxo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "AgenteMaxo se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/agentemaxo/clip/KawaiiBoredPlumagePMSTwin-uNuC0ntomqWYSE_M",
-   "login": "agentemaxo",
-   "views": 41,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "TentativeKnottyLouseOMGScoots-nbXi5UgJh3-Nh_Sm": {
    "t": 1795052870.2862928,
    "streamer": "Carola",
@@ -68483,6 +68470,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 60
+  },
+  "SoftSucculentSageSeemsGood-OqHBnCG5VOqoMaF7": {
+   "t": 1796262438.992807,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con el logo y colores",
+   "url": "https://www.twitch.tv/thegrefg/clip/SoftSucculentSageSeemsGood-OqHBnCG5VOqoMaF7",
+   "login": "thegrefg",
+   "views": 54,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
