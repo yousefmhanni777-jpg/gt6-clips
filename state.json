@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CourteousBigCakePRChase-0YQUhgsEOPNaq3C0": {
-   "t": 1795046575.6483507,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/CourteousBigCakePRChase-0YQUhgsEOPNaq3C0",
-   "login": "carola",
-   "views": 111,
-   "duration": 60
-  },
   "AdventurousHumblePeanutKAPOW-BftycoucMVJPM5uY": {
    "t": 1795046830.3877163,
    "streamer": "IlloJuan",
@@ -68208,6 +68196,31 @@
    "views": 114,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "FrailUnsightlyGoatDancingBaby-23L39KhxDXe8_5Qv": {
+   "t": 1796256383.1424432,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en Marruecos",
+   "url": "https://www.twitch.tv/illojuan/clip/FrailUnsightlyGoatDancingBaby-23L39KhxDXe8_5Qv",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HardEasyEmuFUNgineer--tcTePTciMu5T8Dx": {
+   "t": 1796256384.9786296,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "HOLAAAAA REVIVÍ  💅 CÓDIGOS PARA SUBS 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 9",
+   "url": "https://www.twitch.tv/auronplay/clip/HardEasyEmuFUNgineer--tcTePTciMu5T8Dx",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
   }
  }
 }
