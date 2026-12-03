@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SpeedyUnusualAnacondaPMSTwin-pWR3WWSLfGZmTHlN": {
-   "t": 1795126365.2456217,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "y Voló",
-   "url": "https://www.twitch.tv/rubius/clip/SpeedyUnusualAnacondaPMSTwin-pWR3WWSLfGZmTHlN",
-   "login": "rubius",
-   "views": 86,
-   "duration": 30
-  },
   "RockyAmusedMarrowPanicBasket-iOgT1GrrES7NcFr3": {
    "t": 1795126470.743883,
    "streamer": "DjMaRiiO",
@@ -66440,6 +66428,19 @@
    "login": "djmariio",
    "views": 66,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GloriousLaconicPizzaDoritosChip-Amwe6DHBp7I2_M6V": {
+   "t": 1796336120.4973006,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug épico en la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/GloriousLaconicPizzaDoritosChip-Amwe6DHBp7I2_M6V",
+   "login": "djmariio",
+   "views": 66,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
