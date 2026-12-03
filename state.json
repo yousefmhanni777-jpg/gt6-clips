@@ -66521,7 +66521,8 @@
    "duration": 59.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ExpensiveRelentlessGoblinNotATK-2t4BfETd5KmD7oce",
-   "tiktok_t": 1796319859.813553
+   "tiktok_t": 1796319859.813553,
+   "tiktok_status": "publicado"
   },
   "AlluringTastyCatM4xHeh--T3PYLd8ONPbx3D4": {
    "t": 1796320028.9073486,
@@ -66548,6 +66549,32 @@
    "views": 82,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "CourteousSmoggyMarjoramNerfBlueBlaster--m6eDG3I_Y9-QIdO": {
+   "t": 1796320226.852074,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug para entrar a la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/CourteousSmoggyMarjoramNerfBlueBlaster--m6eDG3I_Y9-QIdO",
+   "login": "djmariio",
+   "views": 35,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FairYawningOrangeSoonerLater-FnwVWAKb-CGmyRXp": {
+   "t": 1796320294.2764633,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO revela un bug para entrar en casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/FairYawningOrangeSoonerLater-FnwVWAKb-CGmyRXp",
+   "login": "djmariio",
+   "views": 35,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
