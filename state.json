@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MagnificentTardyUdonArsonNoSexy-kYQdDdRRQinHYnAw": {
-   "t": 1795064402.7679021,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Imantado reacciona a GTA 6",
-   "url": "https://www.twitch.tv/imantado/clip/MagnificentTardyUdonArsonNoSexy-kYQdDdRRQinHYnAw",
-   "login": "imantado",
-   "views": 21,
-   "duration": 60
-  },
   "ObeseSucculentHerringTBTacoLeft-3W_XtcRT05pGjWik": {
    "t": 1795064753.3106346,
    "streamer": "imantado",
@@ -68417,6 +68405,19 @@
    "url": "https://www.twitch.tv/thegrefg/clip/TransparentHelplessOwlJKanStyle-Ci1tiHCP1eSlJ1qc",
    "login": "thegrefg",
    "views": 85,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RelatedBlueBunnyNotLikeThis-YRsRMWZTpWWs3jDc": {
+   "t": 1796274168.0820825,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6: ¡qué locura!",
+   "url": "https://www.twitch.tv/thegrefg/clip/RelatedBlueBunnyNotLikeThis-YRsRMWZTpWWs3jDc",
+   "login": "thegrefg",
+   "views": 82,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
