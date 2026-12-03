@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ClumsyViscousGarlicOSkomodo-ejW5Iwkz95XDj4RA": {
-   "t": 1795106221.8280015,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Vegetta777 se pierde en un misterioso mundo de GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/ClumsyViscousGarlicOSkomodo-ejW5Iwkz95XDj4RA",
-   "login": "vegetta777",
-   "views": 206,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "PluckyPoorKoalaCopyThis-uZLUhVydI5xFkP1d": {
-   "t": 1795106224.3094265,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 habla de ajustes en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/PluckyPoorKoalaCopyThis-uZLUhVydI5xFkP1d",
-   "login": "vegetta777",
-   "views": 206,
-   "duration": 30
-  },
   "EagerArborealAlbatrossFailFish-2M5RKgfUCtzH4Fnn": {
    "t": 1795106587.193815,
    "streamer": "DjMaRiiO",
@@ -66529,7 +66504,8 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_SmoothKathishZucchiniAMPTropPunch-Yu63oaPDBY57d6za",
-   "tiktok_t": 1796315614.7767098
+   "tiktok_t": 1796315614.7767098,
+   "tiktok_status": "publicado"
   },
   "PoisedSuaveHyenaNomNom-f5Mx8LZmL2uelXHo": {
    "t": 1796315777.9079874,
@@ -66555,6 +66531,18 @@
    "login": "imantado",
    "views": 30,
    "duration": 47.1
+  },
+  "DrabSpicyTitanTheThing-1WR8Ap2jH2d6Yzaq": {
+   "t": 1796315892.0480092,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Imantado suelta su furia en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/DrabSpicyTitanTheThing-1WR8Ap2jH2d6Yzaq",
+   "login": "imantado",
+   "views": 30,
+   "duration": 39.1
   }
  }
 }
