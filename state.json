@@ -1,43 +1,5 @@
 {
  "processed": {
-  "JollyCarelessRadishPJSalt-qFXG0U2R-W2OMZgC": {
-   "t": 1795129838.5603678,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "TheGrefg reacciona a Pereira en GTA VI",
-   "url": "https://www.twitch.tv/thegrefg/clip/JollyCarelessRadishPJSalt-qFXG0U2R-W2OMZgC",
-   "login": "thegrefg",
-   "views": 147,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SpicyThankfulCiderPlanking-KndZa2ZM0C2inUqw": {
-   "t": 1795129999.6011817,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius explota cosas en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/SpicyThankfulCiderPlanking-KndZa2ZM0C2inUqw",
-   "login": "rubius",
-   "views": 18,
-   "duration": 59,
-   "formato": "cara arriba"
-  },
-  "CorrectSincereWallabyUnSane-V5RVmGIFZbVurlxT": {
-   "t": 1795130207.0977166,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg sin acción, solo confeti",
-   "url": "https://www.twitch.tv/thegrefg/clip/CorrectSincereWallabyUnSane-V5RVmGIFZbVurlxT",
-   "login": "thegrefg",
-   "views": 12,
-   "duration": 30
-  },
   "RelentlessOilyParrotLitty-hozPwp6FvYXYL4wo": {
    "t": 1795130344.404583,
    "streamer": "Rubius",
@@ -66514,6 +66476,31 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "TacitOpenChickpeaFUNgineer-NJ2QJWwqonHw4_aa": {
+   "t": 1796339908.0857825,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/TacitOpenChickpeaFUNgineer-NJ2QJWwqonHw4_aa",
+   "login": "aldo_geo",
+   "views": 65,
+   "duration": 30
+  },
+  "SpikyPopularPartridgeTooSpicy-Kg3GnxD5fTH11sh9": {
+   "t": 1796340256.063711,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo en el J de Juaniquilacopa: ¡momento épico!",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SpikyPopularPartridgeTooSpicy-Kg3GnxD5fTH11sh9",
+   "login": "aldo_geo",
+   "views": 65,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
