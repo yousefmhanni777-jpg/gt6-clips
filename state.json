@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RacyPlayfulDuckHeyGuys-4te3g2XNmXID3Dc2": {
-   "t": 1795070840.1972456,
-   "streamer": "rivers_gg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Rivers se topa con Olivia gigante en GTA 6",
-   "url": "https://www.twitch.tv/rivers_gg/clip/RacyPlayfulDuckHeyGuys-4te3g2XNmXID3Dc2",
-   "login": "rivers_gg",
-   "views": 197,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "AmericanAmericanMetalPRChase-NpNRCNAjwN3MFDwA": {
    "t": 1795071096.9947844,
    "streamer": "Carola",
@@ -68345,6 +68332,19 @@
    "login": "staryuuki",
    "views": 3,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FrailProudGalagoTheThing-7lobuW9nR-OuYgTa": {
+   "t": 1796280549.055359,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan descubre un bug épico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/FrailProudGalagoTheThing-7lobuW9nR-OuYgTa",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
