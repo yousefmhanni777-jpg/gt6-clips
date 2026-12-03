@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PhilanthropicHumbleGuanacoChefFrank-BusiSebLZFwwLVlJ": {
-   "t": 1795127413.4581308,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/rubius/clip/PhilanthropicHumbleGuanacoChefFrank-BusiSebLZFwwLVlJ",
-   "login": "rubius",
-   "views": 29,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TalentedUnusualGooseDBstyle-G924_8GDu77AWnQy": {
    "t": 1795127642.7099822,
    "streamer": "Rubius",
@@ -66417,6 +66404,33 @@
    "url": "https://www.twitch.tv/dinicetea/clip/AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj",
    "login": "dinicetea",
    "views": 544,
+   "duration": 60,
+   "lang": "ru",
+   "title": "баг от первого лица"
+  },
+  "IcyVastPidgeonFloof-DFW0mFTJ6K5Mvgub": {
+   "t": 1796337106.197573,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug para entrar en casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/IcyVastPidgeonFloof-DFW0mFTJ6K5Mvgub",
+   "login": "djmariio",
+   "views": 64,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentFragileMallardNerfRedBlaster-9npZaj6paC134vzp": {
+   "t": 1796337108.9664252,
+   "streamer": "DinIceTea",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "DinIceTea descubre un bug loco en GTA 6",
+   "url": "https://www.twitch.tv/dinicetea/clip/MagnificentFragileMallardNerfRedBlaster-9npZaj6paC134vzp",
+   "login": "dinicetea",
+   "views": 439,
    "duration": 60,
    "lang": "ru",
    "title": "баг от первого лица"
