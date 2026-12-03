@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DeadExuberantCarabeefLitFam-yZQPZQr1euE44zrD": {
-   "t": 1795061351.445705,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Carola se vuelve loca en GTA 6: ¡Momentos épicos!",
-   "url": "https://www.twitch.tv/carola/clip/DeadExuberantCarabeefLitFam-yZQPZQr1euE44zrD",
-   "login": "carola",
-   "views": 149,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "ScrumptiousAdorableSnakeGivePLZ-WevkKxBDnHAjWAMt": {
    "t": 1795061542.0402846,
    "streamer": "Carola",
@@ -68446,6 +68433,19 @@
    "login": "thegrefg",
    "views": 83,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CheerfulSplendidMallardTinyFace-IRP3oqw2sdYilkAZ": {
+   "t": 1796271222.6315334,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6 sin filtros",
+   "url": "https://www.twitch.tv/aldo_geo/clip/CheerfulSplendidMallardTinyFace-IRP3oqw2sdYilkAZ",
+   "login": "aldo_geo",
+   "views": 81,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
