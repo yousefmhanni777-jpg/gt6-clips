@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AssiduousVainEggplantTBTacoRight-ivlSvtbCYRRa_dq7": {
-   "t": 1795113852.8750525,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "se fue",
-   "url": "https://www.twitch.tv/djmariio/clip/AssiduousVainEggplantTBTacoRight-ivlSvtbCYRRa_dq7",
-   "login": "djmariio",
-   "views": 26,
-   "duration": 30
-  },
   "AgreeableIcyMangetoutBlargNaut-Ap2NhpxVmZIhNA70": {
    "t": 1795113957.753076,
    "streamer": "Rubius",
@@ -66516,6 +66504,19 @@
    "url": "https://www.twitch.tv/djmariio/clip/ShinyCreativeBeeTheTarFu-9pJwe65z1TUFhcMY",
    "login": "djmariio",
    "views": 67,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "FancyFastSwallowUncleNox-CkJ5opFHYi1SD2Rs": {
+   "t": 1796323611.233303,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug para entrar en casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/FancyFastSwallowUncleNox-CkJ5opFHYi1SD2Rs",
+   "login": "djmariio",
+   "views": 69,
    "duration": 59.9,
    "formato": "cara arriba"
   }
