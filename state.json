@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DepressedHorribleTireCharlietheUnicorn-2XBHgQz_w8Ktl0QT": {
-   "t": 1795089697.2254272,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin voz: ¿qué pasó?",
-   "url": "https://www.twitch.tv/illojuan/clip/DepressedHorribleTireCharlietheUnicorn-2XBHgQz_w8Ktl0QT",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 19.9
-  },
   "KindDifficultSnoodPMSTwin-jJjThycYr6PGvxI6": {
    "t": 1795089909.8159828,
    "streamer": "IlloJuan",
@@ -67273,6 +67261,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 28.8
+  },
+  "SillyBoredChimpanzeeJKanStyle-deR58piRoTlb-T5J": {
+   "t": 1796299483.3864074,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se hace un selfie en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SillyBoredChimpanzeeJKanStyle-deR58piRoTlb-T5J",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
