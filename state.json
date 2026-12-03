@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObliviousAbstruseMochaYee-VJ98-ARbT-nxJ8x0": {
-   "t": 1795060782.6665483,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se pierde en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ObliviousAbstruseMochaYee-VJ98-ARbT-nxJ8x0",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "TallVainSoymilkKippa-bXqLEK8KZK0xlLl1": {
    "t": 1795060919.2529886,
    "streamer": "IlloJuan",
@@ -68448,6 +68435,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 24.8
+  },
+  "FragileAgitatedCheeseKeyboardCat-NBdkVZgyU9d5hXGo": {
+   "t": 1796270499.3083894,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco en GTA VI: ¡Momentos épicos!",
+   "url": "https://www.twitch.tv/thegrefg/clip/FragileAgitatedCheeseKeyboardCat-NBdkVZgyU9d5hXGo",
+   "login": "thegrefg",
+   "views": 87,
+   "duration": 59,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IncredulousBitterBarracudaPermaSmug-aiJJ_LT1h9yqphRz": {
+   "t": 1796270503.6308234,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip de TheGrefg?",
+   "url": "https://www.twitch.tv/thegrefg/clip/IncredulousBitterBarracudaPermaSmug-aiJJ_LT1h9yqphRz",
+   "login": "thegrefg",
+   "views": 87,
+   "duration": 30
   }
  }
 }
