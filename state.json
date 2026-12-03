@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HungrySingleSwallowRlyTho-5SGlUtoL6yGmjEtN": {
-   "t": 1795050118.6996384,
-   "streamer": "aXoZer",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "aXoZer se vuelve loco contra la poli",
-   "url": "https://www.twitch.tv/axozer/clip/HungrySingleSwallowRlyTho-5SGlUtoL6yGmjEtN",
-   "login": "axozer",
-   "views": 46,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "InnocentClearCheesecakeOSfrog-xvAsrpjaC0MVeAXV": {
    "t": 1795050219.5597026,
    "streamer": "imantado",
@@ -68404,6 +68391,43 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 44.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TardyBashfulPizzaPermaSmug-Ln_uPK9Bwwdqn5CO": {
+   "t": 1796259808.8969865,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg y su chat: ¿VIP o nada?",
+   "url": "https://www.twitch.tv/thegrefg/clip/TardyBashfulPizzaPermaSmug-Ln_uPK9Bwwdqn5CO",
+   "login": "thegrefg",
+   "views": 42,
+   "duration": 60
+  },
+  "AveragePopularTurnipEagleEye-SE2_ltAEmGFFe2XD": {
+   "t": 1796259813.01668,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona al caos del chat",
+   "url": "https://www.twitch.tv/thegrefg/clip/AveragePopularTurnipEagleEye-SE2_ltAEmGFFe2XD",
+   "login": "thegrefg",
+   "views": 42,
+   "duration": 50
+  },
+  "SavageTalentedCurlewUnSane-IEI0kAejka2o3XaU": {
+   "t": 1796259923.1316266,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg descubre el Porsche más guapo de GTA VI",
+   "url": "https://www.twitch.tv/thegrefg/clip/SavageTalentedCurlewUnSane-IEI0kAejka2o3XaU",
+   "login": "thegrefg",
+   "views": 42,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
