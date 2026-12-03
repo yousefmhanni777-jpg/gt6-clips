@@ -66527,6 +66527,45 @@
    "views": 45,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "FreezingCallousJamTebowing-eK9G_mWZlr7CfaTn": {
+   "t": 1796327350.0049274,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug para entrar en la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/FreezingCallousJamTebowing-eK9G_mWZlr7CfaTn",
+   "login": "djmariio",
+   "views": 69,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "SneakyDoubtfulTermiteJKanStyle-wh0f4oQgVHGBj2Zh": {
+   "t": 1796327417.0978217,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se sorprende con el misterioso maletero",
+   "url": "https://www.twitch.tv/djmariio/clip/SneakyDoubtfulTermiteJKanStyle-wh0f4oQgVHGBj2Zh",
+   "login": "djmariio",
+   "views": 69,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "ShyBigKuduNinjaGrumpy-_CQqVvmYkKP_vQ2l": {
+   "t": 1796327479.8907995,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO reacciona a un bug inesperado",
+   "url": "https://www.twitch.tv/djmariio/clip/ShyBigKuduNinjaGrumpy-_CQqVvmYkKP_vQ2l",
+   "login": "djmariio",
+   "views": 69,
+   "duration": 59.9,
+   "formato": "cara arriba"
   }
  }
 }
