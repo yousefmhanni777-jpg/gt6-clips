@@ -66516,6 +66516,18 @@
    "views": 67,
    "duration": 42.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "BrightToughYamUnSane-qX__wEyDWNC2_xre": {
+   "t": 1796332785.9519858,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO sin nada que mostrar...",
+   "url": "https://www.twitch.tv/djmariio/clip/BrightToughYamUnSane-qX__wEyDWNC2_xre",
+   "login": "djmariio",
+   "views": 69,
+   "duration": 59.9
   }
  }
 }
