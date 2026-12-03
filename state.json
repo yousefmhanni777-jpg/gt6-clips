@@ -13,30 +13,6 @@
    "duration": 19.5,
    "formato": "normal: sin cámara detectada"
   },
-  "FilthyTenuousWoodcockANELE-nNrsMNrlFD2Lp334": {
-   "t": 1795119795.0461173,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "AuronPlay suelta una frase inesperada",
-   "url": "https://www.twitch.tv/auronplay/clip/FilthyTenuousWoodcockANELE-nNrsMNrlFD2Lp334",
-   "login": "auronplay",
-   "views": 11,
-   "duration": 41
-  },
-  "BitterWanderingLyrebirdPJSugar-aNGOtUgwMMIWxC47": {
-   "t": 1795119796.9074435,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a un tema musical en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/BitterWanderingLyrebirdPJSugar-aNGOtUgwMMIWxC47",
-   "login": "rubius",
-   "views": 7,
-   "duration": 20.4
-  },
   "WrongSuperGerbilFreakinStinkin-dpaD6_5UmdkGp2w4": {
    "t": 1795120126.7732227,
    "streamer": "Rubius",
@@ -66532,6 +66508,19 @@
    "login": "carola",
    "views": 50,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "UglyReliableMagpieYee-UciKvXSdJ4s5dLWb": {
+   "t": 1796329531.8479533,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con la misión de paracaídas",
+   "url": "https://www.twitch.tv/djmariio/clip/UglyReliableMagpieYee-UciKvXSdJ4s5dLWb",
+   "login": "djmariio",
+   "views": 60,
+   "duration": 57.4,
    "formato": "normal: sin cámara detectada"
   }
  }
