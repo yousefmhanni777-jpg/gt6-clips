@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PrettiestPopularMartenKevinTurtle-9YVJCScWXPgW2d4w": {
-   "t": 1795121220.4770687,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se equivoca y nos hace reír",
-   "url": "https://www.twitch.tv/djmariio/clip/PrettiestPopularMartenKevinTurtle-9YVJCScWXPgW2d4w",
-   "login": "djmariio",
-   "views": 121,
-   "duration": 30.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "HedonisticSplendidLettuceOSkomodo-D0sNK4oTQlTjVmvB": {
    "t": 1795121323.6342664,
    "streamer": "DjMaRiiO",
@@ -66551,6 +66538,18 @@
    "views": 50,
    "duration": 44.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "LuckyBrightVelociraptorFunRun--Be-0z41o5zOGutN": {
+   "t": 1796330867.2332036,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "um",
+   "url": "https://www.twitch.tv/carola/clip/LuckyBrightVelociraptorFunRun--Be-0z41o5zOGutN",
+   "login": "carola",
+   "views": 50,
+   "duration": 27.8
   }
  }
 }
