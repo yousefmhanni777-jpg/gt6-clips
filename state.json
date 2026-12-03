@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TardyViscousArugulaBCouch-5abEsIZzhwfNxrI4": {
-   "t": 1795110890.2068417,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 reacciona a GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/TardyViscousArugulaBCouch-5abEsIZzhwfNxrI4",
-   "login": "vegetta777",
-   "views": 160,
-   "duration": 30
-  },
   "BigSpinelessRamenPRChase-Tu8fpSrmgIc2mnqY": {
    "t": 1795111018.3290312,
    "streamer": "VEGETTA777",
@@ -66559,6 +66547,19 @@
    "cat": "bug",
    "hook": "DjMaRiiO descubre el bug de la casa de Mandy",
    "url": "https://www.twitch.tv/djmariio/clip/SuccessfulNastySangCurseLit-x-wlyNSEDNfiXBWm",
+   "login": "djmariio",
+   "views": 38,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnjoyableRespectfulHamPhilosoraptor-NxQcGczg5ntIAV__": {
+   "t": 1796320632.0612683,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "DjMaRiiO descubre un bug raro en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/EnjoyableRespectfulHamPhilosoraptor-NxQcGczg5ntIAV__",
    "login": "djmariio",
    "views": 38,
    "duration": 59.9,
