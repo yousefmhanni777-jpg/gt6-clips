@@ -66523,6 +66523,18 @@
    "views": 53,
    "duration": 35.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "BraveSpicyShieldCeilingCat-kCTgSbgFPIWjQh_u": {
+   "t": 1796330151.0291164,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/djmariio/clip/BraveSpicyShieldCeilingCat-kCTgSbgFPIWjQh_u",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 24.7
   }
  }
 }
