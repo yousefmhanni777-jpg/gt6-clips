@@ -66507,6 +66507,13 @@
    "login": "aldo_geo",
    "views": 62,
    "duration": 59.9
+  },
+  "RichFaithfulEggnogCoolStoryBro-lG5gFFD2-G96TdL-": {
+   "t": 1796339801.7574902,
+   "streamer": "aldo_geo",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
