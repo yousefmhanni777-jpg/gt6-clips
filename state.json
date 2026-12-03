@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BashfulObliqueDadArgieB8-WSRDXy2xy3oaoKIK": {
-   "t": 1795050948.0269005,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco en su primer GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BashfulObliqueDadArgieB8-WSRDXy2xy3oaoKIK",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "PluckySuaveBadgerPupper-V_gxFNRWomf6tPgk": {
-   "t": 1795051050.1535947,
-   "streamer": "MenosTrece",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "MenosTrece habla de bancos en GTA VI",
-   "url": "https://www.twitch.tv/menostrece/clip/PluckySuaveBadgerPupper-V_gxFNRWomf6tPgk",
-   "login": "menostrece",
-   "views": 54,
-   "duration": 29.9
-  },
   "DiligentExuberantZebraWow-ja4v3TPM9fAdo1iQ": {
    "t": 1795051324.316982,
    "streamer": "Carola",
@@ -68468,6 +68443,32 @@
    "login": "aldo_geo",
    "views": 77,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DarlingGiftedRingMikeHogu-xKq-P8OmIvrVvFVT": {
+   "t": 1796260790.2104626,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSGuarnizo reacciona al GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DarlingGiftedRingMikeHogu-xKq-P8OmIvrVvFVT",
+   "login": "juansguarnizo",
+   "views": 110,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SucculentSplendidPidgeonOpieOP-0C07M-R66VjdSs7g": {
+   "t": 1796260838.33664,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Cilantro vs perejil en GTA 6! 😂",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SucculentSplendidPidgeonOpieOP-0C07M-R66VjdSs7g",
+   "login": "juansguarnizo",
+   "views": 110,
+   "duration": 31.5,
    "formato": "normal: sin cámara detectada"
   }
  }
