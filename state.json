@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ManlyFlirtyShrimpMingLee-ZZ6zWg7CZRgCMIzE": {
-   "t": 1795053505.9883626,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO: 16 horas de stream sin pausa",
-   "url": "https://www.twitch.tv/djmariio/clip/ManlyFlirtyShrimpMingLee-ZZ6zWg7CZRgCMIzE",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 60
-  },
   "GoldenPerfectTruffleOSsloth-5WAbz2lG3c8RoZlw": {
    "t": 1795053650.3588884,
    "streamer": "Nissaxter",
@@ -68494,6 +68482,18 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/ArtsyDullLocustBibleThump-wnLWpswNav_Uv81a",
    "login": "juansguarnizo",
    "views": 119,
+   "duration": 30
+  },
+  "SpicyDelightfulStorkPogChamp-evtkAki45csOb4eS": {
+   "t": 1796263246.7104192,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg comparte su opinión",
+   "url": "https://www.twitch.tv/thegrefg/clip/SpicyDelightfulStorkPogChamp-evtkAki45csOb4eS",
+   "login": "thegrefg",
+   "views": 89,
    "duration": 30
   }
  }
