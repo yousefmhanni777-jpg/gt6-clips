@@ -1,30 +1,5 @@
 {
  "processed": {
-  "KathishDependableTriangleTBCheesePull-yM5f2o5rPRMYiEAw": {
-   "t": 1795058046.15317,
-   "streamer": "SrTumbao",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "SrTumbao sobrevive al choque épico",
-   "url": "https://www.twitch.tv/srtumbao/clip/KathishDependableTriangleTBCheesePull-yM5f2o5rPRMYiEAw",
-   "login": "srtumbao",
-   "views": 57,
-   "duration": 17.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BlindingZanyNikudonKippa-p2Acj3XbBVVu64it": {
-   "t": 1795058148.3502305,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/carola/clip/BlindingZanyNikudonKippa-p2Acj3XbBVVu64it",
-   "login": "carola",
-   "views": 140,
-   "duration": 60
-  },
   "CourteousGenerousOctopusDxCat-XyKPU3Y9DSGvVIX_": {
    "t": 1795058442.0565014,
    "streamer": "Zelika9",
@@ -68471,6 +68446,31 @@
    "login": "aldo_geo",
    "views": 86,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EmpathicBlushingTroutPanicBasket-kx1lqJSfwg5SmV0c": {
+   "t": 1796267952.346767,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "😂",
+   "url": "https://www.twitch.tv/illojuan/clip/EmpathicBlushingTroutPanicBasket-kx1lqJSfwg5SmV0c",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "TameHeadstrongStapleOSkomodo-VyYfLjd_ox8fgO7g": {
+   "t": 1796267995.3392594,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "ElFedelobo se descontrola en GTA VI",
+   "url": "https://www.twitch.tv/elfedelobo/clip/TameHeadstrongStapleOSkomodo-VyYfLjd_ox8fgO7g",
+   "login": "elfedelobo",
+   "views": 43,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
