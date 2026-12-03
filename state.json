@@ -1,18 +1,5 @@
 {
  "processed": {
-  "KitschySplendidSushiDoritosChip-ulLy-FaHjImy_Vqb": {
-   "t": 1795126834.6137135,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan reacciona a la polémica 'N palabra'",
-   "url": "https://www.twitch.tv/illojuan/clip/KitschySplendidSushiDoritosChip-ulLy-FaHjImy_Vqb",
-   "login": "illojuan",
-   "views": 26,
-   "duration": 13.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "NurturingMushyFalconHoneyBadger-amz8hJuHbZBGLaNu": {
    "t": 1795127041.99273,
    "streamer": "TheGrefg",
@@ -66443,6 +66430,20 @@
    "views": 2,
    "duration": 30.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj": {
+   "t": 1796336636.7445083,
+   "streamer": "DinIceTea",
+   "status": "guardado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DinIceTea descubre un bug loco en GTA 6",
+   "url": "https://www.twitch.tv/dinicetea/clip/AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj",
+   "login": "dinicetea",
+   "views": 544,
+   "duration": 60,
+   "lang": "ru",
+   "title": "баг от первого лица"
   }
  }
 }
