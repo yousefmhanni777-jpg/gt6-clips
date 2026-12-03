@@ -1,18 +1,5 @@
 {
  "processed": {
-  "UnusualInexpensiveCrocodileRitzMitz-hXPY1gmFTkcfJQoi": {
-   "t": 1795048987.8880527,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Auronplay reacciona a GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/UnusualInexpensiveCrocodileRitzMitz-hXPY1gmFTkcfJQoi",
-   "login": "auronplay",
-   "views": 26,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "FlaccidEntertainingCheeseNotATK-8RFbnhMQ2wsHHBZ4": {
    "t": 1795049118.1318166,
    "streamer": "DjMaRiiO",
@@ -68318,6 +68305,43 @@
    "login": "juansguarnizo",
    "views": 117,
    "duration": 59.9
+  },
+  "ArtsyStylishNeanderthalPupper-JGRvoZgdUuhu5Y_7": {
+   "t": 1796258663.497493,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a los atracos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ArtsyStylishNeanderthalPupper-JGRvoZgdUuhu5Y_7",
+   "login": "juansguarnizo",
+   "views": 117,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellyPoisedHerbsCurseLit-G7lGvaPDGe62deCl": {
+   "t": 1796258665.9415243,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA VI?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmellyPoisedHerbsCurseLit-G7lGvaPDGe62deCl",
+   "login": "juansguarnizo",
+   "views": 117,
+   "duration": 59.9
+  },
+  "SarcasticLongQuailKappa-MEzUYEiWF-fgklr3": {
+   "t": 1796258667.8763735,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aloja de aldo_geo: ¿Qué pasó?",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SarcasticLongQuailKappa-MEzUYEiWF-fgklr3",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 30
   }
  }
 }
