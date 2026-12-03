@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObeseSucculentHerringTBTacoLeft-3W_XtcRT05pGjWik": {
-   "t": 1795064753.3106346,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Imantado se queda atrapado en una puerta imposible",
-   "url": "https://www.twitch.tv/imantado/clip/ObeseSucculentHerringTBTacoLeft-3W_XtcRT05pGjWik",
-   "login": "imantado",
-   "views": 139,
-   "duration": 44.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "PiercingTemperedArtichokeStinkyCheese-mtrqetlK6GmMmwoQ": {
    "t": 1795064873.6526444,
    "streamer": "DjMaRiiO",
@@ -68420,6 +68407,31 @@
    "views": 82,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AthleticSingleEggplantDoggo-QYuc-8LtXLzvDkUi": {
+   "t": 1796274408.3925235,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco: ¡y voló!",
+   "url": "https://www.twitch.tv/thegrefg/clip/AthleticSingleEggplantDoggo-QYuc-8LtXLzvDkUi",
+   "login": "thegrefg",
+   "views": 23,
+   "duration": 14.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SoftAffluentKittenTheTarFu-3JokGqfopunsfC_V": {
+   "t": 1796274411.157938,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Staryuuki sin sentido",
+   "url": "https://www.twitch.tv/staryuuki/clip/SoftAffluentKittenTheTarFu-3JokGqfopunsfC_V",
+   "login": "staryuuki",
+   "views": 48,
+   "duration": 47.4
   }
  }
 }
