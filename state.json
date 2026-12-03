@@ -1,31 +1,5 @@
 {
  "processed": {
-  "TransparentPricklyMarrowTheRinger-1LQ3AiqF3HHBjET9": {
-   "t": 1795050506.5651412,
-   "streamer": "Nissaxter",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Nissaxter se vuelve loco buscando el arma",
-   "url": "https://www.twitch.tv/nissaxter/clip/TransparentPricklyMarrowTheRinger-1LQ3AiqF3HHBjET9",
-   "login": "nissaxter",
-   "views": 57,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HappyTenderWatermelonPeoplesChamp-0teSe-XgFAWm4AS_": {
-   "t": 1795050590.8345854,
-   "streamer": "SrTumbao",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "SrTumbao reacciona al GTA 6",
-   "url": "https://www.twitch.tv/srtumbao/clip/HappyTenderWatermelonPeoplesChamp-0teSe-XgFAWm4AS_",
-   "login": "srtumbao",
-   "views": 43,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "BashfulObliqueDadArgieB8-WSRDXy2xy3oaoKIK": {
    "t": 1795050948.0269005,
    "streamer": "DjMaRiiO",
@@ -68455,6 +68429,45 @@
    "login": "aldo_geo",
    "views": 72,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DependableGrossRhinocerosTF2John-zzcYikMZ8H4slsGn": {
+   "t": 1796260449.0504138,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan descubre otro bug épico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DependableGrossRhinocerosTF2John-zzcYikMZ8H4slsGn",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 40.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FitSavageTrayTheThing-EN1ZcXcIBK0WllNW": {
+   "t": 1796260548.4598296,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a GTA 6 con locura",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FitSavageTrayTheThing-EN1ZcXcIBK0WllNW",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GentlePunchyTurnipCharlieBitMe-Xd0Hm1OLKynGf3_p": {
+   "t": 1796260602.530255,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo reacciona al GTA 6 con locura",
+   "url": "https://www.twitch.tv/aldo_geo/clip/GentlePunchyTurnipCharlieBitMe-Xd0Hm1OLKynGf3_p",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
