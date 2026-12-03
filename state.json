@@ -1,18 +1,5 @@
 {
  "processed": {
-  "IntelligentHorribleReubenStrawBeary-vZUAqYQizUUI-D9E": {
-   "t": 1795062597.5406232,
-   "streamer": "SrTumbao",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "SrTumbao se vuelve cómico con la señora discapacitada",
-   "url": "https://www.twitch.tv/srtumbao/clip/IntelligentHorribleReubenStrawBeary-vZUAqYQizUUI-D9E",
-   "login": "srtumbao",
-   "views": 49,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "MagnificentOilyGoldfishDoubleRainbow-jC_0bEt4U482NRQI": {
    "t": 1795062848.585096,
    "streamer": "SrTumbao",
@@ -68434,6 +68421,18 @@
    "login": "aldo_geo",
    "views": 76,
    "duration": 30
+  },
+  "GracefulRelievedHumanPoooound-mQTXjxooWt19InBK": {
+   "t": 1796272307.6344268,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/GracefulRelievedHumanPoooound-mQTXjxooWt19InBK",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 38.3
   }
  }
 }
