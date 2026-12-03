@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HorribleShakingEyeballBigBrother-0hDIywOT7KTiVLx2": {
-   "t": 1795128013.596871,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan reacciona al caos del coche en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/HorribleShakingEyeballBigBrother-0hDIywOT7KTiVLx2",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 24.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArbitraryAverageFriseeVoteNay-XcsJ5eykN0HTRlEq": {
    "t": 1795128220.3569276,
    "streamer": "Rubius",
@@ -66446,6 +66433,18 @@
    "views": 4,
    "duration": 41.6,
    "formato": "cara arriba"
+  },
+  "BeautifulDeliciousDogANELE-ko9kanZQitH37Kg2": {
+   "t": 1796337688.97736,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo y su charla sin acción",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BeautifulDeliciousDogANELE-ko9kanZQitH37Kg2",
+   "login": "aldo_geo",
+   "views": 67,
+   "duration": 60
   }
  }
 }
