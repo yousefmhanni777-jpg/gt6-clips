@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShinyTalentedIcecreamSwiftRage-godATzoAF3VtM8J0": {
-   "t": 1795116978.585408,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve DJ Molotov en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ShinyTalentedIcecreamSwiftRage-godATzoAF3VtM8J0",
-   "login": "djmariio",
-   "views": 11,
-   "duration": 45.3,
-   "formato": "cara arriba"
-  },
   "ImportantSpookyPeachPrimeMe-XM1ft2w_Fxu8WzGR": {
    "t": 1795117133.817992,
    "streamer": "TheGrefg",
@@ -66526,6 +66513,32 @@
    "login": "djmariio",
    "views": 28,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbrasiveReliableSpindleVoHiYo-U-Zv0_nqKCLlwMM9": {
+   "t": 1796326806.2536235,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO se topa con un bug en la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/AbrasiveReliableSpindleVoHiYo-U-Zv0_nqKCLlwMM9",
+   "login": "djmariio",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FitHonestArugulaDxCat-eLuGcD9yLHbVp2HF": {
+   "t": 1796326872.6421878,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/FitHonestArugulaDxCat-eLuGcD9yLHbVp2HF",
+   "login": "carola",
+   "views": 45,
+   "duration": 40,
    "formato": "normal: sin cámara detectada"
   }
  }
