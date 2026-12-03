@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DiligentAnimatedCurryThisIsSparta-t0Jbkzvta7YrWPQF": {
-   "t": 1795063478.7410657,
-   "streamer": "Wings667",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Wings667 se enoja con las físicas de GTA 6",
-   "url": "https://www.twitch.tv/wings667/clip/DiligentAnimatedCurryThisIsSparta-t0Jbkzvta7YrWPQF",
-   "login": "wings667",
-   "views": 67,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "BraveDreamyDugongChocolateRain--19dm3tnuMh2LtIC": {
    "t": 1795063887.7974157,
    "streamer": "DjMaRiiO",
@@ -68433,6 +68420,18 @@
    "views": 4,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "BusyLightSwordHeyGuys-8tH1AKFpxqTUCvyg": {
+   "t": 1796273219.983315,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA VI",
+   "url": "https://www.twitch.tv/thegrefg/clip/BusyLightSwordHeyGuys-8tH1AKFpxqTUCvyg",
+   "login": "thegrefg",
+   "views": 91,
+   "duration": 59.9
   }
  }
 }
