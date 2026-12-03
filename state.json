@@ -1,30 +1,5 @@
 {
  "processed": {
-  "AbstemiousDarkMonkeyHeyGirl-tR2AP3LpXI_0khhu": {
-   "t": 1795131897.2583792,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se queda sin palabras con los gráficos nocturnos",
-   "url": "https://www.twitch.tv/djmariio/clip/AbstemiousDarkMonkeyHeyGirl-tR2AP3LpXI_0khhu",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DeliciousYummyRaccoonDogFace-XaeW0hVI4N8O1Zx5": {
-   "t": 1795131899.5787961,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada relevante en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/DeliciousYummyRaccoonDogFace-XaeW0hVI4N8O1Zx5",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30
-  },
   "ChillyLachrymoseDoveNerfRedBlaster-xAh4JM4L20xv8R1e": {
    "t": 1795132202.4722688,
    "streamer": "Rubius",
@@ -66438,6 +66413,44 @@
    "login": "deusamir",
    "views": 20,
    "duration": 30
+  },
+  "ColorfulLaconicSrirachaAliens-p4PJppJ13mjxJgcr": {
+   "t": 1796341771.9988046,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg agradece a Eamobri y se ríe",
+   "url": "https://www.twitch.tv/thegrefg/clip/ColorfulLaconicSrirachaAliens-p4PJppJ13mjxJgcr",
+   "login": "thegrefg",
+   "views": 28,
+   "duration": 33.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConcernedSavageRaccoonMVGame-h3PTWsx7i0GbiB2-": {
+   "t": 1796341775.3406544,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ConcernedSavageRaccoonMVGame-h3PTWsx7i0GbiB2-",
+   "login": "aldo_geo",
+   "views": 64,
+   "duration": 60
+  },
+  "DiligentBrightBaboonDatBoi-N6JrCDsx6hS4qubG": {
+   "t": 1796341959.4457867,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve tetón en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/DiligentBrightBaboonDatBoi-N6JrCDsx6hS4qubG",
+   "login": "aldo_geo",
+   "views": 64,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
