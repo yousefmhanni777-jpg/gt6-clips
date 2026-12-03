@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AgreeableMuddyOkapiTBTacoLeft-TFfsOXkLsiZiVWFy": {
-   "t": 1795118272.0100853,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "TheGrefg celebra 20 millones en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/AgreeableMuddyOkapiTBTacoLeft-TFfsOXkLsiZiVWFy",
-   "login": "thegrefg",
-   "views": 143,
-   "duration": 15.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "CorrectZealousWitchRiPepperonis-jqMryh-2Js7e4x_J": {
    "t": 1795118578.9722335,
    "streamer": "DjMaRiiO",
@@ -66528,6 +66515,26 @@
    "views": 69,
    "duration": 59.9,
    "formato": "cara arriba"
+  },
+  "SquareFreezingTireLitFam-9_5GV9O03Ct090Jt": {
+   "t": 1796328003.3125625,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO cierra el maletero de forma épica",
+   "url": "https://www.twitch.tv/djmariio/clip/SquareFreezingTireLitFam-9_5GV9O03Ct090Jt",
+   "login": "djmariio",
+   "views": 9,
+   "duration": 17.4,
+   "formato": "cara arriba"
+  },
+  "TangibleHedonisticFlamingoTheTarFu-wFwmDNW0Q3UCo2ce": {
+   "t": 1796328385.1675441,
+   "streamer": "DjMaRiiO",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
