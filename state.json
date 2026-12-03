@@ -1,17 +1,5 @@
 {
  "processed": {
-  "NiceSullenPotSaltBae-J8jkBDD0IUXZfPmy": {
-   "t": 1795103848.1614163,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio, no hay contenido",
-   "url": "https://www.twitch.tv/illojuan/clip/NiceSullenPotSaltBae-J8jkBDD0IUXZfPmy",
-   "login": "illojuan",
-   "views": 1468,
-   "duration": 30
-  },
   "CourteousLovelyOysterItsBoshyTime-6nea_2qaHFIx_2Dk": {
    "t": 1795104156.207812,
    "streamer": "IlloJuan",
@@ -66549,6 +66537,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnthusiasticSpineyRaccoonPlanking-Or2zGhKDyy24r1bE": {
+   "t": 1796313575.1623907,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/EnthusiasticSpineyRaccoonPlanking-Or2zGhKDyy24r1bE",
+   "login": "imantado",
+   "views": 25,
+   "duration": 13.3,
    "formato": "normal: sin cámara detectada"
   }
  }
