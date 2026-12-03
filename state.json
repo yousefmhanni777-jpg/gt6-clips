@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SourSincerePastaTebowing-uOxtQ1QlRdQrjV31": {
-   "t": 1795062978.864399,
-   "streamer": "SrTumbao",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "SrTumbao se vuelve loco por gastar 2k en GTA 6",
-   "url": "https://www.twitch.tv/srtumbao/clip/SourSincerePastaTebowing-uOxtQ1QlRdQrjV31",
-   "login": "srtumbao",
-   "views": 53,
-   "duration": 25.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "MushyUgliestCucumberJonCarnage-zfnOJXie2LbgN42o": {
    "t": 1795063400.2009892,
    "streamer": "SrTumbao",
@@ -68420,6 +68407,32 @@
    "login": "illojuan",
    "views": 3,
    "duration": 38.3
+  },
+  "ScaryAveragePeachEagleEye-nWcDVJYNV2bupst4": {
+   "t": 1796272721.844722,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con 60 FPS en GTA VI",
+   "url": "https://www.twitch.tv/thegrefg/clip/ScaryAveragePeachEagleEye-nWcDVJYNV2bupst4",
+   "login": "thegrefg",
+   "views": 88,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "UglyModernHippoOhMyDog-QHK3DH5FL81QHVnX": {
+   "t": 1796272767.2210288,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "ElFedelobo enloquece con GTA VI",
+   "url": "https://www.twitch.tv/elfedelobo/clip/UglyModernHippoOhMyDog-QHK3DH5FL81QHVnX",
+   "login": "elfedelobo",
+   "views": 42,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
