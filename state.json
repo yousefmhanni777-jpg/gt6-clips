@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DullLittleAubergineDansGame-KD4-h6xjHV4u-4t3": {
-   "t": 1795129258.3295987,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DullLittleAubergineDansGame-KD4-h6xjHV4u-4t3",
-   "login": "illojuan",
-   "views": 98,
-   "duration": 47.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "LivelyBlitheManateeShadyLulu-byhgXss5Xo7iCGfz": {
    "t": 1795129365.6259716,
    "streamer": "FolagorLives",
@@ -66520,6 +66507,31 @@
    "login": "deusamir",
    "views": 22,
    "duration": 30
+  },
+  "SmoothNurturingStarlingOpieOP-zFul2co_USRAvW9j": {
+   "t": 1796339029.5653594,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SmoothNurturingStarlingOpieOP-zFul2co_USRAvW9j",
+   "login": "aldo_geo",
+   "views": 62,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SaltySneakyPelicanSoonerLater-xTIZfMY5Wct8sj0i": {
+   "t": 1796339032.9306262,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Aldo_geo sin voz",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SaltySneakyPelicanSoonerLater-xTIZfMY5Wct8sj0i",
+   "login": "aldo_geo",
+   "views": 62,
+   "duration": 59.9
   }
  }
 }
