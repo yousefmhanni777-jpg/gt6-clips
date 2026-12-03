@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MildAliveWrenchAMPEnergyCherry-GvcLkubdHYZtjZ-h": {
-   "t": 1795114294.2487407,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al \"tono de llamada GTA V\"",
-   "url": "https://www.twitch.tv/illojuan/clip/MildAliveWrenchAMPEnergyCherry-GvcLkubdHYZtjZ-h",
-   "login": "illojuan",
-   "views": 3284,
-   "duration": 20.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "ClumsyLightGooseGivePLZ-WwgiEE69jwwmnRmN": {
    "t": 1795114437.8437312,
    "streamer": "IlloJuan",
@@ -66520,6 +66507,46 @@
    "views": 69,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "FamousFancyGrasshopperKappaWealth-ftJa1wr_9tQcEJl-": {
+   "t": 1796323923.4584002,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "DjMaRiiO y el bug más raro de GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/FamousFancyGrasshopperKappaWealth-ftJa1wr_9tQcEJl-",
+   "login": "djmariio",
+   "views": 67,
+   "duration": 59.9
+  },
+  "ArbitrarySavageRingSpicyBoy-UyiXBjFveiY4xM5v": {
+   "t": 1796323976.9380972,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con un bug en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/ArbitrarySavageRingSpicyBoy-UyiXBjFveiY4xM5v",
+   "login": "djmariio",
+   "views": 67,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TangentialLitigiousBaguetteFUNgineer-g-Kj-ZKgE-GBjkne": {
+   "t": 1796324091.957514,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug para entrar a la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/TangentialLitigiousBaguetteFUNgineer-g-Kj-ZKgE-GBjkne",
+   "login": "djmariio",
+   "views": 67,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_TangentialLitigiousBaguetteFUNgineer-g-Kj-ZKgE-GBjkne",
+   "tiktok_t": 1796324088.8832638
   }
  }
 }
