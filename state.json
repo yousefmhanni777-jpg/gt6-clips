@@ -68407,6 +68407,32 @@
    "login": "staryuuki",
    "views": 48,
    "duration": 47.4
+  },
+  "CrypticBadSandwichTwitchRPG-u6oVuPOpH9SZEk6x": {
+   "t": 1796274893.2255132,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco en su moto",
+   "url": "https://www.twitch.tv/thegrefg/clip/CrypticBadSandwichTwitchRPG-u6oVuPOpH9SZEk6x",
+   "login": "thegrefg",
+   "views": 7,
+   "duration": 29,
+   "formato": "normal: sin cámara detectada"
+  },
+  "VenomousProductiveAardvarkRitzMitz-q9213mgzRfD7pouM": {
+   "t": 1796274939.6967294,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "ElFedelobo se enfada con un atropello inesperado",
+   "url": "https://www.twitch.tv/elfedelobo/clip/VenomousProductiveAardvarkRitzMitz-q9213mgzRfD7pouM",
+   "login": "elfedelobo",
+   "views": 42,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
