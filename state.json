@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ReliableSarcasticGoldfishDerp-jhqsy4pSDdlKxrpg": {
-   "t": 1795046981.7801754,
-   "streamer": "Nissaxter",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Nissaxter pierde su team y se lanza al Tacon en GTA VI",
-   "url": "https://www.twitch.tv/nissaxter/clip/ReliableSarcasticGoldfishDerp-jhqsy4pSDdlKxrpg",
-   "login": "nissaxter",
-   "views": 64,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "SingleGrossHareRlyTho-YA7slXgKRIPLj7Os": {
    "t": 1795047175.2802932,
    "streamer": "Carola",
@@ -68245,6 +68232,31 @@
    "login": "juansguarnizo",
    "views": 115,
    "duration": 29.9
+  },
+  "CorrectSteamyStingrayDxCat-zUdUHtyZ2fUlhZKF": {
+   "t": 1796256662.067786,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz",
+   "url": "https://www.twitch.tv/illojuan/clip/CorrectSteamyStingrayDxCat-zUdUHtyZ2fUlhZKF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "HilariousEasyGrouseThisIsSparta-tovFofyWD0BIkKkE": {
+   "t": 1796256688.5066972,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al caos del asado en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/HilariousEasyGrouseThisIsSparta-tovFofyWD0BIkKkE",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 19.1,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
