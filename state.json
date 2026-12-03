@@ -1,30 +1,5 @@
 {
  "processed": {
-  "TenderCallousDeerHoneyBadger-AkArUkH6SB2WG4--": {
-   "t": 1795111454.131326,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO descubre códigos y emblemas en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TenderCallousDeerHoneyBadger-AkArUkH6SB2WG4--",
-   "login": "djmariio",
-   "views": 25,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "GrossBreakableMetalWTRuck-zCitBTJdofrOb2FX": {
-   "t": 1795111459.1098275,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Vegetta777 reacciona a GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/GrossBreakableMetalWTRuck-zCitBTJdofrOb2FX",
-   "login": "vegetta777",
-   "views": 158,
-   "duration": 59.9
-  },
   "CharmingOpenLlamaWTRuck-kgtNV3_6UTgCz4Jh": {
    "t": 1795111765.9609444,
    "streamer": "DjMaRiiO",
@@ -66563,6 +66538,19 @@
    "login": "djmariio",
    "views": 44,
    "duration": 30
+  },
+  "AmazonianKathishCaribouTwitchRaid-u-w5_ELRKRljAUV1": {
+   "t": 1796321173.272927,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "VEGETTA777 y el robo más loco #16",
+   "url": "https://www.twitch.tv/vegetta777/clip/AmazonianKathishCaribouTwitchRaid-u-w5_ELRKRljAUV1",
+   "login": "vegetta777",
+   "views": 79,
+   "duration": 40,
+   "formato": "cara arriba"
   }
  }
 }
