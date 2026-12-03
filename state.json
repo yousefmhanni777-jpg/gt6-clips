@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ScrumptiousAbstruseArmadilloShazBotstix-XXQF0caIbwPJKBUn": {
-   "t": 1795046284.4885616,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con Mandy 😂",
-   "url": "https://www.twitch.tv/djmariio/clip/ScrumptiousAbstruseArmadilloShazBotstix-XXQF0caIbwPJKBUn",
-   "login": "djmariio",
-   "views": 27,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "CourteousBigCakePRChase-0YQUhgsEOPNaq3C0": {
    "t": 1795046575.6483507,
    "streamer": "Carola",
@@ -68157,6 +68144,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 29.9
+  },
+  "ObliqueAltruisticEyeballKeyboardCat-qk9gzh3ZX2vr_NSJ": {
+   "t": 1796255973.9876842,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se vuelve loco con el atraco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ObliqueAltruisticEyeballKeyboardCat-qk9gzh3ZX2vr_NSJ",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PreciousPowerfulBeefMingLee-sWTPZy-1sj0HHnzt": {
+   "t": 1796256007.820547,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona al atraco GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PreciousPowerfulBeefMingLee-sWTPZy-1sj0HHnzt",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GiftedFriendlyDotterelLitFam-1yqaIyRWioaWoM_t": {
+   "t": 1796256010.4590573,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/GiftedFriendlyDotterelLitFam-1yqaIyRWioaWoM_t",
+   "login": "aldo_geo",
+   "views": 69,
+   "duration": 59.9
   }
  }
 }
