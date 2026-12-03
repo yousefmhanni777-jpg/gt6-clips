@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TentativeKnottyLouseOMGScoots-nbXi5UgJh3-Nh_Sm": {
-   "t": 1795052870.2862928,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Carola charla sin momentos destacados",
-   "url": "https://www.twitch.tv/carola/clip/TentativeKnottyLouseOMGScoots-nbXi5UgJh3-Nh_Sm",
-   "login": "carola",
-   "views": 116,
-   "duration": 30
-  },
   "VenomousCovertWormSuperVinlin-QPvwsn-IReJaiPSV": {
    "t": 1795053160.8710692,
    "streamer": "DjMaRiiO",
@@ -68483,6 +68471,18 @@
    "views": 54,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CovertSquareJackalJonCarnage-Ci6XY7eKo7jlrzgo": {
+   "t": 1796262544.5924425,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA 6?",
+   "url": "https://www.twitch.tv/illojuan/clip/CovertSquareJackalJonCarnage-Ci6XY7eKo7jlrzgo",
+   "login": "illojuan",
+   "views": 163,
+   "duration": 30
   }
  }
 }
