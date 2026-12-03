@@ -1,29 +1,5 @@
 {
  "processed": {
-  "CleanIronicYakinikuHassaanChop-wXaX0RsTx3p_EoaA": {
-   "t": 1795120682.0274947,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "HAY CULOTES",
-   "url": "https://www.twitch.tv/djmariio/clip/CleanIronicYakinikuHassaanChop-wXaX0RsTx3p_EoaA",
-   "login": "djmariio",
-   "views": 7,
-   "duration": 47.2
-  },
-  "GloriousPoorEggplantBCouch-7QBSIu3dSNpuOKSv": {
-   "t": 1795120684.1212156,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6 en directo",
-   "url": "https://www.twitch.tv/illojuan/clip/GloriousPoorEggplantBCouch-7QBSIu3dSNpuOKSv",
-   "login": "illojuan",
-   "views": 36,
-   "duration": 32.9
-  },
   "IronicQuaintRabbitFailFish-TdPoRawSkfxJsYnu": {
    "t": 1795120984.526543,
    "streamer": "DjMaRiiO",
@@ -66560,6 +66536,32 @@
    "login": "carola",
    "views": 50,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AuspiciousPleasantTaroKappaClaus-CwNvtZ507PbzA_Bd": {
+   "t": 1796330592.0390458,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre un bug al entrar en casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/AuspiciousPleasantTaroKappaClaus-CwNvtZ507PbzA_Bd",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "NimbleAbnegateTitanKeepo-r6GgffT2chZTno0S": {
+   "t": 1796330655.1070688,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/NimbleAbnegateTitanKeepo-r6GgffT2chZTno0S",
+   "login": "carola",
+   "views": 50,
+   "duration": 44.9,
    "formato": "normal: sin cámara detectada"
   }
  }
