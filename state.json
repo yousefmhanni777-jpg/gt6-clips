@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AgreeableIcyMangetoutBlargNaut-Ap2NhpxVmZIhNA70": {
-   "t": 1795113957.753076,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "iguana atropellada",
-   "url": "https://www.twitch.tv/rubius/clip/AgreeableIcyMangetoutBlargNaut-Ap2NhpxVmZIhNA70",
-   "login": "rubius",
-   "views": 30,
-   "duration": 30
-  },
   "MildAliveWrenchAMPEnergyCherry-GvcLkubdHYZtjZ-h": {
    "t": 1795114294.2487407,
    "streamer": "IlloJuan",
@@ -66519,6 +66507,19 @@
    "views": 69,
    "duration": 59.9,
    "formato": "cara arriba"
+  },
+  "GlutenFreeSleepyRutabagaSMOrc-9AaWhCKSM6zPD3Te": {
+   "t": 1796323817.449647,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con el bug de la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/GlutenFreeSleepyRutabagaSMOrc-9AaWhCKSM6zPD3Te",
+   "login": "djmariio",
+   "views": 69,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
