@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AdventurousHumblePeanutKAPOW-BftycoucMVJPM5uY": {
-   "t": 1795046830.3877163,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "IlloJuan borra GTA VI por accidente",
-   "url": "https://www.twitch.tv/illojuan/clip/AdventurousHumblePeanutKAPOW-BftycoucMVJPM5uY",
-   "login": "illojuan",
-   "views": 520,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ReliableSarcasticGoldfishDerp-jhqsy4pSDdlKxrpg": {
    "t": 1795046981.7801754,
    "streamer": "Nissaxter",
@@ -68221,6 +68208,43 @@
    "login": "auronplay",
    "views": 2,
    "duration": 30
+  },
+  "CarelessAbnegateGaurGingerPower-_LeRddUg1MLHCcmY": {
+   "t": 1796256488.7063673,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona al GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CarelessAbnegateGaurGingerPower-_LeRddUg1MLHCcmY",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 29.9
+  },
+  "NiceRudeDonutVoHiYo-cIKB5fkdInzWKuO-": {
+   "t": 1796256555.836966,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo se descontrola en GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NiceRudeDonutVoHiYo-cIKB5fkdInzWKuO-",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MildKindCheesecakeKlappa-6C1-ONmHalF3ZD67": {
+   "t": 1796256558.064962,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo intenta cambiar de coche",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/MildKindCheesecakeKlappa-6C1-ONmHalF3ZD67",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 29.9
   }
  }
 }
