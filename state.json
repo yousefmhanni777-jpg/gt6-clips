@@ -68407,6 +68407,31 @@
    "views": 3,
    "duration": 13,
    "formato": "normal: sin cámara detectada"
+  },
+  "UnusualKnottyFlamingoWow-ZWi-g0-ls4wmcd4J": {
+   "t": 1796277033.3598137,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo se queda sin energía en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/UnusualKnottyFlamingoWow-ZWi-g0-ls4wmcd4J",
+   "login": "aldo_geo",
+   "views": 3,
+   "duration": 39.4
+  },
+  "HardGrossLampPJSugar-zV5yW4kNFLTT-bXK": {
+   "t": 1796277104.364013,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki reacciona a GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/HardGrossLampPJSugar-zV5yW4kNFLTT-bXK",
+   "login": "staryuuki",
+   "views": 3,
+   "duration": 52.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
