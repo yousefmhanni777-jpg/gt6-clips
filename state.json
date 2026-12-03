@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FancyCarefulTitanPeoplesChamp-cLZka5HRs-DszI41": {
-   "t": 1795125801.5956078,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "IlloJuan se enoja por una llamada inesperada",
-   "url": "https://www.twitch.tv/illojuan/clip/FancyCarefulTitanPeoplesChamp-cLZka5HRs-DszI41",
-   "login": "illojuan",
-   "views": 62,
-   "duration": 24.1
-  },
   "CrypticEnthusiasticCobraMoreCowbell-9GWRn_aiFpBXb_ah": {
    "t": 1795126057.0282784,
    "streamer": "DjMaRiiO",
@@ -66404,6 +66392,18 @@
    "tiktok_req": "tt_StylishPrettyChamoisBudBlast--14PGcJZjHbaBhQ8",
    "tiktok_t": 1796334485.3280454,
    "tiktok_status": "publicado"
+  },
+  "AmericanHelpfulChimpanzeeFeelsBadMan-tPtnQ6ZSD0sj7w-k": {
+   "t": 1796335509.2061164,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola comenta una canción misteriosa en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/AmericanHelpfulChimpanzeeFeelsBadMan-tPtnQ6ZSD0sj7w-k",
+   "login": "carola",
+   "views": 52,
+   "duration": 30
   }
  }
 }
