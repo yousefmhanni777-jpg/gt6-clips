@@ -1,31 +1,5 @@
 {
  "processed": {
-  "CrunchyBoxyPassionfruitPanicVis-RA6vk2I1ETIyPLG7": {
-   "t": 1795068182.6273026,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CrunchyBoxyPassionfruitPanicVis-RA6vk2I1ETIyPLG7",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "RoughAlertSalamanderRiPepperonis-yXKPSgvESRLUEr4I": {
-   "t": 1795068219.6919053,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con su vida en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/RoughAlertSalamanderRiPepperonis-yXKPSgvESRLUEr4I",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "InexpensiveRefinedMuleCoolStoryBro-5ZiMrrAk2OzPgKwj": {
    "t": 1795068736.625633,
    "streamer": "AriGameplays",
@@ -68409,6 +68383,19 @@
    "login": "aldo_geo",
    "views": 3,
    "duration": 45
+  },
+  "CleanFineDootPermaSmug-BPB0Xb4JV5aoEz7G": {
+   "t": 1796277900.4084141,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "TheGrefg reacciona a la noche de Andorra",
+   "url": "https://www.twitch.tv/thegrefg/clip/CleanFineDootPermaSmug-BPB0Xb4JV5aoEz7G",
+   "login": "thegrefg",
+   "views": 68,
+   "duration": 18.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
