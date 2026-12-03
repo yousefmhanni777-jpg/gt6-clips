@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HomelyInterestingChickpeaKevinTurtle-TUEUiNUj_4qRS5yt": {
-   "t": 1795124647.8390663,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "FolagorLives se queda sin cojones cuando el tren aparece",
-   "url": "https://www.twitch.tv/folagorlives/clip/HomelyInterestingChickpeaKevinTurtle-TUEUiNUj_4qRS5yt",
-   "login": "folagorlives",
-   "views": 8,
-   "duration": 14.9,
-   "formato": "cara arriba"
-  },
   "UglyTenaciousGrouseNomNom--AYYWggKoyf7Ri-m": {
    "t": 1795124880.7426965,
    "streamer": "FolagorLives",
@@ -66466,6 +66453,21 @@
    "login": "djmariio",
    "views": 64,
    "duration": 60
+  },
+  "StylishPrettyChamoisBudBlast--14PGcJZjHbaBhQ8": {
+   "t": 1796334490.4849145,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se vuelve loco con un bug inesperado",
+   "url": "https://www.twitch.tv/djmariio/clip/StylishPrettyChamoisBudBlast--14PGcJZjHbaBhQ8",
+   "login": "djmariio",
+   "views": 63,
+   "duration": 59.9,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_StylishPrettyChamoisBudBlast--14PGcJZjHbaBhQ8",
+   "tiktok_t": 1796334485.3280454
   }
  }
 }
