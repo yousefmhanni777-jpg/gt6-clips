@@ -1,29 +1,5 @@
 {
  "processed": {
-  "RespectfulImpartialKangarooDoritosChip-MaPh1NUfzZrVqUMn": {
-   "t": 1795110206.7207515,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO habla sin sentido, ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/RespectfulImpartialKangarooDoritosChip-MaPh1NUfzZrVqUMn",
-   "login": "djmariio",
-   "views": 79,
-   "duration": 30
-  },
-  "LitigiousPeacefulNigiriItsBoshyTime-63rnVrx8ul_5HdqM": {
-   "t": 1795110311.9068196,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO dice: 'Confía'",
-   "url": "https://www.twitch.tv/djmariio/clip/LitigiousPeacefulNigiriItsBoshyTime-63rnVrx8ul_5HdqM",
-   "login": "djmariio",
-   "views": 35,
-   "duration": 30
-  },
   "FurtivePlausibleSandpiperMau5--0sfMr1dafXiqc0m": {
    "t": 1795110678.824799,
    "streamer": "Rubius",
@@ -66546,6 +66522,32 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ExpensiveRelentlessGoblinNotATK-2t4BfETd5KmD7oce",
    "tiktok_t": 1796319859.813553
+  },
+  "AlluringTastyCatM4xHeh--T3PYLd8ONPbx3D4": {
+   "t": 1796320028.9073486,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre bug para entrar en casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/AlluringTastyCatM4xHeh--T3PYLd8ONPbx3D4",
+   "login": "djmariio",
+   "views": 32,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BrainyMildLlamaDeIlluminati-aqavC9LEGdUXjUPb": {
+   "t": 1796320057.3433769,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "¡Vegetta777 se vuelve DJ en la disco de GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/BrainyMildLlamaDeIlluminati-aqavC9LEGdUXjUPb",
+   "login": "vegetta777",
+   "views": 82,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
