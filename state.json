@@ -1,18 +1,5 @@
 {
  "processed": {
-  "WonderfulStrangeNewtDancingBaby-GRkFBOIk5GNRc4ve": {
-   "t": 1795048643.6944788,
-   "streamer": "MenosTrece",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "MenosTrece descubre un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/menostrece/clip/WonderfulStrangeNewtDancingBaby-GRkFBOIk5GNRc4ve",
-   "login": "menostrece",
-   "views": 72,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "TameOddPepperMoreCowbell-ivseA3DW5TSm0Fpg": {
    "t": 1795048747.600018,
    "streamer": "Nissaxter",
@@ -68305,6 +68292,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 14.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CheerfulSparklingPonyFloof-M4QZX8WfyLtP3Fi3": {
+   "t": 1796258305.5040429,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo reacciona al atraco perfecto en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CheerfulSparklingPonyFloof-M4QZX8WfyLtP3Fi3",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
