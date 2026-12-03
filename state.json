@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CalmBraveSparrowHoneyBadger--xWKxc9i01lhBCmg": {
-   "t": 1795115817.7971134,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el \"ensañamiento boom\"",
-   "url": "https://www.twitch.tv/illojuan/clip/CalmBraveSparrowHoneyBadger--xWKxc9i01lhBCmg",
-   "login": "illojuan",
-   "views": 264,
-   "duration": 15.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "RelatedBumblingTaroDerp-whK71iJC3pzPLpDs": {
    "t": 1795116147.925227,
    "streamer": "DjMaRiiO",
@@ -66524,6 +66511,19 @@
    "login": "imantado",
    "views": 23,
    "duration": 47.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SoftSlickAlmondCmonBruh-f2bs9duunf2_9l_q": {
+   "t": 1796325571.6843429,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre el bug de la casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/SoftSlickAlmondCmonBruh-f2bs9duunf2_9l_q",
+   "login": "djmariio",
+   "views": 74,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
