@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BitterOpenMushroomWutFace-Ygux7bXGME7zOQPz": {
-   "t": 1795126715.557072,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "¡Timing de IlloJuan que te hará reír!",
-   "url": "https://www.twitch.tv/illojuan/clip/BitterOpenMushroomWutFace-Ygux7bXGME7zOQPz",
-   "login": "illojuan",
-   "views": 49,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "KitschySplendidSushiDoritosChip-ulLy-FaHjImy_Vqb": {
    "t": 1795126834.6137135,
    "streamer": "IlloJuan",
@@ -66429,6 +66416,32 @@
    "login": "djmariio",
    "views": 66,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureLazyPelicanKappa-QdyQ0SvkIdKAf2OB": {
+   "t": 1796336495.1620746,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se lamenta por perder el show de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MiniatureLazyPelicanKappa-QdyQ0SvkIdKAf2OB",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CalmExpensiveTomatoPeteZaroll-qMuotZ8WcOT4dhNY": {
+   "t": 1796336531.9585052,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se sorprende con furros en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CalmExpensiveTomatoPeteZaroll-qMuotZ8WcOT4dhNY",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30.6,
    "formato": "normal: sin cámara detectada"
   }
  }
