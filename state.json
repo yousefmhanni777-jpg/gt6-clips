@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CrispyArbitraryPhoneBudBlast-ITF45_ZrBtfPwzG5": {
-   "t": 1795061820.3218744,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Carola se vuelve loco con su 'tío de fiesta'",
-   "url": "https://www.twitch.tv/carola/clip/CrispyArbitraryPhoneBudBlast-ITF45_ZrBtfPwzG5",
-   "login": "carola",
-   "views": 157,
-   "duration": 58,
-   "formato": "normal: sin cámara detectada"
-  },
-  "StylishAlertRuffSoonerLater-erLElY5Ev3__kHbP": {
-   "t": 1795061823.8029602,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a GTA 6",
-   "url": "https://www.twitch.tv/carola/clip/StylishAlertRuffSoonerLater-erLElY5Ev3__kHbP",
-   "login": "carola",
-   "views": 157,
-   "duration": 60
-  },
   "GlutenFreeRealSandwichCclamChamp-VL2GZOCndGoCS5xY": {
    "t": 1795062203.4887705,
    "streamer": "SrTumbao",
@@ -68432,6 +68407,19 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/CheerfulSplendidMallardTinyFace-IRP3oqw2sdYilkAZ",
    "login": "aldo_geo",
    "views": 81,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SnappyHungryMinkMikeHogu-Ogst4aJFlIgMwtfc": {
+   "t": 1796271625.2776089,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki reacciona al tren inesperado",
+   "url": "https://www.twitch.tv/staryuuki/clip/SnappyHungryMinkMikeHogu-Ogst4aJFlIgMwtfc",
+   "login": "staryuuki",
+   "views": 50,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
