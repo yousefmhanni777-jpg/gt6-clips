@@ -68407,6 +68407,31 @@
    "views": 42,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ThirstySpinelessPorcupinePlanking-z1NWVagntHjpQnoL": {
+   "t": 1796275291.6797733,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Staryuuki grita '¡Vivo Pinga!'",
+   "url": "https://www.twitch.tv/staryuuki/clip/ThirstySpinelessPorcupinePlanking-z1NWVagntHjpQnoL",
+   "login": "staryuuki",
+   "views": 47,
+   "duration": 23.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ClumsyObeseGoblinNononoCat-LBy8ebpqH5u_HaPx": {
+   "t": 1796275293.64535,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "Sin contenido visible",
+   "url": "https://www.twitch.tv/staryuuki/clip/ClumsyObeseGoblinNononoCat-LBy8ebpqH5u_HaPx",
+   "login": "staryuuki",
+   "views": 47,
+   "duration": 15
   }
  }
 }
