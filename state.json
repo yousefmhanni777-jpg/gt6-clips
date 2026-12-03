@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BoringSuccessfulWerewolfNerfBlueBlaster-z8YqATTQsQB75DuO": {
-   "t": 1795054560.539485,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "IlloJuan se descontrola al borrar GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BoringSuccessfulWerewolfNerfBlueBlaster-z8YqATTQsQB75DuO",
-   "login": "illojuan",
-   "views": 852,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "StrongDignifiedPotatoThunBeast-jc5Nivny1V0CDKnE": {
    "t": 1795054850.1557138,
    "streamer": "DjMaRiiO",
@@ -68470,6 +68457,31 @@
    "views": 95,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ClumsySuaveSardineDuDudu-C9S2ezouPjKoSbwT": {
+   "t": 1796264297.2720153,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve romántico con Jason y Lucía",
+   "url": "https://www.twitch.tv/thegrefg/clip/ClumsySuaveSardineDuDudu-C9S2ezouPjKoSbwT",
+   "login": "thegrefg",
+   "views": 97,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SneakyChillyGazelleDogFace-dcuL-mvgUMygcLWd": {
+   "t": 1796264299.6207411,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "IlloJuan comenta algo inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/SneakyChillyGazelleDogFace-dcuL-mvgUMygcLWd",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 13.5
   }
  }
 }
