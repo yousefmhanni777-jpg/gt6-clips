@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AmusedRelievedTomatoChocolateRain-Lo_QwrvQYDVsQzQm": {
-   "t": 1795118986.715097,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO se vuelve loco con un bug inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/AmusedRelievedTomatoChocolateRain-Lo_QwrvQYDVsQzQm",
-   "login": "djmariio",
-   "views": 11,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "HelpfulCarelessFriesDansGame-Ymvpae9zJ08pqoEM": {
    "t": 1795119192.260905,
    "streamer": "DjMaRiiO",
@@ -66530,7 +66517,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_DistinctCovertCourgetteOptimizePrime-TZKovUFbIFfVM7Tc",
-   "tiktok_t": 1796328547.6219218
+   "tiktok_t": 1796328547.6219218,
+   "tiktok_status": "publicado"
   },
   "ScrumptiousDiligentHamsterChocolateRain-xDLi5lOikDJZzPpe": {
    "t": 1796328604.091094,
@@ -66544,6 +66532,18 @@
    "views": 2,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ColorfulDeliciousLadiesBuddhaBar-DBN-qFYTPbxIzEJH": {
+   "t": 1796328801.8455198,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a la locura de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/ColorfulDeliciousLadiesBuddhaBar-DBN-qFYTPbxIzEJH",
+   "login": "carola",
+   "views": 52,
+   "duration": 35
   }
  }
 }
