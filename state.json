@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CorrectZealousWitchRiPepperonis-jqMryh-2Js7e4x_J": {
-   "t": 1795118578.9722335,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CorrectZealousWitchRiPepperonis-jqMryh-2Js7e4x_J",
-   "login": "djmariio",
-   "views": 11,
-   "duration": 57.4
-  },
-  "HumbleDeafAxeKappaWealth-IfTPfvsJ3LXs_QiA": {
-   "t": 1795118629.1528296,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius enloquece: ¡2 hippies menos!",
-   "url": "https://www.twitch.tv/rubius/clip/HumbleDeafAxeKappaWealth-IfTPfvsJ3LXs_QiA",
-   "login": "rubius",
-   "views": 28,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "AmusedRelievedTomatoChocolateRain-Lo_QwrvQYDVsQzQm": {
    "t": 1795118986.715097,
    "streamer": "DjMaRiiO",
@@ -66530,11 +66505,45 @@
    "formato": "cara arriba"
   },
   "TangibleHedonisticFlamingoTheTarFu-wFwmDNW0Q3UCo2ce": {
-   "t": 1796328385.1675441,
+   "t": 1796328694.5997193,
    "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO visita a Mandy y se vuelve cómico",
+   "url": "https://www.twitch.tv/djmariio/clip/TangibleHedonisticFlamingoTheTarFu-wFwmDNW0Q3UCo2ce",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 51.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DistinctCovertCourgetteOptimizePrime-TZKovUFbIFfVM7Tc": {
+   "t": 1796328552.0984979,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "DjMaRiiO se vuelve loco con una sorpresa en GTA 6",
+   "url": "https://www.twitch.tv/djmariio/clip/DistinctCovertCourgetteOptimizePrime-TZKovUFbIFfVM7Tc",
+   "login": "djmariio",
+   "views": 66,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_DistinctCovertCourgetteOptimizePrime-TZKovUFbIFfVM7Tc",
+   "tiktok_t": 1796328547.6219218
+  },
+  "ScrumptiousDiligentHamsterChocolateRain-xDLi5lOikDJZzPpe": {
+   "t": 1796328604.091094,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO descubre bug para entrar a casa de Mandy",
+   "url": "https://www.twitch.tv/djmariio/clip/ScrumptiousDiligentHamsterChocolateRain-xDLi5lOikDJZzPpe",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
