@@ -1,31 +1,5 @@
 {
  "processed": {
-  "RoundMiniaturePlumThunBeast-JZR3gaMPPvVl1D9W": {
-   "t": 1795056928.4652321,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Carola se vuelve loca con su 'boba culazo'",
-   "url": "https://www.twitch.tv/carola/clip/RoundMiniaturePlumThunBeast-JZR3gaMPPvVl1D9W",
-   "login": "carola",
-   "views": 150,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ThoughtfulBreakablePigeonTheRinger-ZPlENSRPKX3rEqlt": {
-   "t": 1795056973.1691735,
-   "streamer": "SrTumbao",
-   "status": "enviado",
-   "score": 5,
-   "cat": "otro",
-   "hook": "SrTumbao reacciona a GTA 6 y suena la confusión",
-   "url": "https://www.twitch.tv/srtumbao/clip/ThoughtfulBreakablePigeonTheRinger-ZPlENSRPKX3rEqlt",
-   "login": "srtumbao",
-   "views": 59,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SmellyStylishGorillaDoritosChip-nzkS3LeaDEEpy_G_": {
    "t": 1795057270.6747124,
    "streamer": "Zelika9",
@@ -68469,6 +68443,31 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/ArtsyAbnegateSnoodEagleEye-l0yO3PaU9E1kK0XL",
    "login": "aldo_geo",
    "views": 87,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BashfulCourageousAlligatorDansGame-FTea9Jc-a16NuGYb": {
+   "t": 1796266664.427089,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Clip sin audio de Aldo_geo",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BashfulCourageousAlligatorDansGame-FTea9Jc-a16NuGYb",
+   "login": "aldo_geo",
+   "views": 80,
+   "duration": 30
+  },
+  "LightDaintyGrouseNerfBlueBlaster-Q7mUY2HYyZ6v5j-g": {
+   "t": 1796266709.9573443,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "ElFedelobo pierde el tiempo en GTA VI",
+   "url": "https://www.twitch.tv/elfedelobo/clip/LightDaintyGrouseNerfBlueBlaster-Q7mUY2HYyZ6v5j-g",
+   "login": "elfedelobo",
+   "views": 41,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
