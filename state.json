@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TenuousTiredSquirrelOSsloth-MKGfarhqZpHxBHd1": {
-   "t": 1795051819.8025887,
-   "streamer": "Nissaxter",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Nissaxter en GTA 6: ¡qué confusión!",
-   "url": "https://www.twitch.tv/nissaxter/clip/TenuousTiredSquirrelOSsloth-MKGfarhqZpHxBHd1",
-   "login": "nissaxter",
-   "views": 59,
-   "duration": 60
-  },
   "QuaintSpikyDugongTinyFace-yTzvxlXZEj_ocee3": {
    "t": 1795052106.1521394,
    "streamer": "Nissaxter",
@@ -68495,6 +68483,19 @@
    "login": "aldo_geo",
    "views": 3,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ResourcefulTriangularFerretCurseLit-KAP92noigjPTwbBR": {
+   "t": 1796261716.0250008,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "ElFedelobo: ¡pan dulce en GTA 6!",
+   "url": "https://www.twitch.tv/elfedelobo/clip/ResourcefulTriangularFerretCurseLit-KAP92noigjPTwbBR",
+   "login": "elfedelobo",
+   "views": 21,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
