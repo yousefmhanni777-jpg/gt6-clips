@@ -1,18 +1,5 @@
 {
  "processed": {
-  "QuaintSpikyDugongTinyFace-yTzvxlXZEj_ocee3": {
-   "t": 1795052106.1521394,
-   "streamer": "Nissaxter",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Nissaxter se vuelve loco con este momento inesperado",
-   "url": "https://www.twitch.tv/nissaxter/clip/QuaintSpikyDugongTinyFace-yTzvxlXZEj_ocee3",
-   "login": "nissaxter",
-   "views": 63,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArbitraryCooperativeCrabsWutFace-l32PCR3_ZZ9ivDt3": {
    "t": 1795052416.9546092,
    "streamer": "Rale11play",
@@ -68497,6 +68484,31 @@
    "views": 21,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "KnottyRockyClamFunRun-_CHZESHhSzlJu4q0": {
+   "t": 1796261863.154017,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "ElFedelobo habla de su pan favorito",
+   "url": "https://www.twitch.tv/elfedelobo/clip/KnottyRockyClamFunRun-_CHZESHhSzlJu4q0",
+   "login": "elfedelobo",
+   "views": 21,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FrailSourRamenImGlitch-e8PQRUyeDrp874VC": {
+   "t": 1796261866.4850252,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo intenta traducir",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FrailSourRamenImGlitch-e8PQRUyeDrp874VC",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 60
   }
  }
 }
