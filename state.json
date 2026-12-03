@@ -1,30 +1,5 @@
 {
  "processed": {
-  "InterestingCleanRadishTinyFace-wHaNpopR1c19Ttaq": {
-   "t": 1795116771.6752477,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "UFF TREMENDOS SENTIMIENTOS",
-   "url": "https://www.twitch.tv/djmariio/clip/InterestingCleanRadishTinyFace-wHaNpopR1c19Ttaq",
-   "login": "djmariio",
-   "views": 26,
-   "duration": 56.1
-  },
-  "SmilingBovineDunlinTwitchRaid-M6toApT23m8Daj3v": {
-   "t": 1795116823.8506224,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "¡IlloJuan reacciona con un arponazo!",
-   "url": "https://www.twitch.tv/illojuan/clip/SmilingBovineDunlinTwitchRaid-M6toApT23m8Daj3v",
-   "login": "illojuan",
-   "views": 194,
-   "duration": 15.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "ShinyTalentedIcecreamSwiftRage-godATzoAF3VtM8J0": {
    "t": 1795116978.585408,
    "streamer": "DjMaRiiO",
@@ -66538,6 +66513,19 @@
    "login": "djmariio",
    "views": 75,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrispyPrettiestPelicanBatChest-d7HbBmUrHetEUVSr": {
+   "t": 1796326600.8635645,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "DjMaRiiO se mete en la casa de Mandy y descubre un bug",
+   "url": "https://www.twitch.tv/djmariio/clip/CrispyPrettiestPelicanBatChest-d7HbBmUrHetEUVSr",
+   "login": "djmariio",
+   "views": 28,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
