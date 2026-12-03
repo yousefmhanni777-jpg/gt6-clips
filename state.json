@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ArtisticFunnyWalletPeteZarollTie-0UaesBV0NQEesH4-": {
-   "t": 1795055710.1110785,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "dj",
-   "url": "https://www.twitch.tv/djmariio/clip/ArtisticFunnyWalletPeteZarollTie-0UaesBV0NQEesH4-",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 13.1
-  },
-  "ManlyPluckyMelonKappaRoss-OSuyqyc5EyN8ateN": {
-   "t": 1795055759.4531956,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al primer GTA 6 en directo",
-   "url": "https://www.twitch.tv/djmariio/clip/ManlyPluckyMelonKappaRoss-OSuyqyc5EyN8ateN",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SeductiveDifficultBorkDansGame-rfdDYkml8LEw5CXe": {
    "t": 1795056109.362307,
    "streamer": "DjMaRiiO",
@@ -68483,6 +68458,18 @@
    "views": 36,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "StrongAffluentHippoOpieOP-LG6FmHx29IIU6Tkr": {
+   "t": 1796265416.3411336,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "ElFedelobo reacciona a GTA 6 en vivo",
+   "url": "https://www.twitch.tv/elfedelobo/clip/StrongAffluentHippoOpieOP-LG6FmHx29IIU6Tkr",
+   "login": "elfedelobo",
+   "views": 39,
+   "duration": 16.6
   }
  }
 }
