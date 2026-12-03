@@ -1,42 +1,5 @@
 {
  "processed": {
-  "ChillyLachrymoseDoveNerfRedBlaster-xAh4JM4L20xv8R1e": {
-   "t": 1795132202.4722688,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/rubius/clip/ChillyLachrymoseDoveNerfRedBlaster-xAh4JM4L20xv8R1e",
-   "login": "rubius",
-   "views": 11,
-   "duration": 30
-  },
-  "AggressiveAnnoyingFlamingoJKanStyle-u0zECQN02dowvFu9": {
-   "t": 1795132455.8971004,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con su chat: ¡bro?",
-   "url": "https://www.twitch.tv/djmariio/clip/AggressiveAnnoyingFlamingoJKanStyle-u0zECQN02dowvFu9",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "RudeAcceptableCobblerBloodTrail-nO7HtSBryZqJDmRb": {
-   "t": 1795132458.008253,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "que fue eso",
-   "url": "https://www.twitch.tv/rubius/clip/RudeAcceptableCobblerBloodTrail-nO7HtSBryZqJDmRb",
-   "login": "rubius",
-   "views": 9,
-   "duration": 30
-  },
   "TemperedSpikyKuduPoooound-76MeHLLhM4CLiM4F": {
    "t": 1795132661.5501444,
    "streamer": "Rubius",
@@ -66451,6 +66414,44 @@
    "views": 64,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "DoubtfulJoyousTardigradeCoolCat-5zHA5nQnYbVc1OrP": {
+   "t": 1796342166.812614,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg reacciona al final de GTA 6 🚨",
+   "url": "https://www.twitch.tv/thegrefg/clip/DoubtfulJoyousTardigradeCoolCat-5zHA5nQnYbVc1OrP",
+   "login": "thegrefg",
+   "views": 48,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HungryAliveCougarBudBlast-zu6CORcJgXsQWNJL": {
+   "t": 1796342239.447707,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el chat",
+   "url": "https://www.twitch.tv/illojuan/clip/HungryAliveCougarBudBlast-zu6CORcJgXsQWNJL",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlueNurturingLyrebirdPastaThat-ca-tTKAVvUxzigAc": {
+   "t": 1796342242.3817265,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BlueNurturingLyrebirdPastaThat-ca-tTKAVvUxzigAc",
+   "login": "aldo_geo",
+   "views": 68,
+   "duration": 59.9
   }
  }
 }
