@@ -66701,6 +66701,18 @@
    "views": 114,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "CalmBoredPigKappaWealth-U5sJzd8UfY5sd-Zr": {
+   "t": 1796346356.6830027,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/CalmBoredPigKappaWealth-U5sJzd8UfY5sd-Zr",
+   "login": "aldo_geo",
+   "views": 71,
+   "duration": 60
   }
  }
 }
