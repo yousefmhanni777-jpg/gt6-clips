@@ -67094,6 +67094,43 @@
    "views": 78,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CogentResilientLorisCopyThis-3WInxvKjJ4ZqWA6K": {
+   "t": 1796355823.7524905,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/CogentResilientLorisCopyThis-3WInxvKjJ4ZqWA6K",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GlamorousYawningToothGrammarKing-QAlhYwWu9saqosOA": {
+   "t": 1796355827.1695364,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/GlamorousYawningToothGrammarKing-QAlhYwWu9saqosOA",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 59.9
+  },
+  "AbstemiousSwissGooseCmonBruh-ZW0AuPisaiTJU8yS": {
+   "t": 1796355832.0907612,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AbstemiousSwissGooseCmonBruh-ZW0AuPisaiTJU8yS",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 60
   }
  }
 }
