@@ -1,19 +1,5 @@
 {
  "processed": {
-  "AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38": {
-   "t": 1795163892.7578802,
-   "streamer": "PietSmiet",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Streamer alemán descubre el primer bug en GTA 6",
-   "url": "https://www.twitch.tv/pietsmiet/clip/AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38",
-   "login": "pietsmiet",
-   "views": 4158,
-   "duration": 18,
-   "lang": "de",
-   "title": "erster bug in GTA6"
-  },
   "GeniusHappyCookieWholeWheat-ycx2UAFgtgFJxOQ_": {
    "t": 1795164097.9139302,
    "streamer": "Marlon",
@@ -66615,6 +66601,20 @@
    "duration": 25.6,
    "lang": "en",
    "title": "gta-6-text-bug"
+  },
+  "AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38": {
+   "t": 1796373527.3341315,
+   "streamer": "PietSmiet",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "PietSmiet descubre el primer bug en GTA 6",
+   "url": "https://www.twitch.tv/pietsmiet/clip/AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38",
+   "login": "pietsmiet",
+   "views": 15551,
+   "duration": 18,
+   "lang": "de",
+   "title": "erster bug in GTA6"
   }
  }
 }
