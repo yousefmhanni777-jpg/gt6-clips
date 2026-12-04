@@ -1,18 +1,5 @@
 {
  "processed": {
-  "IncredulousCogentCrabsRitzMitz-WhQ1pzYRodShOMo7": {
-   "t": 1795141761.6580153,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con este momento",
-   "url": "https://www.twitch.tv/auronplay/clip/IncredulousCogentCrabsRitzMitz-WhQ1pzYRodShOMo7",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "StormyAntediluvianOcelotVoteYea-OIgHoQJOtdVPS9CZ": {
    "t": 1795141795.0990255,
    "streamer": "IlloJuan",
@@ -66953,6 +66940,18 @@
    "login": "aldo_geo",
    "views": 79,
    "duration": 60
+  },
+  "FitScaryMallardKappaClaus-Ulq6nPtb5-YmombR": {
+   "t": 1796351393.40312,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin GTA",
+   "url": "https://www.twitch.tv/thegrefg/clip/FitScaryMallardKappaClaus-Ulq6nPtb5-YmombR",
+   "login": "thegrefg",
+   "views": 96,
+   "duration": 59.9
   }
  }
 }
