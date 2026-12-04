@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EndearingCrowdedPlumberTooSpicy-x3jnAYFZgjaD_D3F": {
-   "t": 1795138899.0767717,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan habla de mantener la calle segura",
-   "url": "https://www.twitch.tv/illojuan/clip/EndearingCrowdedPlumberTooSpicy-x3jnAYFZgjaD_D3F",
-   "login": "illojuan",
-   "views": 36,
-   "duration": 27.1
-  },
   "ObliqueAttractiveSwanKappaWealth-5BpR9ZUoQNO55W9i": {
    "t": 1795139157.5156171,
    "streamer": "IlloJuan",
@@ -66828,6 +66816,19 @@
    "login": "aldo_geo",
    "views": 74,
    "duration": 59.9
+  },
+  "SparklySweetPineappleBudBlast-pPJ5VesvVpv36uh4": {
+   "t": 1796348654.1677213,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona al GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SparklySweetPineappleBudBlast-pPJ5VesvVpv36uh4",
+   "login": "aldo_geo",
+   "views": 75,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
