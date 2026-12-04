@@ -1,24 +1,5 @@
 {
  "processed": {
-  "LazyNimbleMeerkatDxAbomb-x0xBrUq3alDJm03r": {
-   "t": 1795205135.220098,
-   "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 1,
-   "error": "Telegram: 504 {\"ok\":false,\"error_code\":504,\"description\":\"Gateway Timeout\"}"
-  },
-  "BeautifulHyperHamsterOhMyDog-XAhAfqerYya6Zu3Y": {
-   "t": 1795205137.340353,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sorprende con su reacción en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BeautifulHyperHamsterOhMyDog-XAhAfqerYya6Zu3Y",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 45
-  },
   "SeductiveTolerantManateeAllenHuhu-2Wnp_4PiqWv3cnA_": {
    "t": 1795205537.1930952,
    "streamer": "DjMaRiiO",
@@ -64625,6 +64606,32 @@
    "login": "thegrefg",
    "views": 73,
    "duration": 30
+  },
+  "TenderRenownedTeaCoolStoryBro-wkDtBBuDTPSDwfR1": {
+   "t": 1796414835.8519433,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Deusamir reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/TenderRenownedTeaCoolStoryBro-wkDtBBuDTPSDwfR1",
+   "login": "deusamir",
+   "views": 20,
+   "duration": 41.6,
+   "formato": "cara arriba"
+  },
+  "ZealousSuaveToothDoubleRainbow-Sg8DKMUPFMqFNvQG": {
+   "t": 1796414889.0079806,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Deusamir grita por su biberón en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/ZealousSuaveToothDoubleRainbow-Sg8DKMUPFMqFNvQG",
+   "login": "deusamir",
+   "views": 20,
+   "duration": 45.7,
+   "formato": "cara arriba"
   }
  }
 }
