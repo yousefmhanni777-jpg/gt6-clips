@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TangibleLightCocoaBCWarrior-puXPduyjQeY3QkEI": {
-   "t": 1795209928.1672158,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el chat: \"TONTO TU\"",
-   "url": "https://www.twitch.tv/djmariio/clip/TangibleLightCocoaBCWarrior-puXPduyjQeY3QkEI",
-   "login": "djmariio",
-   "views": 18,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "CarelessAnimatedPigWTRuck-Y_idbjJvj8w8XUfL": {
    "t": 1795210211.7093158,
    "streamer": "Rubius",
@@ -64715,6 +64702,32 @@
    "login": "thegrefg",
    "views": 113,
    "duration": 54.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SaltyAcceptableNostrilDendiFace-WlsRJJgfhXqfVkz5": {
+   "t": 1796419712.6503432,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al FINAL de GTA 6 😱",
+   "url": "https://www.twitch.tv/thegrefg/clip/SaltyAcceptableNostrilDendiFace-WlsRJJgfhXqfVkz5",
+   "login": "thegrefg",
+   "views": 109,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MotionlessSwissOrangePanicVis-s967Icz4isL0s_ud": {
+   "t": 1796419783.9353824,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con los VIPs de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/MotionlessSwissOrangePanicVis-s967Icz4isL0s_ud",
+   "login": "thegrefg",
+   "views": 109,
+   "duration": 58.1,
    "formato": "normal: sin cámara detectada"
   }
  }
