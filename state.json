@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MiniatureEagerNightingalePanicBasket-jaOgBRTteeiS77Jf": {
-   "t": 1795186022.0179508,
-   "streamer": "agustin51",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "Agustin51 suelta una charla surrealista que te hará reír",
-   "url": "https://www.twitch.tv/agustin51/clip/MiniatureEagerNightingalePanicBasket-jaOgBRTteeiS77Jf",
-   "login": "agustin51",
-   "views": 34,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "AssiduousCrepuscularTubersAMPEnergyCherry-cwu8EIv9mjdsMlxd": {
    "t": 1795186203.3970797,
    "streamer": "DjMaRiiO",
@@ -65314,7 +65301,8 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_TsundereJazzyStarTwitchRaid-3cgCidtQBzF8RBIQ",
-   "tiktok_t": 1796395398.702734
+   "tiktok_t": 1796395398.702734,
+   "tiktok_status": "publicado"
   },
   "OddEvilEagleDatBoi-YTRXaM9TB5DzTVT3": {
    "t": 1796395536.470746,
@@ -65327,6 +65315,19 @@
    "login": "vegetta777",
    "views": 30,
    "duration": 39.9,
+   "formato": "cara arriba"
+  },
+  "MiniatureInnocentHippoWholeWheat-GzObTede3ToFC5za": {
+   "t": 1796395691.689129,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Vegetta777 se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/MiniatureInnocentHippoWholeWheat-GzObTede3ToFC5za",
+   "login": "vegetta777",
+   "views": 30,
+   "duration": 59.9,
    "formato": "cara arriba"
   }
  }
