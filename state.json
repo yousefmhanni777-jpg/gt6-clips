@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SavoryPlainWrenchOMGScoots-ec_cvuhsBIyfAgqs": {
-   "t": 1795135713.2738352,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan busca oro en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SavoryPlainWrenchOMGScoots-ec_cvuhsBIyfAgqs",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 20.4
-  },
   "QuaintSeductiveTireTBTacoRight-Z3XSpxw7D9Gz6ji_": {
    "t": 1795135945.0308948,
    "streamer": "DjMaRiiO",
@@ -66639,6 +66627,44 @@
    "views": 3,
    "duration": 34.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "DistinctCloudyGoatFeelsBadMan-GgcZsgEdBLuUQgmJ": {
+   "t": 1796345532.7064967,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "TheGrefg se emociona con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/DistinctCloudyGoatFeelsBadMan-GgcZsgEdBLuUQgmJ",
+   "login": "thegrefg",
+   "views": 76,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureHelplessCrowTebowing-hxafzHzhu2mMBx_A": {
+   "t": 1796345605.8342266,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/MiniatureHelplessCrowTebowing-hxafzHzhu2mMBx_A",
+   "login": "thegrefg",
+   "views": 76,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyWonderfulJellyfishDatSheffy-4ksFV77bc_Nbnly2": {
+   "t": 1796345609.3322158,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ArtsyWonderfulJellyfishDatSheffy-4ksFV77bc_Nbnly2",
+   "login": "thegrefg",
+   "views": 76,
+   "duration": 30
   }
  }
 }
