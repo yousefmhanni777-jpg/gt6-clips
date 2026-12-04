@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AffluentInventiveNigiriSeemsGood-dETqIUiU_PhREAND": {
-   "t": 1795136833.347111,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO descubre un bug loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/AffluentInventiveNigiriSeemsGood-dETqIUiU_PhREAND",
-   "login": "djmariio",
-   "views": 161,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "MotionlessLovelyEelOSsloth-Tf41f0bX1uGMi7Cz": {
    "t": 1795136898.767191,
    "streamer": "DjMaRiiO",
@@ -66713,6 +66700,43 @@
    "login": "aldo_geo",
    "views": 71,
    "duration": 60
+  },
+  "DeliciousPiliableShrimpTwitchRaid-y5Iuj-VQ5owQq4D-": {
+   "t": 1796346463.5888882,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "Clip sin audio, no hay contenido",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DeliciousPiliableShrimpTwitchRaid-y5Iuj-VQ5owQq4D-",
+   "login": "juansguarnizo",
+   "views": 120,
+   "duration": 60
+  },
+  "ObeseArbitraryGerbilBudBlast-E6WETMroRfjSV0KH": {
+   "t": 1796346488.524113,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo: ¡Yo creo que sí!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ObeseArbitraryGerbilBudBlast-E6WETMroRfjSV0KH",
+   "login": "juansguarnizo",
+   "views": 120,
+   "duration": 17.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SavoryTameArtichokeCoolCat-ixGYeX-lPaujsdEf": {
+   "t": 1796346491.6281486,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SavoryTameArtichokeCoolCat-ixGYeX-lPaujsdEf",
+   "login": "juansguarnizo",
+   "views": 120,
+   "duration": 30
   }
  }
 }
