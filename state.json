@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HeartlessSecretiveVanillaCoolCat-1wp1pxUclbn5wAov": {
-   "t": 1795141320.8810418,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "AuronPlay enloquece con la tienda de GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/HeartlessSecretiveVanillaCoolCat-1wp1pxUclbn5wAov",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "SullenAmazingKangarooFutureMan-zUs2l25EB4dr4Wix": {
    "t": 1795141526.5912714,
    "streamer": "DjMaRiiO",
@@ -66916,6 +66903,43 @@
    "login": "aldo_geo",
    "views": 80,
    "duration": 60
+  },
+  "KindHyperBobaSeemsGood-zg40MC3396xse8J0": {
+   "t": 1796350980.4479392,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/KindHyperBobaSeemsGood-zg40MC3396xse8J0",
+   "login": "thegrefg",
+   "views": 95,
+   "duration": 30
+  },
+  "PolishedTsunderePigHassanChop-zP1QdFQWnUz_qNXt": {
+   "t": 1796351074.224009,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con C4 en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/PolishedTsunderePigHassanChop-zP1QdFQWnUz_qNXt",
+   "login": "thegrefg",
+   "views": 95,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SnappyMoldyWalletTBTacoLeft-VZSBePCupYmcuZ6L": {
+   "t": 1796351079.3105822,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/SnappyMoldyWalletTBTacoLeft-VZSBePCupYmcuZ6L",
+   "login": "thegrefg",
+   "views": 95,
+   "duration": 59.9
   }
  }
 }
