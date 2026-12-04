@@ -64734,6 +64734,31 @@
    "views": 66,
    "duration": 31.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "ToughAggressiveStorkNinjaGrumpy-tNV-f3uad3bBud2V": {
+   "t": 1796427511.3934512,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg habla de política y contenido explícito",
+   "url": "https://www.twitch.tv/thegrefg/clip/ToughAggressiveStorkNinjaGrumpy-tNV-f3uad3bBud2V",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 40
+  },
+  "SmoggySpinelessPlumageFrankerZ-SuZrUyqHwSVeIXZX": {
+   "t": 1796427535.2478306,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Roier se vuelve loco con el 'Upsi dupsi'!",
+   "url": "https://www.twitch.tv/roier/clip/SmoggySpinelessPlumageFrankerZ-SuZrUyqHwSVeIXZX",
+   "login": "roier",
+   "views": 66,
+   "duration": 25,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
