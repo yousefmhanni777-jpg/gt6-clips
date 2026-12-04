@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ArbitraryVenomousAxeTwitchRaid-sA97jdLFbMCVyKwh": {
-   "t": 1795144122.7841008,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin palabras: ¿qué pasó?",
-   "url": "https://www.twitch.tv/illojuan/clip/ArbitraryVenomousAxeTwitchRaid-sA97jdLFbMCVyKwh",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 21.9
-  },
   "AuspiciousAuspiciousNightingaleKappaClaus-y7o5S5Rb3Ony5Fwd": {
    "t": 1795144315.164085,
    "streamer": "IlloJuan",
@@ -67038,6 +67026,19 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/JollyBeautifulPidgeonArgieB8-RrT4bC56rQrJYY4O",
    "login": "aldo_geo",
    "views": 78,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EndearingProtectiveBorkRickroll-F-YydHMRU8R1O9mj": {
+   "t": 1796353946.4074135,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/EndearingProtectiveBorkRickroll-F-YydHMRU8R1O9mj",
+   "login": "thegrefg",
+   "views": 104,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
