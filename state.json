@@ -1,30 +1,5 @@
 {
  "processed": {
-  "PiercingEnergeticHyenaWutFace-5S7QAwPDFU6KAnZN": {
-   "t": 1795142625.9915102,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se rompe con una urgencia épica",
-   "url": "https://www.twitch.tv/illojuan/clip/PiercingEnergeticHyenaWutFace-5S7QAwPDFU6KAnZN",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SuperFlaccidLemurKappaPride-jnaMyLXgXgh5_Le_": {
-   "t": 1795142628.7109256,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin GTA",
-   "url": "https://www.twitch.tv/illojuan/clip/SuperFlaccidLemurKappaPride-jnaMyLXgXgh5_Le_",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 60
-  },
   "CuriousGenerousCheetahCorgiDerp-IQbUD9VoO63AkDiA": {
    "t": 1795143032.1528854,
    "streamer": "IlloJuan",
@@ -66989,6 +66964,30 @@
    "views": 83,
    "duration": 55.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "BenevolentAntediluvianCroissantRaccAttack-OAQkKuy2LBgZalv7": {
+   "t": 1796352432.1110528,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BenevolentAntediluvianCroissantRaccAttack-OAQkKuy2LBgZalv7",
+   "login": "thegrefg",
+   "views": 96,
+   "duration": 59.9
+  },
+  "CourteousAwkwardDolphinSeemsGood-YDdSKgt_pRx2bEw1": {
+   "t": 1796352435.4132903,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6: ¿qué pasa en el barrio?",
+   "url": "https://www.twitch.tv/thegrefg/clip/CourteousAwkwardDolphinSeemsGood-YDdSKgt_pRx2bEw1",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 30
   }
  }
 }
