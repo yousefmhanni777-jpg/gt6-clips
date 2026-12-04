@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlushingConfidentShieldSSSsss-6BIyRlsKc4vYLNNj": {
-   "t": 1795213661.0676084,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve \"Vaya Nabo\" en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BlushingConfidentShieldSSSsss-6BIyRlsKc4vYLNNj",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "MoldyHotGaurFutureMan-0a4eukpVlmglkh56": {
    "t": 1795213969.8662958,
    "streamer": "DjMaRiiO",
@@ -64825,6 +64812,31 @@
    "views": 113,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "PatientObliviousZebraBibleThump-KXnvInnEoCHJ79c8": {
+   "t": 1796423467.9322205,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Cristinini se vuelve loca en GTA 6 con Lucía",
+   "url": "https://www.twitch.tv/cristinini/clip/PatientObliviousZebraBibleThump-KXnvInnEoCHJ79c8",
+   "login": "cristinini",
+   "views": 27,
+   "duration": 50.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AliveScaryReindeerAMPEnergyCherry-CicFEKKVdAeylmMX": {
+   "t": 1796423470.466684,
+   "streamer": "Cristinini",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Cristinini grita al ser atropellada por camión",
+   "url": "https://www.twitch.tv/cristinini/clip/AliveScaryReindeerAMPEnergyCherry-CicFEKKVdAeylmMX",
+   "login": "cristinini",
+   "views": 27,
+   "duration": 25.4
   }
  }
 }
