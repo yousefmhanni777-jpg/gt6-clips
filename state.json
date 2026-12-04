@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FineLovelyAubergineImGlitch-cM81lCIxHSiAt1kb": {
-   "t": 1795187421.4434543,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin audio",
-   "url": "https://www.twitch.tv/djmariio/clip/FineLovelyAubergineImGlitch-cM81lCIxHSiAt1kb",
-   "login": "djmariio",
-   "views": 171,
-   "duration": 30
-  },
   "FaithfulRudeMarrowWOOP-vUqyA7Mtzt86vjBm": {
    "t": 1795187657.0199485,
    "streamer": "auronplay",
@@ -65390,6 +65378,32 @@
    "login": "vegetta777",
    "views": 55,
    "duration": 58,
+   "formato": "cara arriba"
+  },
+  "IncredulousApatheticCamelCmonBruh-FaXZBQcD151Opv6s": {
+   "t": 1796397190.359543,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 vive el robo más épico en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/IncredulousApatheticCamelCmonBruh-FaXZBQcD151Opv6s",
+   "login": "vegetta777",
+   "views": 55,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "CuteSmallMochaDoritosChip-tbFlcmiA9wgNoSAo": {
+   "t": 1796397210.340456,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "VEGETTA777 vive el robo más épico en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/CuteSmallMochaDoritosChip-tbFlcmiA9wgNoSAo",
+   "login": "vegetta777",
+   "views": 55,
+   "duration": 30,
    "formato": "cara arriba"
   }
  }
