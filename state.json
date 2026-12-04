@@ -67158,6 +67158,31 @@
    "login": "aldo_geo",
    "views": 79,
    "duration": 30
+  },
+  "MildDarkBatAllenHuhu-D0uBK14ZHraspk-J": {
+   "t": 1796357543.1228585,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a aliens en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/MildDarkBatAllenHuhu-D0uBK14ZHraspk-J",
+   "login": "aldo_geo",
+   "views": 82,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlindingDifficultMochaSpicyBoy-eUyc7gh7HCucF9IR": {
+   "t": 1796357546.6750114,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Mictia00 sin batería y charla confusa",
+   "url": "https://www.twitch.tv/mictia00/clip/BlindingDifficultMochaSpicyBoy-eUyc7gh7HCucF9IR",
+   "login": "mictia00",
+   "views": 27,
+   "duration": 47.8
   }
  }
 }
