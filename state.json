@@ -1,31 +1,5 @@
 {
  "processed": {
-  "EsteemedAlertWebTheRinger-TUyhkSD2OVUghtAJ": {
-   "t": 1795137311.923824,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el coche imposible",
-   "url": "https://www.twitch.tv/djmariio/clip/EsteemedAlertWebTheRinger-TUyhkSD2OVUghtAJ",
-   "login": "djmariio",
-   "views": 199,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SmokyTawdryKimchiGOWSkull-nyvG_XSeMHduY2-w": {
-   "t": 1795137349.27627,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "DjMaRiiO se queda sin coche en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SmokyTawdryKimchiGOWSkull-nyvG_XSeMHduY2-w",
-   "login": "djmariio",
-   "views": 199,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnjoyableAdorableBaconStoneLightning-Q-dlZKrNyMpSQJJI": {
    "t": 1795137595.4693139,
    "streamer": "DjMaRiiO",
@@ -66773,6 +66747,30 @@
    "login": "thegrefg",
    "views": 77,
    "duration": 59.9
+  },
+  "DirtyFunnyWalletStrawBeary-v9JfLx68IlUZfqLk": {
+   "t": 1796347013.3632336,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/DirtyFunnyWalletStrawBeary-v9JfLx68IlUZfqLk",
+   "login": "aldo_geo",
+   "views": 70,
+   "duration": 59.9
+  },
+  "RelatedAlluringNarwhalTBTacoLeft-R9e69fIcxuZ620o1": {
+   "t": 1796347016.2249455,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/RelatedAlluringNarwhalTBTacoLeft-R9e69fIcxuZ620o1",
+   "login": "aldo_geo",
+   "views": 70,
+   "duration": 58.2
   }
  }
 }
