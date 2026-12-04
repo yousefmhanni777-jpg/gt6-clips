@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MotionlessLovelyEelOSsloth-Tf41f0bX1uGMi7Cz": {
-   "t": 1795136898.767191,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6 y te deja sin palabras",
-   "url": "https://www.twitch.tv/djmariio/clip/MotionlessLovelyEelOSsloth-Tf41f0bX1uGMi7Cz",
-   "login": "djmariio",
-   "views": 161,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "EsteemedAlertWebTheRinger-TUyhkSD2OVUghtAJ": {
    "t": 1795137311.923824,
    "streamer": "DjMaRiiO",
@@ -66737,6 +66724,31 @@
    "login": "juansguarnizo",
    "views": 120,
    "duration": 30
+  },
+  "ResilientStylishRaccoonMcaT-QTr0FpTtoYTi6ya6": {
+   "t": 1796346603.0885983,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg habla del platino en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ResilientStylishRaccoonMcaT-QTr0FpTtoYTi6ya6",
+   "login": "thegrefg",
+   "views": 77,
+   "duration": 60
+  },
+  "EasyTangiblePepperoniTinyFace-IrKUndEtE2Qj7fpF": {
+   "t": 1796346681.1585436,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/EasyTangiblePepperoniTinyFace-IrKUndEtE2Qj7fpF",
+   "login": "aldo_geo",
+   "views": 70,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
