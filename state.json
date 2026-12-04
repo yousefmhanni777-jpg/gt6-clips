@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DreamyTangibleFlyArsonNoSexy-KsMJTtIodA5QCLH1": {
-   "t": 1795142248.888888,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Aterrizaje con estilo de AuronPlay",
-   "url": "https://www.twitch.tv/auronplay/clip/DreamyTangibleFlyArsonNoSexy-KsMJTtIodA5QCLH1",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30.5
-  },
   "PiercingEnergeticHyenaWutFace-5S7QAwPDFU6KAnZN": {
    "t": 1795142625.9915102,
    "streamer": "IlloJuan",
@@ -66952,6 +66940,30 @@
    "views": 81,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CourteousSneakyMacaroniPJSugar-uSddOgw8g3XUlFUU": {
+   "t": 1796351914.9887707,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg en GTA 6: ¿qué pasa?",
+   "url": "https://www.twitch.tv/thegrefg/clip/CourteousSneakyMacaroniPJSugar-uSddOgw8g3XUlFUU",
+   "login": "thegrefg",
+   "views": 92,
+   "duration": 60
+  },
+  "VictoriousTemperedBeaverRickroll-rfaxVAmc2yFM5kQP": {
+   "t": 1796351919.6085894,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona al desastre del disco duro",
+   "url": "https://www.twitch.tv/thegrefg/clip/VictoriousTemperedBeaverRickroll-rfaxVAmc2yFM5kQP",
+   "login": "thegrefg",
+   "views": 92,
+   "duration": 59.9
   }
  }
 }
