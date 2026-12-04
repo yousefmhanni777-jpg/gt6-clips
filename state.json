@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AuspiciousAuspiciousNightingaleKappaClaus-y7o5S5Rb3Ony5Fwd": {
-   "t": 1795144315.164085,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se borra el juego en 3 segundos",
-   "url": "https://www.twitch.tv/illojuan/clip/AuspiciousAuspiciousNightingaleKappaClaus-y7o5S5Rb3Ony5Fwd",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ColorfulPerfectCarabeefPogChamp-VJlhOO1rsY5tp5K-": {
    "t": 1795144557.3746228,
    "streamer": "auronplay",
@@ -67039,6 +67026,31 @@
    "url": "https://www.twitch.tv/thegrefg/clip/EndearingProtectiveBorkRickroll-F-YydHMRU8R1O9mj",
    "login": "thegrefg",
    "views": 104,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "JazzyAttractiveBaguetteSpicyBoy-mbGAhkEYeGS-WMSf": {
+   "t": 1796354053.5301292,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en GTA 6?",
+   "url": "https://www.twitch.tv/thegrefg/clip/JazzyAttractiveBaguetteSpicyBoy-mbGAhkEYeGS-WMSf",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 60
+  },
+  "FurtiveIcyCurryPeteZaroll-D1aAW1vLkanDYXGj": {
+   "t": 1796354134.5058234,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FurtiveIcyCurryPeteZaroll-D1aAW1vLkanDYXGj",
+   "login": "aldo_geo",
+   "views": 82,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
