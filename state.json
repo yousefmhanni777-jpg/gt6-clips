@@ -1,18 +1,5 @@
 {
  "processed": {
-  "OddStormyCarabeefJonCarnage--fTY1FJjWEpXnehH": {
-   "t": 1795143166.6241267,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Auronplay reacciona a GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/OddStormyCarabeefJonCarnage--fTY1FJjWEpXnehH",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 29,
-   "formato": "cara arriba"
-  },
   "BlueAgreeablePancakeSpicyBoy-MLgsmjPyHq69Jtdh": {
    "t": 1795143371.050405,
    "streamer": "IlloJuan",
@@ -67001,6 +66988,43 @@
    "login": "aldo_geo",
    "views": 83,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OddWiseOrangeLeeroyJenkins-jZ0cTi6N9OtYyVRC": {
+   "t": 1796352953.6732395,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona al final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/OddWiseOrangeLeeroyJenkins-jZ0cTi6N9OtYyVRC",
+   "login": "thegrefg",
+   "views": 94,
+   "duration": 59.9
+  },
+  "RefinedGlutenFreeGazelleRiPepperonis-Io-svshHYxZmOETO": {
+   "t": 1796352957.4382694,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/RefinedGlutenFreeGazelleRiPepperonis-Io-svshHYxZmOETO",
+   "login": "aldo_geo",
+   "views": 83,
+   "duration": 59.9
+  },
+  "CarefulAntsyCheesecakeStinkyCheese-OwKzyA5huhSldAuA": {
+   "t": 1796353008.7352395,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/CarefulAntsyCheesecakeStinkyCheese-OwKzyA5huhSldAuA",
+   "login": "aldo_geo",
+   "views": 83,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
