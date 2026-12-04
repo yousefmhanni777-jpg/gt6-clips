@@ -1,29 +1,5 @@
 {
  "processed": {
-  "SmoggyIcyCroquetteShadyLulu-xju0YT7jZvvsR1hD": {
-   "t": 1795148740.1891909,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz: ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/SmoggyIcyCroquetteShadyLulu-xju0YT7jZvvsR1hD",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
-  "FineConfidentGrasshopperNinjaGrumpy-zlUtgisFlPdqmDlw": {
-   "t": 1795148742.6043775,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/FineConfidentGrasshopperNinjaGrumpy-zlUtgisFlPdqmDlw",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "EnthusiasticFrigidBatChocolateRain-GUFj3J6KIvAtW3_2": {
    "t": 1795149156.3188589,
    "streamer": "auronplay",
@@ -67279,6 +67255,31 @@
    "login": "aldo_geo",
    "views": 74,
    "duration": 59.9
+  },
+  "UgliestHeadstrongPresidentBIRB-i72WlK8MKrwuqKMp": {
+   "t": 1796358409.588566,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/UgliestHeadstrongPresidentBIRB-i72WlK8MKrwuqKMp",
+   "login": "thegrefg",
+   "views": 79,
+   "duration": 59.9
+  },
+  "EsteemedCheerfulMageTTours-3J6aDj7M6u3vxaYC": {
+   "t": 1796358474.2249815,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/EsteemedCheerfulMageTTours-3J6aDj7M6u3vxaYC",
+   "login": "thegrefg",
+   "views": 79,
+   "duration": 53.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
