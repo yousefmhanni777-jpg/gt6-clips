@@ -1,32 +1,5 @@
 {
  "processed": {
-  "CarefulEncouragingAnacondaLitty-SYOfCD4xbhNjCteq": {
-   "t": 1795160527.1631992,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "AuronPlay descubre un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/CarefulEncouragingAnacondaLitty-SYOfCD4xbhNjCteq",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X": {
-   "t": 1795160529.0048814,
-   "streamer": "ohnePixel",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "¡OhnePixel descubre un bug épico en GTA 6!",
-   "url": "https://www.twitch.tv/ohnepixel/clip/InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X",
-   "login": "ohnepixel",
-   "views": 7625,
-   "duration": 25.6,
-   "lang": "en",
-   "title": "gta-6-text-bug"
-  },
   "ComfortableCleanGrasshopperHumbleLife-oGio8_o73z4dgCOf": {
    "t": 1795160836.848908,
    "streamer": "elcamacho24",
@@ -66816,6 +66789,20 @@
    "views": 2,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X": {
+   "t": 1796370208.352463,
+   "streamer": "ohnePixel",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Streamer ohnePixel descubre un bug épico en GTA 6",
+   "url": "https://www.twitch.tv/ohnepixel/clip/InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X",
+   "login": "ohnepixel",
+   "views": 9350,
+   "duration": 25.6,
+   "lang": "en",
+   "title": "gta-6-text-bug"
   }
  }
 }
