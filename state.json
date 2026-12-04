@@ -1,17 +1,5 @@
 {
  "processed": {
-  "RoughDullToadPogChamp-1C2egSF8kjNsYsOX": {
-   "t": 1795145746.7210994,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada épico ni gracioso",
-   "url": "https://www.twitch.tv/djmariio/clip/RoughDullToadPogChamp-1C2egSF8kjNsYsOX",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
   "EnchantingHyperBubbleteaMingLee-1Rzez2Mclo8ezK0g": {
    "t": 1795145806.9605963,
    "streamer": "IlloJuan",
@@ -67091,6 +67079,19 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/VictoriousBombasticPastaRickroll-82xZXhJDXxdc0mNd",
    "login": "aldo_geo",
    "views": 77,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DrabFuriousMacaroniHoneyBadger-9WoSiPqDGPFm0qqs": {
+   "t": 1796355456.5783992,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/DrabFuriousMacaroniHoneyBadger-9WoSiPqDGPFm0qqs",
+   "login": "aldo_geo",
+   "views": 84,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
