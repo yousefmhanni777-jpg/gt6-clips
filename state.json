@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ArtisticSarcasticSquirrelOSsloth-pklXEbMytEoYfJf8": {
-   "t": 1795217574.662526,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius sin palabras en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ArtisticSarcasticSquirrelOSsloth-pklXEbMytEoYfJf8",
-   "login": "rubius",
-   "views": 11,
-   "duration": 30
-  },
   "SucculentPlumpGoatCeilingCat-QQo18AoyVtkPkSam": {
    "t": 1795217639.1822789,
    "streamer": "auronplay",
@@ -64733,6 +64721,19 @@
    "login": "cristinini",
    "views": 26,
    "duration": 21.7
+  },
+  "SlipperyBelovedCheesecakePraiseIt-BozXSM0LT9kMX_GC": {
+   "t": 1796427268.0512874,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Roier vive un día promedio en LATAM",
+   "url": "https://www.twitch.tv/roier/clip/SlipperyBelovedCheesecakePraiseIt-BozXSM0LT9kMX_GC",
+   "login": "roier",
+   "views": 65,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
