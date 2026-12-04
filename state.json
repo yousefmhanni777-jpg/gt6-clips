@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ProudPluckyJamPeteZarollTie-0QLIEfnuQ5-WBbQ8": {
-   "t": 1795208166.011404,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sorprende con escena inesperada",
-   "url": "https://www.twitch.tv/djmariio/clip/ProudPluckyJamPeteZarollTie-0QLIEfnuQ5-WBbQ8",
-   "login": "djmariio",
-   "views": 173,
-   "duration": 60
-  },
-  "SwissBrightCobraBCWarrior-ZoXkRjCP5EAIHIQg": {
-   "t": 1795208255.5958781,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con este momento épico",
-   "url": "https://www.twitch.tv/djmariio/clip/SwissBrightCobraBCWarrior-ZoXkRjCP5EAIHIQg",
-   "login": "djmariio",
-   "views": 173,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "RelatedBlitheTildeJKanStyle-FadLzJdnukO7hFRy": {
    "t": 1795208596.858442,
    "streamer": "DjMaRiiO",
@@ -64648,6 +64623,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 29.9
+  },
+  "CogentTentativeSowSoonerLater-J9wuf-ICZlKWxMgP": {
+   "t": 1796417874.7563477,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/CogentTentativeSowSoonerLater-J9wuf-ICZlKWxMgP",
+   "login": "thegrefg",
+   "views": 100,
+   "duration": 59.9
   }
  }
 }
