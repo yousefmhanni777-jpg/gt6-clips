@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SuperRefinedMageShadyLulu-MgB9q6yAiugTBPwH": {
-   "t": 1795147142.6066287,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Auronplay reacciona a GTA 6 con furia",
-   "url": "https://www.twitch.tv/auronplay/clip/SuperRefinedMageShadyLulu-MgB9q6yAiugTBPwH",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "PlumpCooperativePuffinOneHand-KowbYs4GrqY8GL2f": {
    "t": 1795147249.5439198,
    "streamer": "juansguarnizo",
@@ -67169,6 +67156,19 @@
    "login": "aldo_geo",
    "views": 78,
    "duration": 45.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "InexpensiveWiseSashimiGOWSkull-XTRoCaKmdnMGzH14": {
+   "t": 1796356867.8416023,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6: ¿Qué pasa?",
+   "url": "https://www.twitch.tv/thegrefg/clip/InexpensiveWiseSashimiGOWSkull-XTRoCaKmdnMGzH14",
+   "login": "thegrefg",
+   "views": 15,
+   "duration": 14.6,
    "formato": "normal: sin cámara detectada"
   }
  }
