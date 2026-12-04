@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StormyAntediluvianOcelotVoteYea-OIgHoQJOtdVPS9CZ": {
-   "t": 1795141795.0990255,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6: ¡Esto es una locura!",
-   "url": "https://www.twitch.tv/illojuan/clip/StormyAntediluvianOcelotVoteYea-OIgHoQJOtdVPS9CZ",
-   "login": "illojuan",
-   "views": 7,
-   "duration": 25,
-   "formato": "normal: sin cámara detectada"
-  },
   "UglyAnnoyingDiamondBatChest-5hvWIwgmdLqvmH9t": {
    "t": 1795142043.8796227,
    "streamer": "IlloJuan",
@@ -66952,6 +66939,32 @@
    "login": "thegrefg",
    "views": 96,
    "duration": 59.9
+  },
+  "SmellyObliqueWaffleAMPTropPunch-wlM4ePhAPoa7r1QM": {
+   "t": 1796351598.7639048,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al nuevo GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SmellyObliqueWaffleAMPTropPunch-wlM4ePhAPoa7r1QM",
+   "login": "aldo_geo",
+   "views": 81,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PopularSucculentDeerAMPEnergyCherry-fP2sDCqxiq2OId2A": {
+   "t": 1796351700.3332245,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/PopularSucculentDeerAMPEnergyCherry-fP2sDCqxiq2OId2A",
+   "login": "aldo_geo",
+   "views": 81,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
