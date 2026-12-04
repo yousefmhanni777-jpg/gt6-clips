@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SmallSplendidCheesecakePMSTwin-4Gayy-qw56Cr6rMo": {
-   "t": 1795135173.633564,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el 'brr' en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SmallSplendidCheesecakePMSTwin-4Gayy-qw56Cr6rMo",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SmellyMistyTarsierTebowing-MBYtAX58sJ_v3HZ8": {
-   "t": 1795135175.7586474,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "¿Qué pasó en GTA 6? 🤔",
-   "url": "https://www.twitch.tv/illojuan/clip/SmellyMistyTarsierTebowing-MBYtAX58sJ_v3HZ8",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 18
-  },
   "PoorBelovedStinkbugBibleThump-fVDSZah2-A9KjyY3": {
    "t": 1795135607.403252,
    "streamer": "DjMaRiiO",
@@ -66589,6 +66564,43 @@
    "login": "thegrefg",
    "views": 75,
    "duration": 33.4
+  },
+  "FitCharmingDragonfruitSoBayed-W3dLw-K0M-3hlwPw": {
+   "t": 1796344949.1020193,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "clip 3",
+   "url": "https://www.twitch.tv/thegrefg/clip/FitCharmingDragonfruitSoBayed-W3dLw-K0M-3hlwPw",
+   "login": "thegrefg",
+   "views": 72,
+   "duration": 17.7
+  },
+  "BovineDarlingLionHeyGirl-DPY0heEyhLGQ51SQ": {
+   "t": 1796345006.6129558,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6 en 60 FPS",
+   "url": "https://www.twitch.tv/thegrefg/clip/BovineDarlingLionHeyGirl-DPY0heEyhLGQ51SQ",
+   "login": "thegrefg",
+   "views": 72,
+   "duration": 47.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbnegateHungryAlbatrossPanicBasket-5odibRjKW2uWim3P": {
+   "t": 1796345009.872751,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo muestra su moda en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AbnegateHungryAlbatrossPanicBasket-5odibRjKW2uWim3P",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 60
   }
  }
 }
