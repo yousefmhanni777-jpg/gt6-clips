@@ -1,29 +1,5 @@
 {
  "processed": {
-  "StrongPatientHornetWholeWheat-IGNzv8ihWDjn7lmj": {
-   "t": 1795152304.4082327,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Nunca le hagan eso a una abuelita",
-   "url": "https://www.twitch.tv/auronplay/clip/StrongPatientHornetWholeWheat-IGNzv8ihWDjn7lmj",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 60
-  },
-  "FlaccidConcernedHedgehogVoHiYo-xQRDtxr6LIqZnKSf": {
-   "t": 1795152306.268568,
-   "streamer": "ElMariana",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "ElMariana comparte su sticker de Valdo",
-   "url": "https://www.twitch.tv/elmariana/clip/FlaccidConcernedHedgehogVoHiYo-xQRDtxr6LIqZnKSf",
-   "login": "elmariana",
-   "views": 4,
-   "duration": 15.5
-  },
   "ShyOilyArmadilloArsonNoSexy--OQTCl3MnZBxD2EU": {
    "t": 1795152813.4402697,
    "streamer": "PattyMeza",
@@ -67192,6 +67168,31 @@
    "views": 73,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ThoughtfulRichRaccoon4Head-adomsG6nl5TJrF32": {
+   "t": 1796362086.295749,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Mictia00 reacciona a GTA 6 con comentarios locos",
+   "url": "https://www.twitch.tv/mictia00/clip/ThoughtfulRichRaccoon4Head-adomsG6nl5TJrF32",
+   "login": "mictia00",
+   "views": 25,
+   "duration": 47.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "InspiringLitigiousLorisAMPTropPunch-kdcVOuIb5MGD08d2": {
+   "t": 1796362089.277357,
+   "streamer": "jennsanli",
+   "status": "descartado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "Jennsanli pierde la buena onda en GTA6",
+   "url": "https://www.twitch.tv/jennsanli/clip/InspiringLitigiousLorisAMPTropPunch-kdcVOuIb5MGD08d2",
+   "login": "jennsanli",
+   "views": 40,
+   "duration": 30
   }
  }
 }
