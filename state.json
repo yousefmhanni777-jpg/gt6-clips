@@ -1,12 +1,5 @@
 {
  "processed": {
-  "TenderClearSalmonStoneLightning-ud5gdIir69PLlqUP": {
-   "t": 1795207575.5421417,
-   "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 3,
-   "error": "Telegram: 504 {\"ok\":false,\"error_code\":504,\"description\":\"Gateway Timeout\"}"
-  },
   "HardEasyArugulaM4xHeh-6AhHIMhLyQUPKTsC": {
    "t": 1795207992.652368,
    "streamer": "DjMaRiiO",
@@ -64630,6 +64623,32 @@
    "login": "thegrefg",
    "views": 96,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HappyColorfulMomWTRuck-NbnQJMnT5BWt8OJl": {
+   "t": 1796417295.7242327,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se moja en GTA 6 😂",
+   "url": "https://www.twitch.tv/illojuan/clip/HappyColorfulMomWTRuck-NbnQJMnT5BWt8OJl",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AgileJollyAntelopeKappaWealth-5DEM6Wr8P8XM30ZB": {
+   "t": 1796417345.906367,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan descubre las minas en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AgileJollyAntelopeKappaWealth-5DEM6Wr8P8XM30ZB",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
