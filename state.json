@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AffluentAttractiveRutabagaSeemsGood-u-B3D07JJ5cgvOnr": {
-   "t": 1795215440.1732204,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa en GTA 6? 🤔",
-   "url": "https://www.twitch.tv/illojuan/clip/AffluentAttractiveRutabagaSeemsGood-u-B3D07JJ5cgvOnr",
-   "login": "illojuan",
-   "views": 8,
-   "duration": 20.4
-  },
   "GrossAdorableMinkDeIlluminati-C5Sk5MqX26D5daT0": {
    "t": 1795215808.2975113,
    "streamer": "IlloJuan",
@@ -64798,6 +64786,19 @@
    "views": 48,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "KindAlluringPuppyHumbleLife-EtpIUKP1QNn7SqxP": {
+   "t": 1796425201.8093827,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Deusamir sufre una trolleada monumental",
+   "url": "https://www.twitch.tv/deusamir/clip/KindAlluringPuppyHumbleLife-EtpIUKP1QNn7SqxP",
+   "login": "deusamir",
+   "views": 21,
+   "duration": 60,
+   "formato": "cara arriba"
   }
  }
 }
