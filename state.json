@@ -64773,7 +64773,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AntediluvianLachrymoseSlothDxCat-vagyvr59oMJ3rjoj",
-   "tiktok_t": 1796422686.6148908
+   "tiktok_t": 1796422686.6148908,
+   "tiktok_status": "publicado"
   },
   "ColdbloodedMildNarwhalWTRuck-vOJF1hAAI7xp2MVE": {
    "t": 1796422796.6775994,
@@ -64798,6 +64799,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60
+  },
+  "IronicPerfectSnakeResidentSleeper-RASRFSOEj519Z6UV": {
+   "t": 1796422986.8775554,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/IronicPerfectSnakeResidentSleeper-RASRFSOEj519Z6UV",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
