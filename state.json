@@ -66807,6 +66807,30 @@
    "login": "aldo_geo",
    "views": 68,
    "duration": 60
+  },
+  "RelatedUninterestedNoodleRuleFive-lPKFYNW-7LnvXj5b": {
+   "t": 1796347423.9195478,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/RelatedUninterestedNoodleRuleFive-lPKFYNW-7LnvXj5b",
+   "login": "thegrefg",
+   "views": 79,
+   "duration": 60
+  },
+  "DarkDeadGrassDeIlluminati-YLtXe-ctR1QxxSpq": {
+   "t": 1796347428.3951101,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aún no entendemos lo que dijo aldo_geo",
+   "url": "https://www.twitch.tv/aldo_geo/clip/DarkDeadGrassDeIlluminati-YLtXe-ctR1QxxSpq",
+   "login": "aldo_geo",
+   "views": 68,
+   "duration": 60
   }
  }
 }
