@@ -1,33 +1,5 @@
 {
  "processed": {
-  "FunFlaccidPizzaCorgiDerp-WJ-NDPSTLzGuwnBD": {
-   "t": 1795214994.3561614,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve loco con la papaya",
-   "url": "https://www.twitch.tv/rubius/clip/FunFlaccidPizzaCorgiDerp-WJ-NDPSTLzGuwnBD",
-   "login": "rubius",
-   "views": 34,
-   "duration": 35.7,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_FunFlaccidPizzaCorgiDerp-WJ-NDPSTLzGuwnBD",
-   "tiktok_t": 1795214933.6211088,
-   "tiktok_status": "publicado"
-  },
-  "SavorySpineyHumanCoolStoryBro-qUgxIV-nv-cvH4QM": {
-   "t": 1795214998.5752609,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius solo charla en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/SavorySpineyHumanCoolStoryBro-qUgxIV-nv-cvH4QM",
-   "login": "rubius",
-   "views": 5,
-   "duration": 59
-  },
   "SweetCredulousCrowNerfRedBlaster-WarGLhhN6lR-9g3P": {
    "t": 1795215334.101763,
    "streamer": "Rubius",
@@ -64826,6 +64798,19 @@
    "views": 23,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "CuriousAlertKittenDatSheffy-HU2z4zy-jsbNo-Ci": {
+   "t": 1796424728.1832156,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se desahoga con la descarga de GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/CuriousAlertKittenDatSheffy-HU2z4zy-jsbNo-Ci",
+   "login": "roier",
+   "views": 48,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
