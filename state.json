@@ -19,32 +19,6 @@
    "tries": 3,
    "error": "Telegram: 504 {\"ok\":false,\"error_code\":504,\"description\":\"Gateway Timeout\"}"
   },
-  "AwkwardSmallTrollYee-B6oPQCB0bW707bai": {
-   "t": 1795206524.2502227,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "SI LE DIO EL RELOJ",
-   "url": "https://www.twitch.tv/djmariio/clip/AwkwardSmallTrollYee-B6oPQCB0bW707bai",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 15.8
-  },
-  "RockyNurturingDiscCopyThis-webUARxIwUcSOFfb": {
-   "t": 1795206526.717957,
-   "streamer": "Douglassola",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Douglassola descubre el primer bug de GTA 6",
-   "url": "https://www.twitch.tv/douglassola/clip/RockyNurturingDiscCopyThis-webUARxIwUcSOFfb",
-   "login": "douglassola",
-   "views": 1248,
-   "duration": 18.3,
-   "lang": "pt",
-   "title": "primeiro bug no gta6?"
-  },
   "JoyousBusyDunlinUnSane-WtcFBDLGVFKh-Fj2": {
    "t": 1795206939.6978421,
    "streamer": "DjMaRiiO",
@@ -64644,6 +64618,18 @@
    "views": 81,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "GlutenFreeAffluentBearGrammarKing-VKHYYCd7vfBDGNsC": {
+   "t": 1796416229.0782816,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg inicia GTA 6 sin nada destacado",
+   "url": "https://www.twitch.tv/thegrefg/clip/GlutenFreeAffluentBearGrammarKing-VKHYYCd7vfBDGNsC",
+   "login": "thegrefg",
+   "views": 94,
+   "duration": 30
   }
  }
 }
