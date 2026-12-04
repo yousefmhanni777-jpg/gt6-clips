@@ -1,31 +1,5 @@
 {
  "processed": {
-  "MuddyGrotesqueSnailItsBoshyTime-h3CosegGOYlVUAxa": {
-   "t": 1795148402.7310085,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve fan de la policía en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/MuddyGrotesqueSnailItsBoshyTime-h3CosegGOYlVUAxa",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "TubularUnsightlyPuffinOneHand-vIIqmB02tp8ch8ec": {
-   "t": 1795148428.4432335,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Auron baila con una abuela",
-   "url": "https://www.twitch.tv/auronplay/clip/TubularUnsightlyPuffinOneHand-vIIqmB02tp8ch8ec",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "SmoggyIcyCroquetteShadyLulu-xju0YT7jZvvsR1hD": {
    "t": 1795148740.1891909,
    "streamer": "DjMaRiiO",
@@ -67243,6 +67217,31 @@
    "login": "auronplay",
    "views": 2,
    "duration": 34.1
+  },
+  "LuckyCarelessPepperoniRalpherZ-t0nePUZQ47KO7r4g": {
+   "t": 1796358115.5623481,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "TheGrefg revela secretos de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/LuckyCarelessPepperoniRalpherZ-t0nePUZQ47KO7r4g",
+   "login": "thegrefg",
+   "views": 80,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StupidBlushingFlyVoteYea-XU8oXlqaZU4Aa4w4": {
+   "t": 1796358117.508076,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo sin voz, ¿qué pasa?",
+   "url": "https://www.twitch.tv/aldo_geo/clip/StupidBlushingFlyVoteYea-XU8oXlqaZU4Aa4w4",
+   "login": "aldo_geo",
+   "views": 76,
+   "duration": 60
   }
  }
 }
