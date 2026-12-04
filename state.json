@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy": {
-   "t": 1795164199.3651528,
-   "streamer": "KaiCenat",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Kai Cenat reacciona a GTA 6",
-   "url": "https://www.twitch.tv/kaicenat/clip/CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy",
-   "login": "kaicenat",
-   "views": 2718,
-   "duration": 30
-  },
   "SpeedyGlutenFreeReindeerMcaT-0k9_I-_v5SJUDyaT": {
    "t": 1795164499.4947035,
    "streamer": "stableronaldo",
@@ -66615,6 +66603,20 @@
    "duration": 30,
    "lang": "en",
    "title": "WTF"
+  },
+  "CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy": {
+   "t": 1796373836.2329385,
+   "streamer": "KaiCenat",
+   "status": "guardado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Kai Cenat reacciona sorprendido a GTA 6",
+   "url": "https://www.twitch.tv/kaicenat/clip/CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy",
+   "login": "kaicenat",
+   "views": 7978,
+   "duration": 30,
+   "lang": "en",
+   "title": "HEY WTF YOOO!"
   }
  }
 }
