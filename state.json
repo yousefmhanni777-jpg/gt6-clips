@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ExuberantPerfectHeronDeIlluminati-hZWvvo7PcXR0NVZk": {
-   "t": 1795139712.5501726,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO intenta robar el paquete a la poli",
-   "url": "https://www.twitch.tv/djmariio/clip/ExuberantPerfectHeronDeIlluminati-hZWvvo7PcXR0NVZk",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 44.4,
-   "formato": "cara arriba"
-  },
   "FaithfulPiercingRuffWOOP-DxZsI5ymbKcerFxd": {
    "t": 1795139969.4064493,
    "streamer": "auronplay",
@@ -66843,6 +66830,43 @@
    "login": "aldo_geo",
    "views": 83,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OilyMistyLeopardRaccAttack-UN2Ckw56iXTGSQwH": {
+   "t": 1796349474.964014,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg suelta un discurso explosivo en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/OilyMistyLeopardRaccAttack-UN2Ckw56iXTGSQwH",
+   "login": "thegrefg",
+   "views": 90,
+   "duration": 59.9
+  },
+  "OriginalFuriousWoodcockChocolateRain-WH5Dx4n6IfCd4rNp": {
+   "t": 1796349477.9548883,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/OriginalFuriousWoodcockChocolateRain-WH5Dx4n6IfCd4rNp",
+   "login": "aldo_geo",
+   "views": 78,
+   "duration": 59.9
+  },
+  "BitterEnticingFriseeDendiFace-YPUbxkpeP1m_imtE": {
+   "t": 1796349565.6253138,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al huevo en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BitterEnticingFriseeDendiFace-YPUbxkpeP1m_imtE",
+   "login": "aldo_geo",
+   "views": 78,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
