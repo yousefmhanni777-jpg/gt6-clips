@@ -1,30 +1,5 @@
 {
  "processed": {
-  "DarkBlindingPeafowlPrimeMe-TjR7xSemJjoqWM_C": {
-   "t": 1795147959.357703,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO pierde la cabeza con Donnie",
-   "url": "https://www.twitch.tv/djmariio/clip/DarkBlindingPeafowlPrimeMe-TjR7xSemJjoqWM_C",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "OptimisticAffluentEggplantPRChase-YSR4Nz3nEfA8ngUe": {
-   "t": 1795147962.2035272,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/OptimisticAffluentEggplantPRChase-YSR4Nz3nEfA8ngUe",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
   "MuddyGrotesqueSnailItsBoshyTime-h3CosegGOYlVUAxa": {
    "t": 1795148402.7310085,
    "streamer": "DjMaRiiO",
@@ -67183,6 +67158,30 @@
    "login": "mictia00",
    "views": 27,
    "duration": 47.8
+  },
+  "BadKindSangDuDudu-pN7UNslgKeoxumYZ": {
+   "t": 1796357683.4637136,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin sentido en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BadKindSangDuDudu-pN7UNslgKeoxumYZ",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 59.9
+  },
+  "AssiduousAltruisticEelDatBoi-1R4BSXpfeH1q-eCl": {
+   "t": 1796357686.1001701,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AssiduousAltruisticEelDatBoi-1R4BSXpfeH1q-eCl",
+   "login": "aldo_geo",
+   "views": 82,
+   "duration": 60
   }
  }
 }
