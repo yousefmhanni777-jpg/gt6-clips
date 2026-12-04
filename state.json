@@ -1,31 +1,5 @@
 {
  "processed": {
-  "FancyPiliableMushroomPipeHype-dvBlIOXmlOvcGqpR": {
-   "t": 1795218075.9402275,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius prueba el caballito infinito en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/FancyPiliableMushroomPipeHype-dvBlIOXmlOvcGqpR",
-   "login": "rubius",
-   "views": 6,
-   "duration": 22,
-   "formato": "cara arriba"
-  },
-  "UglyAmusedHedgehogLitFam-QsFSFPW6uxbykh6k": {
-   "t": 1795218121.4084952,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a la jugada más loca",
-   "url": "https://www.twitch.tv/rubius/clip/UglyAmusedHedgehogLitFam-QsFSFPW6uxbykh6k",
-   "login": "rubius",
-   "views": 6,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6": {
    "t": 1795218457.1416264,
    "streamer": "Rubius",
@@ -64758,6 +64732,19 @@
    "login": "roier",
    "views": 66,
    "duration": 25,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PiercingAwkwardDogPRChase-9MUCJ-FzAgQYemk9": {
+   "t": 1796427768.9814665,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Cristinini grita al morir en GTA 6",
+   "url": "https://www.twitch.tv/cristinini/clip/PiercingAwkwardDogPRChase-9MUCJ-FzAgQYemk9",
+   "login": "cristinini",
+   "views": 26,
+   "duration": 23.6,
    "formato": "normal: sin cámara detectada"
   }
  }
