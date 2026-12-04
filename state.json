@@ -1,24 +1,5 @@
 {
  "processed": {
-  "MotionlessEmpathicTermiteWOOP-m8JkwVH3JyuP_lrp": {
-   "t": 1795210833.7249374,
-   "streamer": "Rubius",
-   "status": "error",
-   "tries": 1,
-   "error": "Telegram: 504 {\"ok\":false,\"error_code\":504,\"description\":\"Gateway Timeout\"}"
-  },
-  "KathishCourageousAyeayeTF2John-pzkRxkSdhoZJtFvH": {
-   "t": 1795210960.7569904,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin audio",
-   "url": "https://www.twitch.tv/djmariio/clip/KathishCourageousAyeayeTF2John-pzkRxkSdhoZJtFvH",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
   "FurtiveOddShrewFeelsBadMan-9dUfGJqf9mI7rRkL": {
    "t": 1795211480.251022,
    "streamer": "IlloJuan",
@@ -64755,6 +64736,19 @@
    "login": "thegrefg",
    "views": 108,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PrettiestHeadstrongSalamanderYouWHY-tHJ4kfF9mdOFOE4L": {
+   "t": 1796420679.3564255,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con YIMI 123",
+   "url": "https://www.twitch.tv/thegrefg/clip/PrettiestHeadstrongSalamanderYouWHY-tHJ4kfF9mdOFOE4L",
+   "login": "thegrefg",
+   "views": 106,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
