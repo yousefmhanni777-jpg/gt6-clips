@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PlumpCooperativePuffinOneHand-KowbYs4GrqY8GL2f": {
-   "t": 1795147249.5439198,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "JuanSguarnizo reacciona sin nada notable",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/PlumpCooperativePuffinOneHand-KowbYs4GrqY8GL2f",
-   "login": "juansguarnizo",
-   "views": 229,
-   "duration": 29.9
-  },
   "ResolutePiercingBobaPogChamp-RQYsg8y_X86ItcaD": {
    "t": 1795147512.171125,
    "streamer": "juansguarnizo",
@@ -67169,6 +67157,19 @@
    "login": "thegrefg",
    "views": 15,
    "duration": 14.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HappyHardSowStinkyCheese-mITm1B5uuuz7I71l": {
+   "t": 1796357051.4860666,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a GTA 6 con locura",
+   "url": "https://www.twitch.tv/aldo_geo/clip/HappyHardSowStinkyCheese-mITm1B5uuuz7I71l",
+   "login": "aldo_geo",
+   "views": 79,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
