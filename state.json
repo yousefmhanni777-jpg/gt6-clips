@@ -67182,6 +67182,43 @@
    "login": "aldo_geo",
    "views": 82,
    "duration": 60
+  },
+  "DarkTenaciousOctopusRitzMitz-Y-JVNnKInzEsZISW": {
+   "t": 1796357860.500452,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/DarkTenaciousOctopusRitzMitz-Y-JVNnKInzEsZISW",
+   "login": "thegrefg",
+   "views": 81,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CalmBoringPlumberRuleFive-7G-O6InPsEXjX4LH": {
+   "t": 1796357864.682728,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg solo habla de su horario",
+   "url": "https://www.twitch.tv/thegrefg/clip/CalmBoringPlumberRuleFive-7G-O6InPsEXjX4LH",
+   "login": "thegrefg",
+   "views": 81,
+   "duration": 60
+  },
+  "FrailGrossCormorantTheThing-FkW2nRUA3ED9wkVm": {
+   "t": 1796357867.1077268,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FrailGrossCormorantTheThing-FkW2nRUA3ED9wkVm",
+   "login": "aldo_geo",
+   "views": 79,
+   "duration": 59.9
   }
  }
 }
