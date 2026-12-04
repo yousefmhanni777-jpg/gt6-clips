@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EnchantingHyperBubbleteaMingLee-1Rzez2Mclo8ezK0g": {
-   "t": 1795145806.9605963,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al delfín en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/EnchantingHyperBubbleteaMingLee-1Rzez2Mclo8ezK0g",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 34,
-   "formato": "normal: sin cámara detectada"
-  },
   "PricklyFrigidAniseSoonerLater-FR-5iL_nCYw4DoTf": {
    "t": 1795146166.5010846,
    "streamer": "auronplay",
@@ -67093,6 +67080,19 @@
    "login": "aldo_geo",
    "views": 84,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ModernGiftedSparrowShazBotstix-C4GDf1oUMZviYMVN": {
+   "t": 1796355640.7806315,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ModernGiftedSparrowShazBotstix-C4GDf1oUMZviYMVN",
+   "login": "aldo_geo",
+   "views": 78,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
