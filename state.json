@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PlausibleAbstemiousSushiUWot-3sEvWPUJugtux74b": {
-   "t": 1795136274.5520217,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a su primer asalto en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PlausibleAbstemiousSushiUWot-3sEvWPUJugtux74b",
-   "login": "djmariio",
-   "views": 24,
-   "duration": 15.6,
-   "formato": "cara arriba"
-  },
   "TsundereEncouragingOpossumSpicyBoy-IAynJd1H-dpr4xLX": {
    "t": 1795136403.8018768,
    "streamer": "DjMaRiiO",
@@ -66688,6 +66675,43 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/MagnificentBovineCodGrammarKing-eHfKRUxsuJLZO3ke",
    "login": "juansguarnizo",
    "views": 114,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "NimbleBoldRatSSSsss-XxP747TmzsEV6Asl": {
+   "t": 1796345985.444569,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg habla de cardio en GTA6",
+   "url": "https://www.twitch.tv/thegrefg/clip/NimbleBoldRatSSSsss-XxP747TmzsEV6Asl",
+   "login": "thegrefg",
+   "views": 78,
+   "duration": 60
+  },
+  "PuzzledCuriousMarjoramUncleNox-pndSaqpPws09PRut": {
+   "t": 1796345991.1544614,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/PuzzledCuriousMarjoramUncleNox-pndSaqpPws09PRut",
+   "login": "thegrefg",
+   "views": 78,
+   "duration": 59.9
+  },
+  "PopularFlirtyAlpacaCeilingCat-L1pF9snNJyUnEpey": {
+   "t": 1796346069.9495325,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/PopularFlirtyAlpacaCeilingCat-L1pF9snNJyUnEpey",
+   "login": "aldo_geo",
+   "views": 70,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
