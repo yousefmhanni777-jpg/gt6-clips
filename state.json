@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlazingSuaveFriesKeyboardCat-qxOgY3jM5o3VVBv7": {
-   "t": 1795187315.4287672,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 8,
-   "cat": "epico",
-   "hook": "¡DjMaRiiO arrasa en su carrera de GTA 6!",
-   "url": "https://www.twitch.tv/djmariio/clip/BlazingSuaveFriesKeyboardCat-qxOgY3jM5o3VVBv7",
-   "login": "djmariio",
-   "views": 171,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
   "FineLovelyAubergineImGlitch-cM81lCIxHSiAt1kb": {
    "t": 1795187421.4434543,
    "streamer": "DjMaRiiO",
@@ -65379,6 +65366,31 @@
    "login": "vegetta777",
    "views": 54,
    "duration": 30
+  },
+  "DiligentComfortableSharkWow-U3WaNJUGycnrnqzV": {
+   "t": 1796397002.7260485,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 grita sin parar en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/DiligentComfortableSharkWow-U3WaNJUGycnrnqzV",
+   "login": "vegetta777",
+   "views": 55,
+   "duration": 30
+  },
+  "FrozenApatheticCakePJSugar-mlj1Pj2CMq4eqYl1": {
+   "t": 1796397048.4622025,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 vive el robo más épico en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/FrozenApatheticCakePJSugar-mlj1Pj2CMq4eqYl1",
+   "login": "vegetta777",
+   "views": 55,
+   "duration": 58,
+   "formato": "cara arriba"
   }
  }
 }
