@@ -1,30 +1,5 @@
 {
  "processed": {
-  "DullTrustworthyRaisinBabyRage-KkUIM4ROaLZJlG-8": {
-   "t": 1795146777.639891,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan borra juegos en el ciber",
-   "url": "https://www.twitch.tv/illojuan/clip/DullTrustworthyRaisinBabyRage-KkUIM4ROaLZJlG-8",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 37.7
-  },
-  "EntertainingTemperedWolverineRuleFive-vRVN588RUa-eBB_2": {
-   "t": 1795146808.6227503,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo grita al descubrir GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/EntertainingTemperedWolverineRuleFive-vRVN588RUa-eBB_2",
-   "login": "juansguarnizo",
-   "views": 235,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SuperRefinedMageShadyLulu-MgB9q6yAiugTBPwH": {
    "t": 1795147142.6066287,
    "streamer": "auronplay",
@@ -67144,6 +67119,43 @@
    "login": "thegrefg",
    "views": 84,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DeliciousFamousBoarGivePLZ-2lggZGIVNDsYG3bH": {
+   "t": 1796356433.2953846,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg en GTA 6: ¡Misión de rastreo!",
+   "url": "https://www.twitch.tv/thegrefg/clip/DeliciousFamousBoarGivePLZ-2lggZGIVNDsYG3bH",
+   "login": "thegrefg",
+   "views": 84,
+   "duration": 59.9
+  },
+  "DrabArborealChipmunkChocolateRain-kcxOLY3uYSkCBA8j": {
+   "t": 1796356435.730591,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 habla de su hambre",
+   "url": "https://www.twitch.tv/mictia00/clip/DrabArborealChipmunkChocolateRain-kcxOLY3uYSkCBA8j",
+   "login": "mictia00",
+   "views": 25,
+   "duration": 30
+  },
+  "ColdbloodedGlutenFreePlumBIRB-ZrbvTjj4Djx5IY0B": {
+   "t": 1796356473.3431282,
+   "streamer": "llegacharlie",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Jason robando en GTA 6, ¡no te lo pierdas!",
+   "url": "https://www.twitch.tv/llegacharlie/clip/ColdbloodedGlutenFreePlumBIRB-ZrbvTjj4Djx5IY0B",
+   "login": "llegacharlie",
+   "views": 21,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
