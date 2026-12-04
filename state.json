@@ -1,29 +1,5 @@
 {
  "processed": {
-  "BlueAgreeablePancakeSpicyBoy-MLgsmjPyHq69Jtdh": {
-   "t": 1795143371.050405,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan sin sentido en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BlueAgreeablePancakeSpicyBoy-MLgsmjPyHq69Jtdh",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 14
-  },
-  "DelightfulFamousDadBigBrother-cm7k5v-Cxw_QIRaP": {
-   "t": 1795143474.7811859,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "IlloJuan se despide",
-   "url": "https://www.twitch.tv/illojuan/clip/DelightfulFamousDadBigBrother-cm7k5v-Cxw_QIRaP",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30
-  },
   "CaringCourteousButterflyKappaRoss-16fQmRMMOEtZk-ih": {
    "t": 1795143713.7726953,
    "streamer": "IlloJuan",
@@ -67026,6 +67002,18 @@
    "views": 83,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "OnerousGeniusOrcaHeyGirl-9z4n_oVpWYHqc8kl": {
+   "t": 1796353116.973525,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/OnerousGeniusOrcaHeyGirl-9z4n_oVpWYHqc8kl",
+   "login": "thegrefg",
+   "views": 96,
+   "duration": 59.9
   }
  }
 }
