@@ -1,31 +1,5 @@
 {
  "processed": {
-  "FaintLongPineappleBudStar-aTTfqbOTny287j1O": {
-   "t": 1795213003.27029,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el tigre de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FaintLongPineappleBudStar-aTTfqbOTny287j1O",
-   "login": "illojuan",
-   "views": 31,
-   "duration": 41.6,
-   "formato": "normal: sin cámara detectada"
-  },
-  "TalentedInnocentDadBatChest-8zOvOK8CZSVpZDjL": {
-   "t": 1795213146.8165286,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius explota en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/TalentedInnocentDadBatChest-8zOvOK8CZSVpZDjL",
-   "login": "rubius",
-   "views": 10,
-   "duration": 29,
-   "formato": "cara arriba"
-  },
   "AwkwardUninterestedCocoaMrDestructoid-MguSGiWC7tHiDzm7": {
    "t": 1795213353.4868007,
    "streamer": "IlloJuan",
@@ -64800,6 +64774,30 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AntediluvianLachrymoseSlothDxCat-vagyvr59oMJ3rjoj",
    "tiktok_t": 1796422686.6148908
+  },
+  "ColdbloodedMildNarwhalWTRuck-vOJF1hAAI7xp2MVE": {
+   "t": 1796422796.6775994,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un comentario ultra subido de tono",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdbloodedMildNarwhalWTRuck-vOJF1hAAI7xp2MVE",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
+  },
+  "AbnegateHotNostrilDatSheffy-W77wLRE4ViIyl49i": {
+   "t": 1796422803.0940185,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "cvb",
+   "url": "https://www.twitch.tv/illojuan/clip/AbnegateHotNostrilDatSheffy-W77wLRE4ViIyl49i",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
   }
  }
 }
