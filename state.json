@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RelatedBlitheTildeJKanStyle-FadLzJdnukO7hFRy": {
-   "t": 1795208596.858442,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con este momento",
-   "url": "https://www.twitch.tv/djmariio/clip/RelatedBlitheTildeJKanStyle-FadLzJdnukO7hFRy",
-   "login": "djmariio",
-   "views": 269,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CheerfulBraveWalrusResidentSleeper-piH-MmE1gGid47wo": {
    "t": 1795208736.3863127,
    "streamer": "DjMaRiiO",
@@ -64649,7 +64636,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_HotNaiveTurnipCurseLit-hZVmyTsuKukqk3XD",
-   "tiktok_t": 1796418045.141025
+   "tiktok_t": 1796418045.141025,
+   "tiktok_status": "publicado"
   },
   "SparklyAgileTardigradeHassanChop-IAW27HREtNgH1jT_": {
    "t": 1796418114.7483828,
@@ -64676,6 +64664,31 @@
    "views": 21,
    "duration": 49,
    "formato": "normal: sin cámara detectada"
+  },
+  "IronicRealBaguetteUncleNox-yJljnAwCr350BJbp": {
+   "t": 1796418381.6440907,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final épico de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/IronicRealBaguetteUncleNox-yJljnAwCr350BJbp",
+   "login": "thegrefg",
+   "views": 98,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObliviousRespectfulSalmonTebowing-fuv7lIl_ap-fTUmg": {
+   "t": 1796418385.4336958,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "AuronPlay se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/ObliviousRespectfulSalmonTebowing-fuv7lIl_ap-fTUmg",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 47
   }
  }
 }
