@@ -66552,6 +66552,43 @@
    "views": 72,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "BadStrangeDadItsBoshyTime-0fV1Nnlk0SHXV45F": {
+   "t": 1796344837.693741,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BadStrangeDadItsBoshyTime-0fV1Nnlk0SHXV45F",
+   "login": "thegrefg",
+   "views": 75,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CredulousFaintBoarPanicBasket-6W2TYv9c8R0fJBVe": {
+   "t": 1796344840.2997217,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "clip 2",
+   "url": "https://www.twitch.tv/thegrefg/clip/CredulousFaintBoarPanicBasket-6W2TYv9c8R0fJBVe",
+   "login": "thegrefg",
+   "views": 75,
+   "duration": 13.3
+  },
+  "ThirstyDeterminedTruffleDoubleRainbow-Pbn4zCsEP27d-qcG": {
+   "t": 1796344842.8863535,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin juego, solo charla",
+   "url": "https://www.twitch.tv/thegrefg/clip/ThirstyDeterminedTruffleDoubleRainbow-Pbn4zCsEP27d-qcG",
+   "login": "thegrefg",
+   "views": 75,
+   "duration": 33.4
   }
  }
 }
