@@ -7,19 +7,6 @@
    "tries": 3,
    "error": "Telegram: 504 {\"ok\":false,\"error_code\":504,\"description\":\"Gateway Timeout\"}"
   },
-  "SmellyRacyCheddarSpicyBoy-ZF_6OTsgXMG5ieDK": {
-   "t": 1795207326.185014,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "DjMaRiiO reacciona a un bug inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/SmellyRacyCheddarSpicyBoy-ZF_6OTsgXMG5ieDK",
-   "login": "djmariio",
-   "views": 158,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "HardEasyArugulaM4xHeh-6AhHIMhLyQUPKTsC": {
    "t": 1795207992.652368,
    "streamer": "DjMaRiiO",
@@ -64630,6 +64617,19 @@
    "login": "thegrefg",
    "views": 96,
    "duration": 59.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbstruseSmoothPuffinThisIsSparta-8JMsBbNQ1jxWctJ4": {
+   "t": 1796417139.990397,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg declara GTA 6 el mejor juego",
+   "url": "https://www.twitch.tv/thegrefg/clip/AbstruseSmoothPuffinThisIsSparta-8JMsBbNQ1jxWctJ4",
+   "login": "thegrefg",
+   "views": 96,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
