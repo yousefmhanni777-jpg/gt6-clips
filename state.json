@@ -13,18 +13,6 @@
    "duration": 30,
    "formato": "cara arriba"
   },
-  "FriendlyGiftedButterYouWHY-Vt73qIxbzvth7skW": {
-   "t": 1795209380.9460583,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "QUE ES ESTO JAJAJ",
-   "url": "https://www.twitch.tv/djmariio/clip/FriendlyGiftedButterYouWHY-Vt73qIxbzvth7skW",
-   "login": "djmariio",
-   "views": 54,
-   "duration": 39.3
-  },
   "ShinyPoisedRhinocerosMau5-dfq7H-qPZ1NWWSHI": {
    "t": 1795209685.1515236,
    "streamer": "IlloJuan",
@@ -64701,6 +64689,19 @@
    "login": "thegrefg",
    "views": 112,
    "duration": 41.9
+  },
+  "KawaiiSuperKimchiCmonBruh-NQ2LLAW04FSgtsPN": {
+   "t": 1796419157.1569326,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final épico de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/KawaiiSuperKimchiCmonBruh-NQ2LLAW04FSgtsPN",
+   "login": "thegrefg",
+   "views": 111,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
