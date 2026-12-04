@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FaithfulPiercingRuffWOOP-DxZsI5ymbKcerFxd": {
-   "t": 1795139969.4064493,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay reacciona a un robo épico",
-   "url": "https://www.twitch.tv/auronplay/clip/FaithfulPiercingRuffWOOP-DxZsI5ymbKcerFxd",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 55.6,
-   "formato": "cara arriba"
-  },
   "ElegantBetterSalamanderTBTacoRight-10dTI7xrBc2m7sox": {
    "t": 1795140114.4281502,
    "streamer": "IlloJuan",
@@ -66868,6 +66855,31 @@
    "views": 78,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "RepleteVainLouseVoteYea-VWNrwYrce-gsHUxJ": {
+   "t": 1796349714.6989205,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a 16 finales en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/RepleteVainLouseVoteYea-VWNrwYrce-gsHUxJ",
+   "login": "aldo_geo",
+   "views": 78,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OilyCaringEndiveKappaClaus-2iF6Rd6fd155vw_3": {
+   "t": 1796349717.699747,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/OilyCaringEndiveKappaClaus-2iF6Rd6fd155vw_3",
+   "login": "aldo_geo",
+   "views": 78,
+   "duration": 60
   }
  }
 }
