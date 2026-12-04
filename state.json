@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CallousImpartialTigerGivePLZ-NP2q8_YXn6-F_0xb": {
-   "t": 1795197941.8944855,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CallousImpartialTigerGivePLZ-NP2q8_YXn6-F_0xb",
-   "login": "djmariio",
-   "views": 177,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "FineTenaciousPigPraiseIt-ZsPg9Z8XQRHb-q-C": {
    "t": 1795198153.3787236,
    "streamer": "DjMaRiiO",
@@ -64892,6 +64879,18 @@
    "views": 100,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "QuaintBrainyCocoaDerp-J84haWhjksh9YY_F": {
+   "t": 1796407594.0341296,
+   "streamer": "Alexby11",
+   "status": "descartado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "Alexby11 grita por su avión perdido",
+   "url": "https://www.twitch.tv/alexby11/clip/QuaintBrainyCocoaDerp-J84haWhjksh9YY_F",
+   "login": "alexby11",
+   "views": 23,
+   "duration": 30
   }
  }
 }
