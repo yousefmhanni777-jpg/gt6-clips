@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ElatedAgilePieCopyThis-G-L-Jod3rs4gLDgu": {
-   "t": 1795134410.825291,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan grita: ¡Abusadora!",
-   "url": "https://www.twitch.tv/illojuan/clip/ElatedAgilePieCopyThis-G-L-Jod3rs4gLDgu",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 20,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HelpfulRoundBadgerShazBotstix-WzJta_rYvmvhSRRj": {
-   "t": 1795134462.5602782,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco por los 'pavos' en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/HelpfulRoundBadgerShazBotstix-WzJta_rYvmvhSRRj",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CrypticSarcasticHippoCharlietheUnicorn-IxjxmGVwIjlwxkWM": {
    "t": 1795134766.073418,
    "streamer": "IlloJuan",
@@ -66539,6 +66513,32 @@
    "login": "juansguarnizo",
    "views": 115,
    "duration": 60
+  },
+  "AggressiveThirstyElkSoBayed-BY_Zp2RBJxXj9gcJ": {
+   "t": 1796344167.8369246,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6: ¡Esto es una locura!",
+   "url": "https://www.twitch.tv/thegrefg/clip/AggressiveThirstyElkSoBayed-BY_Zp2RBJxXj9gcJ",
+   "login": "thegrefg",
+   "views": 68,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BigMotionlessApeJonCarnage-uQOzesHZsAZGQKdO": {
+   "t": 1796344206.3181949,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se enoja con la tienda de ropa",
+   "url": "https://www.twitch.tv/aldo_geo/clip/BigMotionlessApeJonCarnage-uQOzesHZsAZGQKdO",
+   "login": "aldo_geo",
+   "views": 68,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
