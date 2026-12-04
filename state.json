@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CrypticSarcasticHippoCharlietheUnicorn-IxjxmGVwIjlwxkWM": {
-   "t": 1795134766.073418,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin nada interesante",
-   "url": "https://www.twitch.tv/illojuan/clip/CrypticSarcasticHippoCharlietheUnicorn-IxjxmGVwIjlwxkWM",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 19.3
-  },
   "RelentlessSpineyCaribouThisIsSparta-g1kAUi0akx7QDG55": {
    "t": 1795134929.2868354,
    "streamer": "IlloJuan",
@@ -66564,6 +66552,19 @@
    "login": "aldo_geo",
    "views": 68,
    "duration": 59.9
+  },
+  "EphemeralPerfectSalmonPastaThat-DiR2IwXYcC_vgyMi": {
+   "t": 1796344558.1972687,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a GTA 6 en vivo",
+   "url": "https://www.twitch.tv/thegrefg/clip/EphemeralPerfectSalmonPastaThat-DiR2IwXYcC_vgyMi",
+   "login": "thegrefg",
+   "views": 72,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
