@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlueRealPenguinResidentSleeper-bNpovRW0LO37XOWi": {
-   "t": 1795138794.469246,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al carro Otaku",
-   "url": "https://www.twitch.tv/djmariio/clip/BlueRealPenguinResidentSleeper-bNpovRW0LO37XOWi",
-   "login": "djmariio",
-   "views": 10,
-   "duration": 26.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "EndearingCrowdedPlumberTooSpicy-x3jnAYFZgjaD_D3F": {
    "t": 1795138899.0767717,
    "streamer": "IlloJuan",
@@ -66813,6 +66800,31 @@
    "cat": "otro",
    "hook": "JUEVES CON J DE JUANIQUILACOPA BUILD BATTLE 3 + GTA 6",
    "url": "https://www.twitch.tv/aldo_geo/clip/ReliableTrappedLasagnaTTours-44qlGj7zDIHO11d7",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 59.9
+  },
+  "AthleticKindMosquitoSquadGoals-3i0BHaXAAEYLMCVq": {
+   "t": 1796348461.7821965,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AthleticKindMosquitoSquadGoals-3i0BHaXAAEYLMCVq",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RenownedKathishPanEagleEye-ZCjZi3ZvcIQY6PwP": {
+   "t": 1796348465.9047053,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6 sin parar",
+   "url": "https://www.twitch.tv/aldo_geo/clip/RenownedKathishPanEagleEye-ZCjZi3ZvcIQY6PwP",
    "login": "aldo_geo",
    "views": 74,
    "duration": 59.9
