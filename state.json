@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RespectfulBitterDillFloof-FxCgWOrNoUeOx99Q": {
-   "t": 1795185660.9866247,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/RespectfulBitterDillFloof-FxCgWOrNoUeOx99Q",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "FrailAdventurousWrenchRuleFive-n_FnN8k4eld-b69y": {
    "t": 1795185766.7709658,
    "streamer": "Alexby11",
@@ -65325,6 +65312,21 @@
    "login": "vegetta777",
    "views": 20,
    "duration": 30
+  },
+  "TsundereJazzyStarTwitchRaid-3cgCidtQBzF8RBIQ": {
+   "t": 1796395401.2620554,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 se vuelve loco con el \"Cafesito\"!",
+   "url": "https://www.twitch.tv/vegetta777/clip/TsundereJazzyStarTwitchRaid-3cgCidtQBzF8RBIQ",
+   "login": "vegetta777",
+   "views": 25,
+   "duration": 30,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_TsundereJazzyStarTwitchRaid-3cgCidtQBzF8RBIQ",
+   "tiktok_t": 1796395398.702734
   }
  }
 }
