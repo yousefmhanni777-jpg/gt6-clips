@@ -1,30 +1,5 @@
 {
  "processed": {
-  "EnjoyableAdorableBaconStoneLightning-Q-dlZKrNyMpSQJJI": {
-   "t": 1795137595.4693139,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco en la carrera nocturna de GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/EnjoyableAdorableBaconStoneLightning-Q-dlZKrNyMpSQJJI",
-   "login": "djmariio",
-   "views": 15,
-   "duration": 33.4,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ResoluteEsteemedCockroachGivePLZ-X_BEB9zZFOXdUfr3": {
-   "t": 1795137597.3040183,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan dice algo inesperado",
-   "url": "https://www.twitch.tv/illojuan/clip/ResoluteEsteemedCockroachGivePLZ-X_BEB9zZFOXdUfr3",
-   "login": "illojuan",
-   "views": 65,
-   "duration": 14.8
-  },
   "TransparentUnsightlyOpossumFutureMan-XJLSL51Ky8VRAWJo": {
    "t": 1795138029.0189092,
    "streamer": "DjMaRiiO",
@@ -66807,6 +66782,30 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/ResoluteCreativeStrawberryMingLee-4lUZJ6aewDVHaEgi",
    "login": "aldo_geo",
    "views": 70,
+   "duration": 60
+  },
+  "RelentlessCovertEmuBigBrother--Dd-a-4wSNWK2KER": {
+   "t": 1796347307.3403838,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RelentlessCovertEmuBigBrother--Dd-a-4wSNWK2KER",
+   "login": "juansguarnizo",
+   "views": 116,
+   "duration": 30
+  },
+  "AmorphousWealthyDeerDerp-m4Krm6G5MLftr5cC": {
+   "t": 1796347311.5889053,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AmorphousWealthyDeerDerp-m4Krm6G5MLftr5cC",
+   "login": "aldo_geo",
+   "views": 68,
    "duration": 60
   }
  }
