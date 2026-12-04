@@ -67242,6 +67242,43 @@
    "login": "aldo_geo",
    "views": 76,
    "duration": 60
+  },
+  "TransparentObeseKiwiThisIsSparta-tJtPZjFATJDbuoNF": {
+   "t": 1796358297.5375807,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg se enoja con su BMW en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/TransparentObeseKiwiThisIsSparta-tJtPZjFATJDbuoNF",
+   "login": "thegrefg",
+   "views": 79,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WildAwkwardHyenaYee-mtD0hAElZsNWJdcW": {
+   "t": 1796358301.401257,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/WildAwkwardHyenaYee-mtD0hAElZsNWJdcW",
+   "login": "thegrefg",
+   "views": 79,
+   "duration": 59.9
+  },
+  "HumbleFragileMagpieLeeroyJenkins-ODbtJ1uoYIJNKcwr": {
+   "t": 1796358303.7704353,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con este clip?",
+   "url": "https://www.twitch.tv/aldo_geo/clip/HumbleFragileMagpieLeeroyJenkins-ODbtJ1uoYIJNKcwr",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 59.9
   }
  }
 }
