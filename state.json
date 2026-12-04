@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CuriousGenerousCheetahCorgiDerp-IQbUD9VoO63AkDiA": {
-   "t": 1795143032.1528854,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan habla de sorteos extraños",
-   "url": "https://www.twitch.tv/illojuan/clip/CuriousGenerousCheetahCorgiDerp-IQbUD9VoO63AkDiA",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 26.4
-  },
   "OddStormyCarabeefJonCarnage--fTY1FJjWEpXnehH": {
    "t": 1795143166.6241267,
    "streamer": "auronplay",
@@ -67000,6 +66988,19 @@
    "login": "thegrefg",
    "views": 3,
    "duration": 55.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FreezingAdorableWerewolfChefFrank-7RsCbfvAUpxiYULX": {
+   "t": 1796352844.3159723,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al GTA 6: ¡pistola loca!",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FreezingAdorableWerewolfChefFrank-7RsCbfvAUpxiYULX",
+   "login": "aldo_geo",
+   "views": 83,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
