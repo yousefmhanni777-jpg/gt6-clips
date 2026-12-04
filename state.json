@@ -66771,6 +66771,43 @@
    "login": "aldo_geo",
    "views": 70,
    "duration": 58.2
+  },
+  "BenevolentAuspiciousDragonfruitHeyGirl-jUXXOULWGJPJfdcd": {
+   "t": 1796347190.7635381,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se escapa al baño antes del viaje",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BenevolentAuspiciousDragonfruitHeyGirl-jUXXOULWGJPJfdcd",
+   "login": "juansguarnizo",
+   "views": 112,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RenownedRichTapirRedCoat-hdO4n7WlIQ1rFIyN": {
+   "t": 1796347194.6683893,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué pasó en GTA VI?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RenownedRichTapirRedCoat-hdO4n7WlIQ1rFIyN",
+   "login": "juansguarnizo",
+   "views": 112,
+   "duration": 59.9
+  },
+  "ResoluteCreativeStrawberryMingLee-4lUZJ6aewDVHaEgi": {
+   "t": 1796347198.8484845,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ResoluteCreativeStrawberryMingLee-4lUZJ6aewDVHaEgi",
+   "login": "aldo_geo",
+   "views": 70,
+   "duration": 60
   }
  }
 }
