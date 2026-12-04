@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CoweringCharmingMinkBudStar-vdYf-L7_LsPxKlmF": {
-   "t": 1795210551.6458457,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con la policía?",
-   "url": "https://www.twitch.tv/djmariio/clip/CoweringCharmingMinkBudStar-vdYf-L7_LsPxKlmF",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30
-  },
   "MotionlessEmpathicTermiteWOOP-m8JkwVH3JyuP_lrp": {
    "t": 1795210833.7249374,
    "streamer": "Rubius",
@@ -64716,6 +64704,32 @@
    "views": 106,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "NimbleFreezingKleeNinjaGrumpy-Xna1Xa0GWEhkZmPe": {
+   "t": 1796420239.4790447,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/NimbleFreezingKleeNinjaGrumpy-Xna1Xa0GWEhkZmPe",
+   "login": "thegrefg",
+   "views": 106,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnjoyableBoldGorillaUWot-ujR_E_eynaLcUZ5m": {
+   "t": 1796420278.6784546,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Deusamir reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/EnjoyableBoldGorillaUWot-ujR_E_eynaLcUZ5m",
+   "login": "deusamir",
+   "views": 32,
+   "duration": 42.3,
+   "formato": "cara arriba"
   }
  }
 }
