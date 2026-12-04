@@ -1,31 +1,5 @@
 {
  "processed": {
-  "DelightfulRelatedOctopusUncleNox-72uKtWpnqFTePt9o": {
-   "t": 1795133294.6713777,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco volando en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DelightfulRelatedOctopusUncleNox-72uKtWpnqFTePt9o",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SlipperyAmericanArugulaRitzMitz-cYzVSeUHqTX-cTKX": {
-   "t": 1795133346.8577242,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6 con sorpresa",
-   "url": "https://www.twitch.tv/illojuan/clip/SlipperyAmericanArugulaRitzMitz-cYzVSeUHqTX-cTKX",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "EvilNeighborlyChickpeaDatBoi-tlyd41Mp3cGyglLl": {
    "t": 1795133673.84203,
    "streamer": "IlloJuan",
@@ -66490,6 +66464,30 @@
    "views": 66,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CleanTameCocoaPupper-Oh0aSwcCuZtgD563": {
+   "t": 1796342987.1708038,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin control en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/CleanTameCocoaPupper-Oh0aSwcCuZtgD563",
+   "login": "thegrefg",
+   "views": 58,
+   "duration": 59.9
+  },
+  "VibrantSpoopyKiwiSwiftRage-twt_PnzhsZQlCDO1": {
+   "t": 1796342992.4968615,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA 6? TheGrefg lo explica",
+   "url": "https://www.twitch.tv/thegrefg/clip/VibrantSpoopyKiwiSwiftRage-twt_PnzhsZQlCDO1",
+   "login": "thegrefg",
+   "views": 58,
+   "duration": 59.9
   }
  }
 }
