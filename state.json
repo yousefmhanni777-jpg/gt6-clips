@@ -67219,6 +67219,30 @@
    "login": "aldo_geo",
    "views": 79,
    "duration": 59.9
+  },
+  "AffluentObservantEggPartyTime-dsr4ub_YvRpxbSYW": {
+   "t": 1796357973.5994978,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg se enfada con un coche",
+   "url": "https://www.twitch.tv/thegrefg/clip/AffluentObservantEggPartyTime-dsr4ub_YvRpxbSYW",
+   "login": "thegrefg",
+   "views": 81,
+   "duration": 60
+  },
+  "CleanWittyAardvarkTBTacoRight-cdSgwqSPVMsxBRj5": {
+   "t": 1796357975.5928447,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/CleanWittyAardvarkTBTacoRight-cdSgwqSPVMsxBRj5",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 34.1
   }
  }
 }
