@@ -67166,6 +67166,31 @@
    "views": 24,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CarefulBlindingSoybeanSmoocherZ-XkCew-_MpU-yhm22": {
+   "t": 1796361538.0581903,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve loco en el Build Battle 3",
+   "url": "https://www.twitch.tv/aldo_geo/clip/CarefulBlindingSoybeanSmoocherZ-XkCew-_MpU-yhm22",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureSavoryCiderDeIlluminati-YHDa0qhCRlr70Us0": {
+   "t": 1796361540.7341747,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Aldo_geo suelta una gran explosión de palabrotas",
+   "url": "https://www.twitch.tv/aldo_geo/clip/MiniatureSavoryCiderDeIlluminati-YHDa0qhCRlr70Us0",
+   "login": "aldo_geo",
+   "views": 74,
+   "duration": 30
   }
  }
 }
