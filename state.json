@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GleamingNurturingPeanutBrokeBack-AVDbB1CtsFs2yXCH": {
-   "t": 1795204676.1909711,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Rubius se vuelve loco con un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/GleamingNurturingPeanutBrokeBack-AVDbB1CtsFs2yXCH",
-   "login": "rubius",
-   "views": 16,
-   "duration": 56.7,
-   "formato": "cara arriba"
-  },
   "SuccessfulTawdryQuailPRChase-1zeMVW0h083xThm0": {
    "t": 1795204741.4635599,
    "streamer": "Rubius",
@@ -64614,6 +64601,43 @@
    "views": 62,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "StupidEmpathicSnakeMau5-3W6ItaQB6f92ds4D": {
+   "t": 1796414371.4469,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg vibra con el final épico de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/StupidEmpathicSnakeMau5-3W6ItaQB6f92ds4D",
+   "login": "thegrefg",
+   "views": 73,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ExcitedBlindingChamoisPermaSmug-iqcbp9EJB8IasHVE": {
+   "t": 1796414377.3140225,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ExcitedBlindingChamoisPermaSmug-iqcbp9EJB8IasHVE",
+   "login": "thegrefg",
+   "views": 73,
+   "duration": 59.9
+  },
+  "PrettyBusyLeopardTinyFace-KuRIuNFWyfpOG3si": {
+   "t": 1796414381.0347137,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/PrettyBusyLeopardTinyFace-KuRIuNFWyfpOG3si",
+   "login": "thegrefg",
+   "views": 73,
+   "duration": 30
   }
  }
 }
