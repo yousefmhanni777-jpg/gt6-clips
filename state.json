@@ -66488,6 +66488,18 @@
    "views": 115,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "ProudSuaveElephantKappaPride-MnzhOaUGF-A8tyz8": {
+   "t": 1796343508.6568096,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo sin nada destacable",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ProudSuaveElephantKappaPride-MnzhOaUGF-A8tyz8",
+   "login": "aldo_geo",
+   "views": 66,
+   "duration": 60
   }
  }
 }
