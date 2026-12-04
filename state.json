@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FamousScaryVanillaStrawBeary-JvoOsYrt62C7bzDu": {
-   "t": 1795214176.8409142,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz",
-   "url": "https://www.twitch.tv/djmariio/clip/FamousScaryVanillaStrawBeary-JvoOsYrt62C7bzDu",
-   "login": "djmariio",
-   "views": 8,
-   "duration": 30
-  },
   "PoorRelatedChipmunkPartyTime-xpXGDzbXNWS84duL": {
    "t": 1795214328.951363,
    "streamer": "DjMaRiiO",
@@ -64850,6 +64838,19 @@
    "login": "cristinini",
    "views": 28,
    "duration": 31.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrazyBoredBarracudaHassanChop-fknkJIXGIIMp1JV8": {
+   "t": 1796423980.5520294,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con su charla épica",
+   "url": "https://www.twitch.tv/thegrefg/clip/CrazyBoredBarracudaHassanChop-fknkJIXGIIMp1JV8",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
