@@ -1,17 +1,5 @@
 {
  "processed": {
-  "GoldenEnthusiasticLlamaUnSane-pz4Ssw9mKU94nhzQ": {
-   "t": 1795141165.9320683,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/GoldenEnthusiasticLlamaUnSane-pz4Ssw9mKU94nhzQ",
-   "login": "djmariio",
-   "views": 6,
-   "duration": 30
-  },
   "HeartlessSecretiveVanillaCoolCat-1wp1pxUclbn5wAov": {
    "t": 1795141320.8810418,
    "streamer": "auronplay",
@@ -66892,6 +66880,42 @@
    "views": 80,
    "duration": 44.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "ReliableAcceptableKaleSeemsGood-pDiEoQwKEy5kZnqu": {
+   "t": 1796350866.3549309,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin palabras...",
+   "url": "https://www.twitch.tv/thegrefg/clip/ReliableAcceptableKaleSeemsGood-pDiEoQwKEy5kZnqu",
+   "login": "thegrefg",
+   "views": 108,
+   "duration": 22.8
+  },
+  "SmokyAstuteCamelBabyRage-XMG76i-bH4rRwBPb": {
+   "t": 1796350869.246502,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona sin sentido",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SmokyAstuteCamelBabyRage-XMG76i-bH4rRwBPb",
+   "login": "aldo_geo",
+   "views": 80,
+   "duration": 30
+  },
+  "FragileBlushingRaccoonBloodTrail-miDfdEW88LtQR0z-": {
+   "t": 1796350873.2275124,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FragileBlushingRaccoonBloodTrail-miDfdEW88LtQR0z-",
+   "login": "aldo_geo",
+   "views": 80,
+   "duration": 60
   }
  }
 }
