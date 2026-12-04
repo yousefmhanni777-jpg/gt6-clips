@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CaringCourteousButterflyKappaRoss-16fQmRMMOEtZk-ih": {
-   "t": 1795143713.7726953,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con los cigarrillos",
-   "url": "https://www.twitch.tv/illojuan/clip/CaringCourteousButterflyKappaRoss-16fQmRMMOEtZk-ih",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 20.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "RelentlessEndearingSalsifySwiftRage-SyglZNveQmacCIje": {
-   "t": 1795143818.218022,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/illojuan/clip/RelentlessEndearingSalsifySwiftRage-SyglZNveQmacCIje",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 51.5
-  },
   "ArbitraryVenomousAxeTwitchRaid-sA97jdLFbMCVyKwh": {
    "t": 1795144122.7841008,
    "streamer": "IlloJuan",
@@ -67027,6 +67002,18 @@
    "views": 96,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "VastSquareWaffleArgieB8-8LFEfM64sYE0Zl3P": {
+   "t": 1796353437.764755,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo suelta una frase misteriosa",
+   "url": "https://www.twitch.tv/aldo_geo/clip/VastSquareWaffleArgieB8-8LFEfM64sYE0Zl3P",
+   "login": "aldo_geo",
+   "views": 80,
+   "duration": 30
   }
  }
 }
