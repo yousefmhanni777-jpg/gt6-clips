@@ -66453,6 +66453,43 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "HotKnottyMacaroniWTRuck-lo_AhEvO2rl1C5Bb": {
+   "t": 1796342797.2166946,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JUEVES CON J DE JUANIQUILACOPA BUILD BATTLE 3 + GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/HotKnottyMacaroniWTRuck-lo_AhEvO2rl1C5Bb",
+   "login": "aldo_geo",
+   "views": 66,
+   "duration": 60
+  },
+  "HardGorgeousSagePJSugar-tVpRsv5U6VwrQsKp": {
+   "t": 1796342800.6410198,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué dice aldo_geo sobre sus calzones en GTA 6?",
+   "url": "https://www.twitch.tv/aldo_geo/clip/HardGorgeousSagePJSugar-tVpRsv5U6VwrQsKp",
+   "login": "aldo_geo",
+   "views": 66,
+   "duration": 59.9
+  },
+  "AgreeableKindOryxBabyRage-F_0KQlQpXQhtDN1K": {
+   "t": 1796342878.0260763,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Aldo_geo muestra un bug raro en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AgreeableKindOryxBabyRage-F_0KQlQpXQhtDN1K",
+   "login": "aldo_geo",
+   "views": 66,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
