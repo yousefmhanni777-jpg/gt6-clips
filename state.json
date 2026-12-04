@@ -1,30 +1,5 @@
 {
  "processed": {
-  "PricklyFrigidAniseSoonerLater-FR-5iL_nCYw4DoTf": {
-   "t": 1795146166.5010846,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay celebra una jugada épica",
-   "url": "https://www.twitch.tv/auronplay/clip/PricklyFrigidAniseSoonerLater-FR-5iL_nCYw4DoTf",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "HumbleFuriousMooseCorgiDerp-ZJuAOOKCqvSv0QnX": {
-   "t": 1795146296.3247104,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan intenta instalar GTA VI por tercera vez",
-   "url": "https://www.twitch.tv/illojuan/clip/HumbleFuriousMooseCorgiDerp-ZJuAOOKCqvSv0QnX",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60
-  },
   "ObeseMotionlessLasagnaFreakinStinkin-ccNQj-9OpWPBj5Rw": {
    "t": 1795146462.0741184,
    "streamer": "IlloJuan",
@@ -67131,6 +67106,32 @@
    "login": "aldo_geo",
    "views": 77,
    "duration": 60
+  },
+  "ObliqueTastySpindleUWot-NxljwYtpDK3QeBXw": {
+   "t": 1796356015.3094726,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se vuelve loco en el Build Battle 3",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ObliqueTastySpindleUWot-NxljwYtpDK3QeBXw",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LittleViscousTruffleJonCarnage-Qf5CTI3ORforQhsO": {
+   "t": 1796356067.277251,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Mictia00 reacciona al imposible en GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/LittleViscousTruffleJonCarnage-Qf5CTI3ORforQhsO",
+   "login": "mictia00",
+   "views": 26,
+   "duration": 42.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
