@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlindingPowerfulBeefTakeNRG-nuSldjN-oOHy5LGh": {
-   "t": 1795211809.962003,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay roba una tienda en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/BlindingPowerfulBeefTakeNRG-nuSldjN-oOHy5LGh",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 57.6,
-   "formato": "cara arriba"
-  },
   "UninterestedCaringPotatoMVGame--cMJpn-sIv1PfcZE": {
    "t": 1795211915.4539838,
    "streamer": "IlloJuan",
@@ -64762,6 +64749,18 @@
    "views": 106,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentPerfectStorkPRChase--pOae5VUWD7Za1kX": {
+   "t": 1796421481.302259,
+   "streamer": "deusamir",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Deusamir pierde los nervios en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/MagnificentPerfectStorkPRChase--pOae5VUWD7Za1kX",
+   "login": "deusamir",
+   "views": 35,
+   "duration": 17.3
   }
  }
 }
