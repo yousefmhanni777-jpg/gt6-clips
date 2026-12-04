@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ObliqueAttractiveSwanKappaWealth-5BpR9ZUoQNO55W9i": {
-   "t": 1795139157.5156171,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a un momento inesperado en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/ObliqueAttractiveSwanKappaWealth-5BpR9ZUoQNO55W9i",
-   "login": "illojuan",
-   "views": 7,
-   "duration": 37,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SnappyWonderfulCodJebaited-rOrneiglJsL8qhKv": {
-   "t": 1795139159.5449057,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona sin decir mucho",
-   "url": "https://www.twitch.tv/illojuan/clip/SnappyWonderfulCodJebaited-rOrneiglJsL8qhKv",
-   "login": "illojuan",
-   "views": 12,
-   "duration": 30
-  },
   "OilyHilariousSushiItsBoshyTime-GS6W3COsA0KiKb0Q": {
    "t": 1795139469.067724,
    "streamer": "DjMaRiiO",
@@ -66828,6 +66803,45 @@
    "login": "aldo_geo",
    "views": 75,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentRichParrotOneHand-1RyrliIGqlT5QlDJ": {
+   "t": 1796348943.5266297,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/MagnificentRichParrotOneHand-1RyrliIGqlT5QlDJ",
+   "login": "aldo_geo",
+   "views": 76,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AntsySuaveToothSuperVinlin-j4VrPS803p-K38Ps": {
+   "t": 1796349020.4417684,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a GTA 6 con locura",
+   "url": "https://www.twitch.tv/aldo_geo/clip/AntsySuaveToothSuperVinlin-j4VrPS803p-K38Ps",
+   "login": "aldo_geo",
+   "views": 76,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpunkyFairDragonfruitCoolCat-VSKZ-syOPMJ2l5JZ": {
+   "t": 1796349062.321516,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo reacciona a un vestido inesperado",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SpunkyFairDragonfruitCoolCat-VSKZ-syOPMJ2l5JZ",
+   "login": "aldo_geo",
+   "views": 76,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
