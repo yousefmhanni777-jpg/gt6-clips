@@ -1,30 +1,5 @@
 {
  "processed": {
-  "IntelligentBillowingStarlingJebaited-LhfU0gRz2KOUKErz": {
-   "t": 1795145340.389462,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/IntelligentBillowingStarlingJebaited-LhfU0gRz2KOUKErz",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LazyFantasticJuiceBudBlast-221x8dIxCJ_YGlxC": {
-   "t": 1795145443.2332675,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/LazyFantasticJuiceBudBlast-221x8dIxCJ_YGlxC",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 13
-  },
   "RoughDullToadPogChamp-1C2egSF8kjNsYsOX": {
    "t": 1795145746.7210994,
    "streamer": "DjMaRiiO",
@@ -67104,6 +67079,19 @@
    "login": "thegrefg",
    "views": 91,
    "duration": 59,
+   "formato": "normal: sin cámara detectada"
+  },
+  "VictoriousBombasticPastaRickroll-82xZXhJDXxdc0mNd": {
+   "t": 1796355268.3033426,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/VictoriousBombasticPastaRickroll-82xZXhJDXxdc0mNd",
+   "login": "aldo_geo",
+   "views": 77,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
