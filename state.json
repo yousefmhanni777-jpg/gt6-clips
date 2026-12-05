@@ -1,31 +1,5 @@
 {
  "processed": {
-  "BashfulInexpensiveJalapenoDuDudu-vyNhdOq7VQf_mYhK": {
-   "t": 1795221098.9164186,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO y el misterioso 'cocodrilo' en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BashfulInexpensiveJalapenoDuDudu-vyNhdOq7VQf_mYhK",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DepressedApatheticMeerkatSSSsss-yri6NULoZdoZfS76": {
-   "t": 1795221132.5107138,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO dispara al cocodrilo",
-   "url": "https://www.twitch.tv/djmariio/clip/DepressedApatheticMeerkatSSSsss-yri6NULoZdoZfS76",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "GeniusRenownedGullFunRun-LwEeHJGF7JaFPj9Y": {
    "t": 1795221436.8840387,
    "streamer": "Rubius",
@@ -64723,6 +64697,19 @@
    "login": "roier",
    "views": 73,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WonderfulResourcefulBadgerSoonerLater-IUFyDAekRd9f1HhN": {
+   "t": 1796430824.1240008,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier encuentra una referencia a Bob Esponja en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/WonderfulResourcefulBadgerSoonerLater-IUFyDAekRd9f1HhN",
+   "login": "roier",
+   "views": 75,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
