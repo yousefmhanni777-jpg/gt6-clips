@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer": {
-   "t": 1795284591.7443316,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con el \"MASAJE\"",
-   "url": "https://www.twitch.tv/djmariio/clip/DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
-   "login": "djmariio",
-   "views": 55,
-   "duration": 33.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "PrettiestJollyHeronRickroll-Qu2w-RzwSBBJsJIr": {
    "t": 1795284696.7670522,
    "streamer": "DjMaRiiO",
@@ -62587,6 +62574,31 @@
    "login": "imantado",
    "views": 25,
    "duration": 55.9
+  },
+  "ScrumptiousDeafAppleCurseLit-rgQS94bap_Lhu9_Z": {
+   "t": 1796494289.0854623,
+   "streamer": "imantado",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Imantado habla de secuestros bajo tormentas",
+   "url": "https://www.twitch.tv/imantado/clip/ScrumptiousDeafAppleCurseLit-rgQS94bap_Lhu9_Z",
+   "login": "imantado",
+   "views": 25,
+   "duration": 59.9
+  },
+  "WrongDoubtfulWatercressHeyGirl-2QHU4beqqwMAp1X_": {
+   "t": 1796494313.8319492,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona a un bug loco en GTA 6",
+   "url": "https://www.twitch.tv/imantado/clip/WrongDoubtfulWatercressHeyGirl-2QHU4beqqwMAp1X_",
+   "login": "imantado",
+   "views": 25,
+   "duration": 13.1,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
