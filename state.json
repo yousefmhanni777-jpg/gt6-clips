@@ -64796,6 +64796,19 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "SwissSnappyScorpionBabyRage-OYcz8NdvvmpIrdvh": {
+   "t": 1796447139.270362,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve travieso en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/SwissSnappyScorpionBabyRage-OYcz8NdvvmpIrdvh",
+   "login": "staryuuki",
+   "views": 61,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
