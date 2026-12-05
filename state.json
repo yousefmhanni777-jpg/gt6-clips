@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FaithfulZealousPineappleBleedPurple-zvanItXZKEYu_sYY": {
-   "t": 1795302005.756012,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO persigue helicóptero y grita Ibrahimovic",
-   "url": "https://www.twitch.tv/djmariio/clip/FaithfulZealousPineappleBleedPurple-zvanItXZKEYu_sYY",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "UglyLuckyLardDuDudu-IXa_50O89qLNPLKn": {
    "t": 1795302218.2074237,
    "streamer": "DjMaRiiO",
@@ -62921,6 +62908,32 @@
    "login": "roier",
    "views": 54,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HonorablePlausibleCougarRickroll-DgQIxWojiXGM1JDC": {
+   "t": 1796511782.2992067,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la misión de los desaparecidos",
+   "url": "https://www.twitch.tv/illojuan/clip/HonorablePlausibleCougarRickroll-DgQIxWojiXGM1JDC",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 17.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EasySmoothBubbleteaAMPEnergyCherry-ggw-lycm7-y2W47K": {
+   "t": 1796511845.2530067,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco y pregunta ¿Qué?",
+   "url": "https://www.twitch.tv/roier/clip/EasySmoothBubbleteaAMPEnergyCherry-ggw-lycm7-y2W47K",
+   "login": "roier",
+   "views": 56,
+   "duration": 43.4,
    "formato": "normal: sin cámara detectada"
   }
  }
