@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlueAlluringAxePupper-G7pMlf7o9r9b7qNI": {
-   "t": 1795291079.6667478,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con el 'chochito mojado'",
-   "url": "https://www.twitch.tv/auronplay/clip/BlueAlluringAxePupper-G7pMlf7o9r9b7qNI",
-   "login": "auronplay",
-   "views": 9,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "PlumpResilientCrabsCharlieBitMe-7xdMWSgWWEumgG44": {
    "t": 1795291331.6623952,
    "streamer": "DjMaRiiO",
@@ -62982,6 +62969,19 @@
    "login": "illojuan",
    "views": 870,
    "duration": 41.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DignifiedAcceptableBisonANELE-kgqE4Ap6PM_GctWw": {
+   "t": 1796500880.9858296,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan enloquece con el misterio de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DignifiedAcceptableBisonANELE-kgqE4Ap6PM_GctWw",
+   "login": "illojuan",
+   "views": 880,
+   "duration": 59,
    "formato": "normal: sin cámara detectada"
   }
  }
