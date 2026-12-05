@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ArbitrarySmilingJackalResidentSleeper-jgEPY9XNnB4RBVRl": {
-   "t": 1795292932.6705225,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve detective en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ArbitrarySmilingJackalResidentSleeper-jgEPY9XNnB4RBVRl",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HeadstrongMushyDinosaurMoreCowbell-C-c0P09u7bxgYtsh": {
-   "t": 1795293037.6459925,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "duro",
-   "url": "https://www.twitch.tv/auronplay/clip/HeadstrongMushyDinosaurMoreCowbell-C-c0P09u7bxgYtsh",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30
-  },
   "ClearInspiringSoybeanCoolCat-zBEtIJSPQJq0t9rW": {
    "t": 1795293392.0219936,
    "streamer": "auronplay",
@@ -63089,6 +63064,45 @@
    "login": "illojuan",
    "views": 910,
    "duration": 59.9
+  },
+  "SullenInventiveMallardTwitchRPG-774IY-DQelJk9C9Z": {
+   "t": 1796502842.8378801,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la locura en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SullenInventiveMallardTwitchRPG-774IY-DQelJk9C9Z",
+   "login": "illojuan",
+   "views": 910,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6": {
+   "t": 1796502896.7250857,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con la llave misteriosa",
+   "url": "https://www.twitch.tv/illojuan/clip/MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6",
+   "login": "illojuan",
+   "views": 67,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FurtivePleasantHorsePoooound-m6ww0cdG244LsfFn": {
+   "t": 1796502947.730118,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan finalmente agarra la pala 😂",
+   "url": "https://www.twitch.tv/illojuan/clip/FurtivePleasantHorsePoooound-m6ww0cdG244LsfFn",
+   "login": "illojuan",
+   "views": 7,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
