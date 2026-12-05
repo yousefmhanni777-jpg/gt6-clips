@@ -1,21 +1,5 @@
 {
  "processed": {
-  "ConfidentMoistBaconPeteZarollTie-t40jr0CktO_n_t_P": {
-   "t": 1795290224.2908635,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Vegetta777 reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/vegetta777/clip/ConfidentMoistBaconPeteZarollTie-t40jr0CktO_n_t_P",
-   "login": "vegetta777",
-   "views": 174,
-   "duration": 59.9,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_ConfidentMoistBaconPeteZarollTie-t40jr0CktO_n_t_P",
-   "tiktok_t": 1795290219.9245121,
-   "tiktok_status": "publicado"
-  },
   "InterestingCarelessTortoiseM4xHeh-G0ov9pudlKGLVv88": {
    "t": 1795290404.799499,
    "streamer": "auronplay",
@@ -62895,7 +62879,8 @@
    "duration": 50,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR",
-   "tiktok_t": 1796499599.673433
+   "tiktok_t": 1796499599.673433,
+   "tiktok_status": "publicado"
   },
   "TastyTardyMallardPupper-UyJqcccXEvah0BG5": {
    "t": 1796499749.37067,
@@ -62921,6 +62906,31 @@
    "login": "illojuan",
    "views": 826,
    "duration": 12.7
+  },
+  "DirtyLitigiousGiraffeKappaRoss-t38YpQz05kg_L2Wp": {
+   "t": 1796499905.9537144,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan y los desaparecidos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DirtyLitigiousGiraffeKappaRoss-t38YpQz05kg_L2Wp",
+   "login": "illojuan",
+   "views": 826,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MotionlessChillyPheasantChocolateRain-b1N7xKpS-LeY4F_c": {
+   "t": 1796499909.344719,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "f",
+   "url": "https://www.twitch.tv/illojuan/clip/MotionlessChillyPheasantChocolateRain-b1N7xKpS-LeY4F_c",
+   "login": "illojuan",
+   "views": 826,
+   "duration": 30
   }
  }
 }
