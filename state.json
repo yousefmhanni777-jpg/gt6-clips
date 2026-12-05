@@ -64768,6 +64768,44 @@
    "login": "thegrefg",
    "views": 8,
    "duration": 29.9
+  },
+  "GeniusWiseInternCeilingCat-4u6E54lZGxnGJLtl": {
+   "t": 1796443971.121418,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg reacciona a lo de Jason, ¡no lo creerás!",
+   "url": "https://www.twitch.tv/thegrefg/clip/GeniusWiseInternCeilingCat-4u6E54lZGxnGJLtl",
+   "login": "thegrefg",
+   "views": 7,
+   "duration": 25.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ProudCarefulSardineNinjaGrumpy-tJV9kA7DNpIO-dbP": {
+   "t": 1796444052.1734836,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "Roier comenta su casa en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ProudCarefulSardineNinjaGrumpy-tJV9kA7DNpIO-dbP",
+   "login": "roier",
+   "views": 59,
+   "duration": 54.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RenownedBillowingTruffleOSkomodo-18sn49-FJdzB3gb7": {
+   "t": 1796444056.1584384,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier enloquece con GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/RenownedBillowingTruffleOSkomodo-18sn49-FJdzB3gb7",
+   "login": "roier",
+   "views": 59,
+   "duration": 30
   }
  }
 }
