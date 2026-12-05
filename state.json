@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AcceptableSlipperyBeaverUWot-D3AxLkzOXErxrvFy": {
-   "t": 1795300107.534737,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO dice: ¡Voy a parar el tren!",
-   "url": "https://www.twitch.tv/djmariio/clip/AcceptableSlipperyBeaverUWot-D3AxLkzOXErxrvFy",
-   "login": "djmariio",
-   "views": 25,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TalentedImportantWombatMrDestructoid-fOGp7CFsRZ-DtLdF": {
    "t": 1795300428.3428948,
    "streamer": "DjMaRiiO",
@@ -62825,6 +62812,21 @@
    "views": 58,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AgitatedIcyHorseHeyGirl-_0i9wgOtMh_Wk24r": {
+   "t": 1796509919.8636363,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con los desaparecidos 😱",
+   "url": "https://www.twitch.tv/illojuan/clip/AgitatedIcyHorseHeyGirl-_0i9wgOtMh_Wk24r",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_AgitatedIcyHorseHeyGirl-_0i9wgOtMh_Wk24r",
+   "tiktok_t": 1796509915.0909252
   }
  }
 }
