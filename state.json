@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SpikyLightPoxOSkomodo-pm9CrXAjycero4Ae": {
-   "t": 1795224184.1189585,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "IlloJuan descubre un posible easter egg en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SpikyLightPoxOSkomodo-pm9CrXAjycero4Ae",
-   "login": "illojuan",
-   "views": 8,
-   "duration": 21.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "CaringIronicFinchMVGame-3fBVk2gu34F9iWxo": {
    "t": 1795224648.0561728,
    "streamer": "TheGrefg",
@@ -64660,6 +64647,19 @@
    "login": "thegrefg",
    "views": 111,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RoughShyPeppermintYouDontSay-2CNWqmq7eYJcs19F": {
+   "t": 1796433865.9201157,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final épico de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/RoughShyPeppermintYouDontSay-2CNWqmq7eYJcs19F",
+   "login": "thegrefg",
+   "views": 111,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
