@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SincereCrispyStinkbugDatSheffy-vIAbhYspuKrfe0lT": {
-   "t": 1795275542.7144358,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "¡Vegetta777 se vuelve loco con la ambulancia en GTA 6!",
-   "url": "https://www.twitch.tv/vegetta777/clip/SincereCrispyStinkbugDatSheffy-vIAbhYspuKrfe0lT",
-   "login": "vegetta777",
-   "views": 147,
-   "duration": 44.9,
-   "formato": "cara arriba"
-  },
   "BlushingSmallSproutArgieB8-RDPDYYOn2sojDlLC": {
    "t": 1795275818.0969613,
    "streamer": "auronplay",
@@ -62883,6 +62870,32 @@
    "login": "imantado",
    "views": 23,
    "duration": 47.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DeterminedBlueJaguarWOOP-YDHpYG3WFRQXtqrW": {
+   "t": 1796485219.096045,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "MenosTrece se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/menostrece/clip/DeterminedBlueJaguarWOOP-YDHpYG3WFRQXtqrW",
+   "login": "menostrece",
+   "views": 28,
+   "duration": 41.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AffluentAnimatedHedgehogPlanking-i3r7i1_A0601xgT2": {
+   "t": 1796485284.0342655,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/imantado/clip/AffluentAnimatedHedgehogPlanking-i3r7i1_A0601xgT2",
+   "login": "imantado",
+   "views": 24,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
