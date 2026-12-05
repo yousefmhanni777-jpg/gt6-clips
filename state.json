@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RockyFunnySnakeSuperVinlin-yKTHmGud1hGtuc66": {
-   "t": 1795304425.9756463,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/RockyFunnySnakeSuperVinlin-yKTHmGud1hGtuc66",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "StormyPrettiestBadgerAsianGlow-nHhrUQRDDXfXR2DG": {
    "t": 1795304479.708799,
    "streamer": "auronplay",
@@ -63026,6 +63013,31 @@
    "login": "roier",
    "views": 65,
    "duration": 36,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentHilariousWolfPMSTwin-AmqCruw4JpQExP62": {
+   "t": 1796514090.5714364,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan enojado con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ConfidentHilariousWolfPMSTwin-AmqCruw4JpQExP62",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "BumblingDelightfulFoxKlappa--guBc3vxam5SGUEi": {
+   "t": 1796514129.5391526,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un spoiler de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BumblingDelightfulFoxKlappa--guBc3vxam5SGUEi",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
