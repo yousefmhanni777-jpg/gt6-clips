@@ -1,31 +1,5 @@
 {
  "processed": {
-  "BoredSpicyZebraPRChase-MT6pZshej3d0ACAi": {
-   "t": 1795220595.1774971,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con este momento inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/BoredSpicyZebraPRChase-MT6pZshej3d0ACAi",
-   "login": "djmariio",
-   "views": 21,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "CreativeLaconicCatOMGScoots-i5Ewg73XkX_pUCem": {
-   "t": 1795220659.385777,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO en Vice City, ¡qué locura!",
-   "url": "https://www.twitch.tv/djmariio/clip/CreativeLaconicCatOMGScoots-i5Ewg73XkX_pUCem",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 57.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "BashfulInexpensiveJalapenoDuDudu-vyNhdOq7VQf_mYhK": {
    "t": 1795221098.9164186,
    "streamer": "DjMaRiiO",
@@ -64725,6 +64699,31 @@
    "login": "roier",
    "views": 73,
    "duration": 59.9
+  },
+  "GlutenFreeEncouragingWalletTwitchRPG-S0oB2g99ZP4Uepj6": {
+   "t": 1796430318.276697,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier dice algo raro, ¿qué quiso decir?",
+   "url": "https://www.twitch.tv/roier/clip/GlutenFreeEncouragingWalletTwitchRPG-S0oB2g99ZP4Uepj6",
+   "login": "roier",
+   "views": 73,
+   "duration": 13.7
+  },
+  "SleepySuccessfulMonkeyAMPEnergy-q59PjnZEJ-FoML33": {
+   "t": 1796430365.1431973,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier grita 'NOO YAGO' y se vuelve loco",
+   "url": "https://www.twitch.tv/roier/clip/SleepySuccessfulMonkeyAMPEnergy-q59PjnZEJ-FoML33",
+   "login": "roier",
+   "views": 73,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
