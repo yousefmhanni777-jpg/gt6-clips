@@ -1,21 +1,5 @@
 {
  "processed": {
-  "StrongAggressiveAardvarkTriHard-KuJ2XITln-oCc0YL": {
-   "t": 1795285688.4177134,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "VEGETTA777 se queda sin coche tras un abollón épico",
-   "url": "https://www.twitch.tv/vegetta777/clip/StrongAggressiveAardvarkTriHard-KuJ2XITln-oCc0YL",
-   "login": "vegetta777",
-   "views": 205,
-   "duration": 59.9,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_StrongAggressiveAardvarkTriHard-KuJ2XITln-oCc0YL",
-   "tiktok_t": 1795285683.416079,
-   "tiktok_status": "publicado"
-  },
   "WanderingAcceptableMelonDAESuppy-rnornM199MfZ6D0M": {
    "t": 1795286042.8362541,
    "streamer": "DjMaRiiO",
@@ -62611,7 +62595,8 @@
    "duration": 44,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_CoweringPeppySoymilkPeteZarollTie-nV3KJj4IwNb3HRMV",
-   "tiktok_t": 1796495253.7984574
+   "tiktok_t": 1796495253.7984574,
+   "tiktok_status": "publicado"
   },
   "LovelyAdventurousRaisinDogFace-0VfvYFG_Fu0KbO2N": {
    "t": 1796495335.272437,
@@ -62638,6 +62623,44 @@
    "views": 272,
    "duration": 50,
    "formato": "normal: sin cámara detectada"
+  },
+  "DrabBreakableShingleDancingBanana-sT-yQP5bGv2XKn_b": {
+   "t": 1796495556.9466612,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la tele en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DrabBreakableShingleDancingBanana-sT-yQP5bGv2XKn_b",
+   "login": "illojuan",
+   "views": 337,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BadSingleTriangleM4xHeh-h4zMxL4JQDZeKTat": {
+   "t": 1796495606.6029658,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan elige la música en GTA 6 🎧",
+   "url": "https://www.twitch.tv/illojuan/clip/BadSingleTriangleM4xHeh-h4zMxL4JQDZeKTat",
+   "login": "illojuan",
+   "views": 337,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrowdedBraveWrenchAMPEnergy-r_XH_-00rPtxcoax": {
+   "t": 1796495609.342885,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan elige música en vivo 🎧",
+   "url": "https://www.twitch.tv/illojuan/clip/CrowdedBraveWrenchAMPEnergy-r_XH_-00rPtxcoax",
+   "login": "illojuan",
+   "views": 337,
+   "duration": 44.9
   }
  }
 }
