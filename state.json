@@ -1,18 +1,5 @@
 {
  "processed": {
-  "UnusualFrozenEaglePicoMause-DPCiGLlLw6ZdDtt3": {
-   "t": 1795230989.9105387,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/UnusualFrozenEaglePicoMause-DPCiGLlLw6ZdDtt3",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "DaintyCovertMilkHotPokket-_ywcJUtgQf-NNVrz": {
    "t": 1795231293.015931,
    "streamer": "IlloJuan",
@@ -64756,6 +64743,18 @@
    "views": 61,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SmoggySmallVanillaFloof-UbQPcRENqzkFj3Du": {
+   "t": 1796440686.0211535,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en esta repetición?",
+   "url": "https://www.twitch.tv/mictia00/clip/SmoggySmallVanillaFloof-UbQPcRENqzkFj3Du",
+   "login": "mictia00",
+   "views": 27,
+   "duration": 30
   }
  }
 }
