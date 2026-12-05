@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ExquisiteTrappedKittenKreygasm-kBQ2pjaXDvkYZEKX": {
-   "t": 1795223510.5787373,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "Rubius en la ducha con Lucía",
-   "url": "https://www.twitch.tv/rubius/clip/ExquisiteTrappedKittenKreygasm-kBQ2pjaXDvkYZEKX",
-   "login": "rubius",
-   "views": 8,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BlushingOddAmazonHoneyBadger-xOLa6OVzlWkBTXbZ": {
-   "t": 1795223512.7986965,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "AuronPlay se vuelve loco con los peajes",
-   "url": "https://www.twitch.tv/auronplay/clip/BlushingOddAmazonHoneyBadger-xOLa6OVzlWkBTXbZ",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 13.1
-  },
   "LitigiousTrustworthyToothBloodTrail-4MB-WE8vQQvEFzP6": {
    "t": 1795223560.7342105,
    "streamer": "Rubius",
@@ -64709,6 +64684,19 @@
    "url": "https://www.twitch.tv/arigameplays/clip/IntelligentIncredulousMochaBudStar-ZcvQgc8vZAHRUsxb",
    "login": "arigameplays",
    "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SuccessfulOpenBarracudaSoBayed-T_vgsRSV9Frf8yyg": {
+   "t": 1796433184.3014565,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "epico",
+   "hook": "TheGrefg sufre la muerte de Raúl",
+   "url": "https://www.twitch.tv/thegrefg/clip/SuccessfulOpenBarracudaSoBayed-T_vgsRSV9Frf8yyg",
+   "login": "thegrefg",
+   "views": 111,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
