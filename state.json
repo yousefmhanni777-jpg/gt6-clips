@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PrettiestJollyHeronRickroll-Qu2w-RzwSBBJsJIr": {
-   "t": 1795284696.7670522,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PrettiestJollyHeronRickroll-Qu2w-RzwSBBJsJIr",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30
-  },
   "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG": {
    "t": 1795285044.3855538,
    "streamer": "DjMaRiiO",
@@ -62598,6 +62586,19 @@
    "login": "imantado",
    "views": 25,
    "duration": 13.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RoundFaithfulSagePRChase-QkUyDraNw0E6pggz": {
+   "t": 1796494465.1174593,
+   "streamer": "imantado",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Imantado reacciona al \"rayo\" inesperado",
+   "url": "https://www.twitch.tv/imantado/clip/RoundFaithfulSagePRChase-QkUyDraNw0E6pggz",
+   "login": "imantado",
+   "views": 25,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
