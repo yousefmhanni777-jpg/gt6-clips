@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TriangularHyperElephantWholeWheat-BjWvdmxwEynYc2W3": {
-   "t": 1795229457.2479904,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "TheGrefg reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/TriangularHyperElephantWholeWheat-BjWvdmxwEynYc2W3",
-   "login": "thegrefg",
-   "views": 5,
-   "duration": 59,
-   "formato": "normal: sin cámara detectada"
-  },
   "DirtyHungryAxeTBCheesePull-DgFprijz5krNqiZm": {
    "t": 1795229774.6872692,
    "streamer": "TheGrefg",
@@ -64706,6 +64693,43 @@
    "views": 62,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "VibrantTallGarbagePeanutButterJellyTime-PilmssUGIAQALN03": {
+   "t": 1796439340.6089022,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/VibrantTallGarbagePeanutButterJellyTime-PilmssUGIAQALN03",
+   "login": "roier",
+   "views": 62,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlightedBrainyShrewPunchTrees-Fzu-BjJLSq9-JMPL": {
+   "t": 1796439342.9767852,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Roier decide si reparar el coche o seguir adelante",
+   "url": "https://www.twitch.tv/roier/clip/BlightedBrainyShrewPunchTrees-Fzu-BjJLSq9-JMPL",
+   "login": "roier",
+   "views": 62,
+   "duration": 14.1
+  },
+  "GiftedSpikyElkPlanking-WPaJhUUYLMg_ELUh": {
+   "t": 1796439345.2897646,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "chevy",
+   "url": "https://www.twitch.tv/elfedelobo/clip/GiftedSpikyElkPlanking-WPaJhUUYLMg_ELUh",
+   "login": "elfedelobo",
+   "views": 34,
+   "duration": 30
   }
  }
 }
