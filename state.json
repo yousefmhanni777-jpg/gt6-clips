@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CorrectFunnyLeopardBatChest-0KDqIW1S-vgh5Ll9": {
-   "t": 1795280586.8114038,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a un caos de bebida",
-   "url": "https://www.twitch.tv/djmariio/clip/CorrectFunnyLeopardBatChest-0KDqIW1S-vgh5Ll9",
-   "login": "djmariio",
-   "views": 198,
-   "duration": 60
-  },
   "EntertainingSourClintmullinsLitty-hnVKqVfxBIssgPmq": {
    "t": 1795280992.5094426,
    "streamer": "DjMaRiiO",
@@ -62692,6 +62680,18 @@
    "views": 31,
    "duration": 47.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "LovelyEnergeticMangetoutUnSane-Y3OpSyFZ3hOeri0B": {
+   "t": 1796490264.1508894,
+   "streamer": "MenosTrece",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "MenosTrece sin nada sorprendente",
+   "url": "https://www.twitch.tv/menostrece/clip/LovelyEnergeticMangetoutUnSane-Y3OpSyFZ3hOeri0B",
+   "login": "menostrece",
+   "views": 31,
+   "duration": 47.2
   }
  }
 }
