@@ -1,25 +1,5 @@
 {
  "processed": {
-  "ChillyAntediluvianTofuStrawBeary-6_smHozg09e0SpC8": {
-   "t": 1795227994.4438667,
-   "streamer": "TheGrefg",
-   "status": "error",
-   "tries": 3,
-   "error": "Telegram: 413 {\"ok\":false,\"error_code\":413,\"description\":\"Request Entity Too Large\"}"
-  },
-  "AmusedBrightFloofGOWSkull-0_H2ap858cF7tQyt": {
-   "t": 1795228068.7296236,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "TheGrefg explica la escala de la locura",
-   "url": "https://www.twitch.tv/thegrefg/clip/AmusedBrightFloofGOWSkull-0_H2ap858cF7tQyt",
-   "login": "thegrefg",
-   "views": 4,
-   "duration": 55.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "StrangeAgitatedWalrusFreakinStinkin-e38Zl2JBfSHmOVu2": {
    "t": 1795228434.0895195,
    "streamer": "TheGrefg",
@@ -64684,6 +64664,19 @@
    "login": "thegrefg",
    "views": 107,
    "duration": 58.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "KitschyBenevolentRutabagaYouWHY-PKoW3qITq1I4WfPS": {
+   "t": 1796437841.1429777,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/KitschyBenevolentRutabagaYouWHY-PKoW3qITq1I4WfPS",
+   "login": "thegrefg",
+   "views": 7,
+   "duration": 12.2,
    "formato": "normal: sin cámara detectada"
   }
  }
