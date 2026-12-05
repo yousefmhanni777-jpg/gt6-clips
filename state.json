@@ -1,31 +1,5 @@
 {
  "processed": {
-  "BlushingSmallSproutArgieB8-RDPDYYOn2sojDlLC": {
-   "t": 1795275818.0969613,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Auronplay se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/BlushingSmallSproutArgieB8-RDPDYYOn2sojDlLC",
-   "login": "auronplay",
-   "views": 9,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "RoughTrustworthyCrowBrainSlug-kNvtzCFvTcobDWTc": {
-   "t": 1795275962.2139614,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Vegetta777 reacciona a una nueva vida en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/RoughTrustworthyCrowBrainSlug-kNvtzCFvTcobDWTc",
-   "login": "vegetta777",
-   "views": 150,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ArtsySmokyPistachioBlargNaut-xBpT3laUcgPne2Rq": {
    "t": 1795276172.85767,
    "streamer": "VEGETTA777",
@@ -62933,6 +62907,19 @@
    "url": "https://www.twitch.tv/menostrece/clip/GoldenAverageFungusPanicBasket-wx5waG6djbFxCzN9",
    "login": "menostrece",
    "views": 28,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "VainTransparentFoxTwitchRaid-M_Fa_bU_oXCeoOOz": {
+   "t": 1796485626.705632,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "MenosTrece se vuelve loco con un coche fantasma",
+   "url": "https://www.twitch.tv/menostrece/clip/VainTransparentFoxTwitchRaid-M_Fa_bU_oXCeoOOz",
+   "login": "menostrece",
+   "views": 29,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
