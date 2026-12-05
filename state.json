@@ -1,30 +1,5 @@
 {
  "processed": {
-  "NurturingTalentedRadicchioRuleFive-h_PHGpVlPW8VwDub": {
-   "t": 1795234077.3950212,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al chat: \"pero pero...\"",
-   "url": "https://www.twitch.tv/illojuan/clip/NurturingTalentedRadicchioRuleFive-h_PHGpVlPW8VwDub",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AlertAntediluvianOrcaNononoCat-AeCFpiqU58GRG5iJ": {
-   "t": 1795234080.9861143,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando con IlloJuan?",
-   "url": "https://www.twitch.tv/illojuan/clip/AlertAntediluvianOrcaNononoCat-AeCFpiqU58GRG5iJ",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60
-  },
   "AnimatedSourBadgerEleGiggle-Z_wxrm2FZrFnNufA": {
    "t": 1795234418.1938589,
    "streamer": "auronplay",
@@ -64781,6 +64756,18 @@
    "views": 106,
    "duration": 43.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "ShyGeniusPangolinJKanStyle--tVBhdx9NxyTNmbR": {
+   "t": 1796443718.5542977,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg revela el GTA 6 real",
+   "url": "https://www.twitch.tv/thegrefg/clip/ShyGeniusPangolinJKanStyle--tVBhdx9NxyTNmbR",
+   "login": "thegrefg",
+   "views": 8,
+   "duration": 29.9
   }
  }
 }
