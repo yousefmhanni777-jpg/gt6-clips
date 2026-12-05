@@ -1,18 +1,5 @@
 {
  "processed": {
-  "UnusualSpineyOctopusStinkyCheese-Lwjfra2WxbTrut-L": {
-   "t": 1795289854.87253,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Vegetta777 se pregunta si pueden matar a Jason sin estar jugando",
-   "url": "https://www.twitch.tv/vegetta777/clip/UnusualSpineyOctopusStinkyCheese-Lwjfra2WxbTrut-L",
-   "login": "vegetta777",
-   "views": 182,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
   "ConfidentMoistBaconPeteZarollTie-t40jr0CktO_n_t_P": {
    "t": 1795290224.2908635,
    "streamer": "VEGETTA777",
@@ -62894,6 +62881,21 @@
    "views": 818,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR": {
+   "t": 1796499602.0240295,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan lucha por donar y se vuelve épico",
+   "url": "https://www.twitch.tv/illojuan/clip/WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR",
+   "login": "illojuan",
+   "views": 818,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR",
+   "tiktok_t": 1796499599.673433
   }
  }
 }
