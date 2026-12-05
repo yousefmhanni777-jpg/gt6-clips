@@ -1,56 +1,5 @@
 {
  "processed": {
-  "InterestingCarelessTortoiseM4xHeh-G0ov9pudlKGLVv88": {
-   "t": 1795290404.799499,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Auronplay reacciona a GTA 6 y se vuelve loco",
-   "url": "https://www.twitch.tv/auronplay/clip/InterestingCarelessTortoiseM4xHeh-G0ov9pudlKGLVv88",
-   "login": "auronplay",
-   "views": 6,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "DistinctSpinelessHummingbirdKappaClaus-g6yN7dGvesV7LG0I": {
-   "t": 1795290407.088546,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay comparte su experiencia con el chat y el señor de la tienda",
-   "url": "https://www.twitch.tv/auronplay/clip/DistinctSpinelessHummingbirdKappaClaus-g6yN7dGvesV7LG0I",
-   "login": "auronplay",
-   "views": 13,
-   "duration": 60
-  },
-  "SeductiveWimpyDragonRiPepperonis-DUlkDc8gRpR_My9D": {
-   "t": 1795290564.1232998,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Vegetta777 se vuelve loco con Jason y Lucía",
-   "url": "https://www.twitch.tv/vegetta777/clip/SeductiveWimpyDragonRiPepperonis-DUlkDc8gRpR_My9D",
-   "login": "vegetta777",
-   "views": 173,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "NaiveIntelligentPrariedogPJSugar-ihqdLCJFpppO--b4": {
-   "t": 1795290596.0410683,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "VEGETTA777 descubre un atajo secreto en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/NaiveIntelligentPrariedogPJSugar-ihqdLCJFpppO--b4",
-   "login": "vegetta777",
-   "views": 173,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ObeseDirtyGullDxAbomb-zbAAVO0ibE2uURCd": {
    "t": 1795290903.362301,
    "streamer": "auronplay",
@@ -62970,6 +62919,44 @@
    "views": 846,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExcitedWiseArmadilloTriHard-qJyfne3g4pOWUCyX": {
+   "t": 1796500372.867611,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con los desaparecidos",
+   "url": "https://www.twitch.tv/illojuan/clip/ExcitedWiseArmadilloTriHard-qJyfne3g4pOWUCyX",
+   "login": "illojuan",
+   "views": 870,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BeautifulViscousBaboonDatBoi-PKvTwXAZwQD3aiaS": {
+   "t": 1796500465.1860719,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al drama Grefg vs Willy Red",
+   "url": "https://www.twitch.tv/illojuan/clip/BeautifulViscousBaboonDatBoi-PKvTwXAZwQD3aiaS",
+   "login": "illojuan",
+   "views": 870,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GiantGenerousPlumagePJSalt-35OYIM52KLG2E7Jv": {
+   "t": 1796500468.1587212,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan suelta una frase inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/GiantGenerousPlumagePJSalt-35OYIM52KLG2E7Jv",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 17.8
   }
  }
 }
