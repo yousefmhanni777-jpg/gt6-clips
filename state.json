@@ -1,17 +1,5 @@
 {
  "processed": {
-  "GorgeousPreciousHerbsTriHard-JRjl8QOKdzz3FA7S": {
-   "t": 1795287345.7525463,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 solo habla, sin GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/GorgeousPreciousHerbsTriHard-JRjl8QOKdzz3FA7S",
-   "login": "vegetta777",
-   "views": 186,
-   "duration": 30
-  },
   "GiantCulturedSalamanderCurseLit-ep4sxXFi-89t-0UI": {
    "t": 1795287452.7302234,
    "streamer": "DjMaRiiO",
@@ -62751,6 +62739,44 @@
    "login": "illojuan",
    "views": 608,
    "duration": 30
+  },
+  "ArborealSpoopyHedgehogBigBrother-IzwdpuXNt-PHcPvJ": {
+   "t": 1796497037.1070912,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "huh?",
+   "url": "https://www.twitch.tv/illojuan/clip/ArborealSpoopyHedgehogBigBrother-IzwdpuXNt-PHcPvJ",
+   "login": "illojuan",
+   "views": 608,
+   "duration": 30
+  },
+  "BillowingHelpfulRabbitEleGiggle-eRe2jNx5oCHtVD39": {
+   "t": 1796497084.5921977,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan suelta sus dos cojones en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BillowingHelpfulRabbitEleGiggle-eRe2jNx5oCHtVD39",
+   "login": "illojuan",
+   "views": 608,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmokyModernOryxVoteYea-_SD1wJ0TWzkqM__k": {
+   "t": 1796497113.8737369,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan pregunta: ¿Dónde falta?",
+   "url": "https://www.twitch.tv/illojuan/clip/SmokyModernOryxVoteYea-_SD1wJ0TWzkqM__k",
+   "login": "illojuan",
+   "views": 608,
+   "duration": 17.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
