@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TriumphantDifficultPassionfruitM4xHeh-CppVa-BkaPNSL6jk": {
-   "t": 1795221886.0052102,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio de Rubius",
-   "url": "https://www.twitch.tv/rubius/clip/TriumphantDifficultPassionfruitM4xHeh-CppVa-BkaPNSL6jk",
-   "login": "rubius",
-   "views": 11,
-   "duration": 30
-  },
   "GeniusEphemeralMonitorBudStar-MFsb4vbVl_hlwFGC": {
    "t": 1795221989.6774883,
    "streamer": "auronplay",
@@ -64711,6 +64699,18 @@
    "views": 115,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "TentativeRefinedCarrotAMPEnergy-5WHvHl6XBUvQMBkV": {
+   "t": 1796431557.7750726,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": ".",
+   "url": "https://www.twitch.tv/thegrefg/clip/TentativeRefinedCarrotAMPEnergy-5WHvHl6XBUvQMBkV",
+   "login": "thegrefg",
+   "views": 117,
+   "duration": 30
   }
  }
 }
