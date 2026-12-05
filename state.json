@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShakingCorrectSlothPeteZarollTie-Ma2Cw2GsR-vltJwp": {
-   "t": 1795288360.5907204,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Auronplay reacciona a su chat: ¡ven aquí mi amor!",
-   "url": "https://www.twitch.tv/auronplay/clip/ShakingCorrectSlothPeteZarollTie-Ma2Cw2GsR-vltJwp",
-   "login": "auronplay",
-   "views": 5,
-   "duration": 21.9,
-   "formato": "cara arriba"
-  },
   "ObedientHappyCroquetteTriHard-A7_WuPOPzgxkgDMp": {
    "t": 1795288670.7305968,
    "streamer": "IlloJuan",
@@ -62789,6 +62776,44 @@
    "login": "illojuan",
    "views": 652,
    "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "VivaciousVivaciousMagpiePrimeMe-02DzKCiDUTShR1yI": {
+   "t": 1796498049.2047894,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan comenta sin nada emocionante",
+   "url": "https://www.twitch.tv/illojuan/clip/VivaciousVivaciousMagpiePrimeMe-02DzKCiDUTShR1yI",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 30
+  },
+  "InventiveMildSushiPJSalt-iH7wT5icKXcy3QJj": {
+   "t": 1796498142.6808834,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan y el chat sobre spoilers en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/InventiveMildSushiPJSalt-iH7wT5icKXcy3QJj",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "QuaintJollyOkapiBlargNaut-7-TKLy3x9gFNlkTJ": {
+   "t": 1796498188.330231,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan al 39% de progreso: ¡locura total!",
+   "url": "https://www.twitch.tv/illojuan/clip/QuaintJollyOkapiBlargNaut-7-TKLy3x9gFNlkTJ",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
