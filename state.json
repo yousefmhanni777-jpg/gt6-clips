@@ -7,18 +7,6 @@
    "tries": 3,
    "error": "Telegram: 413 {\"ok\":false,\"error_code\":413,\"description\":\"Request Entity Too Large\"}"
   },
-  "EnjoyablePlumpTrollPupper-y-YXuRbSYDDh4Eq1": {
-   "t": 1795226930.4666758,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Qué",
-   "url": "https://www.twitch.tv/illojuan/clip/EnjoyablePlumpTrollPupper-y-YXuRbSYDDh4Eq1",
-   "login": "illojuan",
-   "views": 9,
-   "duration": 29.8
-  },
   "SleepyDeafLadiesRalpherZ-qsiV_kdlErf9IBbP": {
    "t": 1795227396.6643906,
    "streamer": "TheGrefg",
