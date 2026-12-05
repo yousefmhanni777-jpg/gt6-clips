@@ -64840,6 +64840,13 @@
    "views": 56,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CulturedConfidentSkunkYouWHY-DU75nDvV-zK63M1g": {
+   "t": 1796446448.0046208,
+   "streamer": "TheGrefg",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
  }
 }
