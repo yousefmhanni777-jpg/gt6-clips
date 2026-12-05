@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PlumpSpunkyOrangeOMGScoots-LOTGFCuAOoUHXOQ8": {
-   "t": 1795291608.3820226,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con la crema en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PlumpSpunkyOrangeOMGScoots-LOTGFCuAOoUHXOQ8",
-   "login": "djmariio",
-   "views": 7,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ThankfulSlickTrayMikeHogu-lV861ody4F2rA5Zi": {
    "t": 1795291830.8162336,
    "streamer": "IlloJuan",
@@ -62995,6 +62982,45 @@
    "login": "illojuan",
    "views": 880,
    "duration": 59,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FrozenPoisedSkunkRlyTho-vWZ-j_973MVson1Y": {
+   "t": 1796501271.713398,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el PCPto",
+   "url": "https://www.twitch.tv/illojuan/clip/FrozenPoisedSkunkRlyTho-vWZ-j_973MVson1Y",
+   "login": "illojuan",
+   "views": 876,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StylishSpicyCoyoteRalpherZ-VEi6MUtsKzpmHKCi": {
+   "t": 1796501322.1930933,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un momento loco en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/StylishSpicyCoyoteRalpherZ-VEi6MUtsKzpmHKCi",
+   "login": "illojuan",
+   "views": 876,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EvilFragileParrotTriHard-0xlflo5zq3I18Lld": {
+   "t": 1796501371.965294,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan explora el mapa gigante de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/EvilFragileParrotTriHard-0xlflo5zq3I18Lld",
+   "login": "illojuan",
+   "views": 876,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
