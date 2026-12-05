@@ -1,30 +1,5 @@
 {
  "processed": {
-  "DeterminedReliableDiscCurseLit-uJFlhiaUW4qdmtpE": {
-   "t": 1795232660.7360003,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "IlloJuan descubre nubes épicas en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DeterminedReliableDiscCurseLit-uJFlhiaUW4qdmtpE",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 50.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SlipperyToughNikudonBloodTrail-HiG8isu8DpuMotD6": {
-   "t": 1795232662.9522898,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan sin nada que decir...",
-   "url": "https://www.twitch.tv/illojuan/clip/SlipperyToughNikudonBloodTrail-HiG8isu8DpuMotD6",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30
-  },
   "ObedientAbstemiousSproutMikeHogu-G4jmir7-4rAZFsgy": {
    "t": 1795233075.201098,
    "streamer": "IlloJuan",
@@ -64742,6 +64717,32 @@
    "views": 102,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "BigAttractivePieSuperVinlin-ibwIpHg43L_q1ETB": {
+   "t": 1796442455.1699555,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Staryuuki reacciona al policía en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/BigAttractivePieSuperVinlin-ibwIpHg43L_q1ETB",
+   "login": "staryuuki",
+   "views": 53,
+   "duration": 20.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SourCredulousGalagoKappaClaus-63gDpRuG-vMzznH6": {
+   "t": 1796442490.050059,
+   "streamer": "deusamir",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Deusamir grita y lanza insultos en GTA 6",
+   "url": "https://www.twitch.tv/deusamir/clip/SourCredulousGalagoKappaClaus-63gDpRuG-vMzznH6",
+   "login": "deusamir",
+   "views": 22,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
