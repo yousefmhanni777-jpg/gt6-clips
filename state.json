@@ -1,30 +1,5 @@
 {
  "processed": {
-  "TalentedImportantWombatMrDestructoid-fOGp7CFsRZ-DtLdF": {
-   "t": 1795300428.3428948,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TalentedImportantWombatMrDestructoid-fOGp7CFsRZ-DtLdF",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30.6
-  },
-  "AssiduousKawaiiSpiderChocolateRain-wBjh9PJyKmgDp3QA": {
-   "t": 1795300619.725398,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg se vuelve loco en GTA 6 - ¡No creerás lo que dice!",
-   "url": "https://www.twitch.tv/thegrefg/clip/AssiduousKawaiiSpiderChocolateRain-wBjh9PJyKmgDp3QA",
-   "login": "thegrefg",
-   "views": 271,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "AmazonianSnappyCasetteBabyRage-DzMW8--qPyIjspnk": {
    "t": 1795300801.735373,
    "streamer": "TheGrefg",
@@ -62826,7 +62801,8 @@
    "duration": 44,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AgitatedIcyHorseHeyGirl-_0i9wgOtMh_Wk24r",
-   "tiktok_t": 1796509915.0909252
+   "tiktok_t": 1796509915.0909252,
+   "tiktok_status": "publicado"
   },
   "HungrySassySnoodDAESuppy-9o10Ezw1zHVV85ZU": {
    "t": 1796510112.1679862,
@@ -62849,6 +62825,19 @@
    "cat": "reaccion",
    "hook": "IlloJuan se vuelve loco con un NPC random",
    "url": "https://www.twitch.tv/illojuan/clip/AuspiciousBrainyTireCurseLit-tMn83okqqnQHZJGY",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RelentlessUnsightlyIcecreamJonCarnage-lRWoxYtcdr-lakNA": {
+   "t": 1796510319.6433005,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se quita las gafas y se vuelve loco",
+   "url": "https://www.twitch.tv/illojuan/clip/RelentlessUnsightlyIcecreamJonCarnage-lRWoxYtcdr-lakNA",
    "login": "illojuan",
    "views": 2,
    "duration": 30,
