@@ -1,30 +1,5 @@
 {
  "processed": {
-  "GiantCulturedSalamanderCurseLit-ep4sxXFi-89t-0UI": {
-   "t": 1795287452.7302234,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/djmariio/clip/GiantCulturedSalamanderCurseLit-ep4sxXFi-89t-0UI",
-   "login": "djmariio",
-   "views": 24,
-   "duration": 30
-  },
-  "PreciousShinyCoffeeCoolStoryBob-Z5fUy-xrH0Pqt0He": {
-   "t": 1795287499.4429479,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO a todo gas: ¡locura en GTA 6!",
-   "url": "https://www.twitch.tv/djmariio/clip/PreciousShinyCoffeeCoolStoryBob-Z5fUy-xrH0Pqt0He",
-   "login": "djmariio",
-   "views": 9,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "InterestingHedonisticDinosaurFUNgineer-s7Fl4Ff3-hWjL90Y": {
    "t": 1795287731.3594172,
    "streamer": "VEGETTA777",
@@ -62776,6 +62751,32 @@
    "login": "illojuan",
    "views": 608,
    "duration": 17.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SnappyOilyShieldBrainSlug-Myas6b_i4y59biA-": {
+   "t": 1796497298.917446,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan revive el Game Awards 2019 con risas",
+   "url": "https://www.twitch.tv/illojuan/clip/SnappyOilyShieldBrainSlug-Myas6b_i4y59biA-",
+   "login": "illojuan",
+   "views": 608,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellyStylishGazellePeteZaroll-yz4pc7U9TqGawHQJ": {
+   "t": 1796497349.3732073,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan al 39% con dos cojones 🦍",
+   "url": "https://www.twitch.tv/illojuan/clip/SmellyStylishGazellePeteZaroll-yz4pc7U9TqGawHQJ",
+   "login": "illojuan",
+   "views": 608,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
