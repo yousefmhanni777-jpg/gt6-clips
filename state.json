@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BrainyCalmSandpiperDatSheffy-f0MfWeAuLIHmmq_H": {
-   "t": 1795303803.63868,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO descubre el cromo de Otis Adams",
-   "url": "https://www.twitch.tv/djmariio/clip/BrainyCalmSandpiperDatSheffy-f0MfWeAuLIHmmq_H",
-   "login": "djmariio",
-   "views": 260,
-   "duration": 19.3,
-   "formato": "normal: sin cámara detectada"
-  },
-  "NeighborlyToughStorkPeteZarollTie-FyT8d6XJXlOKoXsT": {
-   "t": 1795303912.108539,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO comenta 'cromo' en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/NeighborlyToughStorkPeteZarollTie-FyT8d6XJXlOKoXsT",
-   "login": "djmariio",
-   "views": 260,
-   "duration": 30
-  },
   "RockyFunnySnakeSuperVinlin-yKTHmGud1hGtuc66": {
    "t": 1795304425.9756463,
    "streamer": "DjMaRiiO",
@@ -62988,6 +62963,31 @@
    "login": "roier",
    "views": 63,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlayfulCalmPorpoiseCoolStoryBob-g9pNvSdODaTP3WkV": {
+   "t": 1796513616.5747836,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué dice IlloJuan?",
+   "url": "https://www.twitch.tv/illojuan/clip/PlayfulCalmPorpoiseCoolStoryBob-g9pNvSdODaTP3WkV",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 40.8
+  },
+  "SarcasticEndearingRedpandaGingerPower-3KOX__WvCLqe3L-z": {
+   "t": 1796513670.1678016,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco buscando a los desaparecidos",
+   "url": "https://www.twitch.tv/illojuan/clip/SarcasticEndearingRedpandaGingerPower-3KOX__WvCLqe3L-z",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44,
    "formato": "normal: sin cámara detectada"
   }
  }
