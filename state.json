@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ObedientHappyCroquetteTriHard-A7_WuPOPzgxkgDMp": {
-   "t": 1795288670.7305968,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan espera la review de Xokas",
-   "url": "https://www.twitch.tv/illojuan/clip/ObedientHappyCroquetteTriHard-A7_WuPOPzgxkgDMp",
-   "login": "illojuan",
-   "views": 13,
-   "duration": 17.6
-  },
   "ImpartialLachrymoseSquirrelPraiseIt-GmSQsU5juSrMAKwe": {
    "t": 1795288695.8660781,
    "streamer": "auronplay",
@@ -62814,6 +62802,45 @@
    "login": "illojuan",
    "views": 652,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlitheBashfulLettuceTBTacoRight-QizGVmbmFIk5QvCZ": {
+   "t": 1796498364.5993857,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con su primer tráfico",
+   "url": "https://www.twitch.tv/illojuan/clip/BlitheBashfulLettuceTBTacoRight-QizGVmbmFIk5QvCZ",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 50.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "VibrantThankfulAsteriskANELE-ApkoXID_ODFEmItE": {
+   "t": 1796498412.2941349,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan al 39% con dos cojones 🦍",
+   "url": "https://www.twitch.tv/illojuan/clip/VibrantThankfulAsteriskANELE-ApkoXID_ODFEmItE",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FriendlyInexpensiveEndiveFunRun-jzimaiQ0-KXO7UQq": {
+   "t": 1796498436.9143028,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona al caos del 'Willy'!",
+   "url": "https://www.twitch.tv/illojuan/clip/FriendlyInexpensiveEndiveFunRun-jzimaiQ0-KXO7UQq",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 14.1,
    "formato": "normal: sin cámara detectada"
   }
  }
