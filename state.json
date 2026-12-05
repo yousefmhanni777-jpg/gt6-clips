@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ZealousTrappedFlamingoStinkyCheese-rX2aE6hz76LCeAJL": {
-   "t": 1795219453.531462,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO: ¡un comentario inesperado!",
-   "url": "https://www.twitch.tv/djmariio/clip/ZealousTrappedFlamingoStinkyCheese-rX2aE6hz76LCeAJL",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 12.9
-  },
   "GrotesqueCrazyMouseYouDontSay-BEO5OVeO9w7l9oOH": {
    "t": 1795219759.157517,
    "streamer": "IlloJuan",
@@ -64761,6 +64749,18 @@
    "views": 142,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "HedonisticAmazonianAyeayeDoggo-VjP4bsxHWJtrjIbL": {
+   "t": 1796429148.38666,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona a la escena más loca de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/HedonisticAmazonianAyeayeDoggo-VjP4bsxHWJtrjIbL",
+   "login": "thegrefg",
+   "views": 18,
+   "duration": 55
   }
  }
 }
