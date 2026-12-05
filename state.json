@@ -64758,11 +64758,29 @@
    "formato": "normal: sin cámara detectada"
   },
   "EagerWimpyCrocodileNomNom-K9HkmXydwogNqUK0": {
-   "t": 1796443326.271266,
+   "t": 1796443613.2312715,
    "streamer": "Mictia00",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 reacciona a GTA VI sin sentido",
+   "url": "https://www.twitch.tv/mictia00/clip/EagerWimpyCrocodileNomNom-K9HkmXydwogNqUK0",
+   "login": "mictia00",
+   "views": 3,
+   "duration": 45
+  },
+  "GleamingSuperScorpionMau5-F5B95sM3n9uJUM8v": {
+   "t": 1796443610.9848416,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg prueba un helicóptero gigante",
+   "url": "https://www.twitch.tv/thegrefg/clip/GleamingSuperScorpionMau5-F5B95sM3n9uJUM8v",
+   "login": "thegrefg",
+   "views": 106,
+   "duration": 43.1,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
