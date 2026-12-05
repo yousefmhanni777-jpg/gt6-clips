@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ImpartialLachrymoseSquirrelPraiseIt-GmSQsU5juSrMAKwe": {
-   "t": 1795288695.8660781,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "AuronPlay y su compra inesperada en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/ImpartialLachrymoseSquirrelPraiseIt-GmSQsU5juSrMAKwe",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "IronicZealousSpaghettiJebaited-KvLe9NGXRNoyMhoh": {
-   "t": 1795288819.647222,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con la camiseta",
-   "url": "https://www.twitch.tv/illojuan/clip/IronicZealousSpaghettiJebaited-KvLe9NGXRNoyMhoh",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 12,
-   "formato": "normal: sin cámara detectada"
-  },
   "SparklyOutstandingStarDatSheffy-Vo6cE1C8Sd8wR0YE": {
    "t": 1795289083.3172324,
    "streamer": "DjMaRiiO",
@@ -62842,6 +62816,31 @@
    "views": 652,
    "duration": 14.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentFamousJalapenoOSkomodo-l1JlIc-lP-33Alvj": {
+   "t": 1796498624.0488741,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en Vice City",
+   "url": "https://www.twitch.tv/illojuan/clip/MagnificentFamousJalapenoOSkomodo-l1JlIc-lP-33Alvj",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "NurturingFunPangolinAliens-QF8rPQpZYm6492e3": {
+   "t": 1796498627.123587,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una de sus frases más locas",
+   "url": "https://www.twitch.tv/illojuan/clip/NurturingFunPangolinAliens-QF8rPQpZYm6492e3",
+   "login": "illojuan",
+   "views": 652,
+   "duration": 30
   }
  }
 }
