@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ObedientAbstemiousSproutMikeHogu-G4jmir7-4rAZFsgy": {
-   "t": 1795233075.201098,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "mari de confianza",
-   "url": "https://www.twitch.tv/illojuan/clip/ObedientAbstemiousSproutMikeHogu-G4jmir7-4rAZFsgy",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30
-  },
   "RichPrettiestRhinocerosPMSTwin-ocUPleREFde1bwdn": {
    "t": 1795233230.6176252,
    "streamer": "IlloJuan",
@@ -64769,6 +64757,18 @@
    "views": 53,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "PeppyTardyMuleDancingBaby-qD1QjSpxLjdWFYsy": {
+   "t": 1796442845.0695548,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Auronplay reacciona a GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/PeppyTardyMuleDancingBaby-qD1QjSpxLjdWFYsy",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
   }
  }
 }
