@@ -62827,6 +62827,32 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AgitatedIcyHorseHeyGirl-_0i9wgOtMh_Wk24r",
    "tiktok_t": 1796509915.0909252
+  },
+  "HungrySassySnoodDAESuppy-9o10Ezw1zHVV85ZU": {
+   "t": 1796510112.1679862,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con los desaparecidos",
+   "url": "https://www.twitch.tv/illojuan/clip/HungrySassySnoodDAESuppy-9o10Ezw1zHVV85ZU",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AuspiciousBrainyTireCurseLit-tMn83okqqnQHZJGY": {
+   "t": 1796510162.5492833,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con un NPC random",
+   "url": "https://www.twitch.tv/illojuan/clip/AuspiciousBrainyTireCurseLit-tMn83okqqnQHZJGY",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
