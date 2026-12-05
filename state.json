@@ -7,19 +7,6 @@
    "tries": 3,
    "error": "Telegram: 413 {\"ok\":false,\"error_code\":413,\"description\":\"Request Entity Too Large\"}"
   },
-  "SleepyDeafLadiesRalpherZ-qsiV_kdlErf9IBbP": {
-   "t": 1795227396.6643906,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "TheGrefg mete el móvil en el muslo 😂",
-   "url": "https://www.twitch.tv/thegrefg/clip/SleepyDeafLadiesRalpherZ-qsiV_kdlErf9IBbP",
-   "login": "thegrefg",
-   "views": 84,
-   "duration": 28,
-   "formato": "normal: sin cámara detectada"
-  },
   "AmusedBrightFloofGOWSkull-0_H2ap858cF7tQyt": {
    "t": 1795228068.7296236,
    "streamer": "TheGrefg",
@@ -64647,6 +64634,18 @@
    "views": 32,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SpineyPerfectLouseTwitchRaid-iLw7DzP1YmYYBpFS": {
+   "t": 1796437094.0150843,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg se descontrola con la mirilla en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/SpineyPerfectLouseTwitchRaid-iLw7DzP1YmYYBpFS",
+   "login": "thegrefg",
+   "views": 109,
+   "duration": 30
   }
  }
 }
