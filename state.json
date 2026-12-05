@@ -1,30 +1,5 @@
 {
  "processed": {
-  "EnticingAbstemiousWoodcockWoofer-Jjf69LMt9uRyO7H7": {
-   "t": 1795301365.1975563,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Intenta estafar a DjMaRiiO",
-   "url": "https://www.twitch.tv/djmariio/clip/EnticingAbstemiousWoodcockWoofer-Jjf69LMt9uRyO7H7",
-   "login": "djmariio",
-   "views": 261,
-   "duration": 50
-  },
-  "CorrectMushyEyeballFunRun-VJ_I2A4jNrTMF2Xd": {
-   "t": 1795301628.964948,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con los bikers y la canción de Garbage",
-   "url": "https://www.twitch.tv/djmariio/clip/CorrectMushyEyeballFunRun-VJ_I2A4jNrTMF2Xd",
-   "login": "djmariio",
-   "views": 261,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "UglyYawningOrangeSwiftRage-E7AHibbX_Gp_xTiE": {
    "t": 1795301756.7315032,
    "streamer": "TheGrefg",
@@ -62906,6 +62881,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CovertBlatantOpossumDogFace-rKpCdXWxTH2Ixy-Z": {
+   "t": 1796511304.923015,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona: ¿Cómo es la vida real?",
+   "url": "https://www.twitch.tv/illojuan/clip/CovertBlatantOpossumDogFace-rKpCdXWxTH2Ixy-Z",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 14.5,
    "formato": "normal: sin cámara detectada"
   }
  }
