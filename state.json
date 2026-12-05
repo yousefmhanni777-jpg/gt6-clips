@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FancyAntsyPeachOptimizePrime-cx38I5ux43UFS5i0": {
-   "t": 1795219152.1248388,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Madre mía Willy",
-   "url": "https://www.twitch.tv/rubius/clip/FancyAntsyPeachOptimizePrime-cx38I5ux43UFS5i0",
-   "login": "rubius",
-   "views": 7,
-   "duration": 30
-  },
   "ZealousTrappedFlamingoStinkyCheese-rX2aE6hz76LCeAJL": {
    "t": 1795219453.531462,
    "streamer": "DjMaRiiO",
@@ -64745,6 +64733,19 @@
    "url": "https://www.twitch.tv/arigameplays/clip/SlipperySteamyEggnogPastaThat-PjmNr5gz-d65odHc",
    "login": "arigameplays",
    "views": 146,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShakingAbstruseSnoodAMPTropPunch-TwX_ifza6EvMJsRY": {
+   "t": 1796428915.5599575,
+   "streamer": "AriGameplays",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "AriGameplays se vuelve grosera con el coco",
+   "url": "https://www.twitch.tv/arigameplays/clip/ShakingAbstruseSnoodAMPTropPunch-TwX_ifza6EvMJsRY",
+   "login": "arigameplays",
+   "views": 142,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
