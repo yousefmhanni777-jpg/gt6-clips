@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ClearInspiringSoybeanCoolCat-zBEtIJSPQJq0t9rW": {
-   "t": 1795293392.0219936,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay y los códigos locos de GTA VI",
-   "url": "https://www.twitch.tv/auronplay/clip/ClearInspiringSoybeanCoolCat-zBEtIJSPQJq0t9rW",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 47,
-   "formato": "cara arriba"
-  },
-  "FaithfulPuzzledGrouseTBCheesePull-CiAiHifMqnqE2FDx": {
-   "t": 1795293394.118325,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan descubre algo extraño en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FaithfulPuzzledGrouseTBCheesePull-CiAiHifMqnqE2FDx",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "AmericanStrongRuffCeilingCat-uUZZ5HJl7JSAl_1n": {
    "t": 1795293739.1955645,
    "streamer": "auronplay",
@@ -63102,6 +63077,32 @@
    "login": "illojuan",
    "views": 7,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OnerousNimblePenguinKlappa-CpDvldehUlRIdb4w": {
+   "t": 1796503118.1547494,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan con dos cojonazos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/OnerousNimblePenguinKlappa-CpDvldehUlRIdb4w",
+   "login": "illojuan",
+   "views": 910,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RudeHonestTofuKAPOW-SSwHyuIrOJSXp5r3": {
+   "t": 1796503202.6054723,
+   "streamer": "beleNyaa",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "beleNyaa se vuelve \"técnicamente desnuda\" en GTA 6",
+   "url": "https://www.twitch.tv/belenyaa/clip/RudeHonestTofuKAPOW-SSwHyuIrOJSXp5r3",
+   "login": "belenyaa",
+   "views": 40,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
