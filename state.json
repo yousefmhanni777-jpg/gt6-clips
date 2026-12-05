@@ -1,12 +1,5 @@
 {
  "processed": {
-  "EsteemedAmazingMuleCopyThis-T3kkOvM9LoAtJZeu": {
-   "t": 1795242647.489889,
-   "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 3,
-   "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
-  },
   "SuspiciousRacyPandaEagleEye-HgMvPVlEn1zwKQ0_": {
    "t": 1795242919.791002,
    "streamer": "Caprimint",
