@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BovineModernBeeCopyThis-c2odFeBnCBYYb4Qd": {
-   "t": 1795292584.8512537,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BovineModernBeeCopyThis-c2odFeBnCBYYb4Qd",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 51.4
-  },
   "ArbitrarySmilingJackalResidentSleeper-jgEPY9XNnB4RBVRl": {
    "t": 1795292932.6705225,
    "streamer": "DjMaRiiO",
@@ -63036,6 +63024,32 @@
    "login": "illojuan",
    "views": 900,
    "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SleepyBlightedDuckTheTarFu-q2NAqA03Jjsx9VXh": {
+   "t": 1796502343.3360128,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un caos inesperado en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SleepyBlightedDuckTheTarFu-q2NAqA03Jjsx9VXh",
+   "login": "illojuan",
+   "views": 900,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StupidRelatedPepperoniDancingBaby-QH_31nvgZYO2z0Qi": {
+   "t": 1796502426.7301688,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el queso en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/StupidRelatedPepperoniDancingBaby-QH_31nvgZYO2z0Qi",
+   "login": "illojuan",
+   "views": 900,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
