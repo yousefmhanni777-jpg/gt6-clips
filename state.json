@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DaintyCrypticAlpacaPeteZarollTie-aBBcdmb73MChI6dN": {
-   "t": 1795289698.7945461,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/auronplay/clip/DaintyCrypticAlpacaPeteZarollTie-aBBcdmb73MChI6dN",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30
-  },
   "UnusualSpineyOctopusStinkyCheese-Lwjfra2WxbTrut-L": {
    "t": 1795289854.87253,
    "streamer": "VEGETTA777",
@@ -62879,6 +62867,32 @@
    "login": "illojuan",
    "views": 750,
    "duration": 46.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrunchyCrazySkunkWOOP-5vB9XxCA7AJpp6FE": {
+   "t": 1796499369.65829,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan alcanza 39% de progreso con locura",
+   "url": "https://www.twitch.tv/illojuan/clip/CrunchyCrazySkunkWOOP-5vB9XxCA7AJpp6FE",
+   "login": "illojuan",
+   "views": 818,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrypticEnergeticGooseTriHard-vEcjQPZILANTO5iY": {
+   "t": 1796499418.4824188,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan descubre la tierra hueca en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CrypticEnergeticGooseTriHard-vEcjQPZILANTO5iY",
+   "login": "illojuan",
+   "views": 818,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
