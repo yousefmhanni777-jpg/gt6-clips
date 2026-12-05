@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShortSmellyOcelotBloodTrail-XKKn2l7czXwo8L8V": {
-   "t": 1795235995.983803,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "IlloJuan: ¡Objetos flotando en GTA 6!",
-   "url": "https://www.twitch.tv/illojuan/clip/ShortSmellyOcelotBloodTrail-XKKn2l7czXwo8L8V",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "IcyDeterminedTigerJonCarnage-CwZiojzBqhnd7Vq2": {
    "t": 1795236390.7151172,
    "streamer": "IlloJuan",
@@ -64853,6 +64840,18 @@
    "views": 54,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "SparklingBoredMoonPeanutButterJellyTime-IYpHl0zjTgXHH2yj": {
+   "t": 1796445680.8103635,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg sin acción real",
+   "url": "https://www.twitch.tv/thegrefg/clip/SparklingBoredMoonPeanutButterJellyTime-IYpHl0zjTgXHH2yj",
+   "login": "thegrefg",
+   "views": 99,
+   "duration": 29.9
   }
  }
 }
