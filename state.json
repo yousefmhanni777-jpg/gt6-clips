@@ -64793,6 +64793,30 @@
    "views": 37,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "NeighborlyNimbleNigiriKevinTurtle-ZCA1TlRPrs3mIZ9k": {
+   "t": 1796444562.4481752,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando aquí? 🤔",
+   "url": "https://www.twitch.tv/roier/clip/NeighborlyNimbleNigiriKevinTurtle-ZCA1TlRPrs3mIZ9k",
+   "login": "roier",
+   "views": 57,
+   "duration": 30
+  },
+  "ObservantEnticingUdonDoggo-s2WsLff3FO54uBTZ": {
+   "t": 1796444565.875565,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ElFedelobo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/elfedelobo/clip/ObservantEnticingUdonDoggo-s2WsLff3FO54uBTZ",
+   "login": "elfedelobo",
+   "views": 37,
+   "duration": 59.9
   }
  }
 }
