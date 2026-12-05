@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ObeseDirtyGullDxAbomb-zbAAVO0ibE2uURCd": {
-   "t": 1795290903.362301,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con estos nombres?",
-   "url": "https://www.twitch.tv/auronplay/clip/ObeseDirtyGullDxAbomb-zbAAVO0ibE2uURCd",
-   "login": "auronplay",
-   "views": 5,
-   "duration": 30
-  },
   "BlueAlluringAxePupper-G7pMlf7o9r9b7qNI": {
    "t": 1795291079.6667478,
    "streamer": "auronplay",
@@ -62957,6 +62945,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 17.8
+  },
+  "CleverEmpathicDonkeyDxCat-AIZR1GNVoyzVrtMn": {
+   "t": 1796500618.9243948,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el 39% de progreso",
+   "url": "https://www.twitch.tv/illojuan/clip/CleverEmpathicDonkeyDxCat-AIZR1GNVoyzVrtMn",
+   "login": "illojuan",
+   "views": 870,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "InexpensiveColorfulBulgogiFutureMan-Lqq76dDL8fYoHBC4": {
+   "t": 1796500622.9386187,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "39% DE PROGRESO 🔥 CON DOS COJONAZOS 🦍 LOS DESAPARECIDOS 👨‍👨‍👧 SPEEDRUN 🏃🏻‍♂️ - Grand Theft Auto VI #9",
+   "url": "https://www.twitch.tv/illojuan/clip/InexpensiveColorfulBulgogiFutureMan-Lqq76dDL8fYoHBC4",
+   "login": "illojuan",
+   "views": 870,
+   "duration": 30
+  },
+  "AggressiveProudClipsdadDeIlluminati-puuuxFcpwdHed56S": {
+   "t": 1796500690.5136433,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con un misterio en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AggressiveProudClipsdadDeIlluminati-puuuxFcpwdHed56S",
+   "login": "illojuan",
+   "views": 870,
+   "duration": 41.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
