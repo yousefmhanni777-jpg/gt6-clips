@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ProductiveDistinctLaptopDancingBanana-utVmmas3EtU4FWNG": {
-   "t": 1795295200.482924,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6: ¡Mario, Mario, Mario!",
-   "url": "https://www.twitch.tv/djmariio/clip/ProductiveDistinctLaptopDancingBanana-utVmmas3EtU4FWNG",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 28,
-   "formato": "normal: sin cámara detectada"
-  },
   "AnnoyingMoldyCardSoonerLater-6z2yOpAr7AjwXtSj": {
    "t": 1795295605.1913674,
    "streamer": "DjMaRiiO",
@@ -63039,6 +63026,18 @@
    "views": 2,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "LivelySpineySandpiperCoolCat-xHB4NHzMDszDZGGa": {
+   "t": 1796504884.2066414,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carrera no?",
+   "url": "https://www.twitch.tv/illojuan/clip/LivelySpineySandpiperCoolCat-xHB4NHzMDszDZGGa",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 30
   }
  }
 }
