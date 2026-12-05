@@ -1,30 +1,5 @@
 {
  "processed": {
-  "WanderingAcceptableMelonDAESuppy-rnornM199MfZ6D0M": {
-   "t": 1795286042.8362541,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con los PREMIOS DICKSLAND",
-   "url": "https://www.twitch.tv/djmariio/clip/WanderingAcceptableMelonDAESuppy-rnornM199MfZ6D0M",
-   "login": "djmariio",
-   "views": 15,
-   "duration": 34.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DeafRockyOkapiTheRinger-n2dLYTiS2xM41kAA": {
-   "t": 1795286044.3760169,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasó en GTA 6?",
-   "url": "https://www.twitch.tv/djmariio/clip/DeafRockyOkapiTheRinger-n2dLYTiS2xM41kAA",
-   "login": "djmariio",
-   "views": 10,
-   "duration": 17.7
-  },
   "ProductiveFlaccidChoughPoooound-julXw1LVs43Lj3Os": {
    "t": 1795286391.497853,
    "streamer": "VEGETTA777",
@@ -62661,6 +62636,30 @@
    "login": "illojuan",
    "views": 337,
    "duration": 44.9
+  },
+  "AbrasiveSoftHamGingerPower-ry6nHXEXcFV5mPof": {
+   "t": 1796495713.120909,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "La tele engta6 es una locura",
+   "url": "https://www.twitch.tv/illojuan/clip/AbrasiveSoftHamGingerPower-ry6nHXEXcFV5mPof",
+   "login": "illojuan",
+   "views": 401,
+   "duration": 24.8
+  },
+  "BlushingPlausibleOkapiDoritosChip-KImNVGz65CdUtlAV": {
+   "t": 1796495716.5331388,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan elige la música en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BlushingPlausibleOkapiDoritosChip-KImNVGz65CdUtlAV",
+   "login": "illojuan",
+   "views": 401,
+   "duration": 44
   }
  }
 }
