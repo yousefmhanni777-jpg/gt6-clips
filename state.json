@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AuspiciousColdOkapiUncleNox-7kVJ3z2eA3bC2252": {
-   "t": 1795295054.4129155,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "bug",
-   "hook": "DjMaRiiO descubre otro bug inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/AuspiciousColdOkapiUncleNox-7kVJ3z2eA3bC2252",
-   "login": "djmariio",
-   "views": 6,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ProductiveDistinctLaptopDancingBanana-utVmmas3EtU4FWNG": {
    "t": 1795295200.482924,
    "streamer": "DjMaRiiO",
@@ -63038,6 +63025,19 @@
    "login": "belenyaa",
    "views": 40,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RelentlessPopularDoveLitty-_xn3EWdguaI3Y7GF": {
+   "t": 1796504778.2871542,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/RelentlessPopularDoveLitty-_xn3EWdguaI3Y7GF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
