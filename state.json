@@ -1,19 +1,5 @@
 {
  "processed": {
-  "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
-   "t": 1795249249.06522,
-   "streamer": "KaiCenat",
-   "status": "guardado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Kai Cenat reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/kaicenat/clip/VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded",
-   "login": "kaicenat",
-   "views": 50,
-   "duration": 12.4,
-   "lang": "en",
-   "title": "KAI WTF"
-  },
   "CalmStormyOctopusOhMyDog-Dj5tl3D0-I-P7Vlq": {
    "t": 1795249620.6148818,
    "streamer": "PattyMeza",
@@ -64336,6 +64322,20 @@
    "views": 2,
    "duration": 46.6,
    "formato": "cara arriba"
+  },
+  "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
+   "t": 1796458931.3472183,
+   "streamer": "KaiCenat",
+   "status": "guardado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Kai Cenat reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/kaicenat/clip/VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded",
+   "login": "kaicenat",
+   "views": 38310,
+   "duration": 12.4,
+   "lang": "en",
+   "title": "KAI WTF"
   }
  }
 }
