@@ -64648,6 +64648,31 @@
    "views": 111,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "StupidSuperPancakePastaThat-8aGe1qV5C1KuU51c": {
+   "t": 1796434407.6723685,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/StupidSuperPancakePastaThat-8aGe1qV5C1KuU51c",
+   "login": "roier",
+   "views": 70,
+   "duration": 27,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WealthyRealJamTebowing-_zeEGMgOjGcKIesn": {
+   "t": 1796434410.2029867,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "xdd",
+   "url": "https://www.twitch.tv/roier/clip/WealthyRealJamTebowing-_zeEGMgOjGcKIesn",
+   "login": "roier",
+   "views": 70,
+   "duration": 29.9
   }
  }
 }
