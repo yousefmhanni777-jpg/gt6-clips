@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HyperOutstandingPassionfruitRiPepperonis-xbdTt9WF7pWBXu-F": {
-   "t": 1795303345.9343545,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay grita 'noooooooo' en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/HyperOutstandingPassionfruitRiPepperonis-xbdTt9WF7pWBXu-F",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "FaithfulCulturedStarM4xHeh-sN6zyIMknuu3myuW": {
-   "t": 1795303455.3805003,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay en GTA 6: ¿qué pasa?",
-   "url": "https://www.twitch.tv/auronplay/clip/FaithfulCulturedStarM4xHeh-sN6zyIMknuu3myuW",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 60
-  },
   "BrainyCalmSandpiperDatSheffy-f0MfWeAuLIHmmq_H": {
    "t": 1795303803.63868,
    "streamer": "DjMaRiiO",
@@ -62935,6 +62910,45 @@
    "login": "roier",
    "views": 61,
    "duration": 15.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HandsomeAwkwardStarAliens-cXjQUfZ2kKxEkfNK": {
+   "t": 1796513107.1499393,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan quiere atracar en GTA 6 😂",
+   "url": "https://www.twitch.tv/illojuan/clip/HandsomeAwkwardStarAliens-cXjQUfZ2kKxEkfNK",
+   "login": "illojuan",
+   "views": 10,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ColdbloodedBovineMarjoramBloodTrail-eQdrZWaKeD08Xh7o": {
+   "t": 1796513189.1804805,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdbloodedBovineMarjoramBloodTrail-eQdrZWaKeD08Xh7o",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureFunnyPotAMPEnergy-jY7V56kXWZeH4Jmp": {
+   "t": 1796513252.0343747,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve 'Beboteando' en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/MiniatureFunnyPotAMPEnergy-jY7V56kXWZeH4Jmp",
+   "login": "roier",
+   "views": 60,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
