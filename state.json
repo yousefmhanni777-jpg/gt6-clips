@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FamousPuzzledPlumageFreakinStinkin-Ib3rQgHYVjCcyGH7": {
-   "t": 1795274650.8214042,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "AuronPlay se confunde con el localizador en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/FamousPuzzledPlumageFreakinStinkin-Ib3rQgHYVjCcyGH7",
-   "login": "auronplay",
-   "views": 5,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "MotionlessNaiveDonutSpicyBoy-iVbcdinSonc_89fl": {
    "t": 1795274798.073861,
    "streamer": "DjMaRiiO",
@@ -62906,6 +62893,21 @@
    "duration": 12.4,
    "lang": "en",
    "title": "KAI WTF"
+  },
+  "PhilanthropicEntertainingSandwichTTours-ziEYtDBhs50qDOxo": {
+   "t": 1796484387.2604082,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan comenta el meme Momo y su humor",
+   "url": "https://www.twitch.tv/illojuan/clip/PhilanthropicEntertainingSandwichTTours-ziEYtDBhs50qDOxo",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_PhilanthropicEntertainingSandwichTTours-ziEYtDBhs50qDOxo",
+   "tiktok_t": 1796484385.4611359
   }
  }
 }
