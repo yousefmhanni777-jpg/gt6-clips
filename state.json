@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SnappyAggressiveStinkbugYouWHY-MsfAjMZbf-ivq1Mt": {
-   "t": 1795225148.810324,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg se pierde en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/SnappyAggressiveStinkbugYouWHY-MsfAjMZbf-ivq1Mt",
-   "login": "thegrefg",
-   "views": 66,
-   "duration": 30
-  },
   "ConcernedResilientEggplantTwitchRPG-gLlvC4lyTV_f_D7G": {
    "t": 1795225444.6045072,
    "streamer": "TheGrefg",
@@ -64660,6 +64648,18 @@
    "views": 28,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "FunScaryAntLeeroyJenkins-j42ifoettyCF5pAs": {
+   "t": 1796434858.1334124,
+   "streamer": "AriGameplays",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "AriGameplays se pierde con su elfo dormido",
+   "url": "https://www.twitch.tv/arigameplays/clip/FunScaryAntLeeroyJenkins-j42ifoettyCF5pAs",
+   "login": "arigameplays",
+   "views": 5,
+   "duration": 60
   }
  }
 }
