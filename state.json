@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BraveReliableMochaCoolCat--Q08ksYZAZ0TLIfz": {
-   "t": 1795225494.1544826,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "TheGrefg revela cómo vender en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/BraveReliableMochaCoolCat--Q08ksYZAZ0TLIfz",
-   "login": "thegrefg",
-   "views": 70,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SlipperyObeseWoodpeckerBloodTrail-DuI5yqMZ8HWnIowt": {
    "t": 1795225859.184294,
    "streamer": "TheGrefg",
@@ -64647,6 +64634,19 @@
    "login": "arigameplays",
    "views": 5,
    "duration": 60
+  },
+  "AbstemiousCulturedElephantANELE-MVktYYQZGI1Ny7SC": {
+   "t": 1796435203.572096,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/AbstemiousCulturedElephantANELE-MVktYYQZGI1Ny7SC",
+   "login": "roier",
+   "views": 67,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
