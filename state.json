@@ -1,18 +1,5 @@
 {
  "processed": {
-  "UninterestedBovineCardNotLikeThis-1GEoUNdmYnuRBIVc": {
-   "t": 1795375601.2571726,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con los códigos de GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/UninterestedBovineCardNotLikeThis-1GEoUNdmYnuRBIVc",
-   "login": "auronplay",
-   "views": 800,
-   "duration": 50,
-   "formato": "cara arriba"
-  },
   "ImpossibleSpookyNuggetsDuDudu-m3_5760DNo2iTcGH": {
    "t": 1795375643.9720485,
    "streamer": "auronplay",
@@ -60306,7 +60293,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB",
-   "tiktok_t": 1796584834.6781325
+   "tiktok_t": 1796584834.6781325,
+   "tiktok_status": "publicado"
   },
   "NurturingReliableSalmonThunBeast-jAx_kOjXvX2x5PDr": {
    "t": 1796584838.27876,
@@ -60357,6 +60345,32 @@
    "login": "illojuan",
    "views": 858,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FuriousJollyElkDBstyle-mwXJnQJLgCU6ITHB": {
+   "t": 1796585269.6625257,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre el mapa sin niebla en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/FuriousJollyElkDBstyle-mwXJnQJLgCU6ITHB",
+   "login": "illojuan",
+   "views": 868,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IgnorantCovertWebPeteZaroll-eodXSQp-l-sY4ng_": {
+   "t": 1796585354.4105725,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/IgnorantCovertWebPeteZaroll-eodXSQp-l-sY4ng_",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 52.1,
    "formato": "normal: sin cámara detectada"
   }
  }
