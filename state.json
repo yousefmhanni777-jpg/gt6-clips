@@ -1,33 +1,5 @@
 {
  "processed": {
-  "WimpyMagnificentAlbatrossStoneLightning-btIuScVQpLr75MKZ": {
-   "t": 1795372629.6143222,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con billetes en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/WimpyMagnificentAlbatrossStoneLightning-btIuScVQpLr75MKZ",
-   "login": "auronplay",
-   "views": 808,
-   "duration": 29.9,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_WimpyMagnificentAlbatrossStoneLightning-btIuScVQpLr75MKZ",
-   "tiktok_t": 1795372627.4799273,
-   "tiktok_status": "publicado"
-  },
-  "SincereDeterminedFiddleheadsAMPEnergyCherry-_tx66BvdzvQ6iNF_": {
-   "t": 1795372631.8726063,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/auronplay/clip/SincereDeterminedFiddleheadsAMPEnergyCherry-_tx66BvdzvQ6iNF_",
-   "login": "auronplay",
-   "views": 808,
-   "duration": 29.9
-  },
   "RenownedDelightfulAntTakeNRG-aAZUoWHODR7msEaV": {
    "t": 1795372948.303685,
    "streamer": "auronplay",
@@ -60164,6 +60136,19 @@
    "login": "illojuan",
    "views": 665,
    "duration": 30
+  },
+  "TemperedShyOrcaPartyTime-jCX5y8F36BdCGvCM": {
+   "t": 1796582332.8449998,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay muestra su PC bestia en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/TemperedShyOrcaPartyTime-jCX5y8F36BdCGvCM",
+   "login": "auronplay",
+   "views": 4,
+   "duration": 35.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
