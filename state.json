@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CloudyAbstemiousScorpionSpicyBoy-oFZ_ZUmdAjyre3wU": {
-   "t": 1795308654.5772693,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO grita ¡Fuego! en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CloudyAbstemiousScorpionSpicyBoy-oFZ_ZUmdAjyre3wU",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "BrainyQuaintJam4Head-GYwn2rFsHYYkXs6b": {
    "t": 1795308871.988738,
    "streamer": "TheGrefg",
@@ -62916,6 +62903,19 @@
    "login": "roier",
    "views": 68,
    "duration": 46.3
+  },
+  "TentativeIncredulousOkapiHumbleLife-NsNUZP8eBGpqTdSD": {
+   "t": 1796518450.8105257,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a los 6 euros inesperados",
+   "url": "https://www.twitch.tv/illojuan/clip/TentativeIncredulousOkapiHumbleLife-NsNUZP8eBGpqTdSD",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 59.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
