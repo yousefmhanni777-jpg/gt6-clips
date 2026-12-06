@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PerfectAgitatedSangWOOP-N9fUXSSUU7jsfL9_": {
-   "t": 1795368818.6968222,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/PerfectAgitatedSangWOOP-N9fUXSSUU7jsfL9_",
-   "login": "rubius",
-   "views": 463,
-   "duration": 28.7,
-   "formato": "cara arriba"
-  },
   "PuzzledSneakyDillResidentSleeper-SQAMM0TOfhEd4mD_": {
    "t": 1795369082.8069842,
    "streamer": "DjMaRiiO",
@@ -60108,6 +60095,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60
+  },
+  "BumblingElatedCardKippa-MDamEE0_ABkN_Em-": {
+   "t": 1796578531.1183572,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el cadáver en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BumblingElatedCardKippa-MDamEE0_ABkN_Em-",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 42.7,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
