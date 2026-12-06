@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EasyPlayfulCocoaVoteNay-6BtHaRPeyI5JbUz3": {
-   "t": 1795379165.9498985,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sorprende con GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/EasyPlayfulCocoaVoteNay-6BtHaRPeyI5JbUz3",
-   "login": "djmariio",
-   "views": 134,
-   "duration": 45
-  },
   "LongToughReindeerPermaSmug-xo1b-0i71sGKvhBM": {
    "t": 1795379307.2719722,
    "streamer": "DjMaRiiO",
@@ -60404,6 +60392,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 15.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StrangeSmoothElkCoolCat-YpW-rcvRw-nhQ5-X": {
+   "t": 1796588835.5142522,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con los cuervos",
+   "url": "https://www.twitch.tv/illojuan/clip/StrangeSmoothElkCoolCat-YpW-rcvRw-nhQ5-X",
+   "login": "illojuan",
+   "views": 1004,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
