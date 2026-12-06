@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HyperBitterPeachDancingBaby-SA-pVm5yGRIVZjiC": {
-   "t": 1795387728.6746647,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO habla sin sentido en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/HyperBitterPeachDancingBaby-SA-pVm5yGRIVZjiC",
-   "login": "djmariio",
-   "views": 140,
-   "duration": 60
-  },
-  "HomelyPlayfulChimpanzeeHassanChop-e2AgFBsrixYbnet5": {
-   "t": 1795387793.3718581,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6: ¡Qué es este juego?",
-   "url": "https://www.twitch.tv/illojuan/clip/HomelyPlayfulChimpanzeeHassanChop-e2AgFBsrixYbnet5",
-   "login": "illojuan",
-   "views": 167,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "SilkySpeedyTermiteRitzMitz-NVpkbmvwq07dbi3k": {
    "t": 1795388132.9916732,
    "streamer": "IlloJuan",
@@ -60138,6 +60113,43 @@
    "login": "illojuan",
    "views": 138,
    "duration": 16.8
+  },
+  "ScaryPlayfulSparrowChefFrank-uvsa0o5q5LWGckq5": {
+   "t": 1796597438.8175926,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con un \"pedazo de polla\"",
+   "url": "https://www.twitch.tv/illojuan/clip/ScaryPlayfulSparrowChefFrank-uvsa0o5q5LWGckq5",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 20.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmusedJollyFinchPoooound-TEpa4-R4b4P6lbJM": {
+   "t": 1796597441.2433233,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AmusedJollyFinchPoooound-TEpa4-R4b4P6lbJM",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 60
+  },
+  "BlitheDreamyHawkArsonNoSexy-Pk5PLkjP9vgGnkQb": {
+   "t": 1796597443.7114165,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan se vuelve filosófico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BlitheDreamyHawkArsonNoSexy-Pk5PLkjP9vgGnkQb",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 60
   }
  }
 }
