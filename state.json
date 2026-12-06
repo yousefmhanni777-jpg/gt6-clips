@@ -1,29 +1,5 @@
 {
  "processed": {
-  "CarelessAmazingDoveKappaPride-N78uq4bcx_OhvD8q": {
-   "t": 1795372150.1046908,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin palabras: ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/CarelessAmazingDoveKappaPride-N78uq4bcx_OhvD8q",
-   "login": "djmariio",
-   "views": 19,
-   "duration": 30
-  },
-  "ArborealDifferentSalsifyPJSalt-UW-MbXGdpMHJoaJl": {
-   "t": 1795372153.0644736,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay en GTA 6: ¡qué charla tan loca!",
-   "url": "https://www.twitch.tv/djmariio/clip/ArborealDifferentSalsifyPJSalt-UW-MbXGdpMHJoaJl",
-   "login": "djmariio",
-   "views": 12,
-   "duration": 45.1
-  },
   "WimpyMagnificentAlbatrossStoneLightning-btIuScVQpLr75MKZ": {
    "t": 1795372629.6143222,
    "streamer": "auronplay",
@@ -60139,6 +60115,43 @@
    "views": 576,
    "duration": 43.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "BeautifulMotionlessJamLeeroyJenkins-ACfgpdtQ6GObWPXy": {
+   "t": 1796581972.150452,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco en GTA 6 🎮",
+   "url": "https://www.twitch.tv/illojuan/clip/BeautifulMotionlessJamLeeroyJenkins-ACfgpdtQ6GObWPXy",
+   "login": "illojuan",
+   "views": 576,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbnegateCrunchyUdonAliens-4vOvFH07ZGAr5-Ra": {
+   "t": 1796581977.1473136,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 4,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre la edición física de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AbnegateCrunchyUdonAliens-4vOvFH07ZGAr5-Ra",
+   "login": "illojuan",
+   "views": 576,
+   "duration": 50
+  },
+  "DeafCalmCobraRickroll-m_8jA-Nuy2RLqOha": {
+   "t": 1796581980.711436,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan habla de hardware de GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/DeafCalmCobraRickroll-m_8jA-Nuy2RLqOha",
+   "login": "illojuan",
+   "views": 576,
+   "duration": 33.3
   }
  }
 }
