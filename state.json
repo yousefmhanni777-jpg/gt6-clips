@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RichSullenSamosaPlanking-x0wyKNHPp_Fc1xcd": {
-   "t": 1795377404.0807374,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "AuronPlay imagina crear el mapa de GTA 6 desde cero",
-   "url": "https://www.twitch.tv/auronplay/clip/RichSullenSamosaPlanking-x0wyKNHPp_Fc1xcd",
-   "login": "auronplay",
-   "views": 774,
-   "duration": 29.9,
-   "formato": "cara arriba"
-  },
   "AntediluvianPiliableBeaverOptimizePrime-XyUW2TW4l-a0wXTM": {
    "t": 1795377945.7707767,
    "streamer": "DjMaRiiO",
@@ -60417,6 +60404,44 @@
    "login": "illojuan",
    "views": 972,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ColdSpookyLobsterKippa-lCIxDV2eOlXz4wM4": {
+   "t": 1796587119.1159964,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el rayo en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdSpookyLobsterKippa-lCIxDV2eOlXz4wM4",
+   "login": "illojuan",
+   "views": 602,
+   "duration": 24.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SuaveJoyousJuiceOSkomodo-BtokiBwp2hem-y5G": {
+   "t": 1796587121.5864434,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SuaveJoyousJuiceOSkomodo-BtokiBwp2hem-y5G",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 30
+  },
+  "HealthyCautiousWaspUncleNox-RpwRXTrkPfB1pzta": {
+   "t": 1796587168.1840692,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el rayo inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/HealthyCautiousWaspUncleNox-RpwRXTrkPfB1pzta",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 26.3,
    "formato": "normal: sin cámara detectada"
   }
  }
