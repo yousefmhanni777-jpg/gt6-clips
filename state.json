@@ -1,30 +1,5 @@
 {
  "processed": {
-  "GeniusFrailFennelStoneLightning-J8nr5pQq5c6NTgaM": {
-   "t": 1795373372.626923,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay reacciona a GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/GeniusFrailFennelStoneLightning-J8nr5pQq5c6NTgaM",
-   "login": "auronplay",
-   "views": 840,
-   "duration": 31.8
-  },
-  "AthleticSavoryBaconKappaPride-sPWBF41tVIRpxtEH": {
-   "t": 1795373398.47636,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve travieso en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/AthleticSavoryBaconKappaPride-sPWBF41tVIRpxtEH",
-   "login": "auronplay",
-   "views": 840,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ConsiderateCredulousWaterKippa-AsTv4YpAvAkrmN7t": {
    "t": 1795373903.7687747,
    "streamer": "IlloJuan",
@@ -60189,6 +60164,20 @@
    "views": 41,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "RichBraveCobraNinjaGrumpy-LwkLThCbbk0DkTzR": {
+   "t": 1796583054.9658806,
+   "streamer": "LRU_ROSE",
+   "status": "guardado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "LRU_ROSE descubre un bug millonario en GTA 6",
+   "url": "https://www.twitch.tv/lru_rose/clip/RichBraveCobraNinjaGrumpy-LwkLThCbbk0DkTzR",
+   "login": "lru_rose",
+   "views": 395,
+   "duration": 30,
+   "lang": "ru",
+   "title": "баг на миллион WW"
   }
  }
 }
