@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MuddySavoryDuckKeepo-G_QI5sq6TcWNTME6": {
-   "t": 1795335130.467672,
-   "streamer": "soybranflores",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Soybranflores suelta una frase picante",
-   "url": "https://www.twitch.tv/soybranflores/clip/MuddySavoryDuckKeepo-G_QI5sq6TcWNTME6",
-   "login": "soybranflores",
-   "views": 43,
-   "duration": 30
-  },
   "ConfidentLuckyLorisStoneLightning-ELX8J5WFdkWhl6kS": {
    "t": 1795335234.438139,
    "streamer": "IlloJuan",
@@ -61924,6 +61912,19 @@
    "views": 2,
    "duration": 19.6,
    "formato": "cara arriba"
+  },
+  "VictoriousFuriousSowLitty-6LgWjF81Q4Gp_rQw": {
+   "t": 1796544791.7340646,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan grita ¡Lucía! en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/VictoriousFuriousSowLitty-6LgWjF81Q4Gp_rQw",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 14.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
