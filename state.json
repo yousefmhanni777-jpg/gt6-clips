@@ -1,21 +1,5 @@
 {
  "processed": {
-  "FitEncouragingCheeseSmoocherZ-LVobdlpce2E3UNsa": {
-   "t": 1795381178.0002398,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/FitEncouragingCheeseSmoocherZ-LVobdlpce2E3UNsa",
-   "login": "djmariio",
-   "views": 151,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_FitEncouragingCheeseSmoocherZ-LVobdlpce2E3UNsa",
-   "tiktok_t": 1795381175.7283864,
-   "tiktok_status": "publicado"
-  },
   "IcyFastSalamanderMcaT-1q9qo35WHOn19S-l": {
    "t": 1795381416.9615536,
    "streamer": "IlloJuan",
@@ -60355,6 +60339,43 @@
    "tiktok_req": "tt_ImpartialAgreeableGnatKevinTurtle-kUcMDamo3dFzuvmN",
    "tiktok_t": 1796590322.5324779,
    "tiktok_status": "publicado"
+  },
+  "ShinyPowerfulCurlew4Head-JFzDDo2KT6pgKPfj": {
+   "t": 1796590873.875156,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "AuronPlay grita “¡Lucía!” y no puedes parar de reír",
+   "url": "https://www.twitch.tv/auronplay/clip/ShinyPowerfulCurlew4Head-JFzDDo2KT6pgKPfj",
+   "login": "auronplay",
+   "views": 3,
+   "duration": 25.5,
+   "formato": "cara arriba"
+  },
+  "ProductiveAuspiciousAlfalfaDuDudu-64MnUsmbP5IKQPfp": {
+   "t": 1796590877.8638113,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "AuronPlay enloquece en GTA 6 - Parte 2",
+   "url": "https://www.twitch.tv/auronplay/clip/ProductiveAuspiciousAlfalfaDuDudu-64MnUsmbP5IKQPfp",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60
+  },
+  "DullArbitraryMomItsBoshyTime-blGAXeywmWN63k0S": {
+   "t": 1796590880.7157602,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay enloquece con el anillo de GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/DullArbitraryMomItsBoshyTime-blGAXeywmWN63k0S",
+   "login": "auronplay",
+   "views": 4,
+   "duration": 47.6
   }
  }
 }
