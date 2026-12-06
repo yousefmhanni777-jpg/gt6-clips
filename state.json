@@ -1,29 +1,5 @@
 {
  "processed": {
-  "CoweringYawningDogeOMGScoots-qs3FC9WjY2iRmOF_": {
-   "t": 1795371734.9073958,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius sin contexto: ¿qué está pasando?",
-   "url": "https://www.twitch.tv/rubius/clip/CoweringYawningDogeOMGScoots-qs3FC9WjY2iRmOF_",
-   "login": "rubius",
-   "views": 75,
-   "duration": 30
-  },
-  "CoweringExpensivePieKappa-j5SZXqH5JdUOowE1": {
-   "t": 1795371736.731541,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "cromo",
-   "url": "https://www.twitch.tv/djmariio/clip/CoweringExpensivePieKappa-j5SZXqH5JdUOowE1",
-   "login": "djmariio",
-   "views": 10,
-   "duration": 30
-  },
   "CarelessAmazingDoveKappaPride-N78uq4bcx_OhvD8q": {
    "t": 1795372150.1046908,
    "streamer": "DjMaRiiO",
@@ -60087,6 +60063,44 @@
    "views": 392,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AltruisticOutstandingPancakeUncleNox-gNX_EiKFiIjEfsSP": {
+   "t": 1796581531.0116358,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con su 'alma gemela' en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AltruisticOutstandingPancakeUncleNox-gNX_EiKFiIjEfsSP",
+   "login": "illojuan",
+   "views": 520,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FragileShakingPheasantDatSheffy-byFEXVnmM94ZQ3rH": {
+   "t": 1796581600.0518856,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con su charla sobre Sudamérica",
+   "url": "https://www.twitch.tv/illojuan/clip/FragileShakingPheasantDatSheffy-byFEXVnmM94ZQ3rH",
+   "login": "illojuan",
+   "views": 520,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HelplessHelplessBatLitty-lPvkBthg93wt43MY": {
+   "t": 1796581602.955422,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "HOY FULL HISTORIA 💅🏻 DÉCIMO DÍA 📆 LA SERIE INFINITA 🐐 - Grand Theft Auto VI #10",
+   "url": "https://www.twitch.tv/illojuan/clip/HelplessHelplessBatLitty-lPvkBthg93wt43MY",
+   "login": "illojuan",
+   "views": 520,
+   "duration": 30
   }
  }
 }
