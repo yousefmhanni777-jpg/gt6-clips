@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BlatantTangibleBaguetteOpieOP-149_h8hsmN4HaUbt": {
-   "t": 1795374258.4376228,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "AuronPlay y el misterioso \"el tangas\"",
-   "url": "https://www.twitch.tv/auronplay/clip/BlatantTangibleBaguetteOpieOP-149_h8hsmN4HaUbt",
-   "login": "auronplay",
-   "views": 8,
-   "duration": 19.4
-  },
-  "OpenHedonisticBibimbapNinjaGrumpy-gGeLTiqAJYOra7Gl": {
-   "t": 1795374301.9956453,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6 con…",
-   "url": "https://www.twitch.tv/djmariio/clip/OpenHedonisticBibimbapNinjaGrumpy-gGeLTiqAJYOra7Gl",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ReliableGoodStorkPanicBasket-4BEbFecuFlQhnYtb": {
    "t": 1795374623.158019,
    "streamer": "auronplay",
@@ -60279,6 +60254,39 @@
    "login": "illojuan",
    "views": 792,
    "duration": 60
+  },
+  "GoldenRepleteFinchFailFish-wTLhnM7A9tKmOXcK": {
+   "t": 1796584003.6611946,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "SpinelessPlausibleKumquatDBstyle-DV7XUNkPA7dXlV_f": {
+   "t": 1796584060.6709805,
+   "streamer": "DjMaRiiO",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "DjMaRiiO se enfrenta a la cobra hambrienta",
+   "url": "https://www.twitch.tv/djmariio/clip/SpinelessPlausibleKumquatDBstyle-DV7XUNkPA7dXlV_f",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 46.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DignifiedMushyCarabeefCopyThis-POnEioYrdbmsfR6-": {
+   "t": 1796584081.6792524,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "AuronPlay y el misterioso 'Jason sígueme'",
+   "url": "https://www.twitch.tv/auronplay/clip/DignifiedMushyCarabeefCopyThis-POnEioYrdbmsfR6-",
+   "login": "auronplay",
+   "views": 7,
+   "duration": 17.1,
+   "formato": "cara arriba"
   }
  }
 }
