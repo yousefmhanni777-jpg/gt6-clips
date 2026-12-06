@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ConsiderateCredulousWaterKippa-AsTv4YpAvAkrmN7t": {
-   "t": 1795373903.7687747,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan grita: ¡Coño, dinero! 😂",
-   "url": "https://www.twitch.tv/illojuan/clip/ConsiderateCredulousWaterKippa-AsTv4YpAvAkrmN7t",
-   "login": "illojuan",
-   "views": 80,
-   "duration": 38.3,
-   "formato": "normal: sin cámara detectada"
-  },
-  "TubularBelovedMarrowANELE--Dszq6xmln-Ja7vm": {
-   "t": 1795373939.5071607,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius reacciona: consecuencias de sus acciones",
-   "url": "https://www.twitch.tv/rubius/clip/TubularBelovedMarrowANELE--Dszq6xmln-Ja7vm",
-   "login": "rubius",
-   "views": 38,
-   "duration": 15.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "BlatantTangibleBaguetteOpieOP-149_h8hsmN4HaUbt": {
    "t": 1795374258.4376228,
    "streamer": "auronplay",
@@ -60238,6 +60212,31 @@
    "cat": "reaccion",
    "hook": "IlloJuan se vuelve loco al salir a la superficie",
    "url": "https://www.twitch.tv/illojuan/clip/CrowdedAlertGorillaJonCarnage-GHG5smP8dDKW1I4Z",
+   "login": "illojuan",
+   "views": 777,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LazyObservantPancakeLitty-bS032WpDjaR4jFdu": {
+   "t": 1796583627.953638,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se desata con la locura de los precios",
+   "url": "https://www.twitch.tv/illojuan/clip/LazyObservantPancakeLitty-bS032WpDjaR4jFdu",
+   "login": "illojuan",
+   "views": 777,
+   "duration": 50
+  },
+  "PiercingBoringChipmunkNomNom-LT8yu1ajmCinzx4Q": {
+   "t": 1796583664.8270245,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en el día 10 de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/PiercingBoringChipmunkNomNom-LT8yu1ajmCinzx4Q",
    "login": "illojuan",
    "views": 777,
    "duration": 30,
