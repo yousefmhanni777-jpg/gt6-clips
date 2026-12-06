@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EncouragingSolidSquirrelPanicVis-L-qjzDmmNf81CPP5": {
-   "t": 1795375097.3944247,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Auronplay reacciona a GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/EncouragingSolidSquirrelPanicVis-L-qjzDmmNf81CPP5",
-   "login": "auronplay",
-   "views": 800,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "BoldArtsyNewtTheThing-5_tKH4MD7nGOIJYW": {
    "t": 1795375232.4777434,
    "streamer": "auronplay",
@@ -60304,6 +60291,46 @@
    "url": "https://www.twitch.tv/auronplay/clip/TemperedCourteousTortoiseVoteYea-YR3n0na4jzLH98Ft",
    "login": "auronplay",
    "views": 4,
+   "duration": 30
+  },
+  "PhilanthropicKathishDogeTriHard-8WDbJ6fJvETGgyAq": {
+   "t": 1796584799.0352151,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "Steven Bauer aparece en GTA 6 con IlloJuan",
+   "url": "https://www.twitch.tv/illojuan/clip/PhilanthropicKathishDogeTriHard-8WDbJ6fJvETGgyAq",
+   "login": "illojuan",
+   "views": 848,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB": {
+   "t": 1796584836.21852,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco en el día 10 de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB",
+   "login": "illojuan",
+   "views": 848,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB",
+   "tiktok_t": 1796584834.6781325
+  },
+  "NurturingReliableSalmonThunBeast-jAx_kOjXvX2x5PDr": {
+   "t": 1796584838.27876,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasó?",
+   "url": "https://www.twitch.tv/illojuan/clip/NurturingReliableSalmonThunBeast-jAx_kOjXvX2x5PDr",
+   "login": "illojuan",
+   "views": 848,
    "duration": 30
   }
  }
