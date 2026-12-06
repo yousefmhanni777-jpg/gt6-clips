@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PlacidAnnoyingCardRlyTho-dIJ9Nw8D7jQ95ZTT": {
-   "t": 1795312584.1419244,
-   "streamer": "Peereira7",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Peereira7 descubre los túneles de Jeffrey Eckstein",
-   "url": "https://www.twitch.tv/peereira7/clip/PlacidAnnoyingCardRlyTho-dIJ9Nw8D7jQ95ZTT",
-   "login": "peereira7",
-   "views": 5,
-   "duration": 25,
-   "formato": "normal: sin cámara detectada"
-  },
   "BusyHardSwallowDoggo-3iffiAN_7Rzrp8rC": {
    "t": 1795312736.377516,
    "streamer": "auronplay",
@@ -62856,6 +62843,18 @@
    "views": 2,
    "duration": 28.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "TangibleProductiveCurlewSeemsGood-cKph6BPs3UTnf-Ta": {
+   "t": 1796522232.6666605,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a los músicos callejeros en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TangibleProductiveCurlewSeemsGood-cKph6BPs3UTnf-Ta",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
   }
  }
 }
