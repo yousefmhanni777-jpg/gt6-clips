@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SmallProtectiveTirePrimeMe-XWKtWARMCRhZ0o7d": {
-   "t": 1795313463.9885905,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Imantado reacciona al choque más épico",
-   "url": "https://www.twitch.tv/imantado/clip/SmallProtectiveTirePrimeMe-XWKtWARMCRhZ0o7d",
-   "login": "imantado",
-   "views": 121,
-   "duration": 30.7,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpineyCloudyInternBudBlast-fKJUBxXTtSjs3Edg": {
    "t": 1795313704.6372428,
    "streamer": "auronplay",
@@ -62817,6 +62804,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60
+  },
+  "CorrectJoyousMochaPipeHype-zYv_7XwUsBgAH4ZC": {
+   "t": 1796523166.210592,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan suelta una frase polémica en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/CorrectJoyousMochaPipeHype-zYv_7XwUsBgAH4ZC",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 17.9
   }
  }
 }
