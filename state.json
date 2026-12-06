@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SilkySpeedyTermiteRitzMitz-NVpkbmvwq07dbi3k": {
-   "t": 1795388132.9916732,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al \"mierdon\" de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SilkySpeedyTermiteRitzMitz-NVpkbmvwq07dbi3k",
-   "login": "illojuan",
-   "views": 74,
-   "duration": 17.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "FastHyperEggnogDuDudu-S4YP62CdGzZ2xf4K": {
    "t": 1795388263.1946895,
    "streamer": "DjMaRiiO",
@@ -60187,6 +60174,44 @@
    "views": 3,
    "duration": 50,
    "formato": "normal: sin cámara detectada"
+  },
+  "WanderingWiseCookieKeyboardCat-euoyyE1hqbNGxT9V": {
+   "t": 1796597843.8365345,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con la isla salvaje",
+   "url": "https://www.twitch.tv/illojuan/clip/WanderingWiseCookieKeyboardCat-euoyyE1hqbNGxT9V",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DiligentStrangeSnailPeoplesChamp-ivgGWx6FKPA-FuN5": {
+   "t": 1796597881.4836874,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la botella",
+   "url": "https://www.twitch.tv/illojuan/clip/DiligentStrangeSnailPeoplesChamp-ivgGWx6FKPA-FuN5",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PoorEphemeralCoffeeRalpherZ-JuS4Y77CoucDE9id": {
+   "t": 1796597883.435936,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "detalle",
+   "url": "https://www.twitch.tv/illojuan/clip/PoorEphemeralCoffeeRalpherZ-JuS4Y77CoucDE9id",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30
   }
  }
 }
