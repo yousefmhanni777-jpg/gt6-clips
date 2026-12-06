@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FastHyperEggnogDuDudu-S4YP62CdGzZ2xf4K": {
-   "t": 1795388263.1946895,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO se sorprende con cables que atraviesan GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/FastHyperEggnogDuDudu-S4YP62CdGzZ2xf4K",
-   "login": "djmariio",
-   "views": 134,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "LazyCrepuscularElephantRlyTho-eDm1k29Romx-3A4d": {
    "t": 1795388477.4739738,
    "streamer": "IlloJuan",
@@ -60212,6 +60199,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 30
+  },
+  "RenownedCrypticHamBleedPurple-mtSB9wUt7z3yQAEj": {
+   "t": 1796598001.894026,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan cede al chat: ¡Pon cocoteoo!",
+   "url": "https://www.twitch.tv/illojuan/clip/RenownedCrypticHamBleedPurple-mtSB9wUt7z3yQAEj",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 13.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
