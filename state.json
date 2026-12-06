@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ProtectiveAltruisticPicklesDxAbomb-Vm2ycqrllm_Xn9oc": {
-   "t": 1795376000.8409822,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con códigos y risas",
-   "url": "https://www.twitch.tv/auronplay/clip/ProtectiveAltruisticPicklesDxAbomb-Vm2ycqrllm_Xn9oc",
-   "login": "auronplay",
-   "views": 801,
-   "duration": 42,
-   "formato": "cara arriba"
-  },
-  "EntertainingSparklyYamNotLikeThis-UuMkfgOnkBIYVGeU": {
-   "t": 1795376109.3396902,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Auronplay sin voz, ¿qué pasó?",
-   "url": "https://www.twitch.tv/auronplay/clip/EntertainingSparklyYamNotLikeThis-UuMkfgOnkBIYVGeU",
-   "login": "auronplay",
-   "views": 801,
-   "duration": 30
-  },
   "GiantSarcasticSangSpicyBoy-iMKPxfFJOOEI_K5k": {
    "t": 1795376596.4980836,
    "streamer": "DjMaRiiO",
@@ -60396,6 +60371,44 @@
    "login": "illojuan",
    "views": 907,
    "duration": 46.7
+  },
+  "SingleSpotlessSpindleTheThing-hzS-x0fvTW2iBsNp": {
+   "t": 1796585815.4550605,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan celebra un cumple épico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SingleSpotlessSpindleTheThing-hzS-x0fvTW2iBsNp",
+   "login": "illojuan",
+   "views": 925,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RudeComfortableTriangleSoonerLater-3pEOnUwqYCmv4zNW": {
+   "t": 1796585869.4426365,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en el aeropuerto de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/RudeComfortableTriangleSoonerLater-3pEOnUwqYCmv4zNW",
+   "login": "illojuan",
+   "views": 925,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PoliteApatheticChoughOhMyDog-rUqTBvy0bX9iqssE": {
+   "t": 1796585872.550899,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "no messirve",
+   "url": "https://www.twitch.tv/illojuan/clip/PoliteApatheticChoughOhMyDog-rUqTBvy0bX9iqssE",
+   "login": "illojuan",
+   "views": 925,
+   "duration": 28.8
   }
  }
 }
