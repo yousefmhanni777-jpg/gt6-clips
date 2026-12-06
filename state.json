@@ -60359,6 +60359,43 @@
    "views": 2,
    "duration": 52.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "AnnoyingFancyNarwhalPhilosoraptor-RT-akZpQZVn9g7qC": {
+   "t": 1796585568.5397933,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a su décimo día en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AnnoyingFancyNarwhalPhilosoraptor-RT-akZpQZVn9g7qC",
+   "login": "illojuan",
+   "views": 907,
+   "duration": 30
+  },
+  "MildAntsyGoblinRlyTho-LZ4I3U5uqewKSIN1": {
+   "t": 1796585616.9256063,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve Cristiano en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MildAntsyGoblinRlyTho-LZ4I3U5uqewKSIN1",
+   "login": "illojuan",
+   "views": 907,
+   "duration": 30.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OpenRelatedNikudonFailFish-vKpdI2RR4WGKM2su": {
+   "t": 1796585619.9773817,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan habla de viajar en Miami",
+   "url": "https://www.twitch.tv/illojuan/clip/OpenRelatedNikudonFailFish-vKpdI2RR4WGKM2su",
+   "login": "illojuan",
+   "views": 907,
+   "duration": 46.7
   }
  }
 }
