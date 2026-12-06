@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BoldArtsyNewtTheThing-5_tKH4MD7nGOIJYW": {
-   "t": 1795375232.4777434,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay se vuelve loco con el chat",
-   "url": "https://www.twitch.tv/auronplay/clip/BoldArtsyNewtTheThing-5_tKH4MD7nGOIJYW",
-   "login": "auronplay",
-   "views": 800,
-   "duration": 25,
-   "formato": "cara arriba"
-  },
   "UninterestedBovineCardNotLikeThis-1GEoUNdmYnuRBIVc": {
    "t": 1795375601.2571726,
    "streamer": "auronplay",
@@ -60332,6 +60319,45 @@
    "login": "illojuan",
    "views": 848,
    "duration": 30
+  },
+  "ColdbloodedPunchySquidBIRB-AWsTasMtxgD2KJ3J": {
+   "t": 1796584998.8258984,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con su mando roto",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdbloodedPunchySquidBIRB-AWsTasMtxgD2KJ3J",
+   "login": "illojuan",
+   "views": 858,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AlertSeductiveToothNotLikeThis-BVdy5G8yQM-bxXNv": {
+   "t": 1796585053.2353988,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve imitador de Jesse Pinkman",
+   "url": "https://www.twitch.tv/illojuan/clip/AlertSeductiveToothNotLikeThis-BVdy5G8yQM-bxXNv",
+   "login": "illojuan",
+   "views": 858,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HedonisticHyperStapleKlappa-ozmgIUgV3bogTVru": {
+   "t": 1796585090.3543148,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con sus maullidos 😂",
+   "url": "https://www.twitch.tv/illojuan/clip/HedonisticHyperStapleKlappa-ozmgIUgV3bogTVru",
+   "login": "illojuan",
+   "views": 858,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
