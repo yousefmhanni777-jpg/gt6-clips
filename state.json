@@ -1,30 +1,5 @@
 {
  "processed": {
-  "FuriousSweetRamenTheTarFu-WolgVsjxL594nnir": {
-   "t": 1795370844.8048422,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "rodean a dj mario",
-   "url": "https://www.twitch.tv/djmariio/clip/FuriousSweetRamenTheTarFu-WolgVsjxL594nnir",
-   "login": "djmariio",
-   "views": 133,
-   "duration": 30
-  },
-  "PowerfulGentleBasenjiArsonNoSexy-yvjl9HDIrcgMbehd": {
-   "t": 1795370888.4127433,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO rompe huevos en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PowerfulGentleBasenjiArsonNoSexy-yvjl9HDIrcgMbehd",
-   "login": "djmariio",
-   "views": 40,
-   "duration": 55.8,
-   "formato": "cara arriba"
-  },
   "ElegantCooperativeDonutPermaSmug-kkpVM3kAx7hVTuI6": {
    "t": 1795371378.715165,
    "streamer": "DjMaRiiO",
@@ -60047,6 +60022,18 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_BelovedTentativeNoodlePoooound-V7_AkNGKrqdTwaZM",
    "tiktok_t": 1796580526.305319
+  },
+  "AntsyBoredGazelleDuDudu-9D_PQg3ojxz3HiJL": {
+   "t": 1796580632.253926,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "AuronPlay se vuelve loco con la ropa azul",
+   "url": "https://www.twitch.tv/auronplay/clip/AntsyBoredGazelleDuDudu-9D_PQg3ojxz3HiJL",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
   }
  }
 }
