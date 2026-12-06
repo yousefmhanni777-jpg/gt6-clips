@@ -61897,6 +61897,18 @@
    "login": "auronplay",
    "views": 2,
    "duration": 30
+  },
+  "ImportantFastOrcaPMSTwin-tK4oDl6FfGh2ofFN": {
+   "t": 1796552510.3469296,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona sin contexto",
+   "url": "https://www.twitch.tv/illojuan/clip/ImportantFastOrcaPMSTwin-tK4oDl6FfGh2ofFN",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9
   }
  }
 }
