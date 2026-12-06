@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CrunchyMuddySpiderNerfRedBlaster-Lay9SB5lWaTiRlQp": {
-   "t": 1795313910.8701792,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Imantado sin voz",
-   "url": "https://www.twitch.tv/imantado/clip/CrunchyMuddySpiderNerfRedBlaster-Lay9SB5lWaTiRlQp",
-   "login": "imantado",
-   "views": 121,
-   "duration": 30
-  },
   "PuzzledPoisedHamburgerMikeHogu-SC-f2QOubJiH1ylj": {
    "t": 1795314194.2480133,
    "streamer": "aldo_geo",
@@ -62803,6 +62791,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 17.9
+  },
+  "MoralAmorphousPorcupineSoonerLater-ZoGuOjME7SS7CEvE": {
+   "t": 1796523602.5486581,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el \"Perro Tapia\"",
+   "url": "https://www.twitch.tv/illojuan/clip/MoralAmorphousPorcupineSoonerLater-ZoGuOjME7SS7CEvE",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 18.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
