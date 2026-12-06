@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FrozenOilyTeaTriHard-CEO1y-vHQvehAsPb": {
-   "t": 1795311700.549899,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "TheGrefg se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/FrozenOilyTeaTriHard-CEO1y-vHQvehAsPb",
-   "login": "thegrefg",
-   "views": 45,
-   "duration": 42.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "FrailAdventurousDogeOpieOP-_hZr7J2LpEUC7BgX": {
    "t": 1795311879.2539139,
    "streamer": "aldo_geo",
@@ -62844,6 +62831,18 @@
    "views": 64,
    "duration": 18.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "WimpyPlainEelItsBoshyTime-anioHEOzj6bYDmnk": {
+   "t": 1796521377.4359496,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan habla sin filtro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/WimpyPlainEelItsBoshyTime-anioHEOzj6bYDmnk",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
   }
  }
 }
