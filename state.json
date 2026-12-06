@@ -60287,6 +60287,43 @@
    "views": 7,
    "duration": 17.1,
    "formato": "cara arriba"
+  },
+  "LaconicLovelySwanLitFam-Q7TDgTTtTXJI89pc": {
+   "t": 1796584218.2255664,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve Trevor en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/LaconicLovelySwanLitFam-Q7TDgTTtTXJI89pc",
+   "login": "illojuan",
+   "views": 816,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BelovedScaryRuffSSSsss-1EcPJAXANnv1Ziqa": {
+   "t": 1796584222.3820837,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan promociona Cameo sin GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BelovedScaryRuffSSSsss-1EcPJAXANnv1Ziqa",
+   "login": "illojuan",
+   "views": 816,
+   "duration": 44
+  },
+  "TemperedCourteousTortoiseVoteYea-YR3n0na4jzLH98Ft": {
+   "t": 1796584224.4287424,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "troll",
+   "url": "https://www.twitch.tv/auronplay/clip/TemperedCourteousTortoiseVoteYea-YR3n0na4jzLH98Ft",
+   "login": "auronplay",
+   "views": 4,
+   "duration": 30
   }
  }
 }
