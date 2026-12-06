@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ChillySeductiveVampirePanicVis-9gU1Fm1hOtwruKIg": {
-   "t": 1795381999.127012,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco con el clip forzado",
-   "url": "https://www.twitch.tv/rubius/clip/ChillySeductiveVampirePanicVis-9gU1Fm1hOtwruKIg",
-   "login": "rubius",
-   "views": 164,
-   "duration": 38.5,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SaltyBoredTriangleHassanChop-tbM7ffuDKDTUG8i-": {
-   "t": 1795382001.0478725,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Rubius dice: Perro malo",
-   "url": "https://www.twitch.tv/rubius/clip/SaltyBoredTriangleHassanChop-tbM7ffuDKDTUG8i-",
-   "login": "rubius",
-   "views": 129,
-   "duration": 15.1
-  },
   "SingleRamshackleWolverineCmonBruh-i0QqKt40zmMyP7xU": {
    "t": 1795382320.7033787,
    "streamer": "IlloJuan",
@@ -60364,6 +60339,18 @@
    "views": 2,
    "duration": 60,
    "formato": "cara arriba"
+  },
+  "StrangeBitterAnteaterItsBoshyTime-K-I0oEnVxxnKzc8N": {
+   "t": 1796591761.8992589,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Auron reacciona al trailer de GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/StrangeBitterAnteaterItsBoshyTime-K-I0oEnVxxnKzc8N",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60
   }
  }
 }
