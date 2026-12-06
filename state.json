@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ConfidentLuckyLorisStoneLightning-ELX8J5WFdkWhl6kS": {
-   "t": 1795335234.438139,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "papá y mamá",
-   "url": "https://www.twitch.tv/illojuan/clip/ConfidentLuckyLorisStoneLightning-ELX8J5WFdkWhl6kS",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 60
-  },
   "LongDeterminedScorpionKappa-mlF_-6FidFPTccQD": {
    "t": 1795335441.395712,
    "streamer": "IlloJuan",
@@ -61925,6 +61913,18 @@
    "views": 2,
    "duration": 14.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "ResoluteFrigidBatHeyGirl-TYU8Ep7n1s6WIg4c": {
+   "t": 1796544894.4173205,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan suelta una frase polémica",
+   "url": "https://www.twitch.tv/illojuan/clip/ResoluteFrigidBatHeyGirl-TYU8Ep7n1s6WIg4c",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 16.2
   }
  }
 }
