@@ -1,17 +1,5 @@
 {
  "processed": {
-  "WimpyDarkWhaleYee-3QECPNLbVXWjdEGW": {
-   "t": 1795393942.3601515,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/WimpyDarkWhaleYee-3QECPNLbVXWjdEGW",
-   "login": "djmariio",
-   "views": 121,
-   "duration": 59.9
-  },
   "HappyHyperAlmondBigBrother-RZ7Mm3c11nLwYtSX": {
    "t": 1795394210.0041237,
    "streamer": "DjMaRiiO",
@@ -59973,6 +59961,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 15.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AliveGleamingJackalKlappa-X7zaF5MSWH7VfRLz": {
+   "t": 1796603654.7378917,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el \"toma secreto\"",
+   "url": "https://www.twitch.tv/illojuan/clip/AliveGleamingJackalKlappa-X7zaF5MSWH7VfRLz",
+   "login": "illojuan",
+   "views": 98,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
