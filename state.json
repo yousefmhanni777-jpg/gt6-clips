@@ -59372,6 +59372,31 @@
    "views": 6,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "InexpensiveMoistAlligatorPRChase-42S--hQ6pcDvVI_J": {
+   "t": 1796616016.108568,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se queda sin palabras...",
+   "url": "https://www.twitch.tv/illojuan/clip/InexpensiveMoistAlligatorPRChase-42S--hQ6pcDvVI_J",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 59.9
+  },
+  "RamshackleTacitDoveKappaPride-otlPjzxPDfRZ-zi_": {
+   "t": 1796616062.5275166,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el avión",
+   "url": "https://www.twitch.tv/illojuan/clip/RamshackleTacitDoveKappaPride-otlPjzxPDfRZ-zi_",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 37.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
