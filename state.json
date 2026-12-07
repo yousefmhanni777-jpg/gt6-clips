@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HorribleDarlingFennelPunchTrees-gqR4O9mVEQDy7wpE": {
-   "t": 1795474199.0820603,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona inesperado en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/HorribleDarlingFennelPunchTrees-gqR4O9mVEQDy7wpE",
-   "login": "djmariio",
-   "views": 128,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "ChillyMoralPistachioOptimizePrime-YWFxJu-aCF31V4IP": {
    "t": 1795474503.193794,
    "streamer": "DjMaRiiO",
@@ -57926,6 +57913,45 @@
    "login": "thegrefg",
    "views": 97,
    "duration": 41.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LazyBrainyFrogUWot-1tT4COjW_sZb4Ihm": {
+   "t": 1796683916.7729828,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg y su timing inesperado",
+   "url": "https://www.twitch.tv/thegrefg/clip/LazyBrainyFrogUWot-1tT4COjW_sZb4Ihm",
+   "login": "thegrefg",
+   "views": 97,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PatientEphemeralRabbitBuddhaBar-SjujUuMmaRpn7Qvg": {
+   "t": 1796683966.1298344,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius se vuelve loco con la pelota en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/PatientEphemeralRabbitBuddhaBar-SjujUuMmaRpn7Qvg",
+   "login": "rubius",
+   "views": 9,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConcernedEnjoyableTardigradeOMGScoots-znvdb_kB8VHu4S-C": {
+   "t": 1796684005.420191,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a GTA VI y su polémica",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ConcernedEnjoyableTardigradeOMGScoots-znvdb_kB8VHu4S-C",
+   "login": "juansguarnizo",
+   "views": 98,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
