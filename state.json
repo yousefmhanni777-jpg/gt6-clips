@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CogentImportantShingleBudBlast-f9Ms0fqU5RJYD6bw": {
-   "t": 1795460417.6418138,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con ese coche?",
-   "url": "https://www.twitch.tv/djmariio/clip/CogentImportantShingleBudBlast-f9Ms0fqU5RJYD6bw",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
   "IcyPrettyMomRiPepperonis-SHudj3hEliKpmC4D": {
    "t": 1795460633.2623804,
    "streamer": "IlloJuan",
@@ -57324,6 +57312,19 @@
    "views": 72,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "RockySaltySnailKAPOW-9KAks0NBz85dF_3x": {
+   "t": 1796670302.8924885,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius se vuelve loco con la 'Salida Perfecta' 💯",
+   "url": "https://www.twitch.tv/rubius/clip/RockySaltySnailKAPOW-9KAks0NBz85dF_3x",
+   "login": "rubius",
+   "views": 5,
+   "duration": 54,
+   "formato": "cara arriba"
   }
  }
 }
