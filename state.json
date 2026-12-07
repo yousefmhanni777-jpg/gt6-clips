@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SlickElatedCormorantTheRinger-9ed7XPYMfs8eFEkl": {
-   "t": 1795473714.3288257,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con el coche chocando",
-   "url": "https://www.twitch.tv/djmariio/clip/SlickElatedCormorantTheRinger-9ed7XPYMfs8eFEkl",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 31.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "CautiousArbitraryPigKippa-lIAMPMlslUn-SxUi": {
    "t": 1795474023.9769344,
    "streamer": "DjMaRiiO",
@@ -57912,6 +57899,32 @@
    "login": "juansguarnizo",
    "views": 101,
    "duration": 19,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SteamySlickPresidentPRChase-y1uZmjQGVN6q_rZq": {
+   "t": 1796683563.3056078,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/SteamySlickPresidentPRChase-y1uZmjQGVN6q_rZq",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MotionlessHappyBillWoofer-HNZNIWwSZsE0Wzhn": {
+   "t": 1796683613.6268122,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/MotionlessHappyBillWoofer-HNZNIWwSZsE0Wzhn",
+   "login": "juansguarnizo",
+   "views": 99,
+   "duration": 40,
    "formato": "normal: sin cámara detectada"
   }
  }
