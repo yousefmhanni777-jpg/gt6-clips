@@ -1,17 +1,5 @@
 {
  "processed": {
-  "IcyPrettyMomRiPepperonis-SHudj3hEliKpmC4D": {
-   "t": 1795460633.2623804,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan suelta un comentario polémico",
-   "url": "https://www.twitch.tv/illojuan/clip/IcyPrettyMomRiPepperonis-SHudj3hEliKpmC4D",
-   "login": "illojuan",
-   "views": 6,
-   "duration": 20.8
-  },
   "FunnyJoyousOwlShazBotstix-e-1WiLUdAsB9NHhh": {
    "t": 1795460821.678034,
    "streamer": "IlloJuan",
@@ -57325,6 +57313,18 @@
    "views": 5,
    "duration": 54,
    "formato": "cara arriba"
+  },
+  "OddTsundereVanillaTwitchRaid-G6MkQQ3Aua2CyJ0S": {
+   "t": 1796670410.179452,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg pierde la cabeza en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/OddTsundereVanillaTwitchRaid-G6MkQQ3Aua2CyJ0S",
+   "login": "thegrefg",
+   "views": 91,
+   "duration": 44.9
   }
  }
 }
