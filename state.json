@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObliqueCrispyWerewolfFloof-cdiF-MfSjojnL5dz": {
-   "t": 1795466472.5715353,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ObliqueCrispyWerewolfFloof-cdiF-MfSjojnL5dz",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "RepleteBlazingPizzaBIRB-NIR1DtvaWb17E2-F": {
    "t": 1795466583.3720915,
    "streamer": "DjMaRiiO",
@@ -57740,6 +57727,19 @@
    "login": "rubius",
    "views": 359,
    "duration": 30
+  },
+  "BitterPlayfulHamburgerOSfrog-478SDZMvyXb1Clv4": {
+   "t": 1796676144.920155,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo busca a Lucía en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BitterPlayfulHamburgerOSfrog-478SDZMvyXb1Clv4",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 21.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
