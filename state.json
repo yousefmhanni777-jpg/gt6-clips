@@ -1,17 +1,5 @@
 {
  "processed": {
-  "RepleteBlazingPizzaBIRB-NIR1DtvaWb17E2-F": {
-   "t": 1795466583.3720915,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "djmariio - Highlight 5e91e8 Part 16",
-   "url": "https://www.twitch.tv/djmariio/clip/RepleteBlazingPizzaBIRB-NIR1DtvaWb17E2-F",
-   "login": "djmariio",
-   "views": 152,
-   "duration": 60
-  },
   "FunVibrantCrabsFeelsBadMan-LG_Vu9MIGqnJBJjS": {
    "t": 1795467062.7428198,
    "streamer": "Rubius",
@@ -57740,6 +57728,33 @@
    "views": 3,
    "duration": 21.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "MushySweetWatermelonJKanStyle-DdHuA6mx7T__U2b7": {
+   "t": 1796676304.1753802,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "Rubius descubre si puedes llevar mochilas en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/MushySweetWatermelonJKanStyle-DdHuA6mx7T__U2b7",
+   "login": "rubius",
+   "views": 8,
+   "duration": 27,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_MushySweetWatermelonJKanStyle-DdHuA6mx7T__U2b7",
+   "tiktok_t": 1796676302.7685246
+  },
+  "NastyLovelyCarabeefMau5-7Vq2QyXfGCmwUoNa": {
+   "t": 1796676307.1077225,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo suelta una canción inesperada",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NastyLovelyCarabeefMau5-7Vq2QyXfGCmwUoNa",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30
   }
  }
 }
