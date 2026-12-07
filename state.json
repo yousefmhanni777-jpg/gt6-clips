@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FunnyJoyousOwlShazBotstix-e-1WiLUdAsB9NHhh": {
-   "t": 1795460821.678034,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "bug",
-   "hook": "IlloJuan se queda sin juego en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FunnyJoyousOwlShazBotstix-e-1WiLUdAsB9NHhh",
-   "login": "illojuan",
-   "views": 7,
-   "duration": 52.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "HeartlessCaringTrayBCWarrior-xINJY4hGovwg-nNK": {
    "t": 1795461252.2567027,
    "streamer": "IlloJuan",
@@ -57325,6 +57312,44 @@
    "login": "thegrefg",
    "views": 91,
    "duration": 44.9
+  },
+  "IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe": {
+   "t": 1796670563.2467518,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe",
+   "login": "rubius",
+   "views": 269,
+   "duration": 21.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PiliableEsteemedLEDItsBoshyTime-9yVxdDr9RuYX3p6J": {
+   "t": 1796670656.7418647,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve loco intentando un récord en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/PiliableEsteemedLEDItsBoshyTime-9yVxdDr9RuYX3p6J",
+   "login": "rubius",
+   "views": 269,
+   "duration": 43.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EmpathicColdLadiesVoteNay-4ckD4SeYBJ8FQFK8": {
+   "t": 1796670659.1453013,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius intenta un récord mundial en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/EmpathicColdLadiesVoteNay-4ckD4SeYBJ8FQFK8",
+   "login": "rubius",
+   "views": 269,
+   "duration": 30
   }
  }
 }
