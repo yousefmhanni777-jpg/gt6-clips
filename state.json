@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ArtisticSpineyPenguinBleedPurple-UdTk2FXDq51nfkuu": {
-   "t": 1795455801.254344,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando en GTA 6?",
-   "url": "https://www.twitch.tv/vegetta777/clip/ArtisticSpineyPenguinBleedPurple-UdTk2FXDq51nfkuu",
-   "login": "vegetta777",
-   "views": 3,
-   "duration": 30
-  },
   "AuspiciousJoyousBearM4xHeh-Tk00oVWb_VI421dh": {
    "t": 1795456017.5736306,
    "streamer": "DjMaRiiO",
@@ -57104,6 +57092,18 @@
    "login": "carola",
    "views": 65,
    "duration": 30
+  },
+  "FastSavoryBisonWOOP-nQ4uPZsMMn6pxyze": {
+   "t": 1796665575.9744976,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/FastSavoryBisonWOOP-nQ4uPZsMMn6pxyze",
+   "login": "carola",
+   "views": 65,
+   "duration": 40
   }
  }
 }
