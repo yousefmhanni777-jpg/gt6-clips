@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CogentGoldenGrassOSkomodo-0MQKAFD6rRRAYwCC": {
-   "t": 1795451560.4562395,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CogentGoldenGrassOSkomodo-0MQKAFD6rRRAYwCC",
-   "login": "djmariio",
-   "views": 139,
-   "duration": 58.8
-  },
   "CuteDeterminedTigerPrimeMe-7niFeVYtMy_0c-xm": {
    "t": 1795451638.990755,
    "streamer": "IlloJuan",
@@ -57532,6 +57520,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 16.9
+  },
+  "AssiduousCalmSamosaWOOP-kniHrVppYajg1tzm": {
+   "t": 1796661234.3567529,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el 'chochito'",
+   "url": "https://www.twitch.tv/carola/clip/AssiduousCalmSamosaWOOP-kniHrVppYajg1tzm",
+   "login": "carola",
+   "views": 58,
+   "duration": 12.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpeedySpookyCheetahKappa-02miAyNzXjRHTNLF": {
+   "t": 1796661237.1708512,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "amen",
+   "url": "https://www.twitch.tv/carola/clip/SpeedySpookyCheetahKappa-02miAyNzXjRHTNLF",
+   "login": "carola",
+   "views": 58,
+   "duration": 30
   }
  }
 }
