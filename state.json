@@ -1,30 +1,5 @@
 {
  "processed": {
-  "MagnificentRelievedCheesecakeMcaT-ckGHTnMlqV7ISGst": {
-   "t": 1795464355.036836,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/MagnificentRelievedCheesecakeMcaT-ckGHTnMlqV7ISGst",
-   "login": "djmariio",
-   "views": 148,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "WittyUninterestedHabaneroCorgiDerp-DgBMAKjkGbFbBpRp": {
-   "t": 1795464357.0661035,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/WittyUninterestedHabaneroCorgiDerp-DgBMAKjkGbFbBpRp",
-   "login": "djmariio",
-   "views": 148,
-   "duration": 30
-  },
   "GleamingPricklyLocustPunchTrees-zOs88kSoS7TTHva3": {
    "t": 1795464620.6859198,
    "streamer": "FolagorLives",
@@ -57654,6 +57629,44 @@
    "views": 105,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SpikyDeadBeePRChase-VLgj127H84djhzfI": {
+   "t": 1796674147.0009449,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "TheGrefg grita el gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/SpikyDeadBeePRChase-VLgj127H84djhzfI",
+   "login": "thegrefg",
+   "views": 102,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DistinctShyJamBudStar-yKD81ovPPNyU08FQ": {
+   "t": 1796674217.598339,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Rubius descubre un bug loco en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/DistinctShyJamBudStar-yKD81ovPPNyU08FQ",
+   "login": "rubius",
+   "views": 11,
+   "duration": 34.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HeadstrongDiligentAsparagusDerp-n7-cYqWyCYId6u5K": {
+   "t": 1796674220.3864481,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/rubius/clip/HeadstrongDiligentAsparagusDerp-n7-cYqWyCYId6u5K",
+   "login": "rubius",
+   "views": 12,
+   "duration": 30
   }
  }
 }
