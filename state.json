@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BitterScrumptiousDugongPJSalt-I5-IWMWG8gfGitqf": {
-   "t": 1795471469.5265174,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sorprende con su reacción",
-   "url": "https://www.twitch.tv/djmariio/clip/BitterScrumptiousDugongPJSalt-I5-IWMWG8gfGitqf",
-   "login": "djmariio",
-   "views": 135,
-   "duration": 59.9
-  },
   "GlamorousSweetPicklesFrankerZ-JTrP7kaNOXlJJ3tV": {
    "t": 1795471874.729276,
    "streamer": "DjMaRiiO",
@@ -57787,6 +57775,44 @@
    "tiktok_req": "tt_ResourcefulVibrantYakinikuKappaPride-w8YcVi3uC9kn7wiE",
    "tiktok_t": 1796680802.2039306,
    "tiktok_status": "publicado"
+  },
+  "CalmCreativeStarlingPoooound-3b9lAufrgIPZWsV9": {
+   "t": 1796681217.0813866,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/CalmCreativeStarlingPoooound-3b9lAufrgIPZWsV9",
+   "login": "thegrefg",
+   "views": 128,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BoringConsiderateKuduPhilosoraptor-fVMyN4eidquxoPnD": {
+   "t": 1796681220.3673325,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg celebra el platino en GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BoringConsiderateKuduPhilosoraptor-fVMyN4eidquxoPnD",
+   "login": "thegrefg",
+   "views": 128,
+   "duration": 29.9
+  },
+  "PerfectAbnegateScorpionTTours-YCNAxl74wGzQ-yFg": {
+   "t": 1796681275.9203217,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre un secreto en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/PerfectAbnegateScorpionTTours-YCNAxl74wGzQ-yFg",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
