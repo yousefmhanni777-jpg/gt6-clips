@@ -57755,6 +57755,44 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 30
+  },
+  "NurturingDreamyNarwhalTwitchRaid-neiNr7OGsifEZIWm": {
+   "t": 1796676415.106508,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona al final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/NurturingDreamyNarwhalTwitchRaid-neiNr7OGsifEZIWm",
+   "login": "thegrefg",
+   "views": 111,
+   "duration": 30
+  },
+  "StupidGentleClipzItsBoshyTime-SMk79-OQfQ7spuqL": {
+   "t": 1796676439.7640088,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan alucina con este aterrizaje épico",
+   "url": "https://www.twitch.tv/illojuan/clip/StupidGentleClipzItsBoshyTime-SMk79-OQfQ7spuqL",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 13.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EntertainingLovelyCrocodileGrammarKing-3D0GGVK7Q83M5ARJ": {
+   "t": 1796676493.5436735,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se parte con GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EntertainingLovelyCrocodileGrammarKing-3D0GGVK7Q83M5ARJ",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 36,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
