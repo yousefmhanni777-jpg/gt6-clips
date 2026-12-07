@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SquareSassyCurlewPanicVis-SvwWbVxVKNYeEeJ9": {
-   "t": 1795438977.6579099,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "va",
-   "url": "https://www.twitch.tv/imantado/clip/SquareSassyCurlewPanicVis-SvwWbVxVKNYeEeJ9",
-   "login": "imantado",
-   "views": 40,
-   "duration": 30
-  },
   "BrainyTameDolphinTebowing-WLht5k2BvRCkE-0N": {
    "t": 1795439129.1049907,
    "streamer": "imantado",
@@ -58807,7 +58795,8 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_SavoryBoldSalsifySquadGoals-KUUTBDCPmL5Tl3pe",
-   "tiktok_t": 1796648474.3767836
+   "tiktok_t": 1796648474.3767836,
+   "tiktok_status": "publicado"
   }
  }
 }
