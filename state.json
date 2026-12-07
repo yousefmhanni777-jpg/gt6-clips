@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ChillyMoralPistachioOptimizePrime-YWFxJu-aCF31V4IP": {
-   "t": 1795474503.193794,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6: ¡Mucha guerra!",
-   "url": "https://www.twitch.tv/djmariio/clip/ChillyMoralPistachioOptimizePrime-YWFxJu-aCF31V4IP",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "DoubtfulTardyMoonStrawBeary-W-Ov38-ai4lb0WXU": {
    "t": 1795474703.118949,
    "streamer": "DjMaRiiO",
@@ -57965,6 +57952,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 45
+  },
+  "WrongAlertWeaselYee-1PtLlZMFKzmTvd21": {
+   "t": 1796684251.838559,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Rubius descubre una pared invisible en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/WrongAlertWeaselYee-1PtLlZMFKzmTvd21",
+   "login": "rubius",
+   "views": 9,
+   "duration": 19.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
