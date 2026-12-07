@@ -1,12 +1,5 @@
 {
  "processed": {
-  "AgileObservantPanCharlietheUnicorn-tBXIvI9kvjl-Zm87": {
-   "t": 1795459214.4971302,
-   "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
   "ShortAmorphousParrotCoolCat-xEWyw3BR_rryzvsT": {
    "t": 1795459354.5538435,
    "streamer": "IlloJuan",
