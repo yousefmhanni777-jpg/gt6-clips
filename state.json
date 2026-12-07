@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SteamyCreativeHornetFutureMan-hWq6Q6oZ3O-TOjfm": {
-   "t": 1795473452.4897335,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con este momento",
-   "url": "https://www.twitch.tv/djmariio/clip/SteamyCreativeHornetFutureMan-hWq6Q6oZ3O-TOjfm",
-   "login": "djmariio",
-   "views": 126,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "AgileTamePelicanKevinTurtle--4BZEmervrTm7-cz": {
    "t": 1795473456.8736405,
    "streamer": "DjMaRiiO",
@@ -57898,6 +57885,44 @@
    "login": "thegrefg",
    "views": 3,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SneakyGrotesqueTriangleBatChest-OY880vnHkQZTjNtE": {
+   "t": 1796683068.4620843,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin decir nada…",
+   "url": "https://www.twitch.tv/rubius/clip/SneakyGrotesqueTriangleBatChest-OY880vnHkQZTjNtE",
+   "login": "rubius",
+   "views": 11,
+   "duration": 15.8
+  },
+  "IcyCarelessBeefDoggo-uQryZyqEg8tV8c4-": {
+   "t": 1796683122.999403,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "epico",
+   "hook": "TheGrefg en el tiroteo final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/IcyCarelessBeefDoggo-uQryZyqEg8tV8c4-",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GloriousObliqueLocustUncleNox-4Fr08rLrylLjne8p": {
+   "t": 1796683215.5523834,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juan de juansguarnizo y sus calcetas en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/GloriousObliqueLocustUncleNox-4Fr08rLrylLjne8p",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
