@@ -1,18 +1,5 @@
 {
  "processed": {
-  "InterestingPopularShrimpPJSalt-60XYbPFAg9SMeCnF": {
-   "t": 1795453092.4882832,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay reacciona al COSTO GYM en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/InterestingPopularShrimpPJSalt-60XYbPFAg9SMeCnF",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "RichDeliciousBeanPlanking-b2Wuc3dGJz4OWmVE": {
    "t": 1795453262.166059,
    "streamer": "DjMaRiiO",
@@ -57222,6 +57209,21 @@
    "views": 60,
    "duration": 39.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "GoodAbnegateHorseradishCoolStoryBob-2TyXKZkE5M-6wPto": {
+   "t": 1796662803.792386,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con los cancodrilos",
+   "url": "https://www.twitch.tv/carola/clip/GoodAbnegateHorseradishCoolStoryBob-2TyXKZkE5M-6wPto",
+   "login": "carola",
+   "views": 61,
+   "duration": 46.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_GoodAbnegateHorseradishCoolStoryBob-2TyXKZkE5M-6wPto",
+   "tiktok_t": 1796662799.858047
   }
  }
 }
