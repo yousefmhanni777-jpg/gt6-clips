@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlitheObliqueFoxBloodTrail-EXw0WQ8Bhsfv3eCK": {
-   "t": 1795464750.6860113,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan reacciona al viento y su pelo",
-   "url": "https://www.twitch.tv/illojuan/clip/BlitheObliqueFoxBloodTrail-EXw0WQ8Bhsfv3eCK",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 14.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "CallousRespectfulRuffJebaited-_2f4n9WL81d_TNuO": {
    "t": 1795465224.5926538,
    "streamer": "DjMaRiiO",
@@ -57679,6 +57666,32 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 30
+  },
+  "HeadstrongAnimatedThymeDeIlluminati-rqO4p_pnWyS3fbBL": {
+   "t": 1796674515.8997974,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/HeadstrongAnimatedThymeDeIlluminati-rqO4p_pnWyS3fbBL",
+   "login": "rubius",
+   "views": 5,
+   "duration": 15,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpookyAbstruseMilkM4xHeh-1MD3z6I5OqjuwqXt": {
+   "t": 1796674555.3884175,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola suelta: \"No quiero ni chocarla\"",
+   "url": "https://www.twitch.tv/carola/clip/SpookyAbstruseMilkM4xHeh-1MD3z6I5OqjuwqXt",
+   "login": "carola",
+   "views": 14,
+   "duration": 26.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
