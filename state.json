@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GleamingPricklyLocustPunchTrees-zOs88kSoS7TTHva3": {
-   "t": 1795464620.6859198,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "FolagorLives descubre la mejor táctica: ¡por detrás!",
-   "url": "https://www.twitch.tv/folagorlives/clip/GleamingPricklyLocustPunchTrees-zOs88kSoS7TTHva3",
-   "login": "folagorlives",
-   "views": 29,
-   "duration": 12.5,
-   "formato": "cara arriba"
-  },
   "BlitheObliqueFoxBloodTrail-EXw0WQ8Bhsfv3eCK": {
    "t": 1795464750.6860113,
    "streamer": "IlloJuan",
@@ -57666,6 +57653,31 @@
    "url": "https://www.twitch.tv/rubius/clip/HeadstrongDiligentAsparagusDerp-n7-cYqWyCYId6u5K",
    "login": "rubius",
    "views": 12,
+   "duration": 30
+  },
+  "BlazingLivelyDadM4xHeh-KCM8NqY3MnkrVxgF": {
+   "t": 1796674366.230433,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan grita ¡Hasta el infinito! 🚀",
+   "url": "https://www.twitch.tv/illojuan/clip/BlazingLivelyDadM4xHeh-KCM8NqY3MnkrVxgF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 22,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlausibleRacyStarlingWOOP-Bv9-XENswjYT_TEB": {
+   "t": 1796674369.2049158,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "¡Juansguarnizo grita 'Lucia' sin parar!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PlausibleRacyStarlingWOOP-Bv9-XENswjYT_TEB",
+   "login": "juansguarnizo",
+   "views": 3,
    "duration": 30
   }
  }
