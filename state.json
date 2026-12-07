@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MildTolerantShallotWoofer-AMPsut1_InrqEqPi": {
-   "t": 1795477497.8513625,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "injugable",
-   "url": "https://www.twitch.tv/rubius/clip/MildTolerantShallotWoofer-AMPsut1_InrqEqPi",
-   "login": "rubius",
-   "views": 144,
-   "duration": 15
-  },
   "LivelySaltyTermiteNerfBlueBlaster-uwf3v1SwF8I5n5m3": {
    "t": 1795477822.4260137,
    "streamer": "IlloJuan",
@@ -57979,6 +57967,18 @@
    "views": 31,
    "duration": 29,
    "formato": "normal: sin cámara detectada"
+  },
+  "ObliqueAthleticTrianglePastaThat-nHnKyhSM_GGngal5": {
+   "t": 1796687282.514546,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ObliqueAthleticTrianglePastaThat-nHnKyhSM_GGngal5",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 29
   }
  }
 }
