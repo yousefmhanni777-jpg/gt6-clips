@@ -57221,6 +57221,38 @@
    "views": 74,
    "duration": 45,
    "formato": "normal: sin cámara detectada"
+  },
+  "TenaciousTenaciousClipsdadShazBotstix-h_s2NYUSMwmlb9Fd": {
+   "t": 1796668435.7489302,
+   "streamer": "Carola",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "BlatantObliviousTeaKeyboardCat-8p59a9UYIe5T72rG": {
+   "t": 1796668456.8052452,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/BlatantObliviousTeaKeyboardCat-8p59a9UYIe5T72rG",
+   "login": "carola",
+   "views": 75,
+   "duration": 13,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CreativeAttractiveDunlinWoofer-wKdwzswrBPItzRi1": {
+   "t": 1796668460.730626,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola y la extraña misión 'goo mision'",
+   "url": "https://www.twitch.tv/carola/clip/CreativeAttractiveDunlinWoofer-wKdwzswrBPItzRi1",
+   "login": "carola",
+   "views": 75,
+   "duration": 42.5
   }
  }
 }
