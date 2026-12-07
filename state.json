@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObedientRichWrenBigBrother-xHQF29CAN-phjESX": {
-   "t": 1795453926.6809945,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ObedientRichWrenBigBrother-xHQF29CAN-phjESX",
-   "login": "djmariio",
-   "views": 157,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "BlitheAntsyFriesBudStar-s6NT0F8unmqMOKE-": {
    "t": 1795453972.5220997,
    "streamer": "DjMaRiiO",
@@ -57150,6 +57137,19 @@
    "login": "carola",
    "views": 63,
    "duration": 41.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellyKawaiiCormorantResidentSleeper-vsAU93wOHQ9EeSIV": {
+   "t": 1796663611.4459252,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve invisible y se vuelve loca",
+   "url": "https://www.twitch.tv/carola/clip/SmellyKawaiiCormorantResidentSleeper-vsAU93wOHQ9EeSIV",
+   "login": "carola",
+   "views": 62,
+   "duration": 39.9,
    "formato": "normal: sin cámara detectada"
   }
  }
