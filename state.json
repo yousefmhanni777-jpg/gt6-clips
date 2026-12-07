@@ -57386,6 +57386,44 @@
    "views": 293,
    "duration": 17,
    "formato": "normal: sin cámara detectada"
+  },
+  "DreamyFrozenGarbagePrimeMe-j0Wa6eQmQPi0ZrFc": {
+   "t": 1796671255.417942,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "FOCUS TRUCO",
+   "url": "https://www.twitch.tv/rubius/clip/DreamyFrozenGarbagePrimeMe-j0Wa6eQmQPi0ZrFc",
+   "login": "rubius",
+   "views": 299,
+   "duration": 30
+  },
+  "IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8": {
+   "t": 1796671324.147517,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve salvaje y ataca",
+   "url": "https://www.twitch.tv/rubius/clip/IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8",
+   "login": "rubius",
+   "views": 15,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RealObliqueOilUnSane-l4Tn9D8JBMBbKtR4": {
+   "t": 1796671404.1389072,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg recibe un patín volador en GTA6 😂",
+   "url": "https://www.twitch.tv/thegrefg/clip/RealObliqueOilUnSane-l4Tn9D8JBMBbKtR4",
+   "login": "thegrefg",
+   "views": 3,
+   "duration": 45.3,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
