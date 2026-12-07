@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TawdryImpossibleTruffleSuperVinlin-s_4HSGbqPPJJRGn5": {
-   "t": 1795455586.091316,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "AuronPlay dice algo raro, ¿qué pasa?",
-   "url": "https://www.twitch.tv/auronplay/clip/TawdryImpossibleTruffleSuperVinlin-s_4HSGbqPPJJRGn5",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 12.8
-  },
   "ArtisticSpineyPenguinBleedPurple-UdTk2FXDq51nfkuu": {
    "t": 1795455801.254344,
    "streamer": "VEGETTA777",
@@ -57064,6 +57052,19 @@
    "login": "juansguarnizo",
    "views": 90,
    "duration": 26.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureFaintDadDoritosChip-C0thmVHEKNv1o0I-": {
+   "t": 1796665281.742034,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo se queda dormido en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/MiniatureFaintDadDoritosChip-C0thmVHEKNv1o0I-",
+   "login": "juansguarnizo",
+   "views": 94,
+   "duration": 39.8,
    "formato": "normal: sin cámara detectada"
   }
  }
