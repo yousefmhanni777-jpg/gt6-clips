@@ -1,17 +1,5 @@
 {
  "processed": {
-  "IntelligentDiligentSoybeanGOWSkull-KB_g7pKmxRHEfqe0": {
-   "t": 1795474912.5342214,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/IntelligentDiligentSoybeanGOWSkull-KB_g7pKmxRHEfqe0",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
   "EnticingSquareWatermelonCharlieBitMe-Bn_ISM5AsjM1wyWF": {
    "t": 1795475173.0214458,
    "streamer": "Rubius",
@@ -57952,6 +57940,18 @@
    "views": 9,
    "duration": 19.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "TransparentDeterminedPeppermintDAESuppy-wNTo80LvulJVYlxI": {
+   "t": 1796684562.4882963,
+   "streamer": "Cristinini",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Cristinini sin nada interesante...",
+   "url": "https://www.twitch.tv/cristinini/clip/TransparentDeterminedPeppermintDAESuppy-wNTo80LvulJVYlxI",
+   "login": "cristinini",
+   "views": 21,
+   "duration": 22.4
   }
  }
 }
