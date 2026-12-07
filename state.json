@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AbnegateInventiveGoatWoofer-wtdXG6m5ijzxxW6-": {
-   "t": 1795472889.534786,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con este momento",
-   "url": "https://www.twitch.tv/djmariio/clip/AbnegateInventiveGoatWoofer-wtdXG6m5ijzxxW6-",
-   "login": "djmariio",
-   "views": 128,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "KindWonderfulStarBuddhaBar-76yivYETyRxpPRT5": {
    "t": 1795472985.8493803,
    "streamer": "DjMaRiiO",
@@ -57850,6 +57837,31 @@
    "views": 102,
    "duration": 21,
    "formato": "normal: sin cámara detectada"
+  },
+  "CoweringAuspiciousNightingaleKappaPride-G0aJzTS1ek-ic2Bj": {
+   "t": 1796682594.9694612,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg vive el gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/CoweringAuspiciousNightingaleKappaPride-G0aJzTS1ek-ic2Bj",
+   "login": "thegrefg",
+   "views": 108,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MotionlessFaintSwallowNononoCat-3L1wap1HuOI8Sidf": {
+   "t": 1796682598.3506303,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 4,
+   "cat": "epico",
+   "hook": "TheGrefg y el gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/MotionlessFaintSwallowNononoCat-3L1wap1HuOI8Sidf",
+   "login": "thegrefg",
+   "views": 108,
+   "duration": 30
   }
  }
 }
