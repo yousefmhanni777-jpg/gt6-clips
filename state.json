@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PrettyWiseYakinikuDuDudu-zpbt1opHKLCmqKfV": {
-   "t": 1795468887.7377546,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/PrettyWiseYakinikuDuDudu-zpbt1opHKLCmqKfV",
-   "login": "djmariio",
-   "views": 144,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SourGiftedClintMrDestructoid-EjnAXvjmrFGfuxN4": {
    "t": 1795469318.8280783,
    "streamer": "Rubius",
@@ -57757,6 +57744,19 @@
    "login": "rubius",
    "views": 89,
    "duration": 28.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlushingUglyWoodcockBIRB-HfFQSLk3ztwcRDfh": {
+   "t": 1796678661.4622386,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BlushingUglyWoodcockBIRB-HfFQSLk3ztwcRDfh",
+   "login": "thegrefg",
+   "views": 139,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
