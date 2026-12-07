@@ -1,42 +1,5 @@
 {
  "processed": {
-  "AgreeableDeterminedArtichokeHeyGuys-uQeSIA_9LJuu1lAw": {
-   "t": 1795453556.4455447,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio de DjMaRiiO",
-   "url": "https://www.twitch.tv/djmariio/clip/AgreeableDeterminedArtichokeHeyGuys-uQeSIA_9LJuu1lAw",
-   "login": "djmariio",
-   "views": 166,
-   "duration": 30
-  },
-  "ObeseImpossibleSparrowWOOP-uI51V3h4QKiFs9cT": {
-   "t": 1795453559.3554406,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO lanza ban en chat",
-   "url": "https://www.twitch.tv/djmariio/clip/ObeseImpossibleSparrowWOOP-uI51V3h4QKiFs9cT",
-   "login": "djmariio",
-   "views": 166,
-   "duration": 30
-  },
-  "PrettyVastAniseKeyboardCat-mMP8NGkdotxCZR05": {
-   "t": 1795453588.8685467,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "VEGETTA777 reacciona a GTA 6 en vivo",
-   "url": "https://www.twitch.tv/vegetta777/clip/PrettyVastAniseKeyboardCat-mMP8NGkdotxCZR05",
-   "login": "vegetta777",
-   "views": 137,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "CredulousFamousCarabeefOhMyDog-SynmWkjzJAJ2Bap5": {
    "t": 1795453840.2559116,
    "streamer": "DjMaRiiO",
@@ -57174,6 +57137,32 @@
    "login": "carola",
    "views": 63,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PiercingIntelligentPotStinkyCheese-tKzAQlgg2S5znQj4": {
+   "t": 1796663312.598831,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "Carola descubre un misterioso hard drive en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/PiercingIntelligentPotStinkyCheese-tKzAQlgg2S5znQj4",
+   "login": "carola",
+   "views": 63,
+   "duration": 56.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ZealousDarlingHamsterPicoMause-RWl6xdeJ-zwnMh8m": {
+   "t": 1796663356.1935182,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el 'trabajo' en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/ZealousDarlingHamsterPicoMause-RWl6xdeJ-zwnMh8m",
+   "login": "carola",
+   "views": 63,
+   "duration": 41.6,
    "formato": "normal: sin cámara detectada"
   }
  }
