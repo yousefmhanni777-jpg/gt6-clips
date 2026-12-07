@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PlausibleWonderfulMagpieDatSheffy-jtfbzTBAtqWbotC5": {
-   "t": 1795453337.7849994,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO: ¡Soy una mosca!",
-   "url": "https://www.twitch.tv/djmariio/clip/PlausibleWonderfulMagpieDatSheffy-jtfbzTBAtqWbotC5",
-   "login": "djmariio",
-   "views": 11,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArbitraryBlazingMooseYouDontSay-Ow2Whsg9I_SoUjqn": {
    "t": 1795453444.9789755,
    "streamer": "Carola",
@@ -57197,7 +57184,8 @@
    "duration": 46.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_GoodAbnegateHorseradishCoolStoryBob-2TyXKZkE5M-6wPto",
-   "tiktok_t": 1796662799.858047
+   "tiktok_t": 1796662799.858047,
+   "tiktok_status": "publicado"
   }
  }
 }
