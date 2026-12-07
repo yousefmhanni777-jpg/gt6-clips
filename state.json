@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BitterOddBaconDoritosChip-3R4Xq2FU7ksHYsHu": {
-   "t": 1795460064.0612948,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se enfada y borra GTA6",
-   "url": "https://www.twitch.tv/illojuan/clip/BitterOddBaconDoritosChip-3R4Xq2FU7ksHYsHu",
-   "login": "illojuan",
-   "views": 76,
-   "duration": 24.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "ScrumptiousMoistEggplantPupper-8SfPMep2tTT0wXl4": {
    "t": 1795460199.836996,
    "streamer": "IlloJuan",
@@ -57297,6 +57284,32 @@
    "login": "illojuan",
    "views": 2,
    "duration": 26.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ResoluteCaringSharkBudBlast-BBZuN53p9oR3KiMx": {
+   "t": 1796669782.8981156,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "AuronPlay se vuelve loco con la cabra en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/ResoluteCaringSharkBudBlast-BBZuN53p9oR3KiMx",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 43.4,
+   "formato": "cara arriba"
+  },
+  "CharmingRockyShingleJKanStyle-ApBYlIRk2pBWtbph": {
+   "t": 1796669869.2305882,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco con la mamá de la mamá",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CharmingRockyShingleJKanStyle-ApBYlIRk2pBWtbph",
+   "login": "juansguarnizo",
+   "views": 117,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
