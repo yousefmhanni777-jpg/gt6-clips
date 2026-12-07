@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FineSlipperyTrayFrankerZ-q4xMmqcrZjpvDVni": {
-   "t": 1795471356.2971628,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Grand Theft Auto VI clip at 7h19m3s",
-   "url": "https://www.twitch.tv/djmariio/clip/FineSlipperyTrayFrankerZ-q4xMmqcrZjpvDVni",
-   "login": "djmariio",
-   "views": 135,
-   "duration": 30
-  },
   "BitterScrumptiousDugongPJSalt-I5-IWMWG8gfGitqf": {
    "t": 1795471469.5265174,
    "streamer": "DjMaRiiO",
@@ -57797,7 +57785,8 @@
    "duration": 59.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ResourcefulVibrantYakinikuKappaPride-w8YcVi3uC9kn7wiE",
-   "tiktok_t": 1796680802.2039306
+   "tiktok_t": 1796680802.2039306,
+   "tiktok_status": "publicado"
   }
  }
 }
