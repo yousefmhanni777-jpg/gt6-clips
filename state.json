@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SpookyVenomousPancakeStrawBeary-9jIq7nY_9uBiI3sD": {
-   "t": 1795457829.4081378,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "IlloJuan se ahoga en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SpookyVenomousPancakeStrawBeary-9jIq7nY_9uBiI3sD",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SavoryAcceptableGarbageAllenHuhu-PJalvywGi7d9h_ar": {
    "t": 1795457984.2270997,
    "streamer": "auronplay",
@@ -57218,6 +57205,18 @@
    "views": 34,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "SecretiveCoyJellyfishBibleThump-6rsCjSL599EKomak": {
+   "t": 1796667580.160866,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo sin nada épico que mostrar",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SecretiveCoyJellyfishBibleThump-6rsCjSL599EKomak",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 29.9
   }
  }
 }
