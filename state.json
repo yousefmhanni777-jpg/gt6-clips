@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ScrumptiousMoistEggplantPupper-8SfPMep2tTT0wXl4": {
-   "t": 1795460199.836996,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/ScrumptiousMoistEggplantPupper-8SfPMep2tTT0wXl4",
-   "login": "illojuan",
-   "views": 9,
-   "duration": 27.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "CogentImportantShingleBudBlast-f9Ms0fqU5RJYD6bw": {
    "t": 1795460417.6418138,
    "streamer": "DjMaRiiO",
@@ -57309,6 +57296,32 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/CharmingRockyShingleJKanStyle-ApBYlIRk2pBWtbph",
    "login": "juansguarnizo",
    "views": 117,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GoldenBlindingKimchiKappaWealth-1JBdMKgtlBuzweBP": {
+   "t": 1796670052.2773807,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con su 'Mami está viniendo'",
+   "url": "https://www.twitch.tv/carola/clip/GoldenBlindingKimchiKappaWealth-1JBdMKgtlBuzweBP",
+   "login": "carola",
+   "views": 72,
+   "duration": 51.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SourAgreeableClipsdadKeyboardCat-9Dr870lX0ZnLDvNE": {
+   "t": 1796670138.5616572,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola grita \"¡Los aliens!\" en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/SourAgreeableClipsdadKeyboardCat-9Dr870lX0ZnLDvNE",
+   "login": "carola",
+   "views": 72,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
