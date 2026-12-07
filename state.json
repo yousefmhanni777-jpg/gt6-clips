@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SucculentSourJuiceDoubleRainbow-XCXblaWvfRkLcQAk": {
-   "t": 1795454790.1752055,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz, ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/SucculentSourJuiceDoubleRainbow-XCXblaWvfRkLcQAk",
-   "login": "djmariio",
-   "views": 12,
-   "duration": 14.6
-  },
   "WildFamousRadishCoolStoryBob-C6dJ5M_0WHXwvTHo": {
    "t": 1795454934.7686229,
    "streamer": "VEGETTA777",
@@ -57076,6 +57064,19 @@
    "login": "carola",
    "views": 68,
    "duration": 53.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RelentlessApatheticDotterelEleGiggle-MtCzLwi_nwXU-tEk": {
+   "t": 1796664565.654265,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/RelentlessApatheticDotterelEleGiggle-MtCzLwi_nwXU-tEk",
+   "login": "carola",
+   "views": 68,
+   "duration": 44.5,
    "formato": "normal: sin cámara detectada"
   }
  }
