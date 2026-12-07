@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AbstruseConsiderateJuiceDansGame-xEs50fJQfXjv2F5s": {
-   "t": 1795395907.0339167,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz: ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/AbstruseConsiderateJuiceDansGame-xEs50fJQfXjv2F5s",
-   "login": "djmariio",
-   "views": 9,
-   "duration": 12.9
-  },
   "KathishDreamyCakeYee-Lg3oubPq-xiLke1J": {
    "t": 1795396113.4686253,
    "streamer": "Rubius",
@@ -59924,6 +59912,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 30
+  },
+  "ScrumptiousWanderingSproutANELE-SxsVrtRBDZn39UgL": {
+   "t": 1796605584.249471,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "epico",
+   "hook": "IlloJuan se vuelve loco con un aterrizaje perfecto",
+   "url": "https://www.twitch.tv/illojuan/clip/ScrumptiousWanderingSproutANELE-SxsVrtRBDZn39UgL",
+   "login": "illojuan",
+   "views": 895,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
