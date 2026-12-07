@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CheerfulFairYakinikuVoHiYo-WM298Cx0L0jfS287": {
-   "t": 1795462928.5585027,
-   "streamer": "FolagorLives",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Folagor se vuelve loco con el cinturón en GTA 6",
-   "url": "https://www.twitch.tv/folagorlives/clip/CheerfulFairYakinikuVoHiYo-WM298Cx0L0jfS287",
-   "login": "folagorlives",
-   "views": 29,
-   "duration": 29.7,
-   "formato": "cara arriba"
-  },
-  "PlayfulSavoryPuddingRitzMitz-bG8nAPPSRkfUCoWQ": {
-   "t": 1795462930.1912875,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay reacciona a GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/PlayfulSavoryPuddingRitzMitz-bG8nAPPSRkfUCoWQ",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 22.1
-  },
   "AuspiciousFunMonkeyDerp-pTvNYZ5lbL02RKl5": {
    "t": 1795463340.0047228,
    "streamer": "DjMaRiiO",
@@ -57540,6 +57515,18 @@
    "views": 4,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "BeautifulRefinedPresidentVoteNay-oTdcVYHcZgUYhxbp": {
+   "t": 1796672756.6314995,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al final épico de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/BeautifulRefinedPresidentVoteNay-oTdcVYHcZgUYhxbp",
+   "login": "thegrefg",
+   "views": 99,
+   "duration": 29.9
   }
  }
 }
