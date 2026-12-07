@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SpoopyOddHerbsFloof-3VVrlGiEcJXLY9vF": {
-   "t": 1795448013.2976935,
-   "streamer": "Peereira7",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Peereira7 reacciona al NPC más loco",
-   "url": "https://www.twitch.tv/peereira7/clip/SpoopyOddHerbsFloof-3VVrlGiEcJXLY9vF",
-   "login": "peereira7",
-   "views": 128,
-   "duration": 15.6
-  },
-  "SquareNiceSamosaBigBrother-UlFYsL8IVh6jBpVk": {
-   "t": 1795448149.3151984,
-   "streamer": "Peereira7",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Peereira7 reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/peereira7/clip/SquareNiceSamosaBigBrother-UlFYsL8IVh6jBpVk",
-   "login": "peereira7",
-   "views": 125,
-   "duration": 20.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "BombasticObeseMooseKevinTurtle-qlaToif6c8kQhoeq": {
    "t": 1795448254.2956421,
    "streamer": "Carola",
@@ -58145,6 +58120,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlainBetterWater4Head-vC1RFpeCFhK5U0cu": {
+   "t": 1796657847.954553,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan se vuelve loco con un bug inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/PlainBetterWater4Head-vC1RFpeCFhK5U0cu",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
