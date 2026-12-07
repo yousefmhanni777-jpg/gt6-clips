@@ -57066,6 +57066,44 @@
    "views": 94,
    "duration": 39.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "CallousBenevolentInternTBCheesePull-IoUs3WntMNZKpMl6": {
+   "t": 1796665431.9963257,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se vuelve loco con Lucía",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CallousBenevolentInternTBCheesePull-IoUs3WntMNZKpMl6",
+   "login": "juansguarnizo",
+   "views": 94,
+   "duration": 36.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FlaccidLivelyCheddarPrimeMe-4-AglVkK1YdwkmdM": {
+   "t": 1796665469.9657724,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡juansguarnizo reacciona a GTA VI sin parar!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FlaccidLivelyCheddarPrimeMe-4-AglVkK1YdwkmdM",
+   "login": "juansguarnizo",
+   "views": 94,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BombasticTolerantFerretGivePLZ-hbSqPqz1MxIclp5A": {
+   "t": 1796665472.2459831,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola sin nada sorprendente",
+   "url": "https://www.twitch.tv/carola/clip/BombasticTolerantFerretGivePLZ-hbSqPqz1MxIclp5A",
+   "login": "carola",
+   "views": 65,
+   "duration": 30
   }
  }
 }
