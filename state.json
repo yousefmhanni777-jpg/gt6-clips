@@ -1,31 +1,5 @@
 {
  "processed": {
-  "CaringBreakableEggKappaClaus-t9_mDP_8jUVvFyiv": {
-   "t": 1795463776.2359605,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO y el 'culito' que rompe el chat",
-   "url": "https://www.twitch.tv/djmariio/clip/CaringBreakableEggKappaClaus-t9_mDP_8jUVvFyiv",
-   "login": "djmariio",
-   "views": 11,
-   "duration": 19.1,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BloodyBlueLampBibleThump-suLJFwlw3Y4sg8so": {
-   "t": 1795463794.304164,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Auronplay reacciona al 'beso negro'",
-   "url": "https://www.twitch.tv/auronplay/clip/BloodyBlueLampBibleThump-suLJFwlw3Y4sg8so",
-   "login": "auronplay",
-   "views": 7,
-   "duration": 21,
-   "formato": "cara arriba"
-  },
   "MagnificentRelievedCheesecakeMcaT-ckGHTnMlqV7ISGst": {
    "t": 1795464355.036836,
    "streamer": "DjMaRiiO",
@@ -57602,6 +57576,45 @@
    "login": "thegrefg",
    "views": 101,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AgreeableRichMosquitoKappaRoss-hcIJH35HaiAIitaz": {
+   "t": 1796673618.2036793,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg vive el gran final de GTA 6 😭",
+   "url": "https://www.twitch.tv/thegrefg/clip/AgreeableRichMosquitoKappaRoss-hcIJH35HaiAIitaz",
+   "login": "thegrefg",
+   "views": 106,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM": {
+   "t": 1796673678.6092846,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Rubius lucha con la bola que no carga",
+   "url": "https://www.twitch.tv/rubius/clip/TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM",
+   "login": "rubius",
+   "views": 9,
+   "duration": 29.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BeautifulPiercingLaptopDAESuppy-YSJmed5aNlVS3ziT": {
+   "t": 1796673725.5972729,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a un momento inesperado en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/BeautifulPiercingLaptopDAESuppy-YSJmed5aNlVS3ziT",
+   "login": "carola",
+   "views": 61,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
