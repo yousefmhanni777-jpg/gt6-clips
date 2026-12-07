@@ -1,17 +1,5 @@
 {
  "processed": {
-  "VibrantTsundereDootCmonBruh-5pQYmx8NaI9qrGQ4": {
-   "t": 1795395599.33092,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "DJ TONTO",
-   "url": "https://www.twitch.tv/djmariio/clip/VibrantTsundereDootCmonBruh-5pQYmx8NaI9qrGQ4",
-   "login": "djmariio",
-   "views": 116,
-   "duration": 22.2
-  },
   "AbstruseConsiderateJuiceDansGame-xEs50fJQfXjv2F5s": {
    "t": 1795395907.0339167,
    "streamer": "DjMaRiiO",
@@ -59895,6 +59883,44 @@
    "cat": "otro",
    "hook": "IlloJuan sin voz: ¿qué pasa?",
    "url": "https://www.twitch.tv/illojuan/clip/MagnificentExquisiteBadgerTheTarFu--71cDmZ3wTJu06Xn",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30
+  },
+  "VibrantWanderingJayHumbleLife-4N8PwiRnGDTHY4ci": {
+   "t": 1796605376.5202498,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan busca helicóptero en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/VibrantWanderingJayHumbleLife-4N8PwiRnGDTHY4ci",
+   "login": "illojuan",
+   "views": 163,
+   "duration": 41.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyCovertPepperoniKappaClaus-oRwjoPZIjRH6CO3f": {
+   "t": 1796605428.7768486,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se sorprende con un milagro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ArtsyCovertPepperoniKappaClaus-oRwjoPZIjRH6CO3f",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EagerKitschyTardigradePermaSmug-vRMhSi5u7gmkSDB7": {
+   "t": 1796605431.862963,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "IlloJuan busca la estatua y se vuelve loco",
+   "url": "https://www.twitch.tv/illojuan/clip/EagerKitschyTardigradePermaSmug-vRMhSi5u7gmkSDB7",
    "login": "illojuan",
    "views": 3,
    "duration": 30
