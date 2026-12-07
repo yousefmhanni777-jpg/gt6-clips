@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EnticingSquareWatermelonCharlieBitMe-Bn_ISM5AsjM1wyWF": {
-   "t": 1795475173.0214458,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius trata a la reina del chat",
-   "url": "https://www.twitch.tv/rubius/clip/EnticingSquareWatermelonCharlieBitMe-Bn_ISM5AsjM1wyWF",
-   "login": "rubius",
-   "views": 11,
-   "duration": 23,
-   "formato": "normal: sin cámara detectada"
-  },
   "AverageCredulousPuffinBloodTrail-Zydnq654k0B5UZBs": {
    "t": 1795475280.2191398,
    "streamer": "Rubius",
@@ -57952,6 +57939,18 @@
    "login": "cristinini",
    "views": 21,
    "duration": 22.4
+  },
+  "KawaiiUninterestedCougarFUNgineer-HRVMJaMMVSHXLZr2": {
+   "t": 1796684872.334654,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/KawaiiUninterestedCougarFUNgineer-HRVMJaMMVSHXLZr2",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 30
   }
  }
 }
