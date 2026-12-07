@@ -1,30 +1,5 @@
 {
  "processed": {
-  "TrappedFastWaspNononoCat-OYOnslP6GmFlTULy": {
-   "t": 1795466102.933841,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con su charla misteriosa",
-   "url": "https://www.twitch.tv/djmariio/clip/TrappedFastWaspNononoCat-OYOnslP6GmFlTULy",
-   "login": "djmariio",
-   "views": 153,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "FriendlyChillyTrayFutureMan-uRnICOqgjn0LW_Ig": {
-   "t": 1795466107.857503,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sorprende con su reacción",
-   "url": "https://www.twitch.tv/djmariio/clip/FriendlyChillyTrayFutureMan-uRnICOqgjn0LW_Ig",
-   "login": "djmariio",
-   "views": 153,
-   "duration": 60
-  },
   "ObliqueCrispyWerewolfFloof-cdiF-MfSjojnL5dz": {
    "t": 1795466472.5715353,
    "streamer": "DjMaRiiO",
@@ -57753,6 +57728,18 @@
    "views": 110,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux": {
+   "t": 1796675796.3303647,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius grita 'CERDO' sin decir nada",
+   "url": "https://www.twitch.tv/rubius/clip/GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux",
+   "login": "rubius",
+   "views": 359,
+   "duration": 30
   }
  }
 }
