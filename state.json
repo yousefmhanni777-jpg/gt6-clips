@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RenownedPreciousKaleSpicyBoy-C6AJPt94tWhHQB83": {
-   "t": 1795395048.517217,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a una carrera loca en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/RenownedPreciousKaleSpicyBoy-C6AJPt94tWhHQB83",
-   "login": "djmariio",
-   "views": 122,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "RamshacklePlainHornetCharlieBitMe-3WKZjjZaNiyAwIsW": {
    "t": 1795395316.032966,
    "streamer": "DjMaRiiO",
@@ -59925,6 +59912,18 @@
    "views": 98,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentExquisiteBadgerTheTarFu--71cDmZ3wTJu06Xn": {
+   "t": 1796604695.570603,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/MagnificentExquisiteBadgerTheTarFu--71cDmZ3wTJu06Xn",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30
   }
  }
 }
