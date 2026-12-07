@@ -1,33 +1,5 @@
 {
  "processed": {
-  "TsundereAggressiveEmuRuleFive-P1OUDGbpSC6UF8jl": {
-   "t": 1795471031.6290998,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a la misión loca de GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TsundereAggressiveEmuRuleFive-P1OUDGbpSC6UF8jl",
-   "login": "djmariio",
-   "views": 136,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_TsundereAggressiveEmuRuleFive-P1OUDGbpSC6UF8jl",
-   "tiktok_t": 1795471029.7735965,
-   "tiktok_status": "publicado"
-  },
-  "LaconicFantasticCucumberAsianGlow-yfKi6-naAHjjfqy-": {
-   "t": 1795471034.172287,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/LaconicFantasticCucumberAsianGlow-yfKi6-naAHjjfqy-",
-   "login": "illojuan",
-   "views": 93,
-   "duration": 30
-  },
   "FineSlipperyTrayFrankerZ-q4xMmqcrZjpvDVni": {
    "t": 1795471356.2971628,
    "streamer": "DjMaRiiO",
@@ -57811,6 +57783,21 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 18.4
+  },
+  "ResourcefulVibrantYakinikuKappaPride-w8YcVi3uC9kn7wiE": {
+   "t": 1796680804.103048,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Grefg le da al GTA 6 una nota casi perfecta",
+   "url": "https://www.twitch.tv/thegrefg/clip/ResourcefulVibrantYakinikuKappaPride-w8YcVi3uC9kn7wiE",
+   "login": "thegrefg",
+   "views": 137,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_ResourcefulVibrantYakinikuKappaPride-w8YcVi3uC9kn7wiE",
+   "tiktok_t": 1796680802.2039306
   }
  }
 }
