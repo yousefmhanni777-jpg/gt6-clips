@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ConfidentArtisticStarImGlitch-EAwL3NRTBpIFkMRY": {
-   "t": 1795456654.5164254,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 reacciona sin sentido",
-   "url": "https://www.twitch.tv/vegetta777/clip/ConfidentArtisticStarImGlitch-EAwL3NRTBpIFkMRY",
-   "login": "vegetta777",
-   "views": 129,
-   "duration": 30
-  },
   "SpinelessRepleteSparrowRalpherZ-9_Yng77xSdCGZWrO": {
    "t": 1795457032.5939786,
    "streamer": "IlloJuan",
@@ -57126,6 +57114,45 @@
    "login": "carola",
    "views": 67,
    "duration": 44.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PatientCharmingJamDogFace-oM76Zi-w5X9bdlCv": {
+   "t": 1796666439.7799726,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo reacciona a GTA VI y se vuelve loco!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PatientCharmingJamDogFace-oM76Zi-w5X9bdlCv",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyCrackyAsteriskThunBeast-mEWWYjbkvRWdCN6N": {
+   "t": 1796666478.0085535,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ArtsyCrackyAsteriskThunBeast-mEWWYjbkvRWdCN6N",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AbrasiveCuriousVulturePunchTrees-TlIAPTQEIa7fJiUm": {
+   "t": 1796666552.6450443,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡juansguarnizo se vuelve loco con el agua en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AbrasiveCuriousVulturePunchTrees-TlIAPTQEIa7fJiUm",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
