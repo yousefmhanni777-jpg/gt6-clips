@@ -59347,6 +59347,19 @@
    "views": 3,
    "duration": 35.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "ObedientDeafGrassPeteZaroll-qWOe6UFmdflgFsdH": {
+   "t": 1796617308.6437726,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay se sorprende: ¿qué pasó?",
+   "url": "https://www.twitch.tv/auronplay/clip/ObedientDeafGrassPeteZaroll-qWOe6UFmdflgFsdH",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
