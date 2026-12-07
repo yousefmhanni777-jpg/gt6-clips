@@ -57786,6 +57786,31 @@
    "views": 22,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "FreezingSmellyZebraWTRuck-Odk-h81ujBPLk4sP": {
+   "t": 1796680595.4812734,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "¡Juan se enfrenta a un NPC y se vuelve cómico!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FreezingSmellyZebraWTRuck-Odk-h81ujBPLk4sP",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IcyLaconicTruffleBrokeBack-wWNpyc7UhjTDKK-Y": {
+   "t": 1796680598.0669894,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo suelta un fuerte insulto en vivo",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/IcyLaconicTruffleBrokeBack-wWNpyc7UhjTDKK-Y",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 18.4
   }
  }
 }
