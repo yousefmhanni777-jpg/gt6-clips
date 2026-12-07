@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EmpathicHonestWhaleKippa-5bzhHb9E1a9Cq5Ri": {
-   "t": 1795446278.9044998,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Vegeta777 reacciona a un momento inesperado en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/EmpathicHonestWhaleKippa-5bzhHb9E1a9Cq5Ri",
-   "login": "vegetta777",
-   "views": 106,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "AdorableStrongCurryNerfBlueBlaster-FmLGv3zWv86orFwy": {
    "t": 1795446416.5869598,
    "streamer": "VEGETTA777",
@@ -58350,6 +58337,21 @@
    "views": 2,
    "duration": 29.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "BadBusyGarageCclamChamp-NvQfAj69lZ0oedkK": {
+   "t": 1796656033.6789255,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "AuronPlay se vuelve loco con la cabra en GTA 6",
+   "url": "https://www.twitch.tv/auronplay/clip/BadBusyGarageCclamChamp-NvQfAj69lZ0oedkK",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 60,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_BadBusyGarageCclamChamp-NvQfAj69lZ0oedkK",
+   "tiktok_t": 1796656029.5487888
   }
  }
 }
