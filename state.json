@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AuspiciousFunMonkeyDerp-pTvNYZ5lbL02RKl5": {
-   "t": 1795463340.0047228,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO explica cómo subir y bajar en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/AuspiciousFunMonkeyDerp-pTvNYZ5lbL02RKl5",
-   "login": "djmariio",
-   "views": 9,
-   "duration": 12
-  },
   "AdventurousCogentWatercressOSsloth-vYTmO3IlB2MTM4eR": {
    "t": 1795463444.4243903,
    "streamer": "DjMaRiiO",
@@ -57551,6 +57539,43 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 60
+  },
+  "HumbleTolerantTomatoBIRB-A8Cve5tintQbT9Na": {
+   "t": 1796673028.6205206,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/HumbleTolerantTomatoBIRB-A8Cve5tintQbT9Na",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BelovedFineMarjoramSuperVinlin-NcSfaU1Vpeesqk4Y": {
+   "t": 1796673031.8638973,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Carola medita en medio del caos de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/BelovedFineMarjoramSuperVinlin-NcSfaU1Vpeesqk4Y",
+   "login": "carola",
+   "views": 62,
+   "duration": 30.6
+  },
+  "DeadKawaiiSharkFeelsBadMan-YUvwg5jpyjDjERln": {
+   "t": 1796673034.8023233,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo se descontrola en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DeadKawaiiSharkFeelsBadMan-YUvwg5jpyjDjERln",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 46.7
   }
  }
 }
