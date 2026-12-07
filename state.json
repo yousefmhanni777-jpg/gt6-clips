@@ -1,21 +1,5 @@
 {
  "processed": {
-  "CuteTalentedFiddleheadsPartyTime-Uk7kGmeNj2XcdiwI": {
-   "t": 1795456542.648083,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve DJ TONTO 8.0",
-   "url": "https://www.twitch.tv/djmariio/clip/CuteTalentedFiddleheadsPartyTime-Uk7kGmeNj2XcdiwI",
-   "login": "djmariio",
-   "views": 36,
-   "duration": 37.7,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_CuteTalentedFiddleheadsPartyTime-Uk7kGmeNj2XcdiwI",
-   "tiktok_t": 1795456539.2876258,
-   "tiktok_status": "publicado"
-  },
   "ConfidentArtisticStarImGlitch-EAwL3NRTBpIFkMRY": {
    "t": 1795456654.5164254,
    "streamer": "VEGETTA777",
@@ -57116,6 +57100,32 @@
    "login": "carola",
    "views": 67,
    "duration": 47.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SourBetterDonutSoBayed-gA7-fKnpLsiPejcy": {
+   "t": 1796666246.8258436,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo reacciona a GTA VI: ¿TACÓN O ME VOY?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SourBetterDonutSoBayed-gA7-fKnpLsiPejcy",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HumbleManlyWombatPeteZaroll-lhqlFpBlDpPmQSTl": {
+   "t": 1796666298.9046462,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con el villano de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/HumbleManlyWombatPeteZaroll-lhqlFpBlDpPmQSTl",
+   "login": "carola",
+   "views": 67,
+   "duration": 44.6,
    "formato": "normal: sin cámara detectada"
   }
  }
