@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HardAmazonianTortoiseOpieOP-B5v939fqGtrLWb5L": {
-   "t": 1795451816.9985213,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Auronplay descubre un bug con Tesla en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/HardAmazonianTortoiseOpieOP-B5v939fqGtrLWb5L",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "OriginalToughJayKreygasm-viiMjTn3gDzkvu7T": {
    "t": 1795451852.5700912,
    "streamer": "Carola",
@@ -57519,6 +57506,19 @@
    "login": "carola",
    "views": 58,
    "duration": 30
+  },
+  "AwkwardNaiveKoalaPRChase-gPm2IzboHzq8lfzz": {
+   "t": 1796661489.1085722,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/AwkwardNaiveKoalaPRChase-gPm2IzboHzq8lfzz",
+   "login": "carola",
+   "views": 60,
+   "duration": 39.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
