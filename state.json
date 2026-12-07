@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AuspiciousJoyousBearM4xHeh-Tk00oVWb_VI421dh": {
-   "t": 1795456017.5736306,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin voz: ¿qué pasó?",
-   "url": "https://www.twitch.tv/djmariio/clip/AuspiciousJoyousBearM4xHeh-Tk00oVWb_VI421dh",
-   "login": "djmariio",
-   "views": 17,
-   "duration": 22.9
-  },
   "DelightfulExquisiteWatermelonRickroll-64Zao3wz8M62tETg": {
    "t": 1795456170.1779802,
    "streamer": "IlloJuan",
@@ -57104,6 +57092,18 @@
    "login": "carola",
    "views": 65,
    "duration": 40
+  },
+  "CoyTsundereTapirDxCat-tSHq9Ki3YckH5S9V": {
+   "t": 1796665682.5606318,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola suelta un fuerte insulto en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/CoyTsundereTapirDxCat-tSHq9Ki3YckH5S9V",
+   "login": "carola",
+   "views": 69,
+   "duration": 59.9
   }
  }
 }
