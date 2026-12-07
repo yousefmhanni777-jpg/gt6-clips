@@ -1,30 +1,5 @@
 {
  "processed": {
-  "UnsightlyCharmingYogurtOSkomodo-9L1LsVH92DNcKrRZ": {
-   "t": 1795392788.7032912,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO descubre un bonus inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/UnsightlyCharmingYogurtOSkomodo-9L1LsVH92DNcKrRZ",
-   "login": "djmariio",
-   "views": 148,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
-  "AggressiveInexpensiveArugulaKAPOW-7mA_s_FS2nzTxxpc": {
-   "t": 1795392791.054006,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin acción real",
-   "url": "https://www.twitch.tv/djmariio/clip/AggressiveInexpensiveArugulaKAPOW-7mA_s_FS2nzTxxpc",
-   "login": "djmariio",
-   "views": 148,
-   "duration": 59.9
-  },
   "ArtsyMuddyPeachPeteZaroll-DX-NX_HD7Td9QIHV": {
    "t": 1795393050.3917038,
    "streamer": "DjMaRiiO",
@@ -60035,6 +60010,19 @@
    "login": "illojuan",
    "views": 55,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CoweringSmoggyPoxCurseLit-M2GCPlYsW0AkY_jc": {
+   "t": 1796602436.6153386,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan llega en 10 segundos, ¿lo logra?",
+   "url": "https://www.twitch.tv/illojuan/clip/CoweringSmoggyPoxCurseLit-M2GCPlYsW0AkY_jc",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 15.3,
    "formato": "normal: sin cámara detectada"
   }
  }
