@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MotionlessFunDogeBudStar-K8c9E8nGQqeAMA0q": {
-   "t": 1795476754.360895,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO reacciona a GTA 6 y se vuelve loco",
-   "url": "https://www.twitch.tv/djmariio/clip/MotionlessFunDogeBudStar-K8c9E8nGQqeAMA0q",
-   "login": "djmariio",
-   "views": 121,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "LitigiousTemperedOctopusOSfrog-wpm0Ri2aBbk20wmI": {
    "t": 1795476950.6850884,
    "streamer": "DjMaRiiO",
@@ -57978,6 +57965,18 @@
    "views": 105,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "DeterminedRudeMomTBTacoLeft-QR59dj1PPFtwUIM0": {
+   "t": 1796686513.6659517,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "Rubius suelta una canción inesperada en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/DeterminedRudeMomTBTacoLeft-QR59dj1PPFtwUIM0",
+   "login": "rubius",
+   "views": 21,
+   "duration": 19.7
   }
  }
 }
