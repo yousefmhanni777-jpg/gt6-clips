@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DelightfulExquisiteWatermelonRickroll-64Zao3wz8M62tETg": {
-   "t": 1795456170.1779802,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DelightfulExquisiteWatermelonRickroll-64Zao3wz8M62tETg",
-   "login": "illojuan",
-   "views": 765,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CuteTalentedFiddleheadsPartyTime-Uk7kGmeNj2XcdiwI": {
    "t": 1795456542.648083,
    "streamer": "DjMaRiiO",
@@ -57104,6 +57091,19 @@
    "login": "carola",
    "views": 69,
    "duration": 59.9
+  },
+  "IntelligentThoughtfulTapirCoolCat-I4WpM539qIwkTMyP": {
+   "t": 1796665843.320862,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/IntelligentThoughtfulTapirCoolCat-I4WpM539qIwkTMyP",
+   "login": "carola",
+   "views": 69,
+   "duration": 49.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
