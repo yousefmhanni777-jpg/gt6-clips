@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SmallFlirtyPhoneFUNgineer-7uAeq5cUtuV37Zpf": {
-   "t": 1795451179.3183634,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO grita en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SmallFlirtyPhoneFUNgineer-7uAeq5cUtuV37Zpf",
-   "login": "djmariio",
-   "views": 137,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "NiceAntsySrirachaStinkyCheese-tXOmsYh8curjrJAx": {
    "t": 1795451262.089555,
    "streamer": "DjMaRiiO",
@@ -57599,6 +57586,18 @@
    "views": 2,
    "duration": 13,
    "formato": "normal: sin cámara detectada"
+  },
+  "BoldSilkyPoultryDxCat-lSiIw2wMM335I5Tt": {
+   "t": 1796660798.6102607,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un comentario polémico",
+   "url": "https://www.twitch.tv/illojuan/clip/BoldSilkyPoultryDxCat-lSiIw2wMM335I5Tt",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 16.9
   }
  }
 }
