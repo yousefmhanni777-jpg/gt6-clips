@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EnticingAdorableTapirNinjaGrumpy-scwZVql8SNvB5hNJ": {
-   "t": 1795470425.3264136,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco con las entregas en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/EnticingAdorableTapirNinjaGrumpy-scwZVql8SNvB5hNJ",
-   "login": "djmariio",
-   "views": 142,
-   "duration": 30
-  },
   "ReliableDiligentPigRaccAttack-JtkKUIdxi9unUMGK": {
    "t": 1795470727.171298,
    "streamer": "DjMaRiiO",
@@ -57784,6 +57772,19 @@
    "login": "juansguarnizo",
    "views": 107,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ProductiveAbstruseSalamanderShazBotstix-eB97l0HfdsDknbO2": {
+   "t": 1796680246.838326,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Cristinini se vuelve 'mortal' en GTA 6",
+   "url": "https://www.twitch.tv/cristinini/clip/ProductiveAbstruseSalamanderShazBotstix-eB97l0HfdsDknbO2",
+   "login": "cristinini",
+   "views": 22,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
