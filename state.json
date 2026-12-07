@@ -57742,7 +57742,8 @@
    "duration": 27,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_MushySweetWatermelonJKanStyle-DdHuA6mx7T__U2b7",
-   "tiktok_t": 1796676302.7685246
+   "tiktok_t": 1796676302.7685246,
+   "tiktok_status": "publicado"
   },
   "NastyLovelyCarabeefMau5-7Vq2QyXfGCmwUoNa": {
    "t": 1796676307.1077225,
@@ -57792,6 +57793,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 36,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TenderSuperPeafowlTheThing-9PkKS2GBcLxVjYLH": {
+   "t": 1796676641.53345,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo grita al iniciar GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TenderSuperPeafowlTheThing-9PkKS2GBcLxVjYLH",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
