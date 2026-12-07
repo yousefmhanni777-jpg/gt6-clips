@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PrettyInquisitiveTubersSaltBae-BkdiwMZO2RIoVvWz": {
-   "t": 1795469993.316044,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Rubius habla de dinosaurios… ¿qué pasa?",
-   "url": "https://www.twitch.tv/rubius/clip/PrettyInquisitiveTubersSaltBae-BkdiwMZO2RIoVvWz",
-   "login": "rubius",
-   "views": 13,
-   "duration": 30
-  },
   "FurryTubularPotatoCopyThis-iE5afTDY-ZGHN9rm": {
    "t": 1795470103.6871748,
    "streamer": "DjMaRiiO",
@@ -57770,6 +57758,31 @@
    "login": "carola",
    "views": 59,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObservantIronicSandstormSpicyBoy-wYnwOfNNcuTHa9R-": {
+   "t": 1796679649.1435018,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "TheGrefg reacciona al final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/ObservantIronicSandstormSpicyBoy-wYnwOfNNcuTHa9R-",
+   "login": "thegrefg",
+   "views": 134,
+   "duration": 29.9
+  },
+  "PeppyFurryDonutDendiFace-kbj68JcNXfAoNLT9": {
+   "t": 1796679697.7412431,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve loco con \"VAR\"",
+   "url": "https://www.twitch.tv/rubius/clip/PeppyFurryDonutDendiFace-kbj68JcNXfAoNLT9",
+   "login": "rubius",
+   "views": 68,
+   "duration": 23.8,
    "formato": "normal: sin cámara detectada"
   }
  }
