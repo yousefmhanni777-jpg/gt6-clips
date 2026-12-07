@@ -1,33 +1,5 @@
 {
  "processed": {
-  "ImpossibleSnappyShingleBleedPurple-R5CcFW6UWQMkxuGE": {
-   "t": 1795465719.8802748,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ImpossibleSnappyShingleBleedPurple-R5CcFW6UWQMkxuGE",
-   "login": "djmariio",
-   "views": 147,
-   "duration": 60,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_ImpossibleSnappyShingleBleedPurple-R5CcFW6UWQMkxuGE",
-   "tiktok_t": 1795465717.2295113,
-   "tiktok_status": "publicado"
-  },
-  "HyperAdorableEggplantTF2John-eecpEt1I_JzhTxNX": {
-   "t": 1795465724.375307,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO intenta salvar la partida",
-   "url": "https://www.twitch.tv/djmariio/clip/HyperAdorableEggplantTF2John-eecpEt1I_JzhTxNX",
-   "login": "djmariio",
-   "views": 147,
-   "duration": 60
-  },
   "TrappedFastWaspNononoCat-OYOnslP6GmFlTULy": {
    "t": 1795466102.933841,
    "streamer": "DjMaRiiO",
@@ -57732,6 +57704,42 @@
    "views": 58,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExpensiveOutstandingHornetPeteZarollTie-ZU3RbAkXr7BzztuH": {
+   "t": 1796675398.896515,
+   "streamer": "TheGrefg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "TheGrefg habla de modo chat",
+   "url": "https://www.twitch.tv/thegrefg/clip/ExpensiveOutstandingHornetPeteZarollTie-ZU3RbAkXr7BzztuH",
+   "login": "thegrefg",
+   "views": 107,
+   "duration": 30
+  },
+  "FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU": {
+   "t": 1796675401.624532,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius sin palabras: ¿qué pasa?",
+   "url": "https://www.twitch.tv/rubius/clip/FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU",
+   "login": "rubius",
+   "views": 10,
+   "duration": 30
+  },
+  "TawdryEvilEndiveKappaWealth-0_yhrK2Ei3R_AQIs": {
+   "t": 1796675404.5192735,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se pone melancólico en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TawdryEvilEndiveKappaWealth-0_yhrK2Ei3R_AQIs",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 60
   }
  }
 }
