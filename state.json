@@ -57940,6 +57940,31 @@
    "views": 101,
    "duration": 47.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "BumblingPiercingManateeDxCat-uVxJXxxMPjTU5uOA": {
+   "t": 1796685709.3437552,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/rubius/clip/BumblingPiercingManateeDxCat-uVxJXxxMPjTU5uOA",
+   "login": "rubius",
+   "views": 5,
+   "duration": 26.9,
+   "formato": "cara arriba"
+  },
+  "ColdPoliteRamenPeteZarollTie-gYcAAkRVTjf_kMw_": {
+   "t": 1796685711.6790333,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rubius reacciona sin contexto",
+   "url": "https://www.twitch.tv/rubius/clip/ColdPoliteRamenPeteZarollTie-gYcAAkRVTjf_kMw_",
+   "login": "rubius",
+   "views": 5,
+   "duration": 30
   }
  }
 }
