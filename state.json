@@ -1,31 +1,5 @@
 {
  "processed": {
-  "NimbleNeighborlyRadishOhMyDog-zhyL38j2psBTG4Oq": {
-   "t": 1795462472.165231,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay reacciona a una sorpresa inesperada",
-   "url": "https://www.twitch.tv/auronplay/clip/NimbleNeighborlyRadishOhMyDog-zhyL38j2psBTG4Oq",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 29,
-   "formato": "cara arriba"
-  },
-  "AbnegateResolutePistachioTBTacoLeft-uEAEafAt33qt6nYN": {
-   "t": 1795462594.4862661,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al OVNI en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AbnegateResolutePistachioTBTacoLeft-uEAEafAt33qt6nYN",
-   "login": "illojuan",
-   "views": 14,
-   "duration": 14.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "CheerfulFairYakinikuVoHiYo-WM298Cx0L0jfS287": {
    "t": 1795462928.5585027,
    "streamer": "FolagorLives",
@@ -57490,6 +57464,44 @@
    "login": "juansguarnizo",
    "views": 115,
    "duration": 48.5
+  },
+  "RelentlessEnticingDinosaurRedCoat-iJDsKIaIzA0Q-3SA": {
+   "t": 1796672336.8141577,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSguarnizo dice algo sin sentido",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RelentlessEnticingDinosaurRedCoat-iJDsKIaIzA0Q-3SA",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 46.7
+  },
+  "CharmingRefinedMoonPlanking-TUnkBeLdhXQkIlDY": {
+   "t": 1796672384.099338,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo pierde los nervios en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CharmingRefinedMoonPlanking-TUnkBeLdhXQkIlDY",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AffluentBetterDumplingsBloodTrail-py1oCFKg_zV-48s9": {
+   "t": 1796672427.9098165,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se desata en GTA VI: ¡no lo creerás!",
+   "url": "https://www.twitch.tv/carola/clip/AffluentBetterDumplingsBloodTrail-py1oCFKg_zV-48s9",
+   "login": "carola",
+   "views": 63,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
