@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HelpfulSpikyCroissantNotATK-bS3Zon6L2jBaTLjn": {
-   "t": 1795468732.1573992,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se confunde con el acento colombiano",
-   "url": "https://www.twitch.tv/djmariio/clip/HelpfulSpikyCroissantNotATK-bS3Zon6L2jBaTLjn",
-   "login": "djmariio",
-   "views": 146,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "PrettyWiseYakinikuDuDudu-zpbt1opHKLCmqKfV": {
    "t": 1795468887.7377546,
    "streamer": "DjMaRiiO",
@@ -57757,6 +57744,19 @@
    "login": "thegrefg",
    "views": 122,
    "duration": 52.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do": {
+   "t": 1796678461.611584,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius se vuelve loco con la pelota en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do",
+   "login": "rubius",
+   "views": 89,
+   "duration": 28.7,
    "formato": "normal: sin cámara detectada"
   }
  }
