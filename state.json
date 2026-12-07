@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShortAmorphousParrotCoolCat-xEWyw3BR_rryzvsT": {
-   "t": 1795459354.5538435,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/ShortAmorphousParrotCoolCat-xEWyw3BR_rryzvsT",
-   "login": "illojuan",
-   "views": 1491,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "RenownedManlyPorcupinePartyTime-unbtXAOcRGs05aay": {
    "t": 1795459591.6538186,
    "streamer": "VEGETTA777",
@@ -57258,6 +57245,45 @@
    "login": "carola",
    "views": 75,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellyInexpensiveLlamaSpicyBoy--K-gMgzg9YfIiUsG": {
+   "t": 1796669158.5172858,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo intenta despegar y el chat no lo cree!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmellyInexpensiveLlamaSpicyBoy--K-gMgzg9YfIiUsG",
+   "login": "juansguarnizo",
+   "views": 119,
+   "duration": 33.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrazyVictoriousCobblerSaltBae-DKHj_wifwZVnN64V": {
+   "t": 1796669206.728485,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrazyVictoriousCobblerSaltBae-DKHj_wifwZVnN64V",
+   "login": "juansguarnizo",
+   "views": 119,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SwissColdGrouseDxCat-gCKXHxtbtSy-vsj9": {
+   "t": 1796669264.1750326,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a momentos locos en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/SwissColdGrouseDxCat-gCKXHxtbtSy-vsj9",
+   "login": "carola",
+   "views": 76,
+   "duration": 39.5,
    "formato": "normal: sin cámara detectada"
   }
  }
