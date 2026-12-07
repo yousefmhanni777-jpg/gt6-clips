@@ -1,29 +1,5 @@
 {
  "processed": {
-  "ArbitraryBlazingMooseYouDontSay-Ow2Whsg9I_SoUjqn": {
-   "t": 1795453444.9789755,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/ArbitraryBlazingMooseYouDontSay-Ow2Whsg9I_SoUjqn",
-   "login": "carola",
-   "views": 79,
-   "duration": 30
-  },
-  "TubularBelovedYogurtKappaWealth-E57rv41Ilce5Hpqd": {
-   "t": 1795453447.9598048,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 4,
-   "cat": "otro",
-   "hook": "Carola recibe un mensaje adorable del chat",
-   "url": "https://www.twitch.tv/carola/clip/TubularBelovedYogurtKappaWealth-E57rv41Ilce5Hpqd",
-   "login": "carola",
-   "views": 4,
-   "duration": 21.6
-  },
   "AgreeableDeterminedArtichokeHeyGuys-uQeSIA_9LJuu1lAw": {
    "t": 1795453556.4455447,
    "streamer": "DjMaRiiO",
@@ -57186,6 +57162,19 @@
    "tiktok_req": "tt_GoodAbnegateHorseradishCoolStoryBob-2TyXKZkE5M-6wPto",
    "tiktok_t": 1796662799.858047,
    "tiktok_status": "publicado"
+  },
+  "GlamorousLazyPorpoiseNerfRedBlaster-J1okHKTB4y42NYGZ": {
+   "t": 1796663150.3137927,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA VI sin parar",
+   "url": "https://www.twitch.tv/carola/clip/GlamorousLazyPorpoiseNerfRedBlaster-J1okHKTB4y42NYGZ",
+   "login": "carola",
+   "views": 63,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
