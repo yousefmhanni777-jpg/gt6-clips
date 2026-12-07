@@ -1,29 +1,5 @@
 {
  "processed": {
-  "AgileTamePelicanKevinTurtle--4BZEmervrTm7-cz": {
-   "t": 1795473456.8736405,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con DjMaRiiO?",
-   "url": "https://www.twitch.tv/djmariio/clip/AgileTamePelicanKevinTurtle--4BZEmervrTm7-cz",
-   "login": "djmariio",
-   "views": 126,
-   "duration": 60
-  },
-  "ConfidentHardPuffinPunchTrees-U16lJf5rq7j65JLH": {
-   "t": 1795473664.4393358,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DJMaRiiO: ¿Qué pasó?",
-   "url": "https://www.twitch.tv/djmariio/clip/ConfidentHardPuffinPunchTrees-U16lJf5rq7j65JLH",
-   "login": "djmariio",
-   "views": 24,
-   "duration": 30
-  },
   "SlickElatedCormorantTheRinger-9ed7XPYMfs8eFEkl": {
    "t": 1795473714.3288257,
    "streamer": "DjMaRiiO",
@@ -57923,6 +57899,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LaconicAntsyBubbleteaOMGScoots-HUW6o2S_GRXJI32g": {
+   "t": 1796683348.4491758,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Juan Guarnizo reacciona a un momento inesperado!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/LaconicAntsyBubbleteaOMGScoots-HUW6o2S_GRXJI32g",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 19,
    "formato": "normal: sin cámara detectada"
   }
  }
