@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AdventurousCogentWatercressOSsloth-vYTmO3IlB2MTM4eR": {
-   "t": 1795463444.4243903,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO repite sin parar: ¿qué pasa?",
-   "url": "https://www.twitch.tv/djmariio/clip/AdventurousCogentWatercressOSsloth-vYTmO3IlB2MTM4eR",
-   "login": "djmariio",
-   "views": 10,
-   "duration": 17.1
-  },
   "CaringBreakableEggKappaClaus-t9_mDP_8jUVvFyiv": {
    "t": 1795463776.2359605,
    "streamer": "DjMaRiiO",
@@ -57576,6 +57564,45 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 46.7
+  },
+  "TiredInquisitivePonyFailFish-W1N_kAV4C1lc9mIQ": {
+   "t": 1796673248.803127,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "TheGrefg reacciona sin adrenalina a GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/TiredInquisitivePonyFailFish-W1N_kAV4C1lc9mIQ",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GeniusSparklingKathyTBTacoRight-2AZema1EMQMXfV-L": {
+   "t": 1796673354.0992942,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "TheGrefg se vuelve loco con el parking de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/GeniusSparklingKathyTBTacoRight-2AZema1EMQMXfV-L",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HyperCuteLeopardKeyboardCat-s68qav6ntsgTASyQ": {
+   "t": 1796673459.9167194,
+   "streamer": "TheGrefg",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "TheGrefg vibra con el gran final de GTA 6",
+   "url": "https://www.twitch.tv/thegrefg/clip/HyperCuteLeopardKeyboardCat-s68qav6ntsgTASyQ",
+   "login": "thegrefg",
+   "views": 101,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
