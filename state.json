@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SilkySecretiveCasetteFailFish-AB79q_mG6rJHCE2b": {
-   "t": 1795559920.9591951,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SilkySecretiveCasetteFailFish-AB79q_mG6rJHCE2b",
-   "login": "djmariio",
-   "views": 155,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
   "FragileRepleteAntelopeBIRB-tL2u3mKwbNHThH0I": {
    "t": 1795560339.933556,
    "streamer": "DjMaRiiO",
@@ -55752,6 +55739,19 @@
    "login": "illojuan",
    "views": 9,
    "duration": 30
+  },
+  "DreamyFastHorseradishJKanStyle-OsthHqK2hXGOn0u7": {
+   "t": 1796769693.9743557,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona al caos de \"ke a pasao\"",
+   "url": "https://www.twitch.tv/illojuan/clip/DreamyFastHorseradishJKanStyle-OsthHqK2hXGOn0u7",
+   "login": "illojuan",
+   "views": 32,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
