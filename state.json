@@ -1,31 +1,5 @@
 {
  "processed": {
-  "SmoggySmoggyVultureKAPOW-pbrJPPMrSgXKAyDp": {
-   "t": 1795558497.2293172,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/SmoggySmoggyVultureKAPOW-pbrJPPMrSgXKAyDp",
-   "login": "djmariio",
-   "views": 158,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "FitEsteemedBaconPJSugar-MAr9w622edQYYOPf": {
-   "t": 1795558534.201149,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius grita al salto más loco de GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/FitEsteemedBaconPJSugar-MAr9w622edQYYOPf",
-   "login": "rubius",
-   "views": 27,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "RenownedCalmParrotBabyRage-ejTpPShlWI7m-S0k": {
    "t": 1795559018.2943432,
    "streamer": "DjMaRiiO",
@@ -55780,7 +55754,8 @@
    "duration": 16.3,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv",
-   "tiktok_t": 1796767892.503433
+   "tiktok_t": 1796767892.503433,
+   "tiktok_status": "publicado"
   },
   "ShySeductivePeppermintPJSugar-7Uv-5s1jdbaflVh7": {
    "t": 1796767940.317968,
