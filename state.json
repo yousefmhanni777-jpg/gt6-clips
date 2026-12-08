@@ -1,30 +1,5 @@
 {
  "processed": {
-  "FineIronicAlbatrossNononoCat-PGu2AXgqnVKBmBlS": {
-   "t": 1795548588.9544437,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se vuelve loco al palo",
-   "url": "https://www.twitch.tv/djmariio/clip/FineIronicAlbatrossNononoCat-PGu2AXgqnVKBmBlS",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 18.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LitigiousAntediluvianGalagoKevinTurtle-GII_xzrhC8y8AZvL": {
-   "t": 1795548591.3796122,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO agradece a suscriptores",
-   "url": "https://www.twitch.tv/djmariio/clip/LitigiousAntediluvianGalagoKevinTurtle-GII_xzrhC8y8AZvL",
-   "login": "djmariio",
-   "views": 3,
-   "duration": 19.2
-  },
   "CourteousSmoggyLettuceGrammarKing-VGdx_JY7-ISBLFJT": {
    "t": 1795549005.4322727,
    "streamer": "Rubius",
@@ -55615,6 +55590,19 @@
    "login": "juansguarnizo",
    "views": 75,
    "duration": 59.9
+  },
+  "BelovedDepressedChipmunkKevinTurtle-ttNs-ux4riR4VCn8": {
+   "t": 1796758340.2509139,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BelovedDepressedChipmunkKevinTurtle-ttNs-ux4riR4VCn8",
+   "login": "juansguarnizo",
+   "views": 77,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
