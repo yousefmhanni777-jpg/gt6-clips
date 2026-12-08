@@ -1,30 +1,5 @@
 {
  "processed": {
-  "LaconicHappyGaragePrimeMe-f5_8ecCKW4K17aib": {
-   "t": 1795478805.8966084,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius pierde millones en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/LaconicHappyGaragePrimeMe-f5_8ecCKW4K17aib",
-   "login": "rubius",
-   "views": 28,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "NastyAnnoyingKangarooKlappa-MBwGhePigF6YDiDx": {
-   "t": 1795478808.1299436,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a un momento raro",
-   "url": "https://www.twitch.tv/rubius/clip/NastyAnnoyingKangarooKlappa-MBwGhePigF6YDiDx",
-   "login": "rubius",
-   "views": 23,
-   "duration": 17.2
-  },
   "BumblingRoundCobblerKlappa-CFnzLPo61DJJKWTh": {
    "t": 1795479184.1030142,
    "streamer": "auronplay",
@@ -57979,6 +57954,18 @@
    "url": "https://www.twitch.tv/illojuan/clip/FuriousSparklingCurlewPJSalt-nuUxxUhSfEX-WMBB",
    "login": "illojuan",
    "views": 2,
+   "duration": 60
+  },
+  "ComfortableMagnificentRutabagaPrimeMe-EsKCnu0WjjRmDnI8": {
+   "t": 1796688492.377641,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ComfortableMagnificentRutabagaPrimeMe-EsKCnu0WjjRmDnI8",
+   "login": "illojuan",
+   "views": 3,
    "duration": 60
   }
  }
