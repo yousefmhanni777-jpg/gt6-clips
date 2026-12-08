@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BlatantCloudyDiscBCouch-oZLyKaHB0Lab7I4V": {
-   "t": 1795547700.0122747,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius prueba un truco loco en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/BlatantCloudyDiscBCouch-oZLyKaHB0Lab7I4V",
-   "login": "rubius",
-   "views": 5,
-   "duration": 20.4,
-   "formato": "cara arriba"
-  },
   "ArborealVibrantLEDOMGScoots-KrQ87KO6RjvEGsRV": {
    "t": 1795548088.6466534,
    "streamer": "Rubius",
@@ -55550,6 +55537,45 @@
    "login": "juansguarnizo",
    "views": 74,
    "duration": 36.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CaringAttractiveOwlWutFace-hlQDq4uEVRbz24BX": {
+   "t": 1796757503.9595978,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan grita por Ariana Grande en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CaringAttractiveOwlWutFace-hlQDq4uEVRbz24BX",
+   "login": "illojuan",
+   "views": 257,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WimpyTemperedTildePrimeMe-uFmTMV9jXiJcXBz0": {
+   "t": 1796757544.2215145,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se vuelve loco con misiones principales",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/WimpyTemperedTildePrimeMe-uFmTMV9jXiJcXBz0",
+   "login": "juansguarnizo",
+   "views": 76,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ColdbloodedHedonisticPanTheRinger-XRHXK88Z16uCIZ43": {
+   "t": 1796757620.478409,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juan de juansguarnizo reacciona a la vibra de Luciano",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ColdbloodedHedonisticPanTheRinger-XRHXK88Z16uCIZ43",
+   "login": "juansguarnizo",
+   "views": 76,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
