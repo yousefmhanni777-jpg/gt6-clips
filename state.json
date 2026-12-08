@@ -55502,6 +55502,44 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ObliqueSmilingCrabBIRB-m8WNN_2B80S4hh38",
    "tiktok_t": 1796748594.1597934
+  },
+  "GentleAcceptableGarbageDatSheffy-RRDQJNETSuq3Qq9b": {
+   "t": 1796748754.0537598,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a los misterios de GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/GentleAcceptableGarbageDatSheffy-RRDQJNETSuq3Qq9b",
+   "login": "illojuan",
+   "views": 371,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpicyCrypticBaguetteSoBayed-EV0bmPS7cfOBE12A": {
+   "t": 1796748803.6727178,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al nuevo GTA 6 y se emociona",
+   "url": "https://www.twitch.tv/illojuan/clip/SpicyCrypticBaguetteSoBayed-EV0bmPS7cfOBE12A",
+   "login": "illojuan",
+   "views": 371,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ExquisiteClumsyDiscWoofer-GZ2x7vPXj1S545rG": {
+   "t": 1796748806.363575,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una frase inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/ExquisiteClumsyDiscWoofer-GZ2x7vPXj1S545rG",
+   "login": "illojuan",
+   "views": 371,
+   "duration": 30
   }
  }
 }
