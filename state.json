@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FlirtyShyBananaKappa-vLTUQBQ-TI5Dc9cv": {
-   "t": 1795538817.820975,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Vegetta777 y el chaleco antibalas que lo vuelve loco",
-   "url": "https://www.twitch.tv/vegetta777/clip/FlirtyShyBananaKappa-vLTUQBQ-TI5Dc9cv",
-   "login": "vegetta777",
-   "views": 174,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
   "LivelyObservantSamosaFreakinStinkin-7CuQmv06knsvo22v": {
    "t": 1795539103.5583744,
    "streamer": "DjMaRiiO",
@@ -55488,6 +55475,33 @@
    "views": 221,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CoweringColdbloodedShingleStoneLightning-5GlWAKIioWWkkmPb": {
+   "t": 1796748542.3475175,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin palabras en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CoweringColdbloodedShingleStoneLightning-5GlWAKIioWWkkmPb",
+   "login": "illojuan",
+   "views": 324,
+   "duration": 30
+  },
+  "ObliqueSmilingCrabBIRB-m8WNN_2B80S4hh38": {
+   "t": 1796748595.8899908,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre Easter Eggs en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ObliqueSmilingCrabBIRB-m8WNN_2B80S4hh38",
+   "login": "illojuan",
+   "views": 324,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_ObliqueSmilingCrabBIRB-m8WNN_2B80S4hh38",
+   "tiktok_t": 1796748594.1597934
   }
  }
 }
