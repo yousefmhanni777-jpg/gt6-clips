@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AlluringPatientAsparagusFeelsBadMan-DWqsYQCbrvys27QY": {
-   "t": 1795539868.000929,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "VEGETTA777 reacciona a un clonador épico",
-   "url": "https://www.twitch.tv/vegetta777/clip/AlluringPatientAsparagusFeelsBadMan-DWqsYQCbrvys27QY",
-   "login": "vegetta777",
-   "views": 207,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TriumphantTalentedMelonUWot-afwIgMf2LVPoMXqv": {
    "t": 1795540119.917165,
    "streamer": "VEGETTA777",
@@ -55603,6 +55590,19 @@
    "url": "https://www.twitch.tv/illojuan/clip/IntelligentTameRadicchioCharlieBitMe-jtJzZphNWJNPZuea",
    "login": "illojuan",
    "views": 592,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BenevolentTameCobblerOptimizePrime-TuzLdjZCypFhstqh": {
+   "t": 1796749742.4906728,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con su 'niñas' en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BenevolentTameCobblerOptimizePrime-TuzLdjZCypFhstqh",
+   "login": "illojuan",
+   "views": 651,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
