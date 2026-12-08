@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SplendidSpoopyAppleKeyboardCat-I_AOTddWRyn5vjCM": {
-   "t": 1795549068.7951925,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al tema de GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/SplendidSpoopyAppleKeyboardCat-I_AOTddWRyn5vjCM",
-   "login": "illojuan",
-   "views": 6,
-   "duration": 38.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "ShinyPoisedQueleaOpieOP-MiyiT04CiwuKc_CG": {
    "t": 1795549284.1417089,
    "streamer": "IlloJuan",
@@ -55588,6 +55575,47 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/BelovedDepressedChipmunkKevinTurtle-ttNs-ux4riR4VCn8",
    "login": "juansguarnizo",
    "views": 77,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmoothAlluringRabbitWow-8qYaa3Hyvntgwh76": {
+   "t": 1796758810.6280801,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "juansguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmoothAlluringRabbitWow-8qYaa3Hyvntgwh76",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 39.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_SmoothAlluringRabbitWow-8qYaa3Hyvntgwh76",
+   "tiktok_t": 1796758807.9461122
+  },
+  "SmokyBrightGiraffeNerfRedBlaster-Y8Umqo0uaVAUKV5v": {
+   "t": 1796758846.8466632,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo en misiones principales de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmokyBrightGiraffeNerfRedBlaster-Y8Umqo0uaVAUKV5v",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrunchyTolerantLionSquadGoals-jvJ-rgtqL1Tjlv52": {
+   "t": 1796758886.773485,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "juansguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrunchyTolerantLionSquadGoals-jvJ-rgtqL1Tjlv52",
+   "login": "juansguarnizo",
+   "views": 100,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
