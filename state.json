@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SpotlessSmoothTildeGivePLZ-KCbt3zKVS_xduYvU": {
-   "t": 1795552951.167678,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con esta frase? 🤔",
-   "url": "https://www.twitch.tv/thegrefg/clip/SpotlessSmoothTildeGivePLZ-KCbt3zKVS_xduYvU",
-   "login": "thegrefg",
-   "views": 112,
-   "duration": 30
-  },
   "CrypticFilthyElephantFutureMan-7CyllMIoqkl6ryW3": {
    "t": 1795553230.9046094,
    "streamer": "Rubius",
@@ -55732,6 +55720,18 @@
    "login": "mictia00",
    "views": 21,
    "duration": 30
+  },
+  "MuddyThankfulFalconBatChest-L1gpujvjNQo66Rws": {
+   "t": 1796762628.9889119,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Mictia00 repite sin parar, ¿qué pasa?",
+   "url": "https://www.twitch.tv/mictia00/clip/MuddyThankfulFalconBatChest-L1gpujvjNQo66Rws",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 59.9
   }
  }
 }
