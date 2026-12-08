@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BenevolentTrustworthyTriangleEleGiggle-hHby5kItc5xuGEpJ": {
-   "t": 1795552218.1025472,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg reacciona a GTA 6 en 4K ultra",
-   "url": "https://www.twitch.tv/thegrefg/clip/BenevolentTrustworthyTriangleEleGiggle-hHby5kItc5xuGEpJ",
-   "login": "thegrefg",
-   "views": 123,
-   "duration": 59.9
-  },
   "EmpathicHomelyDonutOhMyDog-4igusw3FqahD6Iuk": {
    "t": 1795552582.925677,
    "streamer": "TheGrefg",
@@ -55692,6 +55680,19 @@
    "login": "illojuan",
    "views": 27,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "JoyousBusyLatteBlargNaut-iPsx5aUXZBkGzgKt": {
+   "t": 1796761900.052222,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se distrae y pierde el control",
+   "url": "https://www.twitch.tv/illojuan/clip/JoyousBusyLatteBlargNaut-iPsx5aUXZBkGzgKt",
+   "login": "illojuan",
+   "views": 86,
+   "duration": 15.8,
    "formato": "normal: sin cámara detectada"
   }
  }
