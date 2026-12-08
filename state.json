@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FancyRichHumanMoreCowbell-s3V9AyNj1SzKK5K9": {
-   "t": 1795499605.4241977,
-   "streamer": "ElFedelobo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ElFedelobo reacciona a GTA 6",
-   "url": "https://www.twitch.tv/elfedelobo/clip/FancyRichHumanMoreCowbell-s3V9AyNj1SzKK5K9",
-   "login": "elfedelobo",
-   "views": 5,
-   "duration": 33
-  },
   "RoughHomelyBisonDatBoi-LsjZ7l9ddECac6tN": {
    "t": 1795499733.4163113,
    "streamer": "ElFedelobo",
@@ -57363,6 +57351,32 @@
    "login": "staryuuki",
    "views": 52,
    "duration": 31.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmericanCharmingDragonfruitFailFish-fx-GcWcfaEpgNDzX": {
+   "t": 1796709309.2873206,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki descubre la bandera de Cuba en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/AmericanCharmingDragonfruitFailFish-fx-GcWcfaEpgNDzX",
+   "login": "staryuuki",
+   "views": 52,
+   "duration": 32.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SwissCovertMoonSwiftRage-FkjPWm9OfpA-uOiQ": {
+   "t": 1796709375.9190278,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Staryuuki se la pasa sin querer en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/SwissCovertMoonSwiftRage-FkjPWm9OfpA-uOiQ",
+   "login": "staryuuki",
+   "views": 52,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
