@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ArborealVibrantLEDOMGScoots-KrQ87KO6RjvEGsRV": {
-   "t": 1795548088.6466534,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a un momento raro en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ArborealVibrantLEDOMGScoots-KrQ87KO6RjvEGsRV",
-   "login": "rubius",
-   "views": 12,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "FlirtyElegantCockroachDatBoi-POYET_iS0sKpzlLR": {
    "t": 1795548136.0895283,
    "streamer": "DjMaRiiO",
@@ -55576,6 +55563,19 @@
    "login": "juansguarnizo",
    "views": 76,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EntertainingPoliteNightingaleKappa-LpsFx5CkrGXIEgan": {
+   "t": 1796757761.31828,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con 'juan paga'",
+   "url": "https://www.twitch.tv/illojuan/clip/EntertainingPoliteNightingaleKappa-LpsFx5CkrGXIEgan",
+   "login": "illojuan",
+   "views": 12,
+   "duration": 23.7,
    "formato": "normal: sin cámara detectada"
   }
  }
