@@ -1,29 +1,5 @@
 {
  "processed": {
-  "StormySucculentBearOMGScoots-65d_s3sC4hIb9oAv": {
-   "t": 1795533579.4672189,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/StormySucculentBearOMGScoots-65d_s3sC4hIb9oAv",
-   "login": "djmariio",
-   "views": 123,
-   "duration": 43.1
-  },
-  "BlatantAverageHumanRlyTho-Mr05OGxc5t0Mou7E": {
-   "t": 1795533583.3875873,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "VEGETTA777 reacciona a nombres curiosos en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/BlatantAverageHumanRlyTho-Mr05OGxc5t0Mou7E",
-   "login": "vegetta777",
-   "views": 105,
-   "duration": 30
-  },
   "EncouragingEagerMarrowNerfBlueBlaster-mtu06KKEhzYUnKbT": {
    "t": 1795533756.467887,
    "streamer": "VEGETTA777",
@@ -55873,6 +55849,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60
+  },
+  "AbrasiveNeighborlyAlmondLitFam-AiSQ9x51KcbcjsKF": {
+   "t": 1796743298.032439,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el cangrejo",
+   "url": "https://www.twitch.tv/illojuan/clip/AbrasiveNeighborlyAlmondLitFam-AiSQ9x51KcbcjsKF",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 26.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
