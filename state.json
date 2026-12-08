@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AmazonianTriumphantAdminResidentSleeper-X6r8KfNKE_BflEOH": {
-   "t": 1795540336.5209382,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "VEGETTA777 habla de dinero y localizadores",
-   "url": "https://www.twitch.tv/vegetta777/clip/AmazonianTriumphantAdminResidentSleeper-X6r8KfNKE_BflEOH",
-   "login": "vegetta777",
-   "views": 185,
-   "duration": 60
-  },
   "WonderfulCarefulLlamaPogChamp-Xz18SxIWlaRFwj6l": {
    "t": 1795541224.8426263,
    "streamer": "DjMaRiiO",
@@ -55592,6 +55580,44 @@
    "views": 651,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "StupidInventivePresidentMoreCowbell-2-f6WfcOnh_KrrD2": {
+   "t": 1796750001.0194674,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a los trolls del chat",
+   "url": "https://www.twitch.tv/illojuan/clip/StupidInventivePresidentMoreCowbell-2-f6WfcOnh_KrrD2",
+   "login": "illojuan",
+   "views": 674,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BloodyBrainyFlamingoDAESuppy-T_6qlwycA0VqFjPS": {
+   "t": 1796750065.4821053,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan logra un aterrizaje perfecto en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BloodyBrainyFlamingoDAESuppy-T_6qlwycA0VqFjPS",
+   "login": "illojuan",
+   "views": 674,
+   "duration": 38.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HotSpineyPigeonDoggo-9Phzbqyo2SrHI3Aq": {
+   "t": 1796750069.8930676,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el Viterlo",
+   "url": "https://www.twitch.tv/illojuan/clip/HotSpineyPigeonDoggo-9Phzbqyo2SrHI3Aq",
+   "login": "illojuan",
+   "views": 674,
+   "duration": 60
   }
  }
 }
