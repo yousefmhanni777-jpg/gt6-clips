@@ -1,30 +1,5 @@
 {
  "processed": {
-  "RespectfulDullBeefRiPepperonis-TkYtLno_yCCQ753g": {
-   "t": 1795561572.2330077,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se salva del nivel de estrellas en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/RespectfulDullBeefRiPepperonis-TkYtLno_yCCQ753g",
-   "login": "djmariio",
-   "views": 161,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "ConsiderateReliablePhoneNerfBlueBlaster-p2E0S2n_Xg_gKzQY": {
-   "t": 1795561575.6241837,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO intenta modificar arma",
-   "url": "https://www.twitch.tv/djmariio/clip/ConsiderateReliablePhoneNerfBlueBlaster-p2E0S2n_Xg_gKzQY",
-   "login": "djmariio",
-   "views": 161,
-   "duration": 60
-  },
   "GloriousDignifiedArtichokeRalpherZ-gQX9MA0mEUZfaDMj": {
    "t": 1795561747.2887995,
    "streamer": "DjMaRiiO",
@@ -55729,6 +55704,18 @@
    "views": 100,
    "duration": 24.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "ZanyHumbleGoshawkSpicyBoy-74EseIp9cp_wJF4X": {
+   "t": 1796771236.4367206,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Juan se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ZanyHumbleGoshawkSpicyBoy-74EseIp9cp_wJF4X",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 30.8
   }
  }
 }
