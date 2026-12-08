@@ -1,18 +1,5 @@
 {
  "processed": {
-  "LittleYawningStarlingPeanutButterJellyTime-ilPKsQNTawwaajfl": {
-   "t": 1795498607.311615,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con \"injuga me\"",
-   "url": "https://www.twitch.tv/auronplay/clip/LittleYawningStarlingPeanutButterJellyTime-ilPKsQNTawwaajfl",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TangentialTiredPidgeonPipeHype-jThBOi_oXv-g-BJJ": {
    "t": 1795498856.4402134,
    "streamer": "ElFedelobo",
@@ -57349,6 +57336,19 @@
    "login": "staryuuki",
    "views": 50,
    "duration": 44.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SourHungryAnteaterResidentSleeper-LFN9TnFwm77PrYcv": {
+   "t": 1796708375.040836,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "ElFedelobo en plena psicosis gaming",
+   "url": "https://www.twitch.tv/elfedelobo/clip/SourHungryAnteaterResidentSleeper-LFN9TnFwm77PrYcv",
+   "login": "elfedelobo",
+   "views": 37,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
