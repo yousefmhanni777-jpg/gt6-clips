@@ -1,18 +1,5 @@
 {
  "processed": {
-  "LivelyObservantSamosaFreakinStinkin-7CuQmv06knsvo22v": {
-   "t": 1795539103.5583744,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO reacciona con \"DJ POLLAS\"",
-   "url": "https://www.twitch.tv/djmariio/clip/LivelyObservantSamosaFreakinStinkin-7CuQmv06knsvo22v",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 46.7,
-   "formato": "normal: sin cámara detectada"
-  },
   "SmellyComfortableYogurtNinjaGrumpy-NeK2FJj-DDsGeHK0": {
    "t": 1795539305.997099,
    "streamer": "DjMaRiiO",
@@ -55501,7 +55488,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ObliqueSmilingCrabBIRB-m8WNN_2B80S4hh38",
-   "tiktok_t": 1796748594.1597934
+   "tiktok_t": 1796748594.1597934,
+   "tiktok_status": "publicado"
   },
   "GentleAcceptableGarbageDatSheffy-RRDQJNETSuq3Qq9b": {
    "t": 1796748754.0537598,
@@ -55540,6 +55528,44 @@
    "login": "illojuan",
    "views": 371,
    "duration": 30
+  },
+  "MotionlessBeautifulCucumberDoggo-3BgnVVmVgXeJZ-1Q": {
+   "t": 1796748917.3300896,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la compra de códigos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MotionlessBeautifulCucumberDoggo-3BgnVVmVgXeJZ-1Q",
+   "login": "illojuan",
+   "views": 455,
+   "duration": 44
+  },
+  "HeartlessCooperativeDaikonFloof--iQHm7RHrlkTkyHs": {
+   "t": 1796748966.3255863,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan comenta los códigos de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/HeartlessCooperativeDaikonFloof--iQHm7RHrlkTkyHs",
+   "login": "illojuan",
+   "views": 455,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AdorableSpikyAlpacaKappaClaus-qr4ECe5Jq8yms2SF": {
+   "t": 1796749045.7955134,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/AdorableSpikyAlpacaKappaClaus-qr4ECe5Jq8yms2SF",
+   "login": "illojuan",
+   "views": 455,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
