@@ -1,18 +1,5 @@
 {
  "processed": {
-  "LaconicDrabGoshawkSmoocherZ-4AlI8c0Lef9LtqVu": {
-   "t": 1795563481.4158666,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se enfada con GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/LaconicDrabGoshawkSmoocherZ-4AlI8c0Lef9LtqVu",
-   "login": "djmariio",
-   "views": 141,
-   "duration": 18.7,
-   "formato": "cara arriba"
-  },
   "CrunchyPunchyReubenPeanutButterJellyTime-eol3fNsS9ra86lnN": {
    "t": 1795563617.30403,
    "streamer": "DjMaRiiO",
@@ -55806,6 +55793,19 @@
    "login": "juansguarnizo",
    "views": 101,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "QuaintGeniusMacaroniHassanChop-PAwTpIj8vNLEjYg7": {
+   "t": 1796773159.011085,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/QuaintGeniusMacaroniHassanChop-PAwTpIj8vNLEjYg7",
+   "login": "illojuan",
+   "views": 6,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
