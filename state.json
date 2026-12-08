@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RelievedCrypticShrewKappaRoss-avwymPGx8VAVbH4s": {
-   "t": 1795562855.628742,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a la virgada más extrema de GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/RelievedCrypticShrewKappaRoss-avwymPGx8VAVbH4s",
-   "login": "rubius",
-   "views": 50,
-   "duration": 24.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "FuriousInspiringPieNerfRedBlaster--Ms68QsL1XB3_bPn": {
    "t": 1795563229.1897185,
    "streamer": "DjMaRiiO",
@@ -55781,6 +55768,19 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/ExpensiveSoftFishSpicyBoy-ic1AzwAMT1GCvbVo",
    "login": "juansguarnizo",
    "views": 98,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShakingBlightedHamsterAllenHuhu-uP3FuBEqf83sAuSn": {
+   "t": 1796772644.6993122,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a GTA VI en misión principal",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ShakingBlightedHamsterAllenHuhu-uP3FuBEqf83sAuSn",
+   "login": "juansguarnizo",
+   "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
