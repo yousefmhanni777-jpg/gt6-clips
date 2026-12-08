@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FlirtyElegantCockroachDatBoi-POYET_iS0sKpzlLR": {
-   "t": 1795548136.0895283,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/FlirtyElegantCockroachDatBoi-POYET_iS0sKpzlLR",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "FineIronicAlbatrossNononoCat-PGu2AXgqnVKBmBlS": {
    "t": 1795548588.9544437,
    "streamer": "DjMaRiiO",
@@ -55576,6 +55563,45 @@
    "login": "illojuan",
    "views": 12,
    "duration": 23.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaintFrailAntOSkomodo-0Yq0O4cIjIdyK7x1": {
+   "t": 1796757905.9378405,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con GTA 6: ¡qué locura!",
+   "url": "https://www.twitch.tv/illojuan/clip/FaintFrailAntOSkomodo-0Yq0O4cIjIdyK7x1",
+   "login": "illojuan",
+   "views": 95,
+   "duration": 26.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AltruisticTolerantHeronPoooound-q4cuY2ZaKYPXDvwu": {
+   "t": 1796757944.7282953,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a la bestia de GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AltruisticTolerantHeronPoooound-q4cuY2ZaKYPXDvwu",
+   "login": "juansguarnizo",
+   "views": 75,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ZanyRelentlessAntelopeKreygasm-reEKzLBDLEPGQmkp": {
+   "t": 1796757986.5483074,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se vuelve loco buscando cardio en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ZanyRelentlessAntelopeKreygasm-reEKzLBDLEPGQmkp",
+   "login": "juansguarnizo",
+   "views": 75,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
