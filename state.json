@@ -1,18 +1,5 @@
 {
  "processed": {
-  "VibrantJoyousHyenaOneHand-q-bxXH7Hgq7At-Iq": {
-   "t": 1795493958.2390246,
-   "streamer": "PattyMeza",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "PattyMeza se pone la gorra y reacciona",
-   "url": "https://www.twitch.tv/pattymeza/clip/VibrantJoyousHyenaOneHand-q-bxXH7Hgq7At-Iq",
-   "login": "pattymeza",
-   "views": 29,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "CallousDeadPastaPastaThat-1RapPsPZd8u4k-B5": {
    "t": 1795494065.5584912,
    "streamer": "ElMariana",
@@ -57576,6 +57563,19 @@
    "url": "https://www.twitch.tv/elfedelobo/clip/SparklyIntelligentMagpieMoreCowbell-wK9OkOLbgQc8UeNj",
    "login": "elfedelobo",
    "views": 38,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FlirtyAmazingStapleRuleFive-bEoyTHS6MQUgTgEZ": {
+   "t": 1796703659.7531676,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "ElFedelobo se vuelve bombero con Lucía",
+   "url": "https://www.twitch.tv/elfedelobo/clip/FlirtyAmazingStapleRuleFive-bEoyTHS6MQUgTgEZ",
+   "login": "elfedelobo",
+   "views": 40,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
