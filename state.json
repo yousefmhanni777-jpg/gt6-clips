@@ -1,29 +1,5 @@
 {
  "processed": {
-  "AthleticObliviousHerdDxAbomb-liSKnZ3ucVyUuGcX": {
-   "t": 1795500548.3730536,
-   "streamer": "PattyMeza",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "PattyMeza: ¿Qué pasa en GTA 6?",
-   "url": "https://www.twitch.tv/pattymeza/clip/AthleticObliviousHerdDxAbomb-liSKnZ3ucVyUuGcX",
-   "login": "pattymeza",
-   "views": 31,
-   "duration": 60
-  },
-  "SpinelessGrossBibimbapTBCheesePull-OmskjlIoRxxzZPgu": {
-   "t": 1795500552.0740037,
-   "streamer": "PattyMeza",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "PattyMeza busca el coche perfecto",
-   "url": "https://www.twitch.tv/pattymeza/clip/SpinelessGrossBibimbapTBCheesePull-OmskjlIoRxxzZPgu",
-   "login": "pattymeza",
-   "views": 31,
-   "duration": 60
-  },
   "KawaiiEagerPonyMikeHogu-JOowZGNk8U4iv3I-": {
    "t": 1795500680.2418857,
    "streamer": "IlloJuan",
@@ -57365,6 +57341,19 @@
    "login": "staryuuki",
    "views": 52,
    "duration": 21.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GenerousDelightfulBasenjiGrammarKing-JLPyNLydSDYk5k7G": {
+   "t": 1796710313.427823,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve cubano en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/GenerousDelightfulBasenjiGrammarKing-JLPyNLydSDYk5k7G",
+   "login": "staryuuki",
+   "views": 49,
+   "duration": 39.2,
    "formato": "normal: sin cámara detectada"
   }
  }
