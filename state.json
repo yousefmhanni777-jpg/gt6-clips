@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ThankfulPowerfulSoybeanBigBrother-X2sKnmqkQt5EI1mc": {
-   "t": 1795545456.5133345,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Vegetta777 se vuelve loco con el dinero en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/ThankfulPowerfulSoybeanBigBrother-X2sKnmqkQt5EI1mc",
-   "login": "vegetta777",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "BillowingFriendlyPepperStoneLightning-4enz7dA7SbJAQj2j": {
-   "t": 1795545459.044771,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay: ¿móvil o PC?",
-   "url": "https://www.twitch.tv/auronplay/clip/BillowingFriendlyPepperStoneLightning-4enz7dA7SbJAQj2j",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 50.2
-  },
   "FaintBoredStorkSwiftRage-H22SVbG38ZjESLi1": {
    "t": 1795545939.7099476,
    "streamer": "VEGETTA777",
@@ -55579,6 +55554,32 @@
    "login": "illojuan",
    "views": 1039,
    "duration": 24.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SucculentEnchantingLarkMcaT-YSlYmho0o-IRdK5x": {
+   "t": 1796755142.3059185,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco frenando en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SucculentEnchantingLarkMcaT-YSlYmho0o-IRdK5x",
+   "login": "illojuan",
+   "views": 290,
+   "duration": 15.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlueSingleGullCeilingCat-4e5A_ZLsPl9ZC710": {
+   "t": 1796755180.402156,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan conquista GTA 6 en este momento épico",
+   "url": "https://www.twitch.tv/illojuan/clip/BlueSingleGullCeilingCat-4e5A_ZLsPl9ZC710",
+   "login": "illojuan",
+   "views": 135,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
