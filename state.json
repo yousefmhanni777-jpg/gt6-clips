@@ -12,35 +12,6 @@
    "views": 29,
    "duration": 30
   },
-  "SweetRelatedOxPMSTwin-go75176KY73cfBqf": {
-   "t": 1795550774.325782,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco con \"pescadito pescadito\"",
-   "url": "https://www.twitch.tv/rubius/clip/SweetRelatedOxPMSTwin-go75176KY73cfBqf",
-   "login": "rubius",
-   "views": 972,
-   "duration": 30,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_SweetRelatedOxPMSTwin-go75176KY73cfBqf",
-   "tiktok_t": 1795550771.0069232,
-   "tiktok_status": "publicado"
-  },
-  "PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK": {
-   "t": 1795550821.8497758,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Rubius cae de la forma más tonta xddd",
-   "url": "https://www.twitch.tv/rubius/clip/PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK",
-   "login": "rubius",
-   "views": 972,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "PolishedPunchyCakeBrokeBack-CPmMsVE88cwj_exe": {
    "t": 1795551240.5242116,
    "streamer": "TheGrefg",
@@ -55646,6 +55617,30 @@
    "views": 8,
    "duration": 12.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "EnticingGleamingHummingbirdMau5-hRSFSjBJQj9fp8e1": {
+   "t": 1796760443.7957397,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a misiones principales en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EnticingGleamingHummingbirdMau5-hRSFSjBJQj9fp8e1",
+   "login": "juansguarnizo",
+   "views": 93,
+   "duration": 30
+  },
+  "HelpfulAthleticLocustFailFish-kSrSnQYyjqrw5yD7": {
+   "t": 1796760447.5367174,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "juansguarnizo se vuelve loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HelpfulAthleticLocustFailFish-kSrSnQYyjqrw5yD7",
+   "login": "juansguarnizo",
+   "views": 93,
+   "duration": 60
   }
  }
 }
