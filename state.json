@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DifficultSpotlessCheeseTTours-wcNCWM6QP97xnTcD": {
-   "t": 1795553443.153949,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg habla de GTA 6…",
-   "url": "https://www.twitch.tv/thegrefg/clip/DifficultSpotlessCheeseTTours-wcNCWM6QP97xnTcD",
-   "login": "thegrefg",
-   "views": 7,
-   "duration": 29.9
-  },
   "MuddyBloodyDillGOWSkull-hIun3rxU7tSZlPYn": {
    "t": 1795553657.0203514,
    "streamer": "TheGrefg",
@@ -55743,6 +55731,19 @@
    "login": "mictia00",
    "views": 21,
    "duration": 34.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HappyFairCarrotSuperVinlin-J26RxtRgovymHI7Z": {
+   "t": 1796763173.1536076,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a la locura de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HappyFairCarrotSuperVinlin-J26RxtRgovymHI7Z",
+   "login": "juansguarnizo",
+   "views": 90,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
