@@ -1,31 +1,5 @@
 {
  "processed": {
-  "PhilanthropicSaltyGrasshopperPJSalt-aspCUpweQUw2j52Y": {
-   "t": 1795557267.1640263,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Grefg no logra subir al barco y se vuelve épico",
-   "url": "https://www.twitch.tv/thegrefg/clip/PhilanthropicSaltyGrasshopperPJSalt-aspCUpweQUw2j52Y",
-   "login": "thegrefg",
-   "views": 15,
-   "duration": 36,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HappyPrettyTomatoOMGScoots-FXP_H4SmwW7jssOb": {
-   "t": 1795557298.4377983,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se queda sin palabras tras mega salto",
-   "url": "https://www.twitch.tv/rubius/clip/HappyPrettyTomatoOMGScoots-FXP_H4SmwW7jssOb",
-   "login": "rubius",
-   "views": 26,
-   "duration": 22.1,
-   "formato": "cara arriba"
-  },
   "InspiringEnergeticJackalMau5-wSG5DRoEIAD3ih8d": {
    "t": 1795557670.1977074,
    "streamer": "TheGrefg",
@@ -55789,6 +55763,19 @@
    "login": "illojuan",
    "views": 10,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AthleticJoyousCheesecakeYee-R60PDYZ1Xn6baxzz": {
+   "t": 1796767092.1846519,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo mejora su conducción en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AthleticJoyousCheesecakeYee-R60PDYZ1Xn6baxzz",
+   "login": "juansguarnizo",
+   "views": 87,
+   "duration": 39.9,
    "formato": "normal: sin cámara detectada"
   }
  }
