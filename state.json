@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BumblingRoundCobblerKlappa-CFnzLPo61DJJKWTh": {
-   "t": 1795479184.1030142,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay y la extraña funda del café",
-   "url": "https://www.twitch.tv/auronplay/clip/BumblingRoundCobblerKlappa-CFnzLPo61DJJKWTh",
-   "login": "auronplay",
-   "views": 15,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3": {
-   "t": 1795479186.8852658,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Rubius sin voz, ¿qué pasó?",
-   "url": "https://www.twitch.tv/rubius/clip/ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3",
-   "login": "rubius",
-   "views": 15,
-   "duration": 30
-  },
   "NaiveSparklingToothWholeWheat-LQzfou-cuRhSCxBy": {
    "t": 1795479615.671683,
    "streamer": "IlloJuan",
@@ -58005,6 +57980,44 @@
    "login": "rubius",
    "views": 3,
    "duration": 30
+  },
+  "ObservantVainNuggetsFailFish-7hd4WXSzL9WYyNZp": {
+   "t": 1796688919.1815803,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius busca el try perfecto en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ObservantVainNuggetsFailFish-7hd4WXSzL9WYyNZp",
+   "login": "rubius",
+   "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BetterTardyIguanaRitzMitz-ymMf59DttJT_zP53": {
+   "t": 1796689005.0345874,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BetterTardyIguanaRitzMitz-ymMf59DttJT_zP53",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SnappyConsideratePanTinyFace-985S3N4VE5X_Yh2O": {
+   "t": 1796689009.7976992,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan: ¡Vamos!",
+   "url": "https://www.twitch.tv/illojuan/clip/SnappyConsideratePanTinyFace-985S3N4VE5X_Yh2O",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 59.9
   }
  }
 }
