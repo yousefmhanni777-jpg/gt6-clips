@@ -58006,11 +58006,30 @@
    "formato": "normal: sin cámara detectada"
   },
   "CrypticTsundereSowNononoCat-E7i2W90Zcsf1YqP4": {
-   "t": 1796692286.3009338,
+   "t": 1796692457.2985365,
    "streamer": "Rubius",
-   "status": "error",
-   "tries": 1,
-   "error": "Telegram: 502 {\"ok\":false,\"error_code\":502,\"description\":\"Bad Gateway\"}"
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona: ¿Qué ha pasado?",
+   "url": "https://www.twitch.tv/rubius/clip/CrypticTsundereSowNononoCat-E7i2W90Zcsf1YqP4",
+   "login": "rubius",
+   "views": 19,
+   "duration": 15.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ": {
+   "t": 1796692432.643779,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Rubius intenta romper récord de canastas en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ",
+   "login": "rubius",
+   "views": 22,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
