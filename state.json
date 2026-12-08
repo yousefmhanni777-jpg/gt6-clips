@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ArtisticTangentialHareDxCat-mkN-fcrLEvyn1hE8": {
-   "t": 1795555601.073351,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO se vuelve loco con un avión en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ArtisticTangentialHareDxCat-mkN-fcrLEvyn1hE8",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 46,
-   "formato": "cara arriba"
-  },
-  "CogentAmusedTroutKlappa-4Js8int52zY1hvBT": {
-   "t": 1795555603.170605,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "jajaja",
-   "url": "https://www.twitch.tv/rubius/clip/CogentAmusedTroutKlappa-4Js8int52zY1hvBT",
-   "login": "rubius",
-   "views": 25,
-   "duration": 30
-  },
   "WealthyFineLeopardHassaanChop-lnIlJCVCt51uwgfC": {
    "t": 1795555882.290578,
    "streamer": "TheGrefg",
@@ -55761,6 +55736,32 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 30
+  },
+  "PuzzledGoldenPorpoiseOSfrog-cRY-U3J4bMl4yotH": {
+   "t": 1796765329.2937183,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a misiones principales de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PuzzledGoldenPorpoiseOSfrog-cRY-U3J4bMl4yotH",
+   "login": "juansguarnizo",
+   "views": 88,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TangentialMuddyPlumberMoreCowbell-HPdvNv6X5mX2H9TU": {
+   "t": 1796765375.9858918,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Mictia00 se vuelve loco con el tigre en GTA VI",
+   "url": "https://www.twitch.tv/mictia00/clip/TangentialMuddyPlumberMoreCowbell-HPdvNv6X5mX2H9TU",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
