@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SuspiciousLaconicFoxOpieOP-MlMjxzrglb-4_HyH": {
-   "t": 1795547669.4232247,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona sin filtros",
-   "url": "https://www.twitch.tv/rubius/clip/SuspiciousLaconicFoxOpieOP-MlMjxzrglb-4_HyH",
-   "login": "rubius",
-   "views": 6,
-   "duration": 29.9,
-   "formato": "cara arriba"
-  },
   "BlatantCloudyDiscBCouch-oZLyKaHB0Lab7I4V": {
    "t": 1795547700.0122747,
    "streamer": "Rubius",
@@ -55539,6 +55526,31 @@
    "login": "illojuan",
    "views": 75,
    "duration": 25.8
+  },
+  "RenownedBlitheSkirretVoHiYo-S3iybAOFEGC8bOnx": {
+   "t": 1796757309.376054,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo sin nada que mostrar...",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RenownedBlitheSkirretVoHiYo-S3iybAOFEGC8bOnx",
+   "login": "juansguarnizo",
+   "views": 74,
+   "duration": 30
+  },
+  "HonestBrightZebraNotATK-tYLtzjSqM7l2i8QN": {
+   "t": 1796757355.8772733,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo reacciona a '¿Qué hace Lucía?'",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HonestBrightZebraNotATK-tYLtzjSqM7l2i8QN",
+   "login": "juansguarnizo",
+   "views": 74,
+   "duration": 36.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
