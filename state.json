@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RamshackleColorfulWaterRaccAttack-shSI6igz8kba5Ms2": {
-   "t": 1795556802.9240787,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "DjMaRiiO descubre el código secreto en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/RamshackleColorfulWaterRaccAttack-shSI6igz8kba5Ms2",
-   "login": "djmariio",
-   "views": 126,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "PhilanthropicSaltyGrasshopperPJSalt-aspCUpweQUw2j52Y": {
    "t": 1795557267.1640263,
    "streamer": "TheGrefg",
@@ -55775,6 +55762,19 @@
    "url": "https://www.twitch.tv/illojuan/clip/CrepuscularMoralYamTBTacoRight-qa3gARTPZT8H4rRt",
    "login": "illojuan",
    "views": 11,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellyCuriousVulturePanicBasket-TYFQZ_oWGkR0AMaB": {
+   "t": 1796766539.485905,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo reacciona a misiones principales de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmellyCuriousVulturePanicBasket-TYFQZ_oWGkR0AMaB",
+   "login": "juansguarnizo",
+   "views": 87,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
