@@ -1,17 +1,5 @@
 {
  "processed": {
-  "InexpensiveNimbleOrangeYouDontSay-LYtZeRzA0CX8Cvgf": {
-   "t": 1795547167.271536,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Rubius sin voz",
-   "url": "https://www.twitch.tv/rubius/clip/InexpensiveNimbleOrangeYouDontSay-LYtZeRzA0CX8Cvgf",
-   "login": "rubius",
-   "views": 6,
-   "duration": 30
-  },
   "HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr": {
    "t": 1795547314.5231018,
    "streamer": "Rubius",
@@ -55527,6 +55515,43 @@
    "views": 3,
    "duration": 17.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "SpineyUglyPandaKreygasm-F5UHE8S4fOgusHzO": {
+   "t": 1796756845.9362898,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan y el helicóptero que nadie esperaba",
+   "url": "https://www.twitch.tv/illojuan/clip/SpineyUglyPandaKreygasm-F5UHE8S4fOgusHzO",
+   "login": "illojuan",
+   "views": 1092,
+   "duration": 16.3
+  },
+  "DeafDiligentPeafowl4Head-0v3RXSAZMKcSF7J3": {
+   "t": 1796756895.5816178,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la \"gafada\"",
+   "url": "https://www.twitch.tv/illojuan/clip/DeafDiligentPeafowl4Head-0v3RXSAZMKcSF7J3",
+   "login": "illojuan",
+   "views": 426,
+   "duration": 35,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DifficultUninterestedDinosaurPraiseIt-MJ4M0K0-_L0O5IQ3": {
+   "t": 1796756898.077079,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan pide Ariana Grande en el chat",
+   "url": "https://www.twitch.tv/illojuan/clip/DifficultUninterestedDinosaurPraiseIt-MJ4M0K0-_L0O5IQ3",
+   "login": "illojuan",
+   "views": 75,
+   "duration": 25.8
   }
  }
 }
