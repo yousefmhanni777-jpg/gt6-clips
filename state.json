@@ -58004,6 +58004,13 @@
    "views": 23,
    "duration": 25.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "CrypticTsundereSowNononoCat-E7i2W90Zcsf1YqP4": {
+   "t": 1796692286.3009338,
+   "streamer": "Rubius",
+   "status": "error",
+   "tries": 1,
+   "error": "Telegram: 502 {\"ok\":false,\"error_code\":502,\"description\":\"Bad Gateway\"}"
   }
  }
 }
