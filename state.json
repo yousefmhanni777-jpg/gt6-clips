@@ -1,29 +1,5 @@
 {
  "processed": {
-  "IgnorantPiliableTeaImGlitch-A42lneBKYAMiDTV9": {
-   "t": 1795482864.1933641,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan suelta una frase loca: ¿qué pasa?",
-   "url": "https://www.twitch.tv/illojuan/clip/IgnorantPiliableTeaImGlitch-A42lneBKYAMiDTV9",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 16
-  },
-  "RespectfulApatheticPancakeThisIsSparta-WvlTcjh7eda9hO8d": {
-   "t": 1795482866.3543036,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Rubius se enfada con su móvil",
-   "url": "https://www.twitch.tv/rubius/clip/RespectfulApatheticPancakeThisIsSparta-WvlTcjh7eda9hO8d",
-   "login": "rubius",
-   "views": 3,
-   "duration": 15.4
-  },
   "WildProductiveKleeLitty-kTgGvlXfNn4sjZsw": {
    "t": 1795483320.4765038,
    "streamer": "IlloJuan",
@@ -58029,6 +58005,19 @@
    "login": "rubius",
    "views": 22,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyCovertPorcupinePeteZaroll-HXnFp14XbWwgdRWs": {
+   "t": 1796692587.546912,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona a algo inesperado en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/ArtsyCovertPorcupinePeteZaroll-HXnFp14XbWwgdRWs",
+   "login": "rubius",
+   "views": 75,
+   "duration": 15.6,
    "formato": "normal: sin cámara detectada"
   }
  }
