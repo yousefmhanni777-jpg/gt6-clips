@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HungryTriumphantCurryFreakinStinkin-QFOESWzEPtCVf2Ri": {
-   "t": 1795503366.5047274,
-   "streamer": "PattyMeza",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "PattyMeza reacciona al caos en GTA VI",
-   "url": "https://www.twitch.tv/pattymeza/clip/HungryTriumphantCurryFreakinStinkin-QFOESWzEPtCVf2Ri",
-   "login": "pattymeza",
-   "views": 30,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "EndearingBashfulGazelleGingerPower-hAjyH0zxYZvOLNPB": {
-   "t": 1795503370.3310986,
-   "streamer": "PattyMeza",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "PattyMeza se enoja sin razón",
-   "url": "https://www.twitch.tv/pattymeza/clip/EndearingBashfulGazelleGingerPower-hAjyH0zxYZvOLNPB",
-   "login": "pattymeza",
-   "views": 30,
-   "duration": 60
-  },
   "UnsightlyBloodySandpiperAliens-P-I1PgsG3QpWp7Tx": {
    "t": 1795503561.403889,
    "streamer": "PattyMeza",
@@ -57266,6 +57241,18 @@
    "views": 32,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "UnusualExcitedPeanutDAESuppy-U7cIx3wxX6xVLcg-": {
+   "t": 1796713066.6365194,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Staryuuki sin voz: ¿qué pasó?",
+   "url": "https://www.twitch.tv/staryuuki/clip/UnusualExcitedPeanutDAESuppy-U7cIx3wxX6xVLcg-",
+   "login": "staryuuki",
+   "views": 58,
+   "duration": 35.1
   }
  }
 }
