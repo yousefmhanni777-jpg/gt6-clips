@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MushySillySnoodFreakinStinkin-hCXDMHh6Vn6BMAFs": {
-   "t": 1795534557.9416459,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6 con risas",
-   "url": "https://www.twitch.tv/djmariio/clip/MushySillySnoodFreakinStinkin-hCXDMHh6Vn6BMAFs",
-   "login": "djmariio",
-   "views": 138,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "PreciousGracefulSalmonSquadGoals-HbHm3XLPYr_nruDL": {
    "t": 1795534710.3581312,
    "streamer": "DjMaRiiO",
@@ -55689,6 +55676,21 @@
    "views": 3,
    "duration": 26.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExpensiveThirstyDurianDxAbomb-avkIEsWkgQFDnU4x": {
+   "t": 1796744294.1021743,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se ríe de la espuma en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ExpensiveThirstyDurianDxAbomb-avkIEsWkgQFDnU4x",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_ExpensiveThirstyDurianDxAbomb-avkIEsWkgQFDnU4x",
+   "tiktok_t": 1796744292.1085837
   }
  }
 }
