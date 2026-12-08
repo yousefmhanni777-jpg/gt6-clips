@@ -58067,6 +58067,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "RenownedLittleTraySMOrc-XL3OryxxF_5sg5Ek": {
+   "t": 1796689982.324353,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Rubius en plena racha de GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/RenownedLittleTraySMOrc-XL3OryxxF_5sg5Ek",
+   "login": "rubius",
+   "views": 17,
+   "duration": 18.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ZealousRoughCobraKappaPride-XYsDf5yy6EphgyZ3": {
+   "t": 1796689984.0853374,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 0,
+   "cat": "otro",
+   "hook": "boom",
+   "url": "https://www.twitch.tv/rubius/clip/ZealousRoughCobraKappaPride-XYsDf5yy6EphgyZ3",
+   "login": "rubius",
+   "views": 3,
+   "duration": 18.8
   }
  }
 }
