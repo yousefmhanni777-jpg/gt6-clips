@@ -1,17 +1,5 @@
 {
  "processed": {
-  "NaiveSparklingToothWholeWheat-LQzfou-cuRhSCxBy": {
-   "t": 1795479615.671683,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con la apuesta más extraña",
-   "url": "https://www.twitch.tv/illojuan/clip/NaiveSparklingToothWholeWheat-LQzfou-cuRhSCxBy",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "HandsomeSpoopyFoxFunRun-Tg3XATOZP9JrCOT8": {
    "t": 1795479733.8179615,
    "streamer": "Rubius",
@@ -58055,6 +58043,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "StormyVivaciousGnatBrainSlug-eJ5SHYHl6awdm9LX": {
+   "t": 1796689270.7429278,
+   "streamer": "Rubius",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip?",
+   "url": "https://www.twitch.tv/rubius/clip/StormyVivaciousGnatBrainSlug-eJ5SHYHl6awdm9LX",
+   "login": "rubius",
+   "views": 346,
+   "duration": 14.5
+  },
+  "SmoothCuteDonutOMGScoots-Zg0lHAgwKAcD-24H": {
+   "t": 1796689316.9979315,
+   "streamer": "Rubius",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Rubius reacciona al entrar en GTA 6",
+   "url": "https://www.twitch.tv/rubius/clip/SmoothCuteDonutOMGScoots-Zg0lHAgwKAcD-24H",
+   "login": "rubius",
+   "views": 18,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PreciousOutstandingLobsterOptimizePrime-nwg3CH3_n8yIkiFT": {
+   "t": 1796689383.667756,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "bug",
+   "hook": "JuanSGuarnizo descubre un bug de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PreciousOutstandingLobsterOptimizePrime-nwg3CH3_n8yIkiFT",
+   "login": "juansguarnizo",
+   "views": 98,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
