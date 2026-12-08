@@ -1,30 +1,5 @@
 {
  "processed": {
-  "FrozenGenerousElkNerfBlueBlaster-07ntVo4EChuG7uPV": {
-   "t": 1795558146.6751192,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a un momento loco en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/FrozenGenerousElkNerfBlueBlaster-07ntVo4EChuG7uPV",
-   "login": "djmariio",
-   "views": 154,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "SleepyCrepuscularPandaTinyFace-dwHSLlUu8BMUOBAk": {
-   "t": 1795558148.5277095,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO reacciona a GTA 6 y...",
-   "url": "https://www.twitch.tv/djmariio/clip/SleepyCrepuscularPandaTinyFace-dwHSLlUu8BMUOBAk",
-   "login": "djmariio",
-   "views": 154,
-   "duration": 30
-  },
   "SmoggySmoggyVultureKAPOW-pbrJPPMrSgXKAyDp": {
    "t": 1795558497.2293172,
    "streamer": "DjMaRiiO",
@@ -55790,6 +55765,34 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 14,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv": {
+   "t": 1796767894.3046527,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan promete 200 subs en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv",
+   "login": "illojuan",
+   "views": 54,
+   "duration": 16.3,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv",
+   "tiktok_t": 1796767892.503433
+  },
+  "ShySeductivePeppermintPJSugar-7Uv-5s1jdbaflVh7": {
+   "t": 1796767940.317968,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a misiones principales en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ShySeductivePeppermintPJSugar-7Uv-5s1jdbaflVh7",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
