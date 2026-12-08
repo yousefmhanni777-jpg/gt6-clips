@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MuddyBloodyDillGOWSkull-hIun3rxU7tSZlPYn": {
-   "t": 1795553657.0203514,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "TheGrefg se vuelve loco en GTA 6 😱",
-   "url": "https://www.twitch.tv/thegrefg/clip/MuddyBloodyDillGOWSkull-hIun3rxU7tSZlPYn",
-   "login": "thegrefg",
-   "views": 124,
-   "duration": 60
-  },
   "FuriousChillySashimiUncleNox-_k5VGvTE8DfhBKTN": {
    "t": 1795553867.5074925,
    "streamer": "Rubius",
@@ -55745,6 +55733,18 @@
    "views": 90,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "LachrymoseHardCobblerAMPEnergy-vF3Yq5N5n-DF3OID": {
+   "t": 1796763281.4342895,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una tirada explosiva",
+   "url": "https://www.twitch.tv/illojuan/clip/LachrymoseHardCobblerAMPEnergy-vF3Yq5N5n-DF3OID",
+   "login": "illojuan",
+   "views": 27,
+   "duration": 18.7
   }
  }
 }
