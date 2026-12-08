@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FuriousChillySashimiUncleNox-_k5VGvTE8DfhBKTN": {
-   "t": 1795553867.5074925,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con Rubius?",
-   "url": "https://www.twitch.tv/rubius/clip/FuriousChillySashimiUncleNox-_k5VGvTE8DfhBKTN",
-   "login": "rubius",
-   "views": 23,
-   "duration": 30.7
-  },
   "KawaiiHealthyAxeHassanChop-4Igqmsdtc60xRYaV": {
    "t": 1795554213.7315469,
    "streamer": "DjMaRiiO",
@@ -55772,6 +55760,32 @@
    "login": "mictia00",
    "views": 21,
    "duration": 37.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SleepyLitigiousAlfalfaAllenHuhu-pNQLn9VanzGZ_5dj": {
+   "t": 1796763643.9645214,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo reacciona a GTA VI en vivo",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SleepyLitigiousAlfalfaAllenHuhu-pNQLn9VanzGZ_5dj",
+   "login": "juansguarnizo",
+   "views": 92,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AttractiveTiredPizzaCeilingCat-8jkxmrcJnWBt-w4s": {
+   "t": 1796763691.033806,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Mictia00 reacciona a un caos épico en GTA VI",
+   "url": "https://www.twitch.tv/mictia00/clip/AttractiveTiredPizzaCeilingCat-8jkxmrcJnWBt-w4s",
+   "login": "mictia00",
+   "views": 21,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
