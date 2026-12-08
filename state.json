@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AntsyFairGoosePeanutButterJellyTime-XtJRhLSTkkXaMsdn": {
-   "t": 1795549416.761331,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "AuronPlay suelta la frase de su madre 😂",
-   "url": "https://www.twitch.tv/auronplay/clip/AntsyFairGoosePeanutButterJellyTime-XtJRhLSTkkXaMsdn",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ScrumptiousManlyCarabeefTBTacoRight-Fe7fIs0YkEBBVKD5": {
    "t": 1795549886.5846527,
    "streamer": "Rubius",
@@ -55579,7 +55566,8 @@
    "duration": 39.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SmoothAlluringRabbitWow-8qYaa3Hyvntgwh76",
-   "tiktok_t": 1796758807.9461122
+   "tiktok_t": 1796758807.9461122,
+   "tiktok_status": "publicado"
   },
   "SmokyBrightGiraffeNerfRedBlaster-Y8Umqo0uaVAUKV5v": {
    "t": 1796758846.8466632,
@@ -55605,6 +55593,19 @@
    "login": "juansguarnizo",
    "views": 100,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BusyAmorphousWitchPlanking-nLEgZzRbBowkr2f8": {
+   "t": 1796759173.4132621,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco en misiones principales",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BusyAmorphousWitchPlanking-nLEgZzRbBowkr2f8",
+   "login": "juansguarnizo",
+   "views": 98,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
