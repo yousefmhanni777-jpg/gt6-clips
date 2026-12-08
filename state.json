@@ -1,31 +1,5 @@
 {
  "processed": {
-  "EmpathicHomelyDonutOhMyDog-4igusw3FqahD6Iuk": {
-   "t": 1795552582.925677,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "TheGrefg se descontrola con Donnie",
-   "url": "https://www.twitch.tv/thegrefg/clip/EmpathicHomelyDonutOhMyDog-4igusw3FqahD6Iuk",
-   "login": "thegrefg",
-   "views": 117,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "EagerCheerfulLlamaBigBrother-D81ya83EZXh-82Fy": {
-   "t": 1795552739.9678097,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg reacciona al lag de 30 FPS en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/EagerCheerfulLlamaBigBrother-D81ya83EZXh-82Fy",
-   "login": "thegrefg",
-   "views": 117,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpotlessSmoothTildeGivePLZ-KCbt3zKVS_xduYvU": {
    "t": 1795552951.167678,
    "streamer": "TheGrefg",
@@ -55732,6 +55706,19 @@
    "login": "illojuan",
    "views": 86,
    "duration": 32.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ReliableTemperedBulgogiPeteZarollTie-eK_bBceuTx44JiNT": {
+   "t": 1796762412.605762,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "JuanSguarnizo y el caos de misiones principales",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ReliableTemperedBulgogiPeteZarollTie-eK_bBceuTx44JiNT",
+   "login": "juansguarnizo",
+   "views": 88,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
