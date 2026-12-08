@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ManlySarcasticChickenCoolCat-vLY5sAspWow7SyV4": {
-   "t": 1795562489.059644,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está pasando?",
-   "url": "https://www.twitch.tv/djmariio/clip/ManlySarcasticChickenCoolCat-vLY5sAspWow7SyV4",
-   "login": "djmariio",
-   "views": 155,
-   "duration": 59.9
-  },
   "TolerantCourageousPlumageFutureMan-m6jz0xjQLcNIYPJB": {
    "t": 1795562765.364819,
    "streamer": "DjMaRiiO",
@@ -55768,6 +55756,19 @@
    "url": "https://www.twitch.tv/illojuan/clip/UnusualAgileMangetoutDansGame--RKp0lYKbvffztAe",
    "login": "illojuan",
    "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrowdedUnusualSoybeanDuDudu-173pjTbjewtT5aSK": {
+   "t": 1796772347.1275024,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la misión de los clones",
+   "url": "https://www.twitch.tv/illojuan/clip/CrowdedUnusualSoybeanDuDudu-173pjTbjewtT5aSK",
+   "login": "illojuan",
+   "views": 4,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
