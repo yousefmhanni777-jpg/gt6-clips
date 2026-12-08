@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EagerGoodBatteryOhMyDog-Wdi6VId7OcFV9HIz": {
-   "t": 1795497124.737365,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Staryuuki reacciona al chat 'RESPETO'",
-   "url": "https://www.twitch.tv/staryuuki/clip/EagerGoodBatteryOhMyDog-Wdi6VId7OcFV9HIz",
-   "login": "staryuuki",
-   "views": 3,
-   "duration": 35.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "ExcitedDignifiedChickenNinjaGrumpy-toQhfuWaIiK6GD7z": {
    "t": 1795497271.3929956,
    "streamer": "Staryuuki",
@@ -57412,6 +57399,19 @@
    "login": "elfedelobo",
    "views": 39,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SneakyRoundKaleBuddhaBar-hnCFAIHfGtPZXTsF": {
+   "t": 1796706859.3719535,
+   "streamer": "PupideChocolate",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "PupideChocolate reacciona al posible bajón del video",
+   "url": "https://www.twitch.tv/pupidechocolate/clip/SneakyRoundKaleBuddhaBar-hnCFAIHfGtPZXTsF",
+   "login": "pupidechocolate",
+   "views": 40,
+   "duration": 19.9,
    "formato": "normal: sin cámara detectada"
   }
  }
