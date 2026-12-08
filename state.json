@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SmellyComfortableYogurtNinjaGrumpy-NeK2FJj-DDsGeHK0": {
-   "t": 1795539305.997099,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a un momento inesperado en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SmellyComfortableYogurtNinjaGrumpy-NeK2FJj-DDsGeHK0",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ResourcefulLuckySashimiDoubleRainbow-K19YUZwdBpky2okU": {
-   "t": 1795539522.2166448,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Clip sin contenido relevante",
-   "url": "https://www.twitch.tv/djmariio/clip/ResourcefulLuckySashimiDoubleRainbow-K19YUZwdBpky2okU",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60
-  },
   "NurturingCleverClipsmomDatSheffy-JkmsuinvAxIC6R4-": {
    "t": 1795539722.0581276,
    "streamer": "DjMaRiiO",
@@ -55565,6 +55540,44 @@
    "login": "illojuan",
    "views": 455,
    "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArtsyBlightedMushroomVoteNay-QF581pmBCWJ89BsW": {
+   "t": 1796749153.3552916,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "chrome",
+   "url": "https://www.twitch.tv/illojuan/clip/ArtsyBlightedMushroomVoteNay-QF581pmBCWJ89BsW",
+   "login": "illojuan",
+   "views": 515,
+   "duration": 19.9
+  },
+  "SparklyComfortableWaffleFunRun-67hXp9vjPjFZV5yF": {
+   "t": 1796749204.8671608,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con su PC en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SparklyComfortableWaffleFunRun-67hXp9vjPjFZV5yF",
+   "login": "illojuan",
+   "views": 515,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GlutenFreeCoyGarageMikeHogu-_Pp6lkYhiZHRSJQM": {
+   "t": 1796749257.5493212,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco por el lag del chat",
+   "url": "https://www.twitch.tv/illojuan/clip/GlutenFreeCoyGarageMikeHogu-_Pp6lkYhiZHRSJQM",
+   "login": "illojuan",
+   "views": 515,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
