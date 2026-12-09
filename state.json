@@ -1,18 +1,5 @@
 {
  "processed": {
-  "KawaiiPunchyReindeerPJSalt-iX8Itxqzgk4AX5-0": {
-   "t": 1795571195.05485,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius y el yoga inesperado",
-   "url": "https://www.twitch.tv/rubius/clip/KawaiiPunchyReindeerPJSalt-iX8Itxqzgk4AX5-0",
-   "login": "rubius",
-   "views": 3,
-   "duration": 28,
-   "formato": "cara arriba"
-  },
   "SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8": {
    "t": 1795571430.946342,
    "streamer": "Rubius",
@@ -56030,6 +56017,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "SpunkyDoubtfulHabaneroRiPepperonis-IP3Xcio-PhzLbLFH": {
+   "t": 1796780927.7375317,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a una caída épica",
+   "url": "https://www.twitch.tv/illojuan/clip/SpunkyDoubtfulHabaneroRiPepperonis-IP3Xcio-PhzLbLFH",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 31,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
