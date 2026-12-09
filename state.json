@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ProductiveTolerantTigerKappaRoss-t1IwYmmGdtTTtnIv": {
-   "t": 1795624602.5027535,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "DjMaRiiO pierde su dinero en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ProductiveTolerantTigerKappaRoss-t1IwYmmGdtTTtnIv",
-   "login": "djmariio",
-   "views": 96,
-   "duration": 59.9,
-   "formato": "cara arriba"
-  },
   "GiantRockyJamWutFace-E4E8TOT4RWns6iy2": {
    "t": 1795624654.1960125,
    "streamer": "IlloJuan",
@@ -54780,6 +54767,45 @@
    "login": "carola",
    "views": 26,
    "duration": 41.6
+  },
+  "BoxyHonorablePenguinFunRun-cEsnu3UyNmicoNMZ": {
+   "t": 1796834254.7071297,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Vegetta777 reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/BoxyHonorablePenguinFunRun-cEsnu3UyNmicoNMZ",
+   "login": "vegetta777",
+   "views": 57,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "ResoluteCourageousSmoothieMcaT-L1IGnCv-00FD2tnc": {
+   "t": 1796834318.9047668,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con su barba en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/ResoluteCourageousSmoothieMcaT-L1IGnCv-00FD2tnc",
+   "login": "carola",
+   "views": 26,
+   "duration": 41.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EagerPuzzledKleeSoBayed-tmjjXRVrNNdfDTYF": {
+   "t": 1796834381.0666432,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/EagerPuzzledKleeSoBayed-tmjjXRVrNNdfDTYF",
+   "login": "carola",
+   "views": 26,
+   "duration": 42.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
