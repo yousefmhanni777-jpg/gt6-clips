@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RelievedFriendlyOtterBloodTrail-FHpFzbyVZMfXcpER": {
-   "t": 1795572030.5030403,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se enfada con el vidrio en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/RelievedFriendlyOtterBloodTrail-FHpFzbyVZMfXcpER",
-   "login": "rubius",
-   "views": 226,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "VastMushyBeefBCWarrior-WETJ3m9iBI2h94EL": {
    "t": 1795572479.751577,
    "streamer": "Rubius",
@@ -56066,6 +56053,19 @@
    "login": "juansguarnizo",
    "views": 102,
    "duration": 29.9
+  },
+  "HumbleCovertWormGingerPower-aebNenAYnZYRiSYL": {
+   "t": 1796781694.0720208,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo se vuelve loco con GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HumbleCovertWormGingerPower-aebNenAYnZYRiSYL",
+   "login": "juansguarnizo",
+   "views": 103,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
