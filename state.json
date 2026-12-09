@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SpinelessHorribleSpaghettiRalpherZ-yaNmxkZXUwmbKtPj": {
-   "t": 1795574841.4665227,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se desata con GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/SpinelessHorribleSpaghettiRalpherZ-yaNmxkZXUwmbKtPj",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "TalentedTriumphantPeafowlTheTarFu-35pTqe54c4enTyD8": {
    "t": 1795575055.6812422,
    "streamer": "CrystalMolly",
@@ -55989,6 +55977,18 @@
    "views": 102,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SincereSassyGoatDatBoi-huocJ2DruJFPMHJD": {
+   "t": 1796784482.105429,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin palabras: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/SincereSassyGoatDatBoi-huocJ2DruJFPMHJD",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 48.9
   }
  }
 }
