@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShinyOddBeaverFeelsBadMan-p6Ouk6EmiQWMj3x7": {
-   "t": 1795645402.498933,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a GTA 6 en 6h33m7s",
-   "url": "https://www.twitch.tv/djmariio/clip/ShinyOddBeaverFeelsBadMan-p6Ouk6EmiQWMj3x7",
-   "login": "djmariio",
-   "views": 112,
-   "duration": 59,
-   "formato": "cara arriba"
-  },
   "TriangularTastyKoalaDeIlluminati-AlDJKVEmnn2Qgdyn": {
    "t": 1795645642.0422363,
    "streamer": "DjMaRiiO",
@@ -53918,6 +53905,32 @@
    "login": "juansguarnizo",
    "views": 120,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HilariousLaconicSnakeTBTacoRight-FIcxMxiueOyNJASA": {
+   "t": 1796855136.141703,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se vuelve modelo en GTA 6 😂",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HilariousLaconicSnakeTBTacoRight-FIcxMxiueOyNJASA",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LaconicLachrymoseRamenPunchTrees-takw3UAOt0K2JLuh": {
+   "t": 1796855188.7818234,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/LaconicLachrymoseRamenPunchTrees-takw3UAOt0K2JLuh",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 41.3,
    "formato": "normal: sin cámara detectada"
   }
  }
