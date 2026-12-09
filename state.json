@@ -1,31 +1,5 @@
 {
  "processed": {
-  "NastyAggressiveShingleThisIsSparta-o6PZOzroSW8lHzu7": {
-   "t": 1795569436.248817,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve loco con la 'abuela psicho'",
-   "url": "https://www.twitch.tv/rubius/clip/NastyAggressiveShingleThisIsSparta-o6PZOzroSW8lHzu7",
-   "login": "rubius",
-   "views": 28,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "ThoughtfulPerfectRavenKeepo-40U8cz1Jzx8XKWOO": {
-   "t": 1795569480.9620793,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ThoughtfulPerfectRavenKeepo-40U8cz1Jzx8XKWOO",
-   "login": "rubius",
-   "views": 39,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "SmoothSpineyNuggetsMrDestructoid-BjFvldYDVVl2qCcz": {
    "t": 1795569860.0297449,
    "streamer": "DjMaRiiO",
@@ -55994,6 +55968,31 @@
    "login": "juansguarnizo",
    "views": 95,
    "duration": 59.9
+  },
+  "ViscousTemperedVultureFUNgineer-OYpS7udbLPm8eBSP": {
+   "t": 1796779173.0625913,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con este momento inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/ViscousTemperedVultureFUNgineer-OYpS7udbLPm8eBSP",
+   "login": "illojuan",
+   "views": 810,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShinyPatientAntArgieB8-uVBQMYL9QUlvzl7W": {
+   "t": 1796779176.4324343,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando aquí?",
+   "url": "https://www.twitch.tv/illojuan/clip/ShinyPatientAntArgieB8-uVBQMYL9QUlvzl7W",
+   "login": "illojuan",
+   "views": 810,
+   "duration": 50
   }
  }
 }
