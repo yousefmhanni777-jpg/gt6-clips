@@ -56030,6 +56030,30 @@
    "views": 3,
    "duration": 31,
    "formato": "normal: sin cámara detectada"
+  },
+  "SquareHealthyCroissantTakeNRG-5yN_gE4QRkhur3uJ": {
+   "t": 1796781035.3701444,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con IlloJuan?",
+   "url": "https://www.twitch.tv/illojuan/clip/SquareHealthyCroissantTakeNRG-5yN_gE4QRkhur3uJ",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 16
+  },
+  "ArtisticGoodPlumberNomNom-Doru3H2Wl78bGM6e": {
+   "t": 1796781038.4302592,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en GTA 6?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ArtisticGoodPlumberNomNom-Doru3H2Wl78bGM6e",
+   "login": "juansguarnizo",
+   "views": 16,
+   "duration": 30
   }
  }
 }
