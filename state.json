@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MushyDelightfulPineappleWutFace-VKtEYhHlg9nc7RDX": {
-   "t": 1795587491.5566819,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "AuronPlay suelta una frase explosiva en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/MushyDelightfulPineappleWutFace-VKtEYhHlg9nc7RDX",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 26.2
-  },
   "PlainHungryDunlinBatChest-v4xg5KPCW1m7Xoyy": {
    "t": 1795588454.0728931,
    "streamer": "CrystalMolly",
@@ -55714,6 +55702,19 @@
    "login": "staryuuki",
    "views": 50,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunnyExuberantNostrilPastaThat-4V6R7NM6V5llj27_": {
+   "t": 1796797277.3286855,
+   "streamer": "jennsanli",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "jennsanli grita por las abejas en GTA 6",
+   "url": "https://www.twitch.tv/jennsanli/clip/FunnyExuberantNostrilPastaThat-4V6R7NM6V5llj27_",
+   "login": "jennsanli",
+   "views": 40,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
