@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GoodAuspiciousMageCopyThis-xZpuRsDFVdWRwx8m": {
-   "t": 1795620105.6508038,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con su '¿Cómo pollas?'",
-   "url": "https://www.twitch.tv/illojuan/clip/GoodAuspiciousMageCopyThis-xZpuRsDFVdWRwx8m",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "AuspiciousDarlingGoatFreakinStinkin-WD7ZEX6BBdhIPRk4": {
    "t": 1795620388.61988,
    "streamer": "Carola",
@@ -55143,6 +55130,32 @@
    "tiktok_req": "tt_IgnorantRelatedSmoothieCopyThis-WDTAD9HtMh0bTLDj",
    "tiktok_t": 1796829390.0574217,
    "tiktok_status": "publicado"
+  },
+  "CrispyRacyJaguarDuDudu-qFbsYQoSFhgM1EjV": {
+   "t": 1796829868.9046257,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "¡Vegeta777 descubre un bug loco en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/CrispyRacyJaguarDuDudu-qFbsYQoSFhgM1EjV",
+   "login": "vegetta777",
+   "views": 40,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "SparklySucculentKangarooStrawBeary-1WtkZlIn6vffP78H": {
+   "t": 1796829926.1155457,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡VEGETTA777 descubre una laguna secreta en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/SparklySucculentKangarooStrawBeary-1WtkZlIn6vffP78H",
+   "login": "vegetta777",
+   "views": 40,
+   "duration": 60,
+   "formato": "cara arriba"
   }
  }
 }
