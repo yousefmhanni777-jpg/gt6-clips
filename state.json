@@ -1,17 +1,5 @@
 {
  "processed": {
-  "HorribleClumsyGrouseNotATK-8wbDcp4LYdc_EsKb": {
-   "t": 1795566722.8581598,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin acción",
-   "url": "https://www.twitch.tv/djmariio/clip/HorribleClumsyGrouseNotATK-8wbDcp4LYdc_EsKb",
-   "login": "djmariio",
-   "views": 122,
-   "duration": 30
-  },
   "CourteousSecretiveMarrowNomNom-KeOmUfCvWbF3ERKO": {
    "t": 1795567229.0387824,
    "streamer": "DjMaRiiO",
@@ -55842,6 +55830,45 @@
    "login": "juansguarnizo",
    "views": 95,
    "duration": 30
+  },
+  "BlazingDeadHawkLeeroyJenkins-9lMB3dH8_wDuFjeV": {
+   "t": 1796776487.0137787,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo grita por Lucía en GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BlazingDeadHawkLeeroyJenkins-9lMB3dH8_wDuFjeV",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TrustworthyTolerantDiamondBatChest-LoNJwtyxHF8Cu1fL": {
+   "t": 1796776544.8915367,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se asusta con los tigres en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TrustworthyTolerantDiamondBatChest-LoNJwtyxHF8Cu1fL",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpeedyPlainHeronTriHard-ZeL6_SwwUhMDa3Mb": {
+   "t": 1796776602.8750377,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a la misión principal de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SpeedyPlainHeronTriHard-ZeL6_SwwUhMDa3Mb",
+   "login": "juansguarnizo",
+   "views": 102,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
