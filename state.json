@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EnchantingEvilSandpiperKeepo-svGJMdSfVAhdBT17": {
-   "t": 1795590163.3795178,
-   "streamer": "CrystalMolly",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "CrystalMolly suelta una explosiva frase en vivo",
-   "url": "https://www.twitch.tv/crystalmolly/clip/EnchantingEvilSandpiperKeepo-svGJMdSfVAhdBT17",
-   "login": "crystalmolly",
-   "views": 46,
-   "duration": 39.9
-  },
   "CoyAlertBasenjiNerfRedBlaster-4UThYw4nw-b5cURT": {
    "t": 1795590304.3499587,
    "streamer": "CrystalMolly",
@@ -55666,6 +55654,20 @@
    "views": 46,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3": {
+   "t": 1796799852.2706614,
+   "streamer": "everybodyh8zlee",
+   "status": "guardado",
+   "score": 2,
+   "cat": "bug",
+   "hook": "EverybodyH8zLee sorprende con un glitch inesperado",
+   "url": "https://www.twitch.tv/everybodyh8zlee/clip/PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3",
+   "login": "everybodyh8zlee",
+   "views": 53,
+   "duration": 29.8,
+   "lang": "en",
+   "title": "I Am The First Player In The World To Glitch Gloves Onto Outfit #EveryBodyH8zLeeI"
   }
  }
 }
