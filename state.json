@@ -1,29 +1,5 @@
 {
  "processed": {
-  "FancyProtectiveMallardUncleNox-21yyfmHshPnP16zy": {
-   "t": 1795628704.2351782,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Clip sin audio, nada que ver",
-   "url": "https://www.twitch.tv/illojuan/clip/FancyProtectiveMallardUncleNox-21yyfmHshPnP16zy",
-   "login": "illojuan",
-   "views": 1243,
-   "duration": 30
-  },
-  "NiceIronicOrangeNononoCat-dXluuDmR8emXfy2z": {
-   "t": 1795628706.312945,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/carola/clip/NiceIronicOrangeNononoCat-dXluuDmR8emXfy2z",
-   "login": "carola",
-   "views": 4,
-   "duration": 30
-  },
   "HeartlessDeadCasetteBlargNaut-5fttp1-kFUIixEFK": {
    "t": 1795628811.9433126,
    "streamer": "Carola",
@@ -54250,6 +54226,34 @@
    "login": "carola",
    "views": 40,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShyBumblingTurtleCoolStoryBro-3hQsXnme1DxqqDV4": {
+   "t": 1796838450.1575239,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Vege777 agradece a sus fans con emotivo mensaje",
+   "url": "https://www.twitch.tv/vegetta777/clip/ShyBumblingTurtleCoolStoryBro-3hQsXnme1DxqqDV4",
+   "login": "vegetta777",
+   "views": 63,
+   "duration": 60,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_ShyBumblingTurtleCoolStoryBro-3hQsXnme1DxqqDV4",
+   "tiktok_t": 1796838446.9114754
+  },
+  "BovineTemperedSmoothieOptimizePrime-z-wsG95HvhG08B0w": {
+   "t": 1796838509.9283853,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola se sorprende con un frenado inesperado",
+   "url": "https://www.twitch.tv/carola/clip/BovineTemperedSmoothieOptimizePrime-z-wsG95HvhG08B0w",
+   "login": "carola",
+   "views": 41,
+   "duration": 40,
    "formato": "normal: sin cámara detectada"
   }
  }
