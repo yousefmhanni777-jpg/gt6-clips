@@ -1,18 +1,5 @@
 {
  "processed": {
-  "NaiveLongRavenTinyFace-WIO5l7D3WZjBkNpH": {
-   "t": 1795628187.6683679,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Imantado reacciona a GTA 6 en vivo",
-   "url": "https://www.twitch.tv/imantado/clip/NaiveLongRavenTinyFace-WIO5l7D3WZjBkNpH",
-   "login": "imantado",
-   "views": 50,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "SourDignifiedDiscM4xHeh-ANqtOtdSWOyFDNgR": {
    "t": 1795628341.9315913,
    "streamer": "DjMaRiiO",
@@ -54301,6 +54288,31 @@
    "login": "vegetta777",
    "views": 64,
    "duration": 45,
+   "formato": "cara arriba"
+  },
+  "ToughSecretiveDotterelDxCat-XAvN80EI8a7u0SX_": {
+   "t": 1796837890.8415494,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "ty",
+   "url": "https://www.twitch.tv/vegetta777/clip/ToughSecretiveDotterelDxCat-XAvN80EI8a7u0SX_",
+   "login": "vegetta777",
+   "views": 65,
+   "duration": 30
+  },
+  "AbstruseObliviousRingDBstyle-zs-WQ-x8egXJCXng": {
+   "t": 1796837925.4997272,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 reacciona a un momento inesperado!",
+   "url": "https://www.twitch.tv/vegetta777/clip/AbstruseObliviousRingDBstyle-zs-WQ-x8egXJCXng",
+   "login": "vegetta777",
+   "views": 65,
+   "duration": 30,
    "formato": "cara arriba"
   }
  }
