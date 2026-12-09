@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BovineFunHeronNerfBlueBlaster-uAQQs1QAkHJPRATq": {
-   "t": 1795567844.7646635,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO celebra los 5k en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/BovineFunHeronNerfBlueBlaster-uAQQs1QAkHJPRATq",
-   "login": "djmariio",
-   "views": 119,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "CreativeFlirtyTomatoEagleEye-Lm1FpsH_4uYZTCUF": {
    "t": 1795568122.4662426,
    "streamer": "DjMaRiiO",
@@ -55868,6 +55855,44 @@
    "login": "illojuan",
    "views": 879,
    "duration": 20.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GiantInnocentCheeseBrainSlug-MJkUOUl2PR_OpCmb": {
+   "t": 1796777611.214394,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al tiburón martillo en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/GiantInnocentCheeseBrainSlug-MJkUOUl2PR_OpCmb",
+   "login": "illojuan",
+   "views": 879,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PluckyThankfulGorillaNotATK-f_IxDp19jUw0Mp6P": {
+   "t": 1796777614.7951167,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6, pero ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/PluckyThankfulGorillaNotATK-f_IxDp19jUw0Mp6P",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
+  },
+  "ExquisiteWildFiddleheadsMikeHogu-siWcp6CxMr5_btYn": {
+   "t": 1796777673.5748656,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Reacción épica de juansguarnizo en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ExquisiteWildFiddleheadsMikeHogu-siWcp6CxMr5_btYn",
+   "login": "juansguarnizo",
+   "views": 99,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
