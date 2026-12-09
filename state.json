@@ -1,29 +1,5 @@
 {
  "processed": {
-  "ConcernedCuteVanillaRuleFive-5xyMC91ypqnDuZ5m": {
-   "t": 1795630234.1567965,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "CINEE CINEE",
-   "url": "https://www.twitch.tv/djmariio/clip/ConcernedCuteVanillaRuleFive-5xyMC91ypqnDuZ5m",
-   "login": "djmariio",
-   "views": 105,
-   "duration": 16.2
-  },
-  "SarcasticFaithfulSangMrDestructoid-NvM3rZVPPFsy_g6r": {
-   "t": 1795630236.3939288,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/SarcasticFaithfulSangMrDestructoid-NvM3rZVPPFsy_g6r",
-   "login": "djmariio",
-   "views": 105,
-   "duration": 30
-  },
   "JollyComfortableSparrowJonCarnage-fCCEA6T-iAe1lHGR": {
    "t": 1795630653.412734,
    "streamer": "IlloJuan",
@@ -54070,6 +54046,19 @@
    "url": "https://www.twitch.tv/carola/clip/SecretiveSecretiveBananaDxCat-Wa6e4pDSE_Xx49qY",
    "login": "carola",
    "views": 46,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ArbitraryFineVampireFutureMan-zoy68cfgPUtd9LhE": {
+   "t": 1796839944.959904,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con la naranja en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/ArbitraryFineVampireFutureMan-zoy68cfgPUtd9LhE",
+   "login": "carola",
+   "views": 44,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
