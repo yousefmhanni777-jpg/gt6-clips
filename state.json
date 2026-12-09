@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BombasticTenuousAsteriskPastaThat-YCAThcYAaka2l74A": {
-   "t": 1795647389.6699696,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BombasticTenuousAsteriskPastaThat-YCAThcYAaka2l74A",
-   "login": "illojuan",
-   "views": 103,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AgreeablePeacefulBubbleteaBCWarrior-5TQINC5ILXTmbsgD": {
-   "t": 1795647393.559189,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg habla de carne, no GTA",
-   "url": "https://www.twitch.tv/thegrefg/clip/AgreeablePeacefulBubbleteaBCWarrior-5TQINC5ILXTmbsgD",
-   "login": "thegrefg",
-   "views": 67,
-   "duration": 29.9
-  },
   "FunDifficultBatSquadGoals-5h47KRHK1yyuwwjx": {
    "t": 1795647734.08438,
    "streamer": "DjMaRiiO",
@@ -53920,7 +53895,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_TolerantRoundKuduCoolStoryBob-UTBhmg-NSfKpFAP0",
-   "tiktok_t": 1796856796.7488458
+   "tiktok_t": 1796856796.7488458,
+   "tiktok_status": "publicado"
   },
   "ThankfulOpenSpindleDoritosChip-56r0epggDToLmsqJ": {
    "t": 1796856977.7266097,
