@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FreezingCooperativeWhaleMingLee-KOWqbkVNXDJdRbD1": {
-   "t": 1795567677.3127017,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "¿Cuánto dinero tiene DjMaRiiO en GTA 6?",
-   "url": "https://www.twitch.tv/djmariio/clip/FreezingCooperativeWhaleMingLee-KOWqbkVNXDJdRbD1",
-   "login": "djmariio",
-   "views": 119,
-   "duration": 30
-  },
   "BovineFunHeronNerfBlueBlaster-uAQQs1QAkHJPRATq": {
    "t": 1795567844.7646635,
    "streamer": "DjMaRiiO",
@@ -55867,6 +55855,19 @@
    "login": "juansguarnizo",
    "views": 102,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RamshackleTransparentUdonRaccAttack-okoeq3Zn2K97PlHb": {
+   "t": 1796777450.8587992,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a GTA 6: ¡qué locura!",
+   "url": "https://www.twitch.tv/illojuan/clip/RamshackleTransparentUdonRaccAttack-okoeq3Zn2K97PlHb",
+   "login": "illojuan",
+   "views": 879,
+   "duration": 20.6,
    "formato": "normal: sin cámara detectada"
   }
  }
