@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ObliviousCallousVanillaTheThing-dWfE0aYBe-X_rUkR": {
-   "t": 1795642353.417889,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO comenta sobre gastar pasta en redes",
-   "url": "https://www.twitch.tv/djmariio/clip/ObliviousCallousVanillaTheThing-dWfE0aYBe-X_rUkR",
-   "login": "djmariio",
-   "views": 117,
-   "duration": 30
-  },
-  "LovelySuperFishWholeWheat-prDkaxHUnf_WQK_z": {
-   "t": 1795642512.2493246,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "IlloJuan reacciona a un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/LovelySuperFishWholeWheat-prDkaxHUnf_WQK_z",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 34.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "PuzzledGrossBeaverKreygasm-pSp3MoJMFZIdtS_S": {
    "t": 1795642856.1181662,
    "streamer": "IlloJuan",
@@ -53719,7 +53694,8 @@
    "duration": 60,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_WonderfulBitterTurtleVoteNay-lGGmGyZGx31EkLlD",
-   "tiktok_t": 1796851684.4440353
+   "tiktok_t": 1796851684.4440353,
+   "tiktok_status": "publicado"
   },
   "MushyNastySandstormBudStar-svq6fg9f_dBccYiI": {
    "t": 1796851729.314065,
@@ -53784,6 +53760,45 @@
    "login": "juansguarnizo",
    "views": 140,
    "duration": 37.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RudeRespectfulHamFeelsBadMan-GO-yyRRazA0V023P": {
+   "t": 1796852177.7598858,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo cierra GTA VI antes de su viaje",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RudeRespectfulHamFeelsBadMan-GO-yyRRazA0V023P",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunCuriousSushiGOWSkull-v5Bqt6DfpbgD2IKQ": {
+   "t": 1796852207.4415085,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco con este momento",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FunCuriousSushiGOWSkull-v5Bqt6DfpbgD2IKQ",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 21.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PluckyTardyPistachioRitzMitz-Y1I4fAdE_mWEsf6q": {
+   "t": 1796852251.5158916,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo termina GTA VI y se emociona",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PluckyTardyPistachioRitzMitz-Y1I4fAdE_mWEsf6q",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
