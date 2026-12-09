@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PowerfulBrightBubbleteaThunBeast-5phrNrxDURGjp6Hf": {
-   "t": 1795582472.2917256,
-   "streamer": "CrystalMolly",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "CrystalMolly reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/crystalmolly/clip/PowerfulBrightBubbleteaThunBeast-5phrNrxDURGjp6Hf",
-   "login": "crystalmolly",
-   "views": 64,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "DreamyHilariousFloofPraiseIt-cQniv8HhLew8X7_P": {
    "t": 1795582674.0942154,
    "streamer": "ElFedelobo",
@@ -55711,6 +55698,18 @@
    "views": 3,
    "duration": 33.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExpensiveSmoothBatteryEleGiggle-3JNQb-uW_6G9rRr9": {
+   "t": 1796792173.833927,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Staryuuki suelta frases muy subidas de tono",
+   "url": "https://www.twitch.tv/staryuuki/clip/ExpensiveSmoothBatteryEleGiggle-3JNQb-uW_6G9rRr9",
+   "login": "staryuuki",
+   "views": 53,
+   "duration": 59.9
   }
  }
 }
