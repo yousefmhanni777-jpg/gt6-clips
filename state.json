@@ -55810,10 +55810,10 @@
    "tiktok_status": "publicado"
   },
   "TalentedLovelyPenguinLitFam-oMImUE9lV21To6PA": {
-   "t": 1796809425.2442598,
+   "t": 1796809530.239893,
    "streamer": "IlloJuan",
    "status": "error",
-   "tries": 2,
+   "tries": 3,
    "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
   }
  }
