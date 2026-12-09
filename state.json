@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AthleticExpensiveGarlicAllenHuhu-CN2nzlDjxXNLiFM4": {
-   "t": 1795584516.134928,
-   "streamer": "Mictia00",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "Mictia00 se vuelve loco con el huevo en GTA VI",
-   "url": "https://www.twitch.tv/mictia00/clip/AthleticExpensiveGarlicAllenHuhu-CN2nzlDjxXNLiFM4",
-   "login": "mictia00",
-   "views": 26,
-   "duration": 59.9
-  },
   "BlindingCorrectShrimpTwitchRPG-8neCtg8vkZMaMKIH": {
    "t": 1795584678.0220153,
    "streamer": "CrystalMolly",
@@ -55721,6 +55709,19 @@
    "url": "https://www.twitch.tv/staryuuki/clip/FurryTriumphantBeaverCoolStoryBro-gONSpNQtyqJounJc",
    "login": "staryuuki",
    "views": 54,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ExuberantCarelessYakinikuRalpherZ-YHpwk9yy8mFKIW0F": {
+   "t": 1796794274.4689453,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki agradece a los Macacones en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/ExuberantCarelessYakinikuRalpherZ-YHpwk9yy8mFKIW0F",
+   "login": "staryuuki",
+   "views": 51,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
