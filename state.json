@@ -1,21 +1,5 @@
 {
  "processed": {
-  "EnticingConcernedWolverineDoritosChip-lTKkcPaud0slBpmQ": {
-   "t": 1795642027.1998544,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Auronplay se atrapa en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/EnticingConcernedWolverineDoritosChip-lTKkcPaud0slBpmQ",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba",
-   "tiktok_req": "tt_EnticingConcernedWolverineDoritosChip-lTKkcPaud0slBpmQ",
-   "tiktok_t": 1795642024.857889,
-   "tiktok_status": "publicado"
-  },
   "ObliviousCallousVanillaTheThing-dWfE0aYBe-X_rUkR": {
    "t": 1795642353.417889,
    "streamer": "DjMaRiiO",
@@ -53761,6 +53745,45 @@
    "login": "juansguarnizo",
    "views": 96,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FuriousExcitedSkirretKippa-8RYcFL7Co_DaxEbD": {
+   "t": 1796851918.3304062,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo termina GTA VI y se emociona",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FuriousExcitedSkirretKippa-8RYcFL7Co_DaxEbD",
+   "login": "juansguarnizo",
+   "views": 140,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmallPopularTriangleSoonerLater-k4rdgb_yRrVAU1x5": {
+   "t": 1796851978.450847,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo reacciona al nuevo cabello en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmallPopularTriangleSoonerLater-k4rdgb_yRrVAU1x5",
+   "login": "juansguarnizo",
+   "views": 140,
+   "duration": 42,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RefinedJoyousYakinikuDancingBanana-NpCNjxuDfW8cDp2w": {
+   "t": 1796852030.5678055,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo cierra el capítulo 4 de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RefinedJoyousYakinikuDancingBanana-NpCNjxuDfW8cDp2w",
+   "login": "juansguarnizo",
+   "views": 140,
+   "duration": 37.1,
    "formato": "normal: sin cámara detectada"
   }
  }
