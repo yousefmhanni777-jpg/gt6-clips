@@ -1,30 +1,5 @@
 {
  "processed": {
-  "TriangularFrailFennelCoolStoryBro-GhW5y22kzc5kn7UO": {
-   "t": 1795644718.3048398,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "AuronPlay suelta un insulto épico en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/TriangularFrailFennelCoolStoryBro-GhW5y22kzc5kn7UO",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30
-  },
-  "VivaciousVibrantLocustGOWSkull-7jM3thQ8Bf_3F_Kz": {
-   "t": 1795644778.4378495,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Auronplay hace la 13-14 en GTA VI",
-   "url": "https://www.twitch.tv/auronplay/clip/VivaciousVibrantLocustGOWSkull-7jM3thQ8Bf_3F_Kz",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "WittyTiredSrirachaJebaited-MEi0Opz-u82Jx3nM": {
    "t": 1795645140.3435464,
    "streamer": "Rubius",
@@ -53895,6 +53870,30 @@
    "login": "juansguarnizo",
    "views": 118,
    "duration": 30
+  },
+  "CrispySingleWolfTheThing-CnZf4mZgHbuhGFoS": {
+   "t": 1796854396.9866433,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo grita sin parar!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrispySingleWolfTheThing-CnZf4mZgHbuhGFoS",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 19.2
+  },
+  "FlirtyStormyHamsterBIRB-K-X2lPU2DVqfP7nj": {
+   "t": 1796854399.8657465,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSguarnizo sin nada que mostrar",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FlirtyStormyHamsterBIRB-K-X2lPU2DVqfP7nj",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 45
   }
  }
 }
