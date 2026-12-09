@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DrabRenownedLocustShadyLulu-q7vDAykI4jRHrOAw": {
-   "t": 1795650934.6504548,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO grita ¡Vamos! en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/DrabRenownedLocustShadyLulu-q7vDAykI4jRHrOAw",
-   "login": "djmariio",
-   "views": 5,
-   "duration": 30
-  },
   "BlitheAltruisticCardDAESuppy-KSB6L9PPmu40zruq": {
    "t": 1795651186.6887062,
    "streamer": "Rubius",
@@ -53807,6 +53795,19 @@
    "login": "juansguarnizo",
    "views": 123,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TallEncouragingDolphinPlanking-liwSTjwknpAq7VQ-": {
+   "t": 1796860627.288368,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se vuelve loco al terminar GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TallEncouragingDolphinPlanking-liwSTjwknpAq7VQ-",
+   "login": "juansguarnizo",
+   "views": 119,
+   "duration": 42.9,
    "formato": "normal: sin cámara detectada"
   }
  }
