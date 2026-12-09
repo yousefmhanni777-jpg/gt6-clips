@@ -55820,6 +55820,30 @@
    "views": 2,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SmellyDelightfulBarracudaTebowing-w0xr308JElFAy-Sy": {
+   "t": 1796774836.2097082,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan y su extraño Domestibot",
+   "url": "https://www.twitch.tv/illojuan/clip/SmellyDelightfulBarracudaTebowing-w0xr308JElFAy-Sy",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "InterestingBloodyNostrilDoritosChip-E-0ODbrVooHwv0Cg": {
+   "t": 1796774838.3297913,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo en directo: ¿qué pasa?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/InterestingBloodyNostrilDoritosChip-E-0ODbrVooHwv0Cg",
+   "login": "juansguarnizo",
+   "views": 95,
+   "duration": 29.9
   }
  }
 }
