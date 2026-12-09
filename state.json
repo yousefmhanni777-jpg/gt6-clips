@@ -56066,6 +56066,43 @@
    "views": 100,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "CautiousScaryDaikonWTRuck-ffD22lsjos91_vrq": {
+   "t": 1796782490.3237517,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan descubre algo inesperado en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CautiousScaryDaikonWTRuck-ffD22lsjos91_vrq",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
+  },
+  "SillyOilyCheetahPraiseIt-MFdt-1OYSAijc-ss": {
+   "t": 1796782570.6057484,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuansGuarnizo se descontrola en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SillyOilyCheetahPraiseIt-MFdt-1OYSAijc-ss",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TentativeAlertWatermelonGingerPower-7pFpdHgp9PUfopcy": {
+   "t": 1796782573.408462,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "GTA VI, DÍA DE MISIONES PRINCIPALES 😛",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TentativeAlertWatermelonGingerPower-7pFpdHgp9PUfopcy",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30
   }
  }
 }
