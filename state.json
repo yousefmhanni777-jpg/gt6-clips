@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BovineSecretiveBasenjiMVGame--UEQ7YJ4r06t3NId": {
-   "t": 1795583079.2111356,
-   "streamer": "CrystalMolly",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "CrystalMolly grita sin parar en GTA 6",
-   "url": "https://www.twitch.tv/crystalmolly/clip/BovineSecretiveBasenjiMVGame--UEQ7YJ4r06t3NId",
-   "login": "crystalmolly",
-   "views": 80,
-   "duration": 30
-  },
   "AthleticExpensiveGarlicAllenHuhu-CN2nzlDjxXNLiFM4": {
    "t": 1795584516.134928,
    "streamer": "Mictia00",
@@ -55683,6 +55671,19 @@
    "login": "staryuuki",
    "views": 53,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WildEasyWatermelonKlappa-txHfG9K08OHxeEhV": {
+   "t": 1796792845.9429793,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre un easter egg musical en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/WildEasyWatermelonKlappa-txHfG9K08OHxeEhV",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 57.2,
    "formato": "normal: sin cámara detectada"
   }
  }
