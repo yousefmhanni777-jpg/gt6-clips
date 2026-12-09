@@ -55808,6 +55808,13 @@
    "tiktok_req": "tt_RespectfulSpookyGarageSpicyBoy-vayuX7lN3OmjFSet",
    "tiktok_t": 1796809003.4649513,
    "tiktok_status": "publicado"
+  },
+  "TalentedLovelyPenguinLitFam-oMImUE9lV21To6PA": {
+   "t": 1796809320.048459,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
   }
  }
 }
