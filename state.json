@@ -55907,6 +55907,31 @@
    "views": 96,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentTawdryNewtPrimeMe-8PttT0V5dd5DghnC": {
+   "t": 1796778052.9465148,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo se descontrola en GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ConfidentTawdryNewtPrimeMe-8PttT0V5dd5DghnC",
+   "login": "juansguarnizo",
+   "views": 94,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FlaccidRepleteAsparagusShazBotstix-toebQfUKRw69hjTD": {
+   "t": 1796778055.5492315,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "GTA VI, DÍA DE MISIONES PRINCIPALES 😛",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FlaccidRepleteAsparagusShazBotstix-toebQfUKRw69hjTD",
+   "login": "juansguarnizo",
+   "views": 94,
+   "duration": 30
   }
  }
 }
