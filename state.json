@@ -1,42 +1,5 @@
 {
  "processed": {
-  "CuriousIncredulousPartridgeDendiFace-B65f9cRnC9iJGfom": {
-   "t": 1795624126.2293925,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO ayuda a Kyle en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CuriousIncredulousPartridgeDendiFace-B65f9cRnC9iJGfom",
-   "login": "djmariio",
-   "views": 91,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "AgreeableSilkyJamDxCat-SOfKokmRvNNhb8vL": {
-   "t": 1795624128.441333,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan en el médico",
-   "url": "https://www.twitch.tv/illojuan/clip/AgreeableSilkyJamDxCat-SOfKokmRvNNhb8vL",
-   "login": "illojuan",
-   "views": 570,
-   "duration": 30
-  },
-  "GoodTsundereWoodpeckerPermaSmug-KrfASTPgOpP22QTy": {
-   "t": 1795624130.7197976,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/GoodTsundereWoodpeckerPermaSmug-KrfASTPgOpP22QTy",
-   "login": "illojuan",
-   "views": 570,
-   "duration": 30
-  },
   "RichBraveOrcaCoolStoryBob-Gvw2p-NkABNelyEf": {
    "t": 1795624258.262668,
    "streamer": "DjMaRiiO",
@@ -54863,6 +54826,21 @@
    "views": 21,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TentativeVictoriousBasenjiKippa-K-ID3XO3pchlgKAU": {
+   "t": 1796833793.9697094,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 al borde del colapso en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/TentativeVictoriousBasenjiKippa-K-ID3XO3pchlgKAU",
+   "login": "vegetta777",
+   "views": 4,
+   "duration": 30,
+   "formato": "cara arriba",
+   "tiktok_req": "tt_TentativeVictoriousBasenjiKippa-K-ID3XO3pchlgKAU",
+   "tiktok_t": 1796833791.3474908
   }
  }
 }
