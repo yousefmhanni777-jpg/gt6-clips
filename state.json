@@ -53800,6 +53800,44 @@
    "views": 118,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "YummyFreezingSeahorseOptimizePrime-mvk0tETV-RuK9z1m": {
+   "t": 1796852383.2952747,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/YummyFreezingSeahorseOptimizePrime-mvk0tETV-RuK9z1m",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 20.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SquareBreakableLarkTakeNRG-ApAmEYDhY81TGZDx": {
+   "t": 1796852386.755022,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona y habla de libros",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SquareBreakableLarkTakeNRG-ApAmEYDhY81TGZDx",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 60
+  },
+  "FancyAbrasiveGalagoArgieB8-JPmcQHvtFBEYbyFO": {
+   "t": 1796852443.1089344,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "MenosTrece sorprendido por un bug inesperado",
+   "url": "https://www.twitch.tv/menostrece/clip/FancyAbrasiveGalagoArgieB8-JPmcQHvtFBEYbyFO",
+   "login": "menostrece",
+   "views": 40,
+   "duration": 37.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
