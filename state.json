@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FastFrailPiePunchTrees-rhpkZSoFlqrWA4zD": {
-   "t": 1795580300.917936,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FastFrailPiePunchTrees-rhpkZSoFlqrWA4zD",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "PreciousSleepySwallowFreakinStinkin-pivpeL9f-iRYu-PD": {
    "t": 1795580582.937261,
    "streamer": "CrystalMolly",
@@ -55761,6 +55749,18 @@
    "views": 37,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TriumphantFastKiwiStrawBeary-4lppApgqTKtX6K0q": {
+   "t": 1796789991.867998,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Staryuuki no logra encender su coche en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/TriumphantFastKiwiStrawBeary-4lppApgqTKtX6K0q",
+   "login": "staryuuki",
+   "views": 56,
+   "duration": 59.9
   }
  }
 }
