@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CreativeFlirtyTomatoEagleEye-Lm1FpsH_4uYZTCUF": {
-   "t": 1795568122.4662426,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al cocodrilo en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/CreativeFlirtyTomatoEagleEye-Lm1FpsH_4uYZTCUF",
-   "login": "djmariio",
-   "views": 117,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "CredulousOnerousNightingaleVoteYea-CibMDm4Dv_6eLyn4": {
-   "t": 1795568126.2407787,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada interesante",
-   "url": "https://www.twitch.tv/djmariio/clip/CredulousOnerousNightingaleVoteYea-CibMDm4Dv_6eLyn4",
-   "login": "djmariio",
-   "views": 117,
-   "duration": 59.9
-  },
   "ColorfulSpookyFinchBatChest-xgWcYzsXEayCDBwh": {
    "t": 1795568503.5919816,
    "streamer": "DjMaRiiO",
@@ -55893,6 +55868,44 @@
    "login": "juansguarnizo",
    "views": 99,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunnyBlueStarlingKeyboardCat-qzNk4WjhfEh9_4Ig": {
+   "t": 1796777831.1986005,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/FunnyBlueStarlingKeyboardCat-qzNk4WjhfEh9_4Ig",
+   "login": "illojuan",
+   "views": 869,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GrossWildAntWoofer-6HQKZ_Q677rj2wya": {
+   "t": 1796777833.702952,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "¿Qué pasó en GTA 6?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/GrossWildAntWoofer-6HQKZ_Q677rj2wya",
+   "login": "juansguarnizo",
+   "views": 96,
+   "duration": 30
+  },
+  "FrailStupidJalapenoBudStar-fh_SzXteuVF6DVCy": {
+   "t": 1796777893.2857506,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "¡JuanSGuarnizo se ríe con la policía!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FrailStupidJalapenoBudStar-fh_SzXteuVF6DVCy",
+   "login": "juansguarnizo",
+   "views": 96,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
