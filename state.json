@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AuspiciousBlightedWolverineKAPOW-JignRGx0pneqaRqQ": {
-   "t": 1795649224.9358006,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6 con furia",
-   "url": "https://www.twitch.tv/illojuan/clip/AuspiciousBlightedWolverineKAPOW-JignRGx0pneqaRqQ",
-   "login": "illojuan",
-   "views": 207,
-   "duration": 41,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpinelessPeacefulSheepOhMyDog-oownFpuWfxIOE4sv": {
    "t": 1795649480.2577586,
    "streamer": "Rubius",
@@ -53886,6 +53873,18 @@
    "views": 121,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "ImportantAttractiveOtterLeeroyJenkins-9eFRsqh1Vsu13gPt": {
+   "t": 1796858897.644652,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo termina GTA VI y se va de viaje",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ImportantAttractiveOtterLeeroyJenkins-9eFRsqh1Vsu13gPt",
+   "login": "juansguarnizo",
+   "views": 123,
+   "duration": 30
   }
  }
 }
