@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObeseCarefulCarabeefKreygasm-JPRWuolW4p9dlSvn": {
-   "t": 1795621653.5245836,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Carola reacciona al bug de Critter's Soul",
-   "url": "https://www.twitch.tv/carola/clip/ObeseCarefulCarabeefKreygasm-JPRWuolW4p9dlSvn",
-   "login": "carola",
-   "views": 63,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "HungryAbnegateClipzSoonerLater-cEmhPXzgxoh1sb07": {
    "t": 1795621793.0691354,
    "streamer": "VEGETTA777",
@@ -55095,6 +55082,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 28.7
+  },
+  "ProudAffluentChipmunkPoooound-wPOlVyRjTPngbFOz": {
+   "t": 1796831369.3886304,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "¡Vegetta777 suelta una canción inesperada en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/ProudAffluentChipmunkPoooound-wPOlVyRjTPngbFOz",
+   "login": "vegetta777",
+   "views": 54,
+   "duration": 46.7
   }
  }
 }
