@@ -53709,6 +53709,31 @@
    "views": 41,
    "duration": 57.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "EntertainingFurryHippoOptimizePrime-2PHYlDualHGHNi9p": {
+   "t": 1796851495.5368154,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/EntertainingFurryHippoOptimizePrime-2PHYlDualHGHNi9p",
+   "login": "carola",
+   "views": 60,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AggressiveArtisticBunnyHumbleLife-Gk4JK3nd6j2dbpdJ": {
+   "t": 1796851499.4946241,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola se pregunta cómo está...",
+   "url": "https://www.twitch.tv/carola/clip/AggressiveArtisticBunnyHumbleLife-Gk4JK3nd6j2dbpdJ",
+   "login": "carola",
+   "views": 60,
+   "duration": 40
   }
  }
 }
