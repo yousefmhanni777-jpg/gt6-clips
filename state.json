@@ -53911,6 +53911,18 @@
    "views": 121,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "EnergeticNaiveLegNotATK-MTCAclfOVcynIUjY": {
+   "t": 1796857503.7400243,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona antes de su viaje",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EnergeticNaiveLegNotATK-MTCAclfOVcynIUjY",
+   "login": "juansguarnizo",
+   "views": 120,
+   "duration": 30
   }
  }
 }
