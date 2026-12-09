@@ -1,17 +1,5 @@
 {
  "processed": {
-  "WonderfulMoistDiscHeyGuys-JmdWzesnNOYBp3Sb": {
-   "t": 1795570642.6101174,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/WonderfulMoistDiscHeyGuys-JmdWzesnNOYBp3Sb",
-   "login": "rubius",
-   "views": 4,
-   "duration": 30
-  },
   "ClumsyCooperativeKittenSoBayed-k09mNH5YGWnqMpBu": {
    "t": 1795570823.806168,
    "streamer": "Rubius",
@@ -56018,6 +56006,18 @@
    "views": 2,
    "duration": 57.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "CuteAgileSmoothieMikeHogu-vB50K_wt6IDBprTg": {
+   "t": 1796780285.8198872,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo y su plan misterioso en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CuteAgileSmoothieMikeHogu-vB50K_wt6IDBprTg",
+   "login": "juansguarnizo",
+   "views": 103,
+   "duration": 30
   }
  }
 }
