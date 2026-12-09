@@ -1,33 +1,5 @@
 {
  "processed": {
-  "StrangeHomelySpaghettiBlargNaut-dvytESj_OFTbe-hC": {
-   "t": 1795646568.277863,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg se vuelve loco con la nueva gráfica de GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/StrangeHomelySpaghettiBlargNaut-dvytESj_OFTbe-hC",
-   "login": "thegrefg",
-   "views": 62,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_StrangeHomelySpaghettiBlargNaut-dvytESj_OFTbe-hC",
-   "tiktok_t": 1795646565.889806,
-   "tiktok_status": "publicado"
-  },
-  "SillyElatedToad4Head-7CqRSeAoqm0sTqaN": {
-   "t": 1795646570.9569414,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/SillyElatedToad4Head-7CqRSeAoqm0sTqaN",
-   "login": "thegrefg",
-   "views": 62,
-   "duration": 29.9
-  },
   "BombasticSpinelessWaterTTours-WKpm6jRcegUfptyt": {
    "t": 1795647039.822092,
    "streamer": "IlloJuan",
@@ -53934,6 +53906,18 @@
    "login": "juansguarnizo",
    "views": 119,
    "duration": 29.9
+  },
+  "CourageousCourteousRavenKippa-0rbQDaFga5Vyerh0": {
+   "t": 1796856269.3662424,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "¡JuanSguarnizo se vuelve canción en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CourageousCourteousRavenKippa-0rbQDaFga5Vyerh0",
+   "login": "juansguarnizo",
+   "views": 124,
+   "duration": 24
   }
  }
 }
