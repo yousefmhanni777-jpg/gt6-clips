@@ -55815,6 +55815,19 @@
    "status": "error",
    "tries": 3,
    "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
+  },
+  "MotionlessArbitraryStarOSkomodo-xsm2tJxjLNta_tVx": {
+   "t": 1796811132.949377,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MotionlessArbitraryStarOSkomodo-xsm2tJxjLNta_tVx",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 45.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
