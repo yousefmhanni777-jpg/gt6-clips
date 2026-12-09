@@ -1,19 +1,5 @@
 {
  "processed": {
-  "ExcitedAbstemiousWheelFloof-hC6HtELkC5PMhYdx": {
-   "t": 1795603233.497397,
-   "streamer": "Michou",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Michou se vuelve loco con un bug de coche en GTA 6",
-   "url": "https://www.twitch.tv/michou/clip/ExcitedAbstemiousWheelFloof-hC6HtELkC5PMhYdx",
-   "login": "michou",
-   "views": 3963,
-   "duration": 36.8,
-   "lang": "fr",
-   "title": "bug voiture GTA6"
-  },
   "NicePoisedWasabiCorgiDerp-vrXi43OsEMOqcvj8": {
    "t": 1795607745.5330229,
    "streamer": "IlloJuan",
@@ -55816,6 +55802,20 @@
    "views": 2,
    "duration": 45.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExcitedAbstemiousWheelFloof-hC6HtELkC5PMhYdx": {
+   "t": 1796812917.492202,
+   "streamer": "Michou",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "¡Michou se vuelve loco con un bug de coche en GTA 6!",
+   "url": "https://www.twitch.tv/michou/clip/ExcitedAbstemiousWheelFloof-hC6HtELkC5PMhYdx",
+   "login": "michou",
+   "views": 10904,
+   "duration": 36.8,
+   "lang": "fr",
+   "title": "bug voiture GTA6"
   }
  }
 }
