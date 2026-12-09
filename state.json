@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BombasticSpinelessWaterTTours-WKpm6jRcegUfptyt": {
-   "t": 1795647039.822092,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al TIMING llamada Nerdge",
-   "url": "https://www.twitch.tv/illojuan/clip/BombasticSpinelessWaterTTours-WKpm6jRcegUfptyt",
-   "login": "illojuan",
-   "views": 117,
-   "duration": 16.3,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AdorableFancyDurianHassaanChop-hHFYN6PsqRVFkRqp": {
-   "t": 1795647042.0676432,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a Lucía en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/AdorableFancyDurianHassaanChop-hHFYN6PsqRVFkRqp",
-   "login": "thegrefg",
-   "views": 66,
-   "duration": 26.3
-  },
   "BombasticTenuousAsteriskPastaThat-YCAThcYAaka2l74A": {
    "t": 1795647389.6699696,
    "streamer": "IlloJuan",
@@ -53931,6 +53906,21 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TolerantRoundKuduCoolStoryBob-UTBhmg-NSfKpFAP0": {
+   "t": 1796856798.3584456,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo advierte spoilers en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TolerantRoundKuduCoolStoryBob-UTBhmg-NSfKpFAP0",
+   "login": "juansguarnizo",
+   "views": 121,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_TolerantRoundKuduCoolStoryBob-UTBhmg-NSfKpFAP0",
+   "tiktok_t": 1796856796.7488458
   }
  }
 }
