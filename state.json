@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TriangularTastyKoalaDeIlluminati-AlDJKVEmnn2Qgdyn": {
-   "t": 1795645642.0422363,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a algo épico en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TriangularTastyKoalaDeIlluminati-AlDJKVEmnn2Qgdyn",
-   "login": "djmariio",
-   "views": 113,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "BoxyZealousGerbilTheRinger-0jozo72femzlx1n2": {
    "t": 1795645957.873986,
    "streamer": "TheGrefg",
@@ -53931,6 +53918,45 @@
    "login": "juansguarnizo",
    "views": 118,
    "duration": 41.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "UninterestedEphemeralHamburgerWholeWheat-tM_hfLgv8Vg96W0Z": {
+   "t": 1796855354.8974,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre un Easter Egg de RDR2 en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/UninterestedEphemeralHamburgerWholeWheat-tM_hfLgv8Vg96W0Z",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 45.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RefinedBoldOcelotWoofer-XX0_3aIL-K0BnhP3": {
+   "t": 1796855392.4701493,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo se vuelve loco en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RefinedBoldOcelotWoofer-XX0_3aIL-K0BnhP3",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 29.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GorgeousTangiblePassionfruitVoHiYo-ZUlG0kl_2xS0Cc98": {
+   "t": 1796855434.2582192,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona al final del cap 4",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/GorgeousTangiblePassionfruitVoHiYo-ZUlG0kl_2xS0Cc98",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
