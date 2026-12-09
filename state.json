@@ -55711,6 +55711,31 @@
    "views": 2,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "NimbleObservantFlySeemsGood-5RyclGRO_SLLKq6j": {
+   "t": 1796790874.2149549,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki reacciona al dinero que se va volando",
+   "url": "https://www.twitch.tv/staryuuki/clip/NimbleObservantFlySeemsGood-5RyclGRO_SLLKq6j",
+   "login": "staryuuki",
+   "views": 57,
+   "duration": 57.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA": {
+   "t": 1796790876.3587801,
+   "streamer": "everybodyh8zlee",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "running from the police was fun until the road ended… wtf ?",
+   "url": "https://www.twitch.tv/everybodyh8zlee/clip/AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA",
+   "login": "everybodyh8zlee",
+   "views": 56,
+   "duration": 20.3
   }
  }
 }
