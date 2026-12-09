@@ -1,30 +1,5 @@
 {
  "processed": {
-  "KnottyClumsyPepperPogChamp-yMfYotTaJGHSMpt5": {
-   "t": 1795633353.4906747,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona al caos de 'aplastado'",
-   "url": "https://www.twitch.tv/rubius/clip/KnottyClumsyPepperPogChamp-yMfYotTaJGHSMpt5",
-   "login": "rubius",
-   "views": 248,
-   "duration": 24,
-   "formato": "normal: sin cámara detectada"
-  },
-  "TentativeMistyCattleTBTacoRight-pREH-brKzbdeNzHP": {
-   "t": 1795633355.5121953,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/TentativeMistyCattleTBTacoRight-pREH-brKzbdeNzHP",
-   "login": "illojuan",
-   "views": 47,
-   "duration": 30
-  },
   "NurturingLightTruffleFreakinStinkin-N2KeXiivdXEd1nAl": {
    "t": 1795633700.6019566,
    "streamer": "IlloJuan",
@@ -54065,6 +54040,19 @@
    "formato": "cara arriba",
    "tiktok_req": "tt_TriangularIntelligentDugongKappaPride-A1Mng4aCVmOv5C-6",
    "tiktok_t": 1796843001.7785802
+  },
+  "InquisitiveShyAlligatorMingLee-DLLLKrmFNfpC98hT": {
+   "t": 1796843156.795992,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "MenosTrece reacciona en vivo a GTA VI",
+   "url": "https://www.twitch.tv/menostrece/clip/InquisitiveShyAlligatorMingLee-DLLLKrmFNfpC98hT",
+   "login": "menostrece",
+   "views": 20,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
