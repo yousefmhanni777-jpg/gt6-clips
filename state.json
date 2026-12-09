@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MotionlessWimpyHummingbirdBCWarrior-C5lTLIjkbiBMDPyW": {
-   "t": 1795631565.303361,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Auronplay dice 'estamos bien'",
-   "url": "https://www.twitch.tv/auronplay/clip/MotionlessWimpyHummingbirdBCWarrior-C5lTLIjkbiBMDPyW",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 20.5
-  },
   "ShakingPuzzledWormMikeHogu-ClUWqBmvGHUIVmXP": {
    "t": 1795632058.9285536,
    "streamer": "Rubius",
@@ -54076,6 +54064,32 @@
    "views": 69,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "ExpensiveFurryPepperDoubleRainbow-jSBQ8WomEdUhrWqw": {
+   "t": 1796841390.6218567,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "VEGETTA777 enloquece con el final de GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/ExpensiveFurryPepperDoubleRainbow-jSBQ8WomEdUhrWqw",
+   "login": "vegetta777",
+   "views": 67,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "PeppyPleasantSalmonShadyLulu-q_79E3YLPVdBDTNd": {
+   "t": 1796841477.7937126,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/PeppyPleasantSalmonShadyLulu-q_79E3YLPVdBDTNd",
+   "login": "carola",
+   "views": 47,
+   "duration": 47.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
