@@ -1,68 +1,5 @@
 {
  "processed": {
-  "GiantRockyJamWutFace-E4E8TOT4RWns6iy2": {
-   "t": 1795624654.1960125,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "¡IlloJuan descubre un bug de GTA 6!",
-   "url": "https://www.twitch.tv/illojuan/clip/GiantRockyJamWutFace-E4E8TOT4RWns6iy2",
-   "login": "illojuan",
-   "views": 681,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "CoyExquisiteGarlicHoneyBadger-J0V505avQiCiroso": {
-   "t": 1795624656.5216618,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan sin GTA, solo drama",
-   "url": "https://www.twitch.tv/illojuan/clip/CoyExquisiteGarlicHoneyBadger-J0V505avQiCiroso",
-   "login": "illojuan",
-   "views": 681,
-   "duration": 30
-  },
-  "CreativeKitschyQueleaWutFace-mvm-prFkzxNiCc24": {
-   "t": 1795624762.4802575,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con el texto en pantalla?",
-   "url": "https://www.twitch.tv/illojuan/clip/CreativeKitschyQueleaWutFace-mvm-prFkzxNiCc24",
-   "login": "illojuan",
-   "views": 742,
-   "duration": 30
-  },
-  "PerfectMuddyWormKippa-TW0SwybAXyDkQU30": {
-   "t": 1795624814.2753863,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/PerfectMuddyWormKippa-TW0SwybAXyDkQU30",
-   "login": "illojuan",
-   "views": 742,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ModernRamshackleArtichokeBrokeBack-qx4IrC7-3jIvfP2b": {
-   "t": 1795624846.4349928,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "AuronPlay grita ¡Uñas! y no podrás parar de reír",
-   "url": "https://www.twitch.tv/auronplay/clip/ModernRamshackleArtichokeBrokeBack-qx4IrC7-3jIvfP2b",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "HungryVainTurtleRiPepperonis-yvl6QDuI1TPrNalv": {
    "t": 1795625044.851747,
    "streamer": "DjMaRiiO",
@@ -54806,6 +54743,31 @@
    "views": 26,
    "duration": 42.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "AbnegatePowerfulSpiderStoneLightning-zDLjRfU5B_8uyIh4": {
+   "t": 1796834572.5205128,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/AbnegatePowerfulSpiderStoneLightning-zDLjRfU5B_8uyIh4",
+   "login": "carola",
+   "views": 27,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TenuousPleasantDolphinDeIlluminati-KZ7r5oEt4VFELJov": {
+   "t": 1796834576.584786,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "Carola y su 'nueva barba' inesperada",
+   "url": "https://www.twitch.tv/carola/clip/TenuousPleasantDolphinDeIlluminati-KZ7r5oEt4VFELJov",
+   "login": "carola",
+   "views": 27,
+   "duration": 42.1
   }
  }
 }
