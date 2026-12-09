@@ -1,29 +1,5 @@
 {
  "processed": {
-  "CourteousDeadSlothTinyFace-NSRq7-a4FyXp4fxe": {
-   "t": 1795629046.2480712,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/CourteousDeadSlothTinyFace-NSRq7-a4FyXp4fxe",
-   "login": "illojuan",
-   "views": 64,
-   "duration": 30
-  },
-  "IcyReliableHawkTooSpicy-nGAzwScjVwcV3-V0": {
-   "t": 1795629048.809663,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carola reacciona a GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/IcyReliableHawkTooSpicy-nGAzwScjVwcV3-V0",
-   "login": "carola",
-   "views": 58,
-   "duration": 30
-  },
   "TangentialDreamyBeaverANELE-2mb-nLevmBlsZ6HI": {
    "t": 1795629216.739455,
    "streamer": "MenosTrece",
@@ -54216,7 +54192,8 @@
    "duration": 60,
    "formato": "cara arriba",
    "tiktok_req": "tt_ShyBumblingTurtleCoolStoryBro-3hQsXnme1DxqqDV4",
-   "tiktok_t": 1796838446.9114754
+   "tiktok_t": 1796838446.9114754,
+   "tiktok_status": "publicado"
   },
   "BovineTemperedSmoothieOptimizePrime-z-wsG95HvhG08B0w": {
    "t": 1796838509.9283853,
@@ -54229,6 +54206,19 @@
    "login": "carola",
    "views": 41,
    "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HomelyHeadstrongKittenANELE-eWOiiCdK9nlj3T11": {
+   "t": 1796838827.1484454,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/HomelyHeadstrongKittenANELE-eWOiiCdK9nlj3T11",
+   "login": "carola",
+   "views": 41,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
