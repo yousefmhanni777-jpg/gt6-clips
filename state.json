@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TriangularArtisticCodRalpherZ-f2VEsXsSxA0XbJAA": {
-   "t": 1795627382.8602076,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO sin dinero en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/TriangularArtisticCodRalpherZ-f2VEsXsSxA0XbJAA",
-   "login": "djmariio",
-   "views": 105,
-   "duration": 56.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "TangentialBraveFiddleheadsBabyRage-D9DGQ0MWP8uXOPUA": {
    "t": 1795627526.207111,
    "streamer": "VEGETTA777",
@@ -54417,6 +54404,18 @@
    "login": "carola",
    "views": 35,
    "duration": 30
+  },
+  "AwkwardLivelyHerbsDoritosChip-8N83v77_qEVpy53H": {
+   "t": 1796837014.1423893,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se desata con los ciclistas en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/AwkwardLivelyHerbsDoritosChip-8N83v77_qEVpy53H",
+   "login": "carola",
+   "views": 38,
+   "duration": 16.7
   }
  }
 }
