@@ -1,30 +1,5 @@
 {
  "processed": {
-  "NurturingLightTruffleFreakinStinkin-N2KeXiivdXEd1nAl": {
-   "t": 1795633700.6019566,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con la cámara de MrBeast",
-   "url": "https://www.twitch.tv/illojuan/clip/NurturingLightTruffleFreakinStinkin-N2KeXiivdXEd1nAl",
-   "login": "illojuan",
-   "views": 32,
-   "duration": 21.6,
-   "formato": "normal: sin cámara detectada"
-  },
-  "GrotesqueSpunkyGuanacoMrDestructoid-DbMSu_Sx_N-uNyGF": {
-   "t": 1795633702.8778217,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué está diciendo IlloJuan?",
-   "url": "https://www.twitch.tv/illojuan/clip/GrotesqueSpunkyGuanacoMrDestructoid-DbMSu_Sx_N-uNyGF",
-   "login": "illojuan",
-   "views": 32,
-   "duration": 60
-  },
   "HelpfulPoorMartenOpieOP-tiVYzdAPSmLx_Ecg": {
    "t": 1795634146.502785,
    "streamer": "DjMaRiiO",
@@ -54066,6 +54041,19 @@
    "login": "menostrece",
    "views": 20,
    "duration": 30
+  },
+  "GenerousClumsyMushroomDancingBanana-3Hl8igVyLHTzrvKO": {
+   "t": 1796843411.5186253,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Vegetta777 reacciona al coche más feo de GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/GenerousClumsyMushroomDancingBanana-3Hl8igVyLHTzrvKO",
+   "login": "vegetta777",
+   "views": 63,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
