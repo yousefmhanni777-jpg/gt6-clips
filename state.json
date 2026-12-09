@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EnthusiasticFairCardResidentSleeper-lIOXakesAxE1DcnG": {
-   "t": 1795643037.3451948,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Auronplay reacciona al trabajo perdido en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/EnthusiasticFairCardResidentSleeper-lIOXakesAxE1DcnG",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "GeniusExquisiteAdminSmoocherZ-lqPCK4TlBcFoB-4A": {
    "t": 1795643299.9753313,
    "streamer": "auronplay",
@@ -53838,6 +53825,31 @@
    "views": 111,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "LachrymosePiercingLegArgieB8-Y_zxxBbbgnPU18Mt": {
+   "t": 1796852774.8717504,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo reacciona al final del cap 4 de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/LachrymosePiercingLegArgieB8-Y_zxxBbbgnPU18Mt",
+   "login": "juansguarnizo",
+   "views": 109,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DiligentGlutenFreeHumanSoonerLater-jbZx03gyDuU_zFa2": {
+   "t": 1796852777.5840423,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Terminando el capítulo 4 de GTA VI 🥲 (Mañana me voy de viaje por 8 días)",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DiligentGlutenFreeHumanSoonerLater-jbZx03gyDuU_zFa2",
+   "login": "juansguarnizo",
+   "views": 109,
+   "duration": 30
   }
  }
 }
