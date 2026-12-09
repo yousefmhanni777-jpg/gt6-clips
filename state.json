@@ -1,30 +1,5 @@
 {
  "processed": {
-  "FrailUglyBarracudaMingLee-F7pQybCCc6t-rwUS": {
-   "t": 1795624293.6170347,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO se derrumba en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/FrailUglyBarracudaMingLee-F7pQybCCc6t-rwUS",
-   "login": "djmariio",
-   "views": 94,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "ColdEnticingAmazonOSsloth-wD40UoUGWjSLPfvO": {
-   "t": 1795624296.1189153,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan comparte su lesión inesperada",
-   "url": "https://www.twitch.tv/illojuan/clip/ColdEnticingAmazonOSsloth-wD40UoUGWjSLPfvO",
-   "login": "illojuan",
-   "views": 570,
-   "duration": 30
-  },
   "GorgeousYummyEggWow-uGYZm5LFl5synPZp": {
    "t": 1795624432.1270354,
    "streamer": "DjMaRiiO",
@@ -54828,7 +54803,20 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_TentativeVictoriousBasenjiKippa-K-ID3XO3pchlgKAU",
-   "tiktok_t": 1796833791.3474908
+   "tiktok_t": 1796833791.3474908,
+   "tiktok_status": "publicado"
+  },
+  "AgitatedRoundSpindleKAPOW-eaeutVNtvzB5-LVk": {
+   "t": 1796834008.6251051,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/AgitatedRoundSpindleKAPOW-eaeutVNtvzB5-LVk",
+   "login": "carola",
+   "views": 26,
+   "duration": 41.6
   }
  }
 }
