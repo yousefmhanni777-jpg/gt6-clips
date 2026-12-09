@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DreamyExcitedSnakeKlappa-2P1iJHN2d31dcL5h": {
-   "t": 1795568613.1734874,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius sin palabras...",
-   "url": "https://www.twitch.tv/rubius/clip/DreamyExcitedSnakeKlappa-2P1iJHN2d31dcL5h",
-   "login": "rubius",
-   "views": 70,
-   "duration": 30
-  },
   "IronicHeadstrongGaragePRChase-To8DC3KdqTu5GeRz": {
    "t": 1795568934.4538968,
    "streamer": "DjMaRiiO",
@@ -55919,6 +55907,19 @@
    "login": "juansguarnizo",
    "views": 94,
    "duration": 30
+  },
+  "CalmOriginalHamsterLeeroyJenkins-9R-sdgmNKbv18Suf": {
+   "t": 1796778343.852079,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CalmOriginalHamsterLeeroyJenkins-9R-sdgmNKbv18Suf",
+   "login": "juansguarnizo",
+   "views": 92,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
