@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ChillyEvilCarabeefCoolCat-qeRT9eJp1isADWr2": {
-   "t": 1795723529.0919156,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay bendice a Emily en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/ChillyEvilCarabeefCoolCat-qeRT9eJp1isADWr2",
-   "login": "auronplay",
-   "views": 9,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "ClumsyAssiduousTriangleKappaPride-DZe25Nrfqlk8AddW": {
    "t": 1795723641.3611522,
    "streamer": "IlloJuan",
@@ -51030,6 +51017,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 18.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SparklingLivelyTurtleUnSane-oJbWnyFyu4oecW6w": {
+   "t": 1796933292.7593238,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al caos del 9/12 en Madrid",
+   "url": "https://www.twitch.tv/illojuan/clip/SparklingLivelyTurtleUnSane-oJbWnyFyu4oecW6w",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
