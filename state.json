@@ -1,18 +1,5 @@
 {
  "processed": {
-  "VenomousLightPeachNotLikeThis-rQqd1HmflS_NnNP1": {
-   "t": 1795655966.666352,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "TheGrefg reacciona a un bug letal en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/VenomousLightPeachNotLikeThis-rQqd1HmflS_NnNP1",
-   "login": "thegrefg",
-   "views": 8,
-   "duration": 27.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "TubularBrightCheetahSuperVinlin-RfD0eKGpS9c4zx7d": {
    "t": 1795656101.145971,
    "streamer": "IlloJuan",
@@ -53721,6 +53708,30 @@
    "views": 120,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TrappedLaconicWalletCmonBruh-pw4_GLxJ2dXmi_cQ": {
+   "t": 1796865608.7299824,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSguarnizo habla de manzanas sin sentido",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TrappedLaconicWalletCmonBruh-pw4_GLxJ2dXmi_cQ",
+   "login": "juansguarnizo",
+   "views": 115,
+   "duration": 30
+  },
+  "RelatedCorrectClintBleedPurple-TJA5Uw2jSU6T2vo2": {
+   "t": 1796865612.1446772,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RelatedCorrectClintBleedPurple-TJA5Uw2jSU6T2vo2",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 47.2
   }
  }
 }
