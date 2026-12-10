@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SolidRudeBoarAliens-VE56_VeljeZaLreO": {
-   "t": 1795659609.503503,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "AuronPlay se pregunta qué le gusta más",
-   "url": "https://www.twitch.tv/auronplay/clip/SolidRudeBoarAliens-VE56_VeljeZaLreO",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30
-  },
-  "TriumphantLightLadiesMoreCowbell-0w7FipBsINylFywG": {
-   "t": 1795659661.6348274,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/TriumphantLightLadiesMoreCowbell-0w7FipBsINylFywG",
-   "login": "rubius",
-   "views": 65,
-   "duration": 23.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "UninterestedColorfulNewtSwiftRage-Mu9az6mVQzu9wzdt": {
    "t": 1795660078.0806317,
    "streamer": "auronplay",
@@ -53811,6 +53786,18 @@
    "views": 75,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "FrigidWiseDolphinPlanking-LdQ07AdvrqoT6C1R": {
+   "t": 1796869315.2748408,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo se desata en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FrigidWiseDolphinPlanking-LdQ07AdvrqoT6C1R",
+   "login": "juansguarnizo",
+   "views": 109,
+   "duration": 30
   }
  }
 }
