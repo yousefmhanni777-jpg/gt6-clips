@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ConfidentObliviousBaconTebowing-lKhjx4U5ZJ2Jwdxi": {
-   "t": 1795729676.8297799,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona a un momento épico en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ConfidentObliviousBaconTebowing-lKhjx4U5ZJ2Jwdxi",
-   "login": "djmariio",
-   "views": 119,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "BovineCuteAlfalfaChocolateRain-Cv4OBuY2TW5VlyZy": {
    "t": 1795730161.4133575,
    "streamer": "DjMaRiiO",
@@ -50697,6 +50684,32 @@
    "login": "cristinini",
    "views": 22,
    "duration": 47.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LivelyShyEagleRaccAttack-au_C4JGSD4kFJhM4": {
+   "t": 1796939537.7974,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Cristinini y las locuras de Lleison Dionisio",
+   "url": "https://www.twitch.tv/cristinini/clip/LivelyShyEagleRaccAttack-au_C4JGSD4kFJhM4",
+   "login": "cristinini",
+   "views": 22,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GorgeousCautiousTaroBibleThump-YAB7z80GyvDzxF5J": {
+   "t": 1796939566.2210639,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Cristinini en fuga: ¡la policía no lo suelta!",
+   "url": "https://www.twitch.tv/cristinini/clip/GorgeousCautiousTaroBibleThump-YAB7z80GyvDzxF5J",
+   "login": "cristinini",
+   "views": 22,
+   "duration": 16.3,
    "formato": "normal: sin cámara detectada"
   }
  }
