@@ -1,43 +1,5 @@
 {
  "processed": {
-  "AwkwardBloodyBorkArsonNoSexy-Zg_sSUk38WFXjCAt": {
-   "t": 1795710591.9585083,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "DjMaRiiO reacciona a GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/AwkwardBloodyBorkArsonNoSexy-Zg_sSUk38WFXjCAt",
-   "login": "djmariio",
-   "views": 137,
-   "duration": 30
-  },
-  "IntelligentLachrymoseWoodpecker4Head-X1dyQXsG0Ed3L65Y": {
-   "t": 1795710626.7229352,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "curiosidad",
-   "hook": "VEGETTA777 descubre un detalle oculto en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/IntelligentLachrymoseWoodpecker4Head-X1dyQXsG0Ed3L65Y",
-   "login": "vegetta777",
-   "views": 138,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "ObedientZanyMosquitoNononoCat-fv9PoMvZcNh1VVHj": {
-   "t": 1795710658.544268,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO se queda sin gasolina en GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/ObedientZanyMosquitoNononoCat-fv9PoMvZcNh1VVHj",
-   "login": "djmariio",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TawdryAttractiveJellyfishKlappa-7rsKQlEtrcznJ2e-": {
    "t": 1795710811.2115014,
    "streamer": "DjMaRiiO",
@@ -52683,6 +52645,45 @@
    "login": "vegetta777",
    "views": 83,
    "duration": 30,
+   "formato": "cara arriba"
+  },
+  "KathishSmoggyGoldfishWTRuck-7qMb4wqJhyyv6n_O": {
+   "t": 1796920370.5173433,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Vegetta777 se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/KathishSmoggyGoldfishWTRuck-7qMb4wqJhyyv6n_O",
+   "login": "vegetta777",
+   "views": 83,
+   "duration": 60,
+   "formato": "cara arriba"
+  },
+  "LazyDarlingGrassPMSTwin-AUzJuvgXVc8G_Z8I": {
+   "t": 1796920413.8263707,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "VEGETTA777 y el gran final de GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/LazyDarlingGrassPMSTwin-AUzJuvgXVc8G_Z8I",
+   "login": "vegetta777",
+   "views": 83,
+   "duration": 50,
+   "formato": "cara arriba"
+  },
+  "ExquisiteAbstemiousCatCurseLit-Fd_7ALnrQtq9JVba": {
+   "t": 1796920458.4721754,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "VEGETTA777 y el abrazo épico en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/ExquisiteAbstemiousCatCurseLit-Fd_7ALnrQtq9JVba",
+   "login": "vegetta777",
+   "views": 83,
+   "duration": 49.9,
    "formato": "cara arriba"
   }
  }
