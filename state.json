@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AgileFairPorpoiseRickroll-CgpTXtohjVYRnOcF": {
-   "t": 1795658751.4896023,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "TheGrefg se queja de su saldo en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/AgileFairPorpoiseRickroll-CgpTXtohjVYRnOcF",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 36.2
-  },
   "CheerfulAggressivePidgeonBleedPurple-FthSCHZtIzkWCF10": {
    "t": 1795658882.5778472,
    "streamer": "TheGrefg",
@@ -53807,6 +53795,19 @@
    "hook": "AriGameplays se vuelve loco cuando la policía aparece",
    "url": "https://www.twitch.tv/arigameplays/clip/ArtsySilkyLegPMSTwin-7a1FWecrUqzhbPON",
    "login": "arigameplays",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConsiderateFantasticWaterWutFace-OzSNqegzcD-wevse": {
+   "t": 1796868406.4522133,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ConsiderateFantasticWaterWutFace-OzSNqegzcD-wevse",
+   "login": "juansguarnizo",
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
