@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ObeseBillowingClipsdadNerfBlueBlaster-Fgz3NkoPY8mTRfCU": {
-   "t": 1795662401.368406,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "AuronPlay y el 'culo' que rompe la amistad",
-   "url": "https://www.twitch.tv/auronplay/clip/ObeseBillowingClipsdadNerfBlueBlaster-Fgz3NkoPY8mTRfCU",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 30
-  },
   "PopularClumsyFloofDendiFace-3vGHVSPu6LVx56iu": {
    "t": 1795662754.2505443,
    "streamer": "auronplay",
@@ -53808,6 +53796,19 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/CleverAliveWaterDerp-l5b1lUvVzq7-phHU",
    "login": "juansguarnizo",
    "views": 101,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StrangeCourageousSalmonTTours-dmaNZ9CBvOXgteTd": {
+   "t": 1796872164.9384155,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo termina GTA VI y se vuelve loco",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/StrangeCourageousSalmonTTours-dmaNZ9CBvOXgteTd",
+   "login": "juansguarnizo",
+   "views": 102,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
