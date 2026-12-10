@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CheerfulAggressivePidgeonBleedPurple-FthSCHZtIzkWCF10": {
-   "t": 1795658882.5778472,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "TheGrefg se ríe con la ambulancia al revés",
-   "url": "https://www.twitch.tv/thegrefg/clip/CheerfulAggressivePidgeonBleedPurple-FthSCHZtIzkWCF10",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 14.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "AbstemiousWimpyReubenWoofer-qqwiT2USCuCE4n9H": {
    "t": 1795659198.675347,
    "streamer": "IlloJuan",
@@ -53809,6 +53796,44 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/ConsiderateFantasticWaterWutFace-OzSNqegzcD-wevse",
    "login": "juansguarnizo",
    "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnthusiasticImpartialHedgehogKreygasm-49J1mftyCWvbXR76": {
+   "t": 1796868512.8052921,
+   "streamer": "AriGameplays",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este clip?",
+   "url": "https://www.twitch.tv/arigameplays/clip/EnthusiasticImpartialHedgehogKreygasm-49J1mftyCWvbXR76",
+   "login": "arigameplays",
+   "views": 75,
+   "duration": 60
+  },
+  "AbstruseApatheticBeanPipeHype-oyezLx_j6rM7js7u": {
+   "t": 1796868540.715652,
+   "streamer": "AriGameplays",
+   "status": "enviado",
+   "score": 5,
+   "cat": "curiosidad",
+   "hook": "AriGameplays descubre algo inesperado",
+   "url": "https://www.twitch.tv/arigameplays/clip/AbstruseApatheticBeanPipeHype-oyezLx_j6rM7js7u",
+   "login": "arigameplays",
+   "views": 75,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DelightfulSpikyDogThunBeast-fK5El-Ic2LnkwIix": {
+   "t": 1796868568.5781956,
+   "streamer": "AriGameplays",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "AriGameplays se pierde en GTA 6",
+   "url": "https://www.twitch.tv/arigameplays/clip/DelightfulSpikyDogThunBeast-fK5El-Ic2LnkwIix",
+   "login": "arigameplays",
+   "views": 75,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
