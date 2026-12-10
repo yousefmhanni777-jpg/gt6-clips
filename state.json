@@ -1,17 +1,5 @@
 {
  "processed": {
-  "WrongResourcefulGooseKappaPride-OpwW3j_kl4_hFvXo": {
-   "t": 1795656419.4644637,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "clip",
-   "url": "https://www.twitch.tv/auronplay/clip/WrongResourcefulGooseKappaPride-OpwW3j_kl4_hFvXo",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 22.2
-  },
   "TriumphantSmilingAdminBCWarrior-OWnzyQs3a4d9BvaJ": {
    "t": 1795656586.3724442,
    "streamer": "Rubius",
@@ -53744,6 +53732,19 @@
    "login": "juansguarnizo",
    "views": 4,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SpicyCaringCheetahTheTarFu-7fOBQDta0uYAsYIc": {
+   "t": 1796866225.1347225,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo cierra el capítulo 4 de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SpicyCaringCheetahTheTarFu-7fOBQDta0uYAsYIc",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
