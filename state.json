@@ -1,29 +1,5 @@
 {
  "processed": {
-  "IcyMistyJamTriHard-iSxsHVIFUQ-2RYY9": {
-   "t": 1795656907.8234913,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg se descontrola en vivo",
-   "url": "https://www.twitch.tv/thegrefg/clip/IcyMistyJamTriHard-iSxsHVIFUQ-2RYY9",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 47.7
-  },
-  "WildGrotesquePicklesDoritosChip-AugpOL2GtwugIgA-": {
-   "t": 1795656911.0336132,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "TheGrefg se vuelve loco con la ducha de Lucía",
-   "url": "https://www.twitch.tv/thegrefg/clip/WildGrotesquePicklesDoritosChip-AugpOL2GtwugIgA-",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 60
-  },
   "QuaintNastyOryxCorgiDerp-DWisxXjqmnQcfqXP": {
    "t": 1795657339.8104439,
    "streamer": "TheGrefg",
@@ -53757,6 +53733,18 @@
    "login": "juansguarnizo",
    "views": 114,
    "duration": 30
+  },
+  "InnocentSleepyGoldfishPogChamp-jfjVtOBAPP4e2gOO": {
+   "t": 1796866545.2827778,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona al caos de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/InnocentSleepyGoldfishPogChamp-jfjVtOBAPP4e2gOO",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 58.1
   }
  }
 }
