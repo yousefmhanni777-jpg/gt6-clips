@@ -1,43 +1,5 @@
 {
  "processed": {
-  "CogentSolidGooseYouDontSay-kMieZp2vmuC0cFd6": {
-   "t": 1795711629.389011,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "VEGETTA777 reacciona a GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/CogentSolidGooseYouDontSay-kMieZp2vmuC0cFd6",
-   "login": "vegetta777",
-   "views": 157,
-   "duration": 30
-  },
-  "EndearingProudPlumberWoofer-ufDay-WR1TWkuyes": {
-   "t": 1795711693.4213219,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "IlloJuan se queda sin ventana en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/EndearingProudPlumberWoofer-ufDay-WR1TWkuyes",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ElatedFriendlyFlamingoPeanutButterJellyTime-YSjnvyhg77HctEL6": {
-   "t": 1795711719.2359037,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "¡Vegetta777 se vuelve loco en GTA 6!",
-   "url": "https://www.twitch.tv/vegetta777/clip/ElatedFriendlyFlamingoPeanutButterJellyTime-YSjnvyhg77HctEL6",
-   "login": "vegetta777",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "TenaciousCarefulGoatANELE-EIF5TvJhi8VC82B2": {
    "t": 1795711821.3678386,
    "streamer": "VEGETTA777",
@@ -52524,6 +52486,32 @@
    "login": "vegetta777",
    "views": 70,
    "duration": 30,
+   "formato": "cara arriba"
+  },
+  "SpeedySavoryHerdTBTacoRight-gJkENj4VacqcHwsp": {
+   "t": 1796921353.4119058,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Vegetta777 revela lo divertido de las misiones secundarias",
+   "url": "https://www.twitch.tv/vegetta777/clip/SpeedySavoryHerdTBTacoRight-gJkENj4VacqcHwsp",
+   "login": "vegetta777",
+   "views": 68,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "AmericanBitterVanillaDancingBaby-iNzGToB-Md5Gg5UZ": {
+   "t": 1796921380.6324034,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Vegetta777 reacciona al gran final de GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/AmericanBitterVanillaDancingBaby-iNzGToB-Md5Gg5UZ",
+   "login": "vegetta777",
+   "views": 68,
+   "duration": 40,
    "formato": "cara arriba"
   }
  }
