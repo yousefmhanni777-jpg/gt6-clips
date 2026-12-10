@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FragileThirstyArmadilloBloodTrail-lS3JWeyIy7RyI6lZ": {
-   "t": 1795710081.7967417,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se sorprende con una tortuga gigante",
-   "url": "https://www.twitch.tv/illojuan/clip/FragileThirstyArmadilloBloodTrail-lS3JWeyIy7RyI6lZ",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 33.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "FitBraveToothAliens-YRjL2AXSbkigPxkX": {
    "t": 1795710136.1493464,
    "streamer": "IlloJuan",
@@ -52698,6 +52685,18 @@
    "views": 73,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "SpicyPoisedCardVoteYea-qChQvtELaQMwkReR": {
+   "t": 1796919728.8514624,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "VEGETTA777 se vuelve confuso en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/SpicyPoisedCardVoteYea-qChQvtELaQMwkReR",
+   "login": "vegetta777",
+   "views": 76,
+   "duration": 30
   }
  }
 }
