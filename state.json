@@ -1,17 +1,5 @@
 {
  "processed": {
-  "QuaintNastyOryxCorgiDerp-DWisxXjqmnQcfqXP": {
-   "t": 1795657339.8104439,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "TheGrefg se pierde en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/QuaintNastyOryxCorgiDerp-DWisxXjqmnQcfqXP",
-   "login": "thegrefg",
-   "views": 95,
-   "duration": 59.9
-  },
   "FantasticFriendlyPotatoNotATK-26SvlX-_Q0qIr0M6": {
    "t": 1795657548.8056862,
    "streamer": "TheGrefg",
@@ -53758,6 +53746,44 @@
    "views": 80,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TransparentNiceRuffNotLikeThis-1N-5yHJSJSP7v_hx": {
+   "t": 1796867059.2372682,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona al capítulo 4 de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TransparentNiceRuffNotLikeThis-1N-5yHJSJSP7v_hx",
+   "login": "juansguarnizo",
+   "views": 114,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmallImpossibleSquirrelNomNom-91Yz4la3iY9QHbbJ": {
+   "t": 1796867105.0372033,
+   "streamer": "AriGameplays",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "AriGameplays se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/arigameplays/clip/SmallImpossibleSquirrelNomNom-91Yz4la3iY9QHbbJ",
+   "login": "arigameplays",
+   "views": 77,
+   "duration": 46.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BombasticBeautifulQueleaRuleFive-qhTE6jCB7jrkwzYV": {
+   "t": 1796867107.5839453,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en este stream?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BombasticBeautifulQueleaRuleFive-qhTE6jCB7jrkwzYV",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 35.5
   }
  }
 }
