@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FurryHedonisticKimchiKappa-7EmZO_xnMedEhO95": {
-   "t": 1795711362.4166129,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO reacciona a NPCs de GTA VI",
-   "url": "https://www.twitch.tv/djmariio/clip/FurryHedonisticKimchiKappa-7EmZO_xnMedEhO95",
-   "login": "djmariio",
-   "views": 147,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "FaintAbnegateTomatoKlappa-d3Cw6OsCxZ5OOAJ0": {
    "t": 1795711390.9237697,
    "streamer": "DjMaRiiO",
@@ -52585,7 +52572,21 @@
    "duration": 30,
    "formato": "cara arriba",
    "tiktok_req": "tt_FrigidOptimisticRaccoonKappaPride-PmKZjiQEdmvEyKCB",
-   "tiktok_t": 1796920789.61451
+   "tiktok_t": 1796920789.61451,
+   "tiktok_status": "publicado"
+  },
+  "SpookyDifferentPistachioSquadGoals-hAGAIOUpqk3Eezz5": {
+   "t": 1796921021.138333,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Vegetta777 reacciona al final épico de GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/SpookyDifferentPistachioSquadGoals-hAGAIOUpqk3Eezz5",
+   "login": "vegetta777",
+   "views": 70,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
