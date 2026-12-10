@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ScrumptiousCooperativeChoughKAPOW-37lpS0n9J1BccCPL": {
-   "t": 1795664017.9401636,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "TheGrefg revela cómo subir sin explosivos",
-   "url": "https://www.twitch.tv/thegrefg/clip/ScrumptiousCooperativeChoughKAPOW-37lpS0n9J1BccCPL",
-   "login": "thegrefg",
-   "views": 136,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "CleanAttractiveMeatloafStoneLightning-2Iwj25EtWBpds8AO": {
    "t": 1795664396.2044685,
    "streamer": "TheGrefg",
@@ -53820,6 +53807,18 @@
    "login": "auronplay",
    "views": 2,
    "duration": 30
+  },
+  "SleepyDiligentOkapiStrawBeary-k7ufh1cTTibWTiyd": {
+   "t": 1796873677.5422845,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Terminando el capítulo 4 de GTA VI 🥲 (Mañana me voy de viaje por 8 días)",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SleepyDiligentOkapiStrawBeary-k7ufh1cTTibWTiyd",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 29.9
   }
  }
 }
