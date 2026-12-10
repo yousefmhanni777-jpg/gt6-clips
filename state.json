@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TangibleColdbloodedThymeItsBoshyTime-olstvHfBWtFXaPR3": {
-   "t": 1795663359.8636088,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/TangibleColdbloodedThymeItsBoshyTime-olstvHfBWtFXaPR3",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 46.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "AltruisticBumblingWombatFUNgineer-FBx6sRscKvalHecQ": {
    "t": 1795663588.5938914,
    "streamer": "IlloJuan",
@@ -53821,6 +53808,31 @@
    "login": "juansguarnizo",
    "views": 101,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AntsyInquisitivePineappleJonCarnage-Gb5IbIstUFGKwYPk": {
+   "t": 1796873013.6353805,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AntsyInquisitivePineappleJonCarnage-Gb5IbIstUFGKwYPk",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30
+  },
+  "PowerfulBillowingSushiGingerPower-YYoRQBKnYjzUSD7n": {
+   "t": 1796873055.9357903,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo se enfada con GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PowerfulBillowingSushiGingerPower-YYoRQBKnYjzUSD7n",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
