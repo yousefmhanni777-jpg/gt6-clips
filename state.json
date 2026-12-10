@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ShinyFunnyPotFunRun-HrPEuSi9ZR1r8nVC": {
-   "t": 1795652829.5926468,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al beso de Lucia y Jason",
-   "url": "https://www.twitch.tv/djmariio/clip/ShinyFunnyPotFunRun-HrPEuSi9ZR1r8nVC",
-   "login": "djmariio",
-   "views": 94,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "BlueCrepuscularDogDogFace-cHMx2I2QTEr1se-0": {
    "t": 1795653077.6116781,
    "streamer": "DjMaRiiO",
@@ -53745,6 +53732,19 @@
    "login": "juansguarnizo",
    "views": 115,
    "duration": 59.9
+  },
+  "BrightSuaveGoatDoubleRainbow-agBLgG9jEAlPoSRI": {
+   "t": 1796862486.7074857,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo termina GTA VI y su charla de vino",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BrightSuaveGoatDoubleRainbow-agBLgG9jEAlPoSRI",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
