@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SuspiciousWrongEggplantSeemsGood-4ppNEWdynThnP47l": {
-   "t": 1795740643.9079304,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "TheGrefg se vuelve loco con el coche encautado",
-   "url": "https://www.twitch.tv/thegrefg/clip/SuspiciousWrongEggplantSeemsGood-4ppNEWdynThnP47l",
-   "login": "thegrefg",
-   "views": 51,
-   "duration": 34.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "FriendlyExuberantSalmonFUNgineer-WJEPiOD1oEfZ6BKH": {
    "t": 1795740689.023617,
    "streamer": "Rubius",
@@ -50154,6 +50141,19 @@
    "duration": 31.2,
    "lang": "en",
    "title": "WTF...Car Went Flying"
+  },
+  "ThirstySecretiveGnatOSfrog-WoZojsg-WAcF_6wr": {
+   "t": 1796950304.207448,
+   "streamer": "MatiSaker",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "MatiSaker reacciona a un momento inesperado en GTA 6",
+   "url": "https://www.twitch.tv/matisaker/clip/ThirstySecretiveGnatOSfrog-WoZojsg-WAcF_6wr",
+   "login": "matisaker",
+   "views": 40,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
