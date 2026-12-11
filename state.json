@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CreativeInquisitiveJamShazBotstix-WfZAPqce9ZNcqFmO": {
-   "t": 1795745508.533318,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Rubius busca a Jason y su frase polémica",
-   "url": "https://www.twitch.tv/rubius/clip/CreativeInquisitiveJamShazBotstix-WfZAPqce9ZNcqFmO",
-   "login": "rubius",
-   "views": 26,
-   "duration": 28.8
-  },
   "TangentialTangentialDogeSMOrc-3NVsTcVnDKA-Y1A-": {
    "t": 1795745548.406802,
    "streamer": "IlloJuan",
@@ -49915,6 +49903,19 @@
    "views": 2,
    "duration": 16.8,
    "formato": "cara arriba"
+  },
+  "CulturedAggressiveNikudonMoreCowbell-jjdlZQBrhyoN1_cs": {
+   "t": 1796955185.0051348,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡IlloJuan grita por Lucía en vivo!",
+   "url": "https://www.twitch.tv/illojuan/clip/CulturedAggressiveNikudonMoreCowbell-jjdlZQBrhyoN1_cs",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 18.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
