@@ -1,17 +1,5 @@
 {
  "processed": {
-  "EvilResourcefulCheeseYouDontSay-djbjAqAj6Pv3QBWd": {
-   "t": 1795794679.09585,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "AuronPlay suelta insultos al leer el chat",
-   "url": "https://www.twitch.tv/auronplay/clip/EvilResourcefulCheeseYouDontSay-djbjAqAj6Pv3QBWd",
-   "login": "auronplay",
-   "views": 3,
-   "duration": 30
-  },
   "AnimatedNaiveCucumberPhilosoraptor-JHvI0EcuDuoo9_Q4": {
    "t": 1795794784.6554904,
    "streamer": "DjMaRiiO",
@@ -48826,7 +48814,8 @@
    "duration": 56.8,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_TawdrySourMangoPJSalt-Q1hs0TgG9WuJfjps",
-   "tiktok_t": 1797004179.413623
+   "tiktok_t": 1797004179.413623,
+   "tiktok_status": "publicado"
   }
  }
 }
