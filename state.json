@@ -1,32 +1,5 @@
 {
  "processed": {
-  "HumbleTransparentMouseNotLikeThis-a5cxrGBzkJ1QB-hT": {
-   "t": 1795754677.181437,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "TheGrefg te muestra cómo repetir la misión del diablo",
-   "url": "https://www.twitch.tv/thegrefg/clip/HumbleTransparentMouseNotLikeThis-a5cxrGBzkJ1QB-hT",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LittleInexpensivePepperoniCoolCat-bEmO4dPQlMkUuxbY": {
-   "t": 1795754679.4912112,
-   "streamer": "bratishkinOFF",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Streamer ruso se mete en un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/bratishkinoff/clip/LittleInexpensivePepperoniCoolCat-bEmO4dPQlMkUuxbY",
-   "login": "bratishkinoff",
-   "views": 5095,
-   "duration": 20.7,
-   "lang": "ru",
-   "title": "вова багоюзер"
-  },
   "TenaciousDullFlyFloof-9WBn2A379sD7KF17": {
    "t": 1795755123.0960083,
    "streamer": "auronplay",
@@ -49414,6 +49387,20 @@
    "views": 4,
    "duration": 18.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "LittleInexpensivePepperoniCoolCat-bEmO4dPQlMkUuxbY": {
+   "t": 1796964305.8846428,
+   "streamer": "bratishkinOFF",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Streamer ruso se mete en el coche y se vuelve gracioso",
+   "url": "https://www.twitch.tv/bratishkinoff/clip/LittleInexpensivePepperoniCoolCat-bEmO4dPQlMkUuxbY",
+   "login": "bratishkinoff",
+   "views": 18914,
+   "duration": 20.7,
+   "lang": "ru",
+   "title": "вова багоюзер"
   }
  }
 }
