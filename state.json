@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AntsyBetterWombatAliens-66D6oggebRimgz8A": {
-   "t": 1795737687.812767,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve ilegítimo en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/AntsyBetterWombatAliens-66D6oggebRimgz8A",
-   "login": "rubius",
-   "views": 4,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "SillyStrangePineappleRuleFive-r92FMnSmHCdmJIu9": {
    "t": 1795737964.9401197,
    "streamer": "Rubius",
@@ -50305,6 +50292,20 @@
    "views": 21,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "FamousDreamyNeanderthalPipeHype-jVLv111kuj1Rqy52": {
+   "t": 1796947392.9216626,
+   "streamer": "Juicy_Tao",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Juicy_Tao ve un coche volar en GTA 6",
+   "url": "https://www.twitch.tv/juicy_tao/clip/FamousDreamyNeanderthalPipeHype-jVLv111kuj1Rqy52",
+   "login": "juicy_tao",
+   "views": 164,
+   "duration": 31.2,
+   "lang": "en",
+   "title": "WTF...Car Went Flying"
   }
  }
 }
