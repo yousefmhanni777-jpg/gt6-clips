@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HappyDelightfulWrenDatSheffy-rXOj9NuwC7OQRWsM": {
-   "t": 1795794450.3587847,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "DjMaRiiO reacciona al trato inesperado",
-   "url": "https://www.twitch.tv/djmariio/clip/HappyDelightfulWrenDatSheffy-rXOj9NuwC7OQRWsM",
-   "login": "djmariio",
-   "views": 102,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "EvilResourcefulCheeseYouDontSay-djbjAqAj6Pv3QBWd": {
    "t": 1795794679.09585,
    "streamer": "auronplay",
@@ -48825,6 +48812,21 @@
    "views": 23,
    "duration": 46.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "TawdrySourMangoPJSalt-Q1hs0TgG9WuJfjps": {
+   "t": 1797004183.886116,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "MenosTrece y las locas palmeras en GTA VI",
+   "url": "https://www.twitch.tv/menostrece/clip/TawdrySourMangoPJSalt-Q1hs0TgG9WuJfjps",
+   "login": "menostrece",
+   "views": 29,
+   "duration": 56.8,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_TawdrySourMangoPJSalt-Q1hs0TgG9WuJfjps",
+   "tiktok_t": 1797004179.413623
   }
  }
 }
