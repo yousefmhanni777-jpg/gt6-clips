@@ -1,17 +1,5 @@
 {
  "processed": {
-  "NurturingObedientDragonflySoBayed-hoKKvKmNDtfTmbYf": {
-   "t": 1795907953.0233006,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": ".",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/NurturingObedientDragonflySoBayed-hoKKvKmNDtfTmbYf",
-   "login": "juansguarnizo",
-   "views": 127,
-   "duration": 30
-  },
   "WanderingPrettiestLobsterTF2John-Lf90L0lylMHq-xmD": {
    "t": 1795908187.3637757,
    "streamer": "Cristinini",
@@ -41604,6 +41592,19 @@
    "login": "roier",
    "views": 50,
    "duration": 48.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TangentialCallousAubergineM4xHeh-Itbb8RRrzwy_Lefg": {
+   "t": 1797117696.183743,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con su charla absurda",
+   "url": "https://www.twitch.tv/roier/clip/TangentialCallousAubergineM4xHeh-Itbb8RRrzwy_Lefg",
+   "login": "roier",
+   "views": 51,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
