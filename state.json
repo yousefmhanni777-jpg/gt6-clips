@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HelpfulHomelyGoshawkNerfRedBlaster-Ka05o0W3J_c4xs65": {
-   "t": 1795909408.2145846,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se vuelve loco en 12h de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/HelpfulHomelyGoshawkNerfRedBlaster-Ka05o0W3J_c4xs65",
-   "login": "juansguarnizo",
-   "views": 131,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SteamyObeseYamDeIlluminati-aI2tL3s-7ufu-2-t": {
-   "t": 1795909410.8194559,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "JuanSGuarnizo: ¡Mira esto!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/SteamyObeseYamDeIlluminati-aI2tL3s-7ufu-2-t",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 60
-  },
   "FineRacyWolverineBatChest-ICeKjCU2nl4LZK26": {
    "t": 1795909516.2823415,
    "streamer": "juansguarnizo",
@@ -41568,6 +41543,19 @@
    "login": "roier",
    "views": 56,
    "duration": 29.9
+  },
+  "BillowingCorrectAniseAllenHuhu-omCCL05ez1wDFLgF": {
+   "t": 1797119114.6495423,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Roier se vuelve loco con los bugs de GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/BillowingCorrectAniseAllenHuhu-omCCL05ez1wDFLgF",
+   "login": "roier",
+   "views": 59,
+   "duration": 32,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
