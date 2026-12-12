@@ -1,18 +1,5 @@
 {
  "processed": {
-  "WanderingPrettiestLobsterTF2John-Lf90L0lylMHq-xmD": {
-   "t": 1795908187.3637757,
-   "streamer": "Cristinini",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Cristinini cae con patinete, ¡no te lo pierdas!",
-   "url": "https://www.twitch.tv/cristinini/clip/WanderingPrettiestLobsterTF2John-Lf90L0lylMHq-xmD",
-   "login": "cristinini",
-   "views": 31,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "HardCovertHorseradishTriHard-YpMrwPQXRzc8RoRS": {
    "t": 1795908519.7189717,
    "streamer": "juansguarnizo",
@@ -41604,6 +41591,19 @@
    "url": "https://www.twitch.tv/roier/clip/TangentialCallousAubergineM4xHeh-Itbb8RRrzwy_Lefg",
    "login": "roier",
    "views": 51,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BashfulAwkwardGerbilTinyFace-3WKRPGrGUlGk9StW": {
+   "t": 1797117830.2031589,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se cree pez vela, ¡no lo podrás creer!",
+   "url": "https://www.twitch.tv/roier/clip/BashfulAwkwardGerbilTinyFace-3WKRPGrGUlGk9StW",
+   "login": "roier",
+   "views": 52,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
