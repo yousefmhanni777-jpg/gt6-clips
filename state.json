@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TenuousMuddyYakinikuDancingBanana-gHZdBj67b8rbEUzb": {
-   "t": 1795835141.7529132,
-   "streamer": "jennsanli",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Jennsanli se despide en medio de GTA 6",
-   "url": "https://www.twitch.tv/jennsanli/clip/TenuousMuddyYakinikuDancingBanana-gHZdBj67b8rbEUzb",
-   "login": "jennsanli",
-   "views": 5,
-   "duration": 30
-  },
   "StylishTriangularPoultryPunchTrees-uGtN_oNrr6EdtRmo": {
    "t": 1795835651.6522157,
    "streamer": "jennsanli",
@@ -45023,6 +45011,19 @@
    "login": "staryuuki",
    "views": 51,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DarlingBreakablePidgeonCorgiDerp-qx9QzN6cdElQVXiy": {
+   "t": 1797044906.1642032,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve estilista en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/DarlingBreakablePidgeonCorgiDerp-qx9QzN6cdElQVXiy",
+   "login": "staryuuki",
+   "views": 52,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
