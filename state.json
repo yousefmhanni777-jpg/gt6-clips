@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FineRacyWolverineBatChest-ICeKjCU2nl4LZK26": {
-   "t": 1795909516.2823415,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con este clip? 🤔",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/FineRacyWolverineBatChest-ICeKjCU2nl4LZK26",
-   "login": "juansguarnizo",
-   "views": 134,
-   "duration": 60
-  },
   "PuzzledTsunderePoultryPeanutButterJellyTime-R99U2f6F-i1Al0d5": {
    "t": 1795909744.537359,
    "streamer": "juansguarnizo",
@@ -41555,6 +41543,19 @@
    "login": "roier",
    "views": 59,
    "duration": 32,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WittyNicePizzaFloof-zuK44V7N24UGZug7": {
+   "t": 1797119261.6509745,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco con el \"poder de las tazas\"",
+   "url": "https://www.twitch.tv/roier/clip/WittyNicePizzaFloof-zuK44V7N24UGZug7",
+   "login": "roier",
+   "views": 59,
+   "duration": 35.8,
    "formato": "normal: sin cámara detectada"
   }
  }
