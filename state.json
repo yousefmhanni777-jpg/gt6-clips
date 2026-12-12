@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SpicyCrowdedSproutSwiftRage-VGPuWsoG6MRL8df1": {
-   "t": 1795837337.0931983,
-   "streamer": "MichaelQuesadaPCMaster",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "MichaelQuesadaPCMaster: ¡ERA REAL HIJOS DE SU MADRE!",
-   "url": "https://www.twitch.tv/michaelquesadapcmaster/clip/SpicyCrowdedSproutSwiftRage-VGPuWsoG6MRL8df1",
-   "login": "michaelquesadapcmaster",
-   "views": 6,
-   "duration": 45.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "TsundereLongMomHeyGuys-8Hx-I-txCmoOTWj_": {
    "t": 1795837601.3417697,
    "streamer": "Staryuuki",
@@ -44925,6 +44912,31 @@
    "views": 54,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "BoringSuperDoveGrammarKing-J6UtDv2MKmdE7yLZ": {
+   "t": 1797047062.1660414,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki sufre un tremendo accidente en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/BoringSuperDoveGrammarKing-J6UtDv2MKmdE7yLZ",
+   "login": "staryuuki",
+   "views": 57,
+   "duration": 45.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AnnoyingNimbleSkunkBatChest--05uhXcgrXjLG_D5": {
+   "t": 1797047064.7682629,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco con el accidente",
+   "url": "https://www.twitch.tv/staryuuki/clip/AnnoyingNimbleSkunkBatChest--05uhXcgrXjLG_D5",
+   "login": "staryuuki",
+   "views": 57,
+   "duration": 59.9
   }
  }
 }
