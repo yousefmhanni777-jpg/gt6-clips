@@ -1,17 +1,5 @@
 {
  "processed": {
-  "HardCovertHorseradishTriHard-YpMrwPQXRzc8RoRS": {
-   "t": 1795908519.7189717,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo se descontrola en GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/HardCovertHorseradishTriHard-YpMrwPQXRzc8RoRS",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 60
-  },
   "ArborealOnerousWaspHassanChop-6OL6QdKvUwudva6M": {
    "t": 1795908725.9615464,
    "streamer": "TheGrefg",
@@ -41631,6 +41619,19 @@
    "login": "roier",
    "views": 53,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PatientPoisedPastaUWot-U52gpPmXmmLWF1Uz": {
+   "t": 1797118235.128167,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/PatientPoisedPastaUWot-U52gpPmXmmLWF1Uz",
+   "login": "roier",
+   "views": 55,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
