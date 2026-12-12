@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SuaveGorgeousEggJebaited-4homdPy4kfOST1gV": {
-   "t": 1795828877.344853,
-   "streamer": "stephaniemx_",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Stephaniemx_ se vuelve loco con su ombligo",
-   "url": "https://www.twitch.tv/stephaniemx_/clip/SuaveGorgeousEggJebaited-4homdPy4kfOST1gV",
-   "login": "stephaniemx_",
-   "views": 47,
-   "duration": 50.4,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PatientDifferentFungusDendiFace-Zw2iO2l20JVlPHg3": {
-   "t": 1795828882.4363492,
-   "streamer": "Mictia00",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Mictia00 reacciona a GTA VI en vivo",
-   "url": "https://www.twitch.tv/mictia00/clip/PatientDifferentFungusDendiFace-Zw2iO2l20JVlPHg3",
-   "login": "mictia00",
-   "views": 36,
-   "duration": 60
-  },
   "EntertainingPopularMinkFunRun-GKi1vfa8zrI91Bhk": {
    "t": 1795829648.3209388,
    "streamer": "auronplay",
@@ -45313,6 +45288,18 @@
    "views": 22,
    "duration": 47.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "RockyTransparentAnteaterFreakinStinkin-B6SUc2qLIBTI17ME": {
+   "t": 1797038505.5208542,
+   "streamer": "rivers_gg",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Rivers_gg sin nada interesante",
+   "url": "https://www.twitch.tv/rivers_gg/clip/RockyTransparentAnteaterFreakinStinkin-B6SUc2qLIBTI17ME",
+   "login": "rivers_gg",
+   "views": 4,
+   "duration": 30
   }
  }
 }
