@@ -1,17 +1,5 @@
 {
  "processed": {
-  "IronicCarelessStorkLitty-0yYtNwempC38DUKv": {
-   "t": 1795901917.1406147,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/IronicCarelessStorkLitty-0yYtNwempC38DUKv",
-   "login": "rubius",
-   "views": 3,
-   "duration": 51
-  },
   "ApatheticFunWatermelonTooSpicy-ahXVuwBWyS3vBBKm": {
    "t": 1795902021.7375295,
    "streamer": "juansguarnizo",
@@ -42101,6 +42089,19 @@
    "duration": 29.2,
    "lang": "en",
    "title": "Lucia Drove A Broken Chit Car"
+  },
+  "ExcitedCulturedCobraChefFrank-maaR4xXIzQW3peP0": {
+   "t": 1797111641.5925524,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Mictia00 se vuelve loco en GTA 6: ¡momento épico!",
+   "url": "https://www.twitch.tv/mictia00/clip/ExcitedCulturedCobraChefFrank-maaR4xXIzQW3peP0",
+   "login": "mictia00",
+   "views": 23,
+   "duration": 42.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
