@@ -1,41 +1,5 @@
 {
  "processed": {
-  "ElegantFitEyeballVoteYea-jPJhQSdcRkEhlxaK": {
-   "t": 1795883551.2559404,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "DjMaRiiO sin nada épico que mostrar",
-   "url": "https://www.twitch.tv/djmariio/clip/ElegantFitEyeballVoteYea-jPJhQSdcRkEhlxaK",
-   "login": "djmariio",
-   "views": 93,
-   "duration": 30
-  },
-  "CorrectDifferentSquirrelNotLikeThis-poYzoU43Sjdf3E71": {
-   "t": 1795883553.564176,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "VEGETTA777 habla sin parar en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/CorrectDifferentSquirrelNotLikeThis-poYzoU43Sjdf3E71",
-   "login": "vegetta777",
-   "views": 123,
-   "duration": 30
-  },
-  "SarcasticFreezingNikudonMcaT-AXbjc2aNW14XgLBC": {
-   "t": 1795883556.5811307,
-   "streamer": "VEGETTA777",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Vegetta777 busca el coche perdido en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/SarcasticFreezingNikudonMcaT-AXbjc2aNW14XgLBC",
-   "login": "vegetta777",
-   "views": 123,
-   "duration": 30
-  },
   "HardLightWombatKappaClaus-mHxGb3h-WuwMjpK9": {
    "t": 1795883695.0426087,
    "streamer": "DjMaRiiO",
@@ -44123,6 +44087,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "GrossUglyCucumberDBstyle-EMeGTpe2E_6fkdq2": {
+   "t": 1797093892.5438564,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la \"vieja loca\"",
+   "url": "https://www.twitch.tv/illojuan/clip/GrossUglyCucumberDBstyle-EMeGTpe2E_6fkdq2",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
