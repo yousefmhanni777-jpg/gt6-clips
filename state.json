@@ -1,29 +1,5 @@
 {
  "processed": {
-  "ApatheticFunWatermelonTooSpicy-ahXVuwBWyS3vBBKm": {
-   "t": 1795902021.7375295,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué dice juansguarnizo en 12h de GTA VI?",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ApatheticFunWatermelonTooSpicy-ahXVuwBWyS3vBBKm",
-   "login": "juansguarnizo",
-   "views": 126,
-   "duration": 30
-  },
-  "BoxyFunnyAmazonPogChamp-qC2ryp71ebsFKCat": {
-   "t": 1795902127.227691,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se descontrola con la vecina perro",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/BoxyFunnyAmazonPogChamp-qC2ryp71ebsFKCat",
-   "login": "juansguarnizo",
-   "views": 127,
-   "duration": 22.5
-  },
   "DifferentEnticingPastaHumbleLife-ICJI1uuV2j7MiVPr": {
    "t": 1795902195.1940053,
    "streamer": "juansguarnizo",
@@ -42101,6 +42077,19 @@
    "login": "mictia00",
    "views": 23,
    "duration": 42.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SleepyCleanMuleFloof-FgOYMwBHXscISsLv": {
+   "t": 1797111794.007555,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con una barbaridad en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SleepyCleanMuleFloof-FgOYMwBHXscISsLv",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 37.4,
    "formato": "normal: sin cámara detectada"
   }
  }
