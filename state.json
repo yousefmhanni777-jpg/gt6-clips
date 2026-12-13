@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TenderCourteousCroissantGivePLZ-_oPrRHLqXd560o_C": {
-   "t": 1795979938.6298964,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a lo inesperado en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/TenderCourteousCroissantGivePLZ-_oPrRHLqXd560o_C",
-   "login": "rubius",
-   "views": 530,
-   "duration": 38.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL": {
    "t": 1795980079.783254,
    "streamer": "Rubius",
@@ -39767,6 +39754,19 @@
    "login": "carola",
    "views": 62,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlainSteamyManateeLitty-ipwxzRBb9hkcvja-": {
+   "t": 1797189655.759704,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/PlainSteamyManateeLitty-ipwxzRBb9hkcvja-",
+   "login": "carola",
+   "views": 62,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
