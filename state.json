@@ -1,42 +1,5 @@
 {
  "processed": {
-  "ObservantFitLatteOMGScoots-k05mNFuSTLoD_3xP": {
-   "t": 1795979313.638243,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 4,
-   "cat": "otro",
-   "hook": "Rubius habla del crowex en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ObservantFitLatteOMGScoots-k05mNFuSTLoD_3xP",
-   "login": "rubius",
-   "views": 550,
-   "duration": 15.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AliveBreakableCobraYee-z8wTOO70kmUs2dNu": {
-   "t": 1795979316.593389,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius en GTA 6: ¿qué pasa?",
-   "url": "https://www.twitch.tv/rubius/clip/AliveBreakableCobraYee-z8wTOO70kmUs2dNu",
-   "login": "rubius",
-   "views": 550,
-   "duration": 30
-  },
-  "PolishedAwkwardPuffinDerp-yDxHWGc6eJYE76Hs": {
-   "t": 1795979319.1386673,
-   "streamer": "paache_",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con paache_?",
-   "url": "https://www.twitch.tv/paache_/clip/PolishedAwkwardPuffinDerp-yDxHWGc6eJYE76Hs",
-   "login": "paache_",
-   "views": 68,
-   "duration": 30
-  },
   "HyperAverageSwallowPunchTrees-2TbRPTDxHUtIAJbz": {
    "t": 1795979425.8739755,
    "streamer": "Rubius",
@@ -39805,6 +39768,18 @@
    "views": 61,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "BadPopularGiraffeCharlietheUnicorn-ToDmgm4zpuggWHSM": {
+   "t": 1797188942.2218614,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "de vuelha a la pfciins",
+   "url": "https://www.twitch.tv/carola/clip/BadPopularGiraffeCharlietheUnicorn-ToDmgm4zpuggWHSM",
+   "login": "carola",
+   "views": 60,
+   "duration": 30
   }
  }
 }
