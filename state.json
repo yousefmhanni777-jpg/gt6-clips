@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PiliableCrackyElephantUnSane-7Juco7agZAuCfXaB": {
-   "t": 1795912633.5563617,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a GTA VI",
-   "url": "https://www.twitch.tv/thegrefg/clip/PiliableCrackyElephantUnSane-7Juco7agZAuCfXaB",
-   "login": "thegrefg",
-   "views": 102,
-   "duration": 30
-  },
   "KitschySoftSeahorsePeteZaroll-zw9OVEXT5izH5rs2": {
    "t": 1795913059.190797,
    "streamer": "TheGrefg",
@@ -41412,6 +41400,31 @@
    "views": 68,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "PeacefulBlightedParrotBrokeBack-txl6hy8dwTDJX_AL": {
+   "t": 1797122385.7213147,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier celebra la felicidad en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/PeacefulBlightedParrotBrokeBack-txl6hy8dwTDJX_AL",
+   "login": "roier",
+   "views": 67,
+   "duration": 54.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AwkwardToughGerbilTebowing-ruYVltraezXX1bUo": {
+   "t": 1797122388.1080246,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Roier sin nada interesante...",
+   "url": "https://www.twitch.tv/roier/clip/AwkwardToughGerbilTebowing-ruYVltraezXX1bUo",
+   "login": "roier",
+   "views": 67,
+   "duration": 30
   }
  }
 }
