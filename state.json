@@ -1,42 +1,5 @@
 {
  "processed": {
-  "RoughConsiderateMouseHoneyBadger-8oJTN78M-jMIo6Rh": {
-   "t": 1795978724.5138469,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco con la aim de las pistolas",
-   "url": "https://www.twitch.tv/rubius/clip/RoughConsiderateMouseHoneyBadger-8oJTN78M-jMIo6Rh",
-   "login": "rubius",
-   "views": 448,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "CoweringAgileMushroomRalpherZ-pB2S3KCvgjGlh-RL": {
-   "t": 1795978727.0007718,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius se enfada con GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/CoweringAgileMushroomRalpherZ-pB2S3KCvgjGlh-RL",
-   "login": "rubius",
-   "views": 6,
-   "duration": 40.8
-  },
-  "CorrectAssiduousLemurCurseLit-JRfZFX9way2F5G_J": {
-   "t": 1795978730.6822698,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan: ¡Confusión total!",
-   "url": "https://www.twitch.tv/illojuan/clip/CorrectAssiduousLemurCurseLit-JRfZFX9way2F5G_J",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 53.2
-  },
   "CharmingHyperPineappleDancingBaby-3-vhNjJEUwajKmHL": {
    "t": 1795978838.070245,
    "streamer": "Rubius",
@@ -39853,6 +39816,32 @@
    "login": "carola",
    "views": 61,
    "duration": 50
+  },
+  "AgreeableVenomousLionTebowing-BUD0ujQm8pW4Js0N": {
+   "t": 1797188487.381658,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola busca a Lucía en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/AgreeableVenomousLionTebowing-BUD0ujQm8pW4Js0N",
+   "login": "carola",
+   "views": 61,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaintDeafQuailFunRun--kupAPUQ35ImahIz": {
+   "t": 1797188534.219198,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/FaintDeafQuailFunRun--kupAPUQ35ImahIz",
+   "login": "carola",
+   "views": 61,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
