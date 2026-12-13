@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CloudyShakingPidgeonPipeHype-T6orlTHv8lUFcRNL": {
-   "t": 1795968481.0904512,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Imantado reacciona a un momento inesperado en GTA VI",
-   "url": "https://www.twitch.tv/imantado/clip/CloudyShakingPidgeonPipeHype-T6orlTHv8lUFcRNL",
-   "login": "imantado",
-   "views": 70,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "BlatantPrettiestYamSMOrc-y4pgeziyV3Uky2qq": {
    "t": 1795968617.8361835,
    "streamer": "VEGETTA777",
@@ -40066,6 +40053,31 @@
    "views": 54,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "DeadNurturingCaterpillarBrokeBack-gOK4mFBYyYXAsrYI": {
+   "t": 1797178170.0436497,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "VEGETTA777 caza los animales más raros en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/DeadNurturingCaterpillarBrokeBack-gOK4mFBYyYXAsrYI",
+   "login": "vegetta777",
+   "views": 58,
+   "duration": 39.9,
+   "formato": "cara arriba"
+  },
+  "ColdGloriousHorseSMOrc-A3Q9AGOL23o-GK6V": {
+   "t": 1797178174.2014906,
+   "streamer": "MenosTrece",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "MenosTrece enciende la locura de GTA VI",
+   "url": "https://www.twitch.tv/menostrece/clip/ColdGloriousHorseSMOrc-A3Q9AGOL23o-GK6V",
+   "login": "menostrece",
+   "views": 28,
+   "duration": 51.8
   }
  }
 }
