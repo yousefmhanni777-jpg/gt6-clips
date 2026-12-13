@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SuaveGentleCocoaWholeWheat--tkDol5S2epyxW7J": {
-   "t": 1795920782.6909423,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡JuanSguarnizo reacciona a la misión loca en GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/SuaveGentleCocoaWholeWheat--tkDol5S2epyxW7J",
-   "login": "juansguarnizo",
-   "views": 146,
-   "duration": 50.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ExcitedAverageConsoleKAPOW-Bc5JEEBcRfbHjobU": {
-   "t": 1795920785.4013247,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con ese derrape?",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ExcitedAverageConsoleKAPOW-Bc5JEEBcRfbHjobU",
-   "login": "juansguarnizo",
-   "views": 146,
-   "duration": 29.9
-  },
   "LittleDeadPotOSsloth-RYsA5Ive3Lp245e_": {
    "t": 1795921122.1820173,
    "streamer": "juansguarnizo",
@@ -41066,6 +41041,19 @@
    "login": "roier",
    "views": 64,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FurryCrepuscularOxCclamChamp-uo_o_XPGpHNTZ_zm": {
+   "t": 1797130517.4417305,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve feliz por 5 segundos",
+   "url": "https://www.twitch.tv/roier/clip/FurryCrepuscularOxCclamChamp-uo_o_XPGpHNTZ_zm",
+   "login": "roier",
+   "views": 3,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
