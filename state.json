@@ -1,30 +1,5 @@
 {
  "processed": {
-  "EnchantingElegantMeatloafCeilingCat-b7WXMoUAB4YXsW9H": {
-   "t": 1795968700.4226592,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el neumático de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/EnchantingElegantMeatloafCeilingCat-b7WXMoUAB4YXsW9H",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HungryPuzzledCroquettePunchTrees-MY3hhE3E7wEA-DRW": {
-   "t": 1795968702.9770236,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "[DROPS de KEYS] 🏝️ GTA VI #11 🏝️ 2 FINALES 💦 Sorteo de GTA entre SUBS 💦 Gana dinero haciendo !clips",
-   "url": "https://www.twitch.tv/imantado/clip/HungryPuzzledCroquettePunchTrees-MY3hhE3E7wEA-DRW",
-   "login": "imantado",
-   "views": 69,
-   "duration": 30
-  },
   "ObedientCoweringNigiriUnSane-kbXZO75ofNfKDMXK": {
    "t": 1795968864.2789555,
    "streamer": "VEGETTA777",
@@ -40103,6 +40078,44 @@
    "views": 59,
    "duration": 39.9,
    "formato": "cara arriba"
+  },
+  "TubularSteamyBubbleteaStrawBeary-y_Jyk_jlVVITFdl0": {
+   "t": 1797178513.5792544,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Mira la reacción de Vegetta777 a la mofeta!",
+   "url": "https://www.twitch.tv/vegetta777/clip/TubularSteamyBubbleteaStrawBeary-y_Jyk_jlVVITFdl0",
+   "login": "vegetta777",
+   "views": 59,
+   "duration": 59.9,
+   "formato": "cara arriba"
+  },
+  "HotResilientCrabYouWHY-qm0chyvzXr3nDgr0": {
+   "t": 1797178549.2071579,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Vegetta777 felicita a Ángel Jiménez, ¡emocionante!",
+   "url": "https://www.twitch.tv/vegetta777/clip/HotResilientCrabYouWHY-qm0chyvzXr3nDgr0",
+   "login": "vegetta777",
+   "views": 59,
+   "duration": 34.1,
+   "formato": "cara arriba"
+  },
+  "UnsightlyCogentDiamondM4xHeh-xF2DxNd8iAq6euq9": {
+   "t": 1797178551.5689464,
+   "streamer": "VEGETTA777",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Vegeta777 suelta una charla sin sentido",
+   "url": "https://www.twitch.tv/vegetta777/clip/UnsightlyCogentDiamondM4xHeh-xF2DxNd8iAq6euq9",
+   "login": "vegetta777",
+   "views": 59,
+   "duration": 18.8
   }
  }
 }
