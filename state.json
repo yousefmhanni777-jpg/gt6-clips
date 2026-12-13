@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH": {
-   "t": 1795981659.6204143,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Rubius suelta un fuerte insulto en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH",
-   "login": "rubius",
-   "views": 653,
-   "duration": 25.1
-  },
   "InterestingMuddySharkKlappa-cp8jFWICKg6AEHeX": {
    "t": 1795981911.9772794,
    "streamer": "Rubius",
@@ -39640,6 +39628,19 @@
    "login": "carola",
    "views": 65,
    "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlayfulPhilanthropicDoveCurseLit-dsKO4bGSqzLjusR8": {
+   "t": 1797191345.4386523,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "Carola compara PS5 Pro y estándar en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/PlayfulPhilanthropicDoveCurseLit-dsKO4bGSqzLjusR8",
+   "login": "carola",
+   "views": 69,
+   "duration": 32.9,
    "formato": "normal: sin cámara detectada"
   }
  }
