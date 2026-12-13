@@ -40843,6 +40843,31 @@
    "login": "roier",
    "views": 54,
    "duration": 30
+  },
+  "MagnificentPhilanthropicManateeMrDestructoid--NaMgZ02xzo2S2sN": {
+   "t": 1797136028.4816566,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier dice algo inesperado",
+   "url": "https://www.twitch.tv/roier/clip/MagnificentPhilanthropicManateeMrDestructoid--NaMgZ02xzo2S2sN",
+   "login": "roier",
+   "views": 54,
+   "duration": 35.8
+  },
+  "KindPricklyYogurtHeyGirl-G-7L8i-mIBsFNYcn": {
+   "t": 1797136068.9133468,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se sorprende con algo raro en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/KindPricklyYogurtHeyGirl-G-7L8i-mIBsFNYcn",
+   "login": "roier",
+   "views": 54,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
