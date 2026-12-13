@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PeppyTentativeAlpacaRedCoat-azlLFPNQn0i_RWRv": {
-   "t": 1795984313.1216543,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/PeppyTentativeAlpacaRedCoat-azlLFPNQn0i_RWRv",
-   "login": "rubius",
-   "views": 27,
-   "duration": 22.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpoopyExcitedGarageJonCarnage-QNGPIbMgMzZqdcUH": {
    "t": 1795984518.5080714,
    "streamer": "Rubius",
@@ -39532,6 +39519,19 @@
    "login": "carola",
    "views": 68,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DaintyViscousLorisWTRuck-ieoNJE-NPv8IMQQV": {
+   "t": 1797194050.7940006,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Carola se vuelve loco con el coche volador en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/DaintyViscousLorisWTRuck-ieoNJE-NPv8IMQQV",
+   "login": "carola",
+   "views": 68,
+   "duration": 41.9,
    "formato": "normal: sin cámara detectada"
   }
  }
