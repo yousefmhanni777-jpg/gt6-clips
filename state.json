@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DignifiedEnthusiasticCormorantAMPEnergyCherry-KLcxl6j2YxrFitki": {
-   "t": 1795911058.4334314,
-   "streamer": "Mictia00",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Mictia00 reacciona a un bug inesperado en GTA VI",
-   "url": "https://www.twitch.tv/mictia00/clip/DignifiedEnthusiasticCormorantAMPEnergyCherry-KLcxl6j2YxrFitki",
-   "login": "mictia00",
-   "views": 21,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "MiniatureBlindingStapleStrawBeary-c-KZ-Y816kpxEVB2": {
    "t": 1795911164.705707,
    "streamer": "Mictia00",
@@ -41380,6 +41367,19 @@
    "login": "roier",
    "views": 61,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MoldyIgnorantOtterSuperVinlin-yEzOI9fFGnmAHCWI": {
+   "t": 1797120770.9606977,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Roier se vuelve loco con un bug de GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/MoldyIgnorantOtterSuperVinlin-yEzOI9fFGnmAHCWI",
+   "login": "roier",
+   "views": 63,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
