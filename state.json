@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ThankfulResilientCheesecakeRuleFive-dP7GtjWiBTS2x8Gk": {
-   "t": 1795969356.0786316,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Imantado suelta un final épico en GTA 6",
-   "url": "https://www.twitch.tv/imantado/clip/ThankfulResilientCheesecakeRuleFive-dP7GtjWiBTS2x8Gk",
-   "login": "imantado",
-   "views": 56,
-   "duration": 33
-  },
   "FriendlyPuzzledEggplantBatChest-_3k5HWDRzRuQs9q_": {
    "t": 1795969463.7374723,
    "streamer": "imantado",
@@ -40066,6 +40054,19 @@
    "login": "vegetta777",
    "views": 59,
    "duration": 18.8
+  },
+  "EphemeralWimpyYogurtSwiftRage-HSMcB9n-33HiaXd-": {
+   "t": 1797179094.4300675,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "VEGETTA777 y el helicóptero que se vuelve loco",
+   "url": "https://www.twitch.tv/vegetta777/clip/EphemeralWimpyYogurtSwiftRage-HSMcB9n-33HiaXd-",
+   "login": "vegetta777",
+   "views": 62,
+   "duration": 30,
+   "formato": "cara arriba"
   }
  }
 }
