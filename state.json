@@ -1,17 +1,5 @@
 {
  "processed": {
-  "MiniatureBlindingStapleStrawBeary-c-KZ-Y816kpxEVB2": {
-   "t": 1795911164.705707,
-   "streamer": "Mictia00",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "Mictia00 se vuelve loco en GTA VI",
-   "url": "https://www.twitch.tv/mictia00/clip/MiniatureBlindingStapleStrawBeary-c-KZ-Y816kpxEVB2",
-   "login": "mictia00",
-   "views": 22,
-   "duration": 60
-  },
   "SpeedyChillyPoxItsBoshyTime-u13w7SqDwzLmlu-l": {
    "t": 1795911270.2028868,
    "streamer": "juansguarnizo",
@@ -41377,6 +41365,32 @@
    "cat": "bug",
    "hook": "Roier se vuelve loco con un bug de GTA 6",
    "url": "https://www.twitch.tv/roier/clip/MoldyIgnorantOtterSuperVinlin-yEzOI9fFGnmAHCWI",
+   "login": "roier",
+   "views": 63,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SaltyDeafHorseradishUncleNox-BMlWmia-q_3VFajh": {
+   "t": 1797120906.358981,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "epico",
+   "hook": "Roier se lanza en paracaídas y lo logra",
+   "url": "https://www.twitch.tv/roier/clip/SaltyDeafHorseradishUncleNox-BMlWmia-q_3VFajh",
+   "login": "roier",
+   "views": 63,
+   "duration": 23.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AgitatedAbrasivePoxDuDudu-JYHed1DaoxPE661b": {
+   "t": 1797120946.2776842,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con el 'monopatín'",
+   "url": "https://www.twitch.tv/roier/clip/AgitatedAbrasivePoxDuDudu-JYHed1DaoxPE661b",
    "login": "roier",
    "views": 63,
    "duration": 30,
