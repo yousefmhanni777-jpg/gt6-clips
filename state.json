@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BenevolentFaithfulRabbitFrankerZ-r-9BTjvjA0mivcP4": {
-   "t": 1795983238.9808865,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Imantado sin voz: ¿qué pasa?",
-   "url": "https://www.twitch.tv/imantado/clip/BenevolentFaithfulRabbitFrankerZ-r-9BTjvjA0mivcP4",
-   "login": "imantado",
-   "views": 46,
-   "duration": 30
-  },
   "HelplessHungryJayPMSTwin-TQVShudT-K8zXY9r": {
    "t": 1795983597.0807374,
    "streamer": "Rubius",
@@ -39567,6 +39555,21 @@
    "login": "carola",
    "views": 69,
    "duration": 40
+  },
+  "CoyMoldyChickpeaTheThing-Hcm9f4yu-umr3pRB": {
+   "t": 1797192963.268889,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a la caótica misión de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/CoyMoldyChickpeaTheThing-Hcm9f4yu-umr3pRB",
+   "login": "carola",
+   "views": 67,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_CoyMoldyChickpeaTheThing-Hcm9f4yu-umr3pRB",
+   "tiktok_t": 1797192959.803405
   }
  }
 }
