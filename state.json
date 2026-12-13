@@ -1,30 +1,5 @@
 {
  "processed": {
-  "GeniusBlightedCougarThisIsSparta-lssSdW3kxwIdzXNk": {
-   "t": 1795972680.511421,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "¡AuronPlay enloquece en la parte 6 de GTA 6!",
-   "url": "https://www.twitch.tv/auronplay/clip/GeniusBlightedCougarThisIsSparta-lssSdW3kxwIdzXNk",
-   "login": "auronplay",
-   "views": 7,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "GrossSuaveTrayUnSane-5yfxnFk11srHcW_N": {
-   "t": 1795972683.5975864,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "AuronPlay grita por el helicóptero",
-   "url": "https://www.twitch.tv/auronplay/clip/GrossSuaveTrayUnSane-5yfxnFk11srHcW_N",
-   "login": "auronplay",
-   "views": 5,
-   "duration": 30
-  },
   "PricklyBusyTrayLitFam-BJaWoyJNws3PMlXX": {
    "t": 1795972790.4450524,
    "streamer": "auronplay",
@@ -39965,6 +39940,19 @@
    "duration": 30,
    "lang": "en",
    "title": "WTF LUCIA!?"
+  },
+  "OpenIcyGaurBleedPurple-5Af0C8Jklc_6WwUJ": {
+   "t": 1797182376.8236015,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se la juega y pierde en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/OpenIcyGaurBleedPurple-5Af0C8Jklc_6WwUJ",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 24,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
