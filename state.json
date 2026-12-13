@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CarefulOriginalArmadilloPJSugar-BJP861IHbLNv9WSb": {
-   "t": 1795916557.900867,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "JuanSGuarnizo sin comida en GTA 6",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/CarefulOriginalArmadilloPJSugar-BJP861IHbLNv9WSb",
-   "login": "juansguarnizo",
-   "views": 4,
-   "duration": 39.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "ExuberantTentativeZebraSmoocherZ-D8Pf3hMG5FC36CPl": {
    "t": 1795916947.0791144,
    "streamer": "Rubius",
@@ -41246,6 +41233,18 @@
    "login": "roier",
    "views": 69,
    "duration": 60
+  },
+  "TenaciousRealTofuDancingBanana-u4nqen9JUaBXsGja": {
+   "t": 1797126296.5761812,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Roier grita sin parar: ¿Qué pasó?",
+   "url": "https://www.twitch.tv/roier/clip/TenaciousRealTofuDancingBanana-u4nqen9JUaBXsGja",
+   "login": "roier",
+   "views": 63,
+   "duration": 45.1
   }
  }
 }
