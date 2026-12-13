@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SquareTrustworthyAnteaterOptimizePrime-2yS6xKbaaygV3EJr": {
-   "t": 1795979733.5496926,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius enloquece con GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/SquareTrustworthyAnteaterOptimizePrime-2yS6xKbaaygV3EJr",
-   "login": "rubius",
-   "views": 530,
-   "duration": 37,
-   "formato": "normal: sin cámara detectada"
-  },
   "TenderCourteousCroissantGivePLZ-_oPrRHLqXd560o_C": {
    "t": 1795979938.6298964,
    "streamer": "Rubius",
@@ -39768,6 +39755,19 @@
    "login": "carola",
    "views": 62,
    "duration": 29.9
+  },
+  "CaringAntsyMetalKlappa-c9e6josPGRyEGU2P": {
+   "t": 1797189468.3291128,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/CaringAntsyMetalKlappa-c9e6josPGRyEGU2P",
+   "login": "carola",
+   "views": 62,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
