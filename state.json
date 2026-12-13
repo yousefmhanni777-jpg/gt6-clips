@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ResoluteUnusualApeFunRun-392R5KKdzqw17OYL": {
-   "t": 1795924560.6007292,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "JuanSguarnizo habla de 'cucharear' en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ResoluteUnusualApeFunRun-392R5KKdzqw17OYL",
-   "login": "juansguarnizo",
-   "views": 141,
-   "duration": 60
-  },
   "ProtectiveAlluringGarlicMau5-T27wO54YIIpoOdzi": {
    "t": 1795924972.4716318,
    "streamer": "Mictia00",
@@ -40957,6 +40945,31 @@
    "views": 55,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SourCaringBaboon4Head-Ggu2ylI9HmgKozLm": {
+   "t": 1797134340.5574448,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/SourCaringBaboon4Head-Ggu2ylI9HmgKozLm",
+   "login": "roier",
+   "views": 54,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmoothSpicyKathyKappaPride-sksnjHGDA5ClY6Om": {
+   "t": 1797134344.506943,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/SmoothSpicyKathyKappaPride-sksnjHGDA5ClY6Om",
+   "login": "roier",
+   "views": 54,
+   "duration": 60
   }
  }
 }
