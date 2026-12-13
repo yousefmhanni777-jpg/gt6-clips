@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObeseCourteousShallotJKanStyle--JE7EpKGIjs6N9wG": {
-   "t": 1795978504.4330566,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a GTA 6: ¡gordos!",
-   "url": "https://www.twitch.tv/rubius/clip/ObeseCourteousShallotJKanStyle--JE7EpKGIjs6N9wG",
-   "login": "rubius",
-   "views": 367,
-   "duration": 31.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "RoughConsiderateMouseHoneyBadger-8oJTN78M-jMIo6Rh": {
    "t": 1795978724.5138469,
    "streamer": "Rubius",
@@ -39841,6 +39828,31 @@
    "views": 61,
    "duration": 39.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "GenerousFurryTrayKippa-bDsFBqyxV-_8l5VY": {
+   "t": 1797188336.0915413,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al ciervo inesperado en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/GenerousFurryTrayKippa-bDsFBqyxV-_8l5VY",
+   "login": "carola",
+   "views": 61,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CoweringSmoothSlothPeteZaroll-j_SyGkvJ1YLgvSCd": {
+   "t": 1797188339.3774576,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola sin nada claro...",
+   "url": "https://www.twitch.tv/carola/clip/CoweringSmoothSlothPeteZaroll-j_SyGkvJ1YLgvSCd",
+   "login": "carola",
+   "views": 61,
+   "duration": 50
   }
  }
 }
