@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StrangeInventiveCroquetteAMPTropPunch-VAbRolU4lUdPYsQc": {
-   "t": 1795979515.519401,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Imantado se enfada con GTA VI",
-   "url": "https://www.twitch.tv/imantado/clip/StrangeInventiveCroquetteAMPTropPunch-VAbRolU4lUdPYsQc",
-   "login": "imantado",
-   "views": 55,
-   "duration": 58.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "SquareTrustworthyAnteaterOptimizePrime-2yS6xKbaaygV3EJr": {
    "t": 1795979733.5496926,
    "streamer": "Rubius",
@@ -39756,6 +39743,19 @@
    "login": "carola",
    "views": 60,
    "duration": 30
+  },
+  "DifferentBlueDaikonHeyGirl-Zf0survGLaiVacyw": {
+   "t": 1797189213.974261,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "Carola se vuelve loca con los robos",
+   "url": "https://www.twitch.tv/carola/clip/DifferentBlueDaikonHeyGirl-Zf0survGLaiVacyw",
+   "login": "carola",
+   "views": 62,
+   "duration": 44.1,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
