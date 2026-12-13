@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SpeedyChillyPoxItsBoshyTime-u13w7SqDwzLmlu-l": {
-   "t": 1795911270.2028868,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "JuanSGuarnizo: ¡Robo en GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/SpeedyChillyPoxItsBoshyTime-u13w7SqDwzLmlu-l",
-   "login": "juansguarnizo",
-   "views": 141,
-   "duration": 38.8
-  },
-  "MildSingleSoymilkSoonerLater-rzRlLHViwjnbcyNW": {
-   "t": 1795911363.1596222,
-   "streamer": "Mictia00",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Mictia00 se descontrola en GTA VI",
-   "url": "https://www.twitch.tv/mictia00/clip/MildSingleSoymilkSoonerLater-rzRlLHViwjnbcyNW",
-   "login": "mictia00",
-   "views": 22,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ElegantYawningAsparagusKAPOW-jLvEiOJK0OBM_KY0": {
    "t": 1795911518.05493,
    "streamer": "TheGrefg",
@@ -41394,6 +41369,19 @@
    "login": "roier",
    "views": 63,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PhilanthropicVenomousCardCoolCat-FBcM5eEY0RaF3I9M": {
+   "t": 1797121101.9935858,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Roier se vuelve a liar con otro bug épico",
+   "url": "https://www.twitch.tv/roier/clip/PhilanthropicVenomousCardCoolCat-FBcM5eEY0RaF3I9M",
+   "login": "roier",
+   "views": 66,
+   "duration": 40.5,
    "formato": "normal: sin cámara detectada"
   }
  }
