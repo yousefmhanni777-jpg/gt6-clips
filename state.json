@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StupidPatientRamenPMSTwin-PAwJ7_dwrLqmAxqn": {
-   "t": 1795983764.9776278,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius se lanza a la rampa más loca de GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/StupidPatientRamenPMSTwin-PAwJ7_dwrLqmAxqn",
-   "login": "rubius",
-   "views": 4,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "PhilanthropicCoyCattlePanicVis-xfYuIM50lW8nIb3U": {
    "t": 1795984155.7685113,
    "streamer": "imantado",
@@ -39546,6 +39533,19 @@
    "tiktok_req": "tt_CoyMoldyChickpeaTheThing-Hcm9f4yu-umr3pRB",
    "tiktok_t": 1797192959.803405,
    "tiktok_status": "publicado"
+  },
+  "RealSlickTrayOSsloth-DhLItTcxDnSLNxNX": {
+   "t": 1797193467.2118833,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con los esteroides en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/RealSlickTrayOSsloth-DhLItTcxDnSLNxNX",
+   "login": "carola",
+   "views": 68,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
