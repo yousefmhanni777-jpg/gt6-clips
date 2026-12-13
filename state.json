@@ -39813,7 +39813,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SuperMoralTrayBrainSlug-g0Mo4OMfdFzrAClt",
-   "tiktok_t": 1797187813.774968
+   "tiktok_t": 1797187813.774968,
+   "tiktok_status": "publicado"
   },
   "SingleAbrasiveCakeKeepo-WNmtKWk1GsmdqM_A": {
    "t": 1797187978.5561836,
@@ -39826,6 +39827,19 @@
    "login": "carola",
    "views": 60,
    "duration": 39.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EvilDreamyEchidnaPhilosoraptor-y3L2IaLohjwW_QH4": {
+   "t": 1797188140.7066247,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/EvilDreamyEchidnaPhilosoraptor-y3L2IaLohjwW_QH4",
+   "login": "carola",
+   "views": 61,
+   "duration": 39.9,
    "formato": "normal: sin cámara detectada"
   }
  }
