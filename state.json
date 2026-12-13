@@ -1,17 +1,5 @@
 {
  "processed": {
-  "JollyThirstyHerdSwiftRage-j2ohSa16OlISVQOf": {
-   "t": 1795912090.909467,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "¡JuansGuarnizo en la tienda de GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/JollyThirstyHerdSwiftRage-j2ohSa16OlISVQOf",
-   "login": "juansguarnizo",
-   "views": 136,
-   "duration": 60
-  },
   "PiliableCrackyElephantUnSane-7Juco7agZAuCfXaB": {
    "t": 1795912633.5563617,
    "streamer": "TheGrefg",
@@ -41358,6 +41346,32 @@
    "login": "roier",
    "views": 67,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AuspiciousImportantAubergineEleGiggle-KnzwVEEwv9K7uM-n": {
+   "t": 1797121840.384422,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/AuspiciousImportantAubergineEleGiggle-KnzwVEEwv9K7uM-n",
+   "login": "roier",
+   "views": 66,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MoldyShortWolverineDBstyle-EWNo97CLqLWW4La_": {
+   "t": 1797121894.0036888,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Roier descubre un bug épico en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/MoldyShortWolverineDBstyle-EWNo97CLqLWW4La_",
+   "login": "roier",
+   "views": 5,
+   "duration": 40.3,
    "formato": "normal: sin cámara detectada"
   }
  }
