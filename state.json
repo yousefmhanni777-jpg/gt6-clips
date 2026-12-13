@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BraveSmokyWolfJebaited-EaIc4QTmG66eDSoO": {
-   "t": 1795914536.8934658,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "curiosidad",
-   "hook": "TheGrefg descubre un Easter Egg épico en GTA VI",
-   "url": "https://www.twitch.tv/thegrefg/clip/BraveSmokyWolfJebaited-EaIc4QTmG66eDSoO",
-   "login": "thegrefg",
-   "views": 97,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "TalentedBlitheBarracudaJKanStyle-9fJ-2cVajVTZCLWr": {
-   "t": 1795914539.2793329,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius sin voz: ¿qué pasa?",
-   "url": "https://www.twitch.tv/rubius/clip/TalentedBlitheBarracudaJKanStyle-9fJ-2cVajVTZCLWr",
-   "login": "rubius",
-   "views": 20,
-   "duration": 12.7
-  },
   "ZanyOddSaladOSsloth-EXXsShJREOs6u8tD": {
    "t": 1795914709.408354,
    "streamer": "Rubius",
@@ -41398,6 +41373,18 @@
    "views": 69,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TrustworthyMistyHabaneroKeepo-KfWK49jKEf9uDTyl": {
+   "t": 1797124214.492566,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Roier suelta una explosión de insultos en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/TrustworthyMistyHabaneroKeepo-KfWK49jKEf9uDTyl",
+   "login": "roier",
+   "views": 69,
+   "duration": 60
   }
  }
 }
