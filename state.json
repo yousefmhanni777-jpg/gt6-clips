@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FriendlyPuzzledEggplantBatChest-_3k5HWDRzRuQs9q_": {
-   "t": 1795969463.7374723,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "[DROPS de KEYS] 🏝️ GTA VI #11 🏝️ 2 FINALES 💦 Sorteo de GTA entre SUBS 💦 Gana dinero haciendo !clips",
-   "url": "https://www.twitch.tv/imantado/clip/FriendlyPuzzledEggplantBatChest-_3k5HWDRzRuQs9q_",
-   "login": "imantado",
-   "views": 56,
-   "duration": 30
-  },
   "CheerfulPeacefulMallardCoolStoryBob-pAQHMP4Sz6j6oZYr": {
    "t": 1795969666.7782395,
    "streamer": "IlloJuan",
@@ -40067,6 +40055,39 @@
    "views": 62,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "ZealousExpensiveFoxRalpherZ-8HjElW4LV3QqjuWj": {
+   "t": 1797179261.2927938,
+   "streamer": "VEGETTA777",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "AnnoyingAmericanCormorantFloof-CTF-MmrwPXe8BnDd": {
+   "t": 1797179315.245396,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Vegetta777 persigue los animales más raros en GTA 6!",
+   "url": "https://www.twitch.tv/vegetta777/clip/AnnoyingAmericanCormorantFloof-CTF-MmrwPXe8BnDd",
+   "login": "vegetta777",
+   "views": 65,
+   "duration": 47.4,
+   "formato": "cara arriba"
+  },
+  "MildTalentedEggnogCeilingCat-eO6vVs3tyXl9Lpgv": {
+   "t": 1797179349.201571,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "epico",
+   "hook": "IlloJuan logra un aterrizaje perfecto en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MildTalentedEggnogCeilingCat-eO6vVs3tyXl9Lpgv",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 20.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
