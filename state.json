@@ -1,43 +1,5 @@
 {
  "processed": {
-  "CheerfulPeacefulMallardCoolStoryBob-pAQHMP4Sz6j6oZYr": {
-   "t": 1795969666.7782395,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con la bolsa misteriosa",
-   "url": "https://www.twitch.tv/illojuan/clip/CheerfulPeacefulMallardCoolStoryBob-pAQHMP4Sz6j6oZYr",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SavoryShinyWeaselKappaRoss-_-cK2g4Cq0GbGwIN": {
-   "t": 1795969775.0791273,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Imantado suelta una frase polémica en GTA VI",
-   "url": "https://www.twitch.tv/imantado/clip/SavoryShinyWeaselKappaRoss-_-cK2g4Cq0GbGwIN",
-   "login": "imantado",
-   "views": 55,
-   "duration": 42.1
-  },
-  "FunnyColorfulCougarNomNom-w22GzqNNZ_3VJPY4": {
-   "t": 1795969823.9542837,
-   "streamer": "paache_",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Paache_ se vuelve genio con un headshot épico",
-   "url": "https://www.twitch.tv/paache_/clip/FunnyColorfulCougarNomNom-w22GzqNNZ_3VJPY4",
-   "login": "paache_",
-   "views": 38,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CoyResilientMoonDxAbomb-inF_2qQWgXNxkB7X": {
    "t": 1795969993.511891,
    "streamer": "VEGETTA777",
@@ -40088,6 +40050,19 @@
    "views": 2,
    "duration": 20.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "GorgeousTacitCamelChocolateRain-XTWzQE9wspTdR8Iv": {
+   "t": 1797179503.562533,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 4,
+   "cat": "otro",
+   "hook": "Vegetta777 prueba el waterdrop en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/GorgeousTacitCamelChocolateRain-XTWzQE9wspTdR8Iv",
+   "login": "vegetta777",
+   "views": 67,
+   "duration": 46.7,
+   "formato": "cara arriba"
   }
  }
 }
