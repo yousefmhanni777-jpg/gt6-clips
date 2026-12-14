@@ -1,12 +1,5 @@
 {
  "processed": {
-  "PeppyJollyOilRiPepperonis-oII-wHl8KaQQEKxc": {
-   "t": 1796066891.8838954,
-   "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "FuriousRudeTriangleSMOrc-5yQSnxgLw_LiKhDX": {
    "t": 1796067246.083343,
    "streamer": "DjMaRiiO",
