@@ -1,12 +1,5 @@
 {
  "processed": {
-  "TenaciousSlipperyDaikonSoBayed-WaqVegll8kHC_gnn": {
-   "t": 1796061751.5114963,
-   "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "WrongLongArtichokeCoolStoryBro-1o9l1zM2_HU7ZLXh": {
    "t": 1796062059.551427,
    "streamer": "Carola",
