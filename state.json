@@ -7,13 +7,6 @@
    "tries": 2,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
-  "HeadstrongLongGarlicKappaWealth-dzJ8g-ILaw7ZroJt": {
-   "t": 1796065041.4254677,
-   "streamer": "deusamir",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "PlainWealthySwanUWot-kXOj4hSjYuVaZ4Hz": {
    "t": 1796065456.6379678,
    "streamer": "imantado",
