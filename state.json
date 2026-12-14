@@ -1,31 +1,5 @@
 {
  "processed": {
-  "FunnyRealHeronMingLee-tBABvWT8BZtkg0Yx": {
-   "t": 1795997856.1297798,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "TheGrefg no cree sus ojos: ¡moto de agua se hunde!",
-   "url": "https://www.twitch.tv/thegrefg/clip/FunnyRealHeronMingLee-tBABvWT8BZtkg0Yx",
-   "login": "thegrefg",
-   "views": 94,
-   "duration": 47.2,
-   "formato": "normal: sin cámara detectada"
-  },
-  "InspiringNimbleFerretPeoplesChamp-LrynmrYaL6424_JS": {
-   "t": 1795997896.333405,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "curiosidad",
-   "hook": "TheGrefg descubre un Easter egg de Poseidón",
-   "url": "https://www.twitch.tv/thegrefg/clip/InspiringNimbleFerretPeoplesChamp-LrynmrYaL6424_JS",
-   "login": "thegrefg",
-   "views": 94,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "MushyTubularMuleNononoCat-wCeOHXh_LJGkJWcu": {
    "t": 1795999111.885729,
    "streamer": "TheGrefg",
@@ -38900,6 +38874,19 @@
    "duration": 60,
    "lang": "en",
    "title": "wtf cuh"
+  },
+  "SweetMoldyEelPMSTwin-WnXEOSLEgHkqxFHt": {
+   "t": 1797207567.1819255,
+   "streamer": "Cristinini",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Cristinini revela el truco para no pagar peaje",
+   "url": "https://www.twitch.tv/cristinini/clip/SweetMoldyEelPMSTwin-WnXEOSLEgHkqxFHt",
+   "login": "cristinini",
+   "views": 22,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
