@@ -1,12 +1,5 @@
 {
  "processed": {
-  "FuriousRudeTriangleSMOrc-5yQSnxgLw_LiKhDX": {
-   "t": 1796067246.083343,
-   "streamer": "DjMaRiiO",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "IronicBoldAlpacaSmoocherZ-DUYybAplRCF5w-wO": {
    "t": 1796069317.5186257,
    "streamer": "DjMaRiiO",
