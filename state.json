@@ -1,12 +1,5 @@
 {
  "processed": {
-  "EasyFlirtyMonkeyCurseLit-yuOV6Om8q9vGyFml": {
-   "t": 1796065824.165057,
-   "streamer": "deusamir",
-   "status": "error",
-   "tries": 2,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "EmpathicFamousSheepTTours-Fl9LdabwJtTVV6-v": {
    "t": 1796066024.8742325,
    "streamer": "juansguarnizo",
