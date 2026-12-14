@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PrettyResourcefulDonutTF2John-4g_cIUrz_TRIewwC": {
-   "t": 1796053849.4166896,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Vegetta777 se vuelve loco con este giro",
-   "url": "https://www.twitch.tv/vegetta777/clip/PrettyResourcefulDonutTF2John-4g_cIUrz_TRIewwC",
-   "login": "vegetta777",
-   "views": 95,
-   "duration": 18.4,
-   "formato": "cara arriba"
-  },
   "VibrantDistinctMonkeyNerfBlueBlaster-B1yb3GS3Z6c6MhlJ": {
    "t": 1796053954.4457512,
    "streamer": "DjMaRiiO",
@@ -37824,6 +37811,25 @@
    "views": 2,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AlertInspiringClipsdadDendiFace-aTnXsXbTp86A5xk_": {
+   "t": 1797263655.4950795,
+   "streamer": "DjMaRiiO",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "ResilientKindNigiriJonCarnage-Y5UWBto4mwupu5P-": {
+   "t": 1797263659.6027536,
+   "streamer": "DjMaRiiO",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "DjMaRiiO se pregunta qué ocurre...",
+   "url": "https://www.twitch.tv/djmariio/clip/ResilientKindNigiriJonCarnage-Y5UWBto4mwupu5P-",
+   "login": "djmariio",
+   "views": 2,
+   "duration": 58.8
   }
  }
 }
