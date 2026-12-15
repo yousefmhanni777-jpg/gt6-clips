@@ -1,17 +1,5 @@
 {
  "processed": {
-  "LuckyCleanRadicchioPrimeMe-4ENHbA67aPXQuVRd": {
-   "t": 1796147214.896452,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "AuronPlay suelta un grito épico",
-   "url": "https://www.twitch.tv/auronplay/clip/LuckyCleanRadicchioPrimeMe-4ENHbA67aPXQuVRd",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 13.6
-  },
   "ClearConcernedRadishTheThing-aklhhBMngVlHc61l": {
    "t": 1796147320.7711146,
    "streamer": "DjMaRiiO",
@@ -33276,6 +33264,19 @@
    "views": 4,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "KitschyCrunchyJuiceBabyRage-ZKoEqfaOY-cevMEH": {
+   "t": 1797356942.6766675,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "¡La pantera persigue a Vegetta777!",
+   "url": "https://www.twitch.tv/vegetta777/clip/KitschyCrunchyJuiceBabyRage-ZKoEqfaOY-cevMEH",
+   "login": "vegetta777",
+   "views": 3,
+   "duration": 30.3,
+   "formato": "cara arriba"
   }
  }
 }
