@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TriangularSuaveCoffeeOSkomodo-iAOGvkqvevDTp3BQ": {
-   "t": 1796092397.297033,
-   "streamer": "rivers_gg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "rivers_gg reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/rivers_gg/clip/TriangularSuaveCoffeeOSkomodo-iAOGvkqvevDTp3BQ",
-   "login": "rivers_gg",
-   "views": 148,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "HonorableAmazingPigeonPeoplesChamp-t-LlZTTjwC48smXm": {
    "t": 1796092424.182016,
    "streamer": "AriGameplays",
@@ -34331,6 +34318,19 @@
    "login": "roier",
    "views": 67,
    "duration": 30
+  },
+  "IntelligentPunchyAntelopePanicVis-RSXi4kO6wLPlNF9t": {
+   "t": 1797302079.7308443,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco con Jason en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/IntelligentPunchyAntelopePanicVis-RSXi4kO6wLPlNF9t",
+   "login": "roier",
+   "views": 66,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
