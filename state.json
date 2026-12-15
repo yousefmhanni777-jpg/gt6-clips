@@ -1,18 +1,5 @@
 {
  "processed": {
-  "InspiringBitterApeFUNgineer-QrI4lqoYzFL5zKJ8": {
-   "t": 1796088880.7707639,
-   "streamer": "Roier",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Roier se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/InspiringBitterApeFUNgineer-QrI4lqoYzFL5zKJ8",
-   "login": "roier",
-   "views": 84,
-   "duration": 25.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "CogentAlertLeopardArgieB8-uqlne9BYdQzG0QRy": {
    "t": 1796089037.4742062,
    "streamer": "juansguarnizo",
@@ -34594,6 +34581,44 @@
    "login": "roier",
    "views": 73,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShinyOpenCarabeefNerfRedBlaster-60BoLkcWJl84nhue": {
+   "t": 1797298549.1122313,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Roier suelta una explosión de palabras en vivo",
+   "url": "https://www.twitch.tv/roier/clip/ShinyOpenCarabeefNerfRedBlaster-60BoLkcWJl84nhue",
+   "login": "roier",
+   "views": 73,
+   "duration": 29.9
+  },
+  "RockyStrangeGiraffeItsBoshyTime-o2PisUqAl4esMx_H": {
+   "t": 1797298565.287921,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco: ¡NI UN RASGUÑO!",
+   "url": "https://www.twitch.tv/roier/clip/RockyStrangeGiraffeItsBoshyTime-o2PisUqAl4esMx_H",
+   "login": "roier",
+   "views": 73,
+   "duration": 12,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FragileTemperedWheelThisIsSparta-mD2DdSugBwsZTxXA": {
+   "t": 1797298628.3350058,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Roier salva al perrito en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/FragileTemperedWheelThisIsSparta-mD2DdSugBwsZTxXA",
+   "login": "roier",
+   "views": 73,
+   "duration": 58.7,
    "formato": "normal: sin cámara detectada"
   }
  }
