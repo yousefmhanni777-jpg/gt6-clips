@@ -1,30 +1,5 @@
 {
  "processed": {
-  "MagnificentRealGullBCWarrior-ebDi66et-o6FIbwS": {
-   "t": 1796091055.51245,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg en modo 4 días: ¡locura en GTA 6!",
-   "url": "https://www.twitch.tv/thegrefg/clip/MagnificentRealGullBCWarrior-ebDi66et-o6FIbwS",
-   "login": "thegrefg",
-   "views": 97,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BrainyModernMonitorYouWHY-ghSG2tRpOufvlwoQ": {
-   "t": 1796091059.172342,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg confunde su móvil en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/BrainyModernMonitorYouWHY-ghSG2tRpOufvlwoQ",
-   "login": "thegrefg",
-   "views": 97,
-   "duration": 60
-  },
   "SmellyRelatedJamCclamChamp-fOvLCTXOTZgdKjRW": {
    "t": 1796091424.822416,
    "streamer": "ElFedelobo",
@@ -34355,6 +34330,19 @@
    "login": "roier",
    "views": 69,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SnappyGiantPresidentJonCarnage-5vIDM9SzbAe_PM_H": {
+   "t": 1797300747.12813,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier reacciona al caos del tío dormido",
+   "url": "https://www.twitch.tv/roier/clip/SnappyGiantPresidentJonCarnage-5vIDM9SzbAe_PM_H",
+   "login": "roier",
+   "views": 68,
+   "duration": 21.1,
    "formato": "normal: sin cámara detectada"
   }
  }
