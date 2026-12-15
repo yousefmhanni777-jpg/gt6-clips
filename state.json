@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SmellyRelatedJamCclamChamp-fOvLCTXOTZgdKjRW": {
-   "t": 1796091424.822416,
-   "streamer": "ElFedelobo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "ElFedelobo reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/elfedelobo/clip/SmellyRelatedJamCclamChamp-fOvLCTXOTZgdKjRW",
-   "login": "elfedelobo",
-   "views": 42,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SmoothCrowdedSamosaCharlieBitMe-X8DkRKX82Kpt5t8l": {
    "t": 1796091529.4267929,
    "streamer": "ElFedelobo",
@@ -34343,6 +34330,19 @@
    "login": "roier",
    "views": 68,
    "duration": 21.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HyperEntertainingKiwiPRChase-Zxk-DHmHDZFzPqZe": {
+   "t": 1797301100.9899797,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco con la tele en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/HyperEntertainingKiwiPRChase-Zxk-DHmHDZFzPqZe",
+   "login": "roier",
+   "views": 67,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
