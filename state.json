@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AcceptableSleepyWormKlappa-9d0acNicCZtlW_zZ": {
-   "t": 1796094243.3643658,
-   "streamer": "rivers_gg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasó con este stream?",
-   "url": "https://www.twitch.tv/rivers_gg/clip/AcceptableSleepyWormKlappa-9d0acNicCZtlW_zZ",
-   "login": "rivers_gg",
-   "views": 131,
-   "duration": 30
-  },
   "SpikyVibrantAyeayeRiPepperonis-IOuobVaOQwQLZbZW": {
    "t": 1796094372.4001114,
    "streamer": "rivers_gg",
@@ -34158,6 +34146,19 @@
    "login": "roier",
    "views": 63,
    "duration": 29.9
+  },
+  "BlazingBenevolentPigKeepo-pN5PGwigZCHbHZze": {
+   "t": 1797303982.3240561,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con la 'verga' en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/BlazingBenevolentPigKeepo-pN5PGwigZCHbHZze",
+   "login": "roier",
+   "views": 63,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
