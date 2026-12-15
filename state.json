@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CredulousKathishGaurGOWSkull-99Bks5y86xx4MlpZ": {
-   "t": 1796088751.415429,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/CredulousKathishGaurGOWSkull-99Bks5y86xx4MlpZ",
-   "login": "juansguarnizo",
-   "views": 154,
-   "duration": 30
-  },
   "InspiringBitterApeFUNgineer-QrI4lqoYzFL5zKJ8": {
    "t": 1796088880.7707639,
    "streamer": "Roier",
@@ -34592,6 +34580,19 @@
    "url": "https://www.twitch.tv/roier/clip/UnusualDiligentStorkTakeNRG-B7z54uHCyVyaQ2vU",
    "login": "roier",
    "views": 72,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CleanCrypticCobblerRedCoat-8rffWSz7bz7tmz4c": {
+   "t": 1797298445.1414835,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco farmeando aura",
+   "url": "https://www.twitch.tv/roier/clip/CleanCrypticCobblerRedCoat-8rffWSz7bz7tmz4c",
+   "login": "roier",
+   "views": 73,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
