@@ -1,30 +1,5 @@
 {
  "processed": {
-  "WanderingSparklingOpossumEleGiggle-U8233l4_VgELJc_R": {
-   "t": 1796095332.7896852,
-   "streamer": "rivers_gg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rivers_gg se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/rivers_gg/clip/WanderingSparklingOpossumEleGiggle-U8233l4_VgELJc_R",
-   "login": "rivers_gg",
-   "views": 127,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "EagerOptimisticPineappleDatBoi-FGc9swVm_YfOEdUW": {
-   "t": 1796095334.7390883,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "choques",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/EagerOptimisticPineappleDatBoi-FGc9swVm_YfOEdUW",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 30
-  },
   "ArtsyVenomousPhoneSSSsss-9jj-FrR3oGGdhqhI": {
    "t": 1796095439.5277643,
    "streamer": "rivers_gg",
@@ -34060,6 +34035,19 @@
    "login": "roier",
    "views": 62,
    "duration": 34.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmusedFlirtyHorseDerp-M5NSltUp3f15gBmv": {
+   "t": 1797305008.8915124,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Roier se vuelve loco con un camión inesperado",
+   "url": "https://www.twitch.tv/roier/clip/AmusedFlirtyHorseDerp-M5NSltUp3f15gBmv",
+   "login": "roier",
+   "views": 60,
+   "duration": 40.4,
    "formato": "normal: sin cámara detectada"
   }
  }
