@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SmoothCrowdedSamosaCharlieBitMe-X8DkRKX82Kpt5t8l": {
-   "t": 1796091529.4267929,
-   "streamer": "ElFedelobo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ElFedelobo: ¿Qué pasa?",
-   "url": "https://www.twitch.tv/elfedelobo/clip/SmoothCrowdedSamosaCharlieBitMe-X8DkRKX82Kpt5t8l",
-   "login": "elfedelobo",
-   "views": 42,
-   "duration": 30
-  },
   "SmoggyClearStorkDxAbomb-FpjO5ek8Z8xihUAL": {
    "t": 1796092167.187388,
    "streamer": "Roier",
@@ -34344,6 +34332,18 @@
    "views": 67,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "CovertAlluringWrenchRaccAttack-trz8JYPhPe6MFYsC": {
+   "t": 1797301208.4302971,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/CovertAlluringWrenchRaccAttack-trz8JYPhPe6MFYsC",
+   "login": "roier",
+   "views": 67,
+   "duration": 30
   }
  }
 }
