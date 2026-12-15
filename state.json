@@ -1,17 +1,5 @@
 {
  "processed": {
-  "WanderingEagerGrouseMoreCowbell-fpWkd4KnzeT3j4IG": {
-   "t": 1796145629.3963652,
-   "streamer": "DjMaRiiO",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "DjMaRiiO y el misterio de GTA 6",
-   "url": "https://www.twitch.tv/djmariio/clip/WanderingEagerGrouseMoreCowbell-fpWkd4KnzeT3j4IG",
-   "login": "djmariio",
-   "views": 34,
-   "duration": 59.9
-  },
   "HotBlindingBorkResidentSleeper-18WwSb4hhm6FYvRs": {
    "t": 1796145826.3532274,
    "streamer": "DjMaRiiO",
@@ -33401,6 +33389,19 @@
    "views": 53,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "AdventurousVivaciousSpaghettiKeepo-Xhr5HJ3l-XBusE5c": {
+   "t": 1797355382.1647274,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AdventurousVivaciousSpaghettiKeepo-Xhr5HJ3l-XBusE5c",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
