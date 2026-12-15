@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AntsyAmorphousBoarSeemsGood-kMnhKtYMxXcf37_o": {
-   "t": 1796109887.4421473,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "TheGrefg reacciona a algo inesperado",
-   "url": "https://www.twitch.tv/thegrefg/clip/AntsyAmorphousBoarSeemsGood-kMnhKtYMxXcf37_o",
-   "login": "thegrefg",
-   "views": 4,
-   "duration": 16.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "GenerousIcyTapirDBstyle-1nLmPrBB_DCNmE47": {
    "t": 1796110396.2870011,
    "streamer": "TheGrefg",
@@ -33670,6 +33657,19 @@
    "views": 2,
    "duration": 60,
    "formato": "cara arriba"
+  },
+  "BigFuriousOryxDerp-r4d9sDd4Fcz10DJC": {
+   "t": 1797319634.8864405,
+   "streamer": "PattyMeza",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "PattyMeza se vuelve loca en GTA 6",
+   "url": "https://www.twitch.tv/pattymeza/clip/BigFuriousOryxDerp-r4d9sDd4Fcz10DJC",
+   "login": "pattymeza",
+   "views": 31,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
