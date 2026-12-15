@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RealCloudyRutabagaUWot-GFAJXspsGf1FNHTF": {
-   "t": 1796092705.4953458,
-   "streamer": "Roier",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Roier se electrocuta en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/RealCloudyRutabagaUWot-GFAJXspsGf1FNHTF",
-   "login": "roier",
-   "views": 75,
-   "duration": 24.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "FunnyTrustworthySwordTheRinger-p8bEKJPYRxLECK6g": {
    "t": 1796092845.6558502,
    "streamer": "Roier",
@@ -34292,6 +34279,19 @@
    "login": "roier",
    "views": 66,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlacidBillowingScorpionStoneLightning-gJosO9OZr7-GFdju": {
+   "t": 1797302432.807876,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/PlacidBillowingScorpionStoneLightning-gJosO9OZr7-GFdju",
+   "login": "roier",
+   "views": 65,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
