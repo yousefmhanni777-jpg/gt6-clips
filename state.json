@@ -1,17 +1,5 @@
 {
  "processed": {
-  "StrongVastArugulaEleGiggle-U0pa1nmgJHiclJLf": {
-   "t": 1796088537.1506705,
-   "streamer": "ElFedelobo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "ElFedelobo reacciona a GTA 6",
-   "url": "https://www.twitch.tv/elfedelobo/clip/StrongVastArugulaEleGiggle-U0pa1nmgJHiclJLf",
-   "login": "elfedelobo",
-   "views": 35,
-   "duration": 30
-  },
   "HandsomeIncredulousSwordPartyTime-cdiMFgTB9BHmsDJ1": {
    "t": 1796088641.966142,
    "streamer": "TheGrefg",
@@ -34629,6 +34617,19 @@
    "login": "roier",
    "views": 73,
    "duration": 29.9
+  },
+  "UnusualDiligentStorkTakeNRG-B7z54uHCyVyaQ2vU": {
+   "t": 1797298209.328472,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve loco con el perrito en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/UnusualDiligentStorkTakeNRG-B7z54uHCyVyaQ2vU",
+   "login": "roier",
+   "views": 72,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
