@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ShakingShyCrabFrankerZ-_SYWHxkFn7EMYb2j": {
-   "t": 1796094132.8391647,
-   "streamer": "rivers_gg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rivers_gg reacciona a GTA 6 en 4K",
-   "url": "https://www.twitch.tv/rivers_gg/clip/ShakingShyCrabFrankerZ-_SYWHxkFn7EMYb2j",
-   "login": "rivers_gg",
-   "views": 131,
-   "duration": 42.1,
-   "formato": "normal: sin cámara detectada"
-  },
-  "FurrySmallSageBleedPurple-EjtQ17H1XOSs3L7e": {
-   "t": 1796094135.2906005,
-   "streamer": "rivers_gg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasó en GTA 6?",
-   "url": "https://www.twitch.tv/rivers_gg/clip/FurrySmallSageBleedPurple-EjtQ17H1XOSs3L7e",
-   "login": "rivers_gg",
-   "views": 3,
-   "duration": 40.3
-  },
   "AcceptableSleepyWormKlappa-9d0acNicCZtlW_zZ": {
    "t": 1796094243.3643658,
    "streamer": "rivers_gg",
@@ -34171,6 +34146,18 @@
    "views": 64,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CloudyCreativeKaleTBTacoLeft-bl4XEzziz2Lf6uis": {
+   "t": 1797303828.5141768,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "Roier suelta una explosión de palabras en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/CloudyCreativeKaleTBTacoLeft-bl4XEzziz2Lf6uis",
+   "login": "roier",
+   "views": 63,
+   "duration": 29.9
   }
  }
 }
