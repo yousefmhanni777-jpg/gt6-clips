@@ -28751,6 +28751,44 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TransparentAliveShieldPlanking-41V7WnROujNQwz6p": {
+   "t": 1797401548.9159086,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Staryuuki pierde su auto y se vuelve loco",
+   "url": "https://www.twitch.tv/staryuuki/clip/TransparentAliveShieldPlanking-41V7WnROujNQwz6p",
+   "login": "staryuuki",
+   "views": 3,
+   "duration": 46.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TameStrongNarwhalKeyboardCat-MaxLu7qUcLfhhp2W": {
+   "t": 1797401615.8107731,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve loco con Megamundo",
+   "url": "https://www.twitch.tv/staryuuki/clip/TameStrongNarwhalKeyboardCat-MaxLu7qUcLfhhp2W",
+   "login": "staryuuki",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SuperArtisticTermiteCoolStoryBob-UujIPZOX6gf9w_7M": {
+   "t": 1797401621.2573898,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Staryuuki habla sin sentido",
+   "url": "https://www.twitch.tv/staryuuki/clip/SuperArtisticTermiteCoolStoryBob-UujIPZOX6gf9w_7M",
+   "login": "staryuuki",
+   "views": 3,
+   "duration": 60
   }
  }
 }
