@@ -1,54 +1,5 @@
 {
  "processed": {
-  "RefinedSilkyTigerSoonerLater-L-Z9Jy2CHAWTQK3J": {
-   "t": 1796236589.421289,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se confunde con la PS5 al revés",
-   "url": "https://www.twitch.tv/illojuan/clip/RefinedSilkyTigerSoonerLater-L-Z9Jy2CHAWTQK3J",
-   "login": "illojuan",
-   "views": 979,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PeacefulSilkySeahorseDAESuppy-fQyz4xlLSasRJSSK": {
-   "t": 1796236592.7818973,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a GTA 6 en 1h18m16s",
-   "url": "https://www.twitch.tv/rubius/clip/PeacefulSilkySeahorseDAESuppy-fQyz4xlLSasRJSSK",
-   "login": "rubius",
-   "views": 535,
-   "duration": 60
-  },
-  "BeautifulPoisedAlfalfaPartyTime-1j-d5OTmnhbZ7jG3": {
-   "t": 1796236701.5717616,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan graba su día en el campo",
-   "url": "https://www.twitch.tv/illojuan/clip/BeautifulPoisedAlfalfaPartyTime-1j-d5OTmnhbZ7jG3",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 14.5
-  },
-  "IcyCrazySrirachaBatChest-E3Ol1mNfBTfiXluO": {
-   "t": 1796236704.9090085,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan vuelve con su típico estilo",
-   "url": "https://www.twitch.tv/illojuan/clip/IcyCrazySrirachaBatChest-E3Ol1mNfBTfiXluO",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 32.1
-  },
   "BloodyEnticingDonutCurseLit-587kvMCUs5cMVL0J": {
    "t": 1796236784.4100425,
    "streamer": "MenosTrece",
@@ -27346,6 +27297,47 @@
    "login": "menostrece",
    "views": 24,
    "duration": 19.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ElatedSpineySageANELE-62hS73Yu8nWMMWsT": {
+   "t": 1797446467.4948938,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al caos de Donnie en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ElatedSpineySageANELE-62hS73Yu8nWMMWsT",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_ElatedSpineySageANELE-62hS73Yu8nWMMWsT",
+   "tiktok_t": 1797446464.155316
+  },
+  "IcyEntertainingChimpanzeeDxCat-tJuQBQMfpT1-6uj7": {
+   "t": 1797446497.1828432,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el martillo épico",
+   "url": "https://www.twitch.tv/illojuan/clip/IcyEntertainingChimpanzeeDxCat-tJuQBQMfpT1-6uj7",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 20.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ModernRelentlessMomChocolateRain-sJZZRX356RwyZTDZ": {
+   "t": 1797446536.745329,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA VI",
+   "url": "https://www.twitch.tv/illojuan/clip/ModernRelentlessMomChocolateRain-sJZZRX356RwyZTDZ",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
