@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StupidFlaccidDootBabyRage-H2PD5NvcSbhUc2MX": {
-   "t": 1796230881.6509438,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Imantado grita al encontrar un sapo raro",
-   "url": "https://www.twitch.tv/imantado/clip/StupidFlaccidDootBabyRage-H2PD5NvcSbhUc2MX",
-   "login": "imantado",
-   "views": 37,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "CogentFineCakeDendiFace-5mx77vV-D9D2rMJs": {
    "t": 1796231024.7701757,
    "streamer": "VEGETTA777",
@@ -28068,6 +28055,42 @@
    "login": "carola",
    "views": 34,
    "duration": 40
+  },
+  "HelpfulEnchantingNoodleTooSpicy-ACE6H8BTfnHNKIOj": {
+   "t": 1797440564.3111565,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola suelta un lenguaje fuerte en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/HelpfulEnchantingNoodleTooSpicy-ACE6H8BTfnHNKIOj",
+   "login": "carola",
+   "views": 34,
+   "duration": 49.9
+  },
+  "ArbitraryRoundHeronSquadGoals-w8atq7tiMYhfM72O": {
+   "t": 1797440566.7037287,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Carola suelta una tirada épica de insultos",
+   "url": "https://www.twitch.tv/carola/clip/ArbitraryRoundHeronSquadGoals-w8atq7tiMYhfM72O",
+   "login": "carola",
+   "views": 34,
+   "duration": 18.3
+  },
+  "RefinedSoftFlamingoGrammarKing-BTzv8ayYJgpLPwEA": {
+   "t": 1797440569.922673,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "Carola suelta una serie de insultos épicos",
+   "url": "https://www.twitch.tv/carola/clip/RefinedSoftFlamingoGrammarKing-BTzv8ayYJgpLPwEA",
+   "login": "carola",
+   "views": 34,
+   "duration": 60
   }
  }
 }
