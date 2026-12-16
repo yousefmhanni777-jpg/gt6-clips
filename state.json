@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TenderConfidentElkSaltBae-wMQM1BF76Tyqayys": {
-   "t": 1796234120.5796404,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve loco con el 'cocoteo' en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/TenderConfidentElkSaltBae-wMQM1BF76Tyqayys",
-   "login": "rubius",
-   "views": 409,
-   "duration": 44,
-   "formato": "normal: sin cámara detectada"
-  },
   "DreamySpinelessDragonfruitSeemsGood-0CjFFGLbw4z4fNds": {
    "t": 1796234317.3888297,
    "streamer": "IlloJuan",
@@ -27731,6 +27718,19 @@
    "login": "menostrece",
    "views": 24,
    "duration": 42,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FunnyPopularPigeonTooSpicy-ubGKM8e-r2swGpxY": {
+   "t": 1797443982.2286248,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "MenosTrece reacciona al helicóptero: ¡más fácil!",
+   "url": "https://www.twitch.tv/menostrece/clip/FunnyPopularPigeonTooSpicy-ubGKM8e-r2swGpxY",
+   "login": "menostrece",
+   "views": 24,
+   "duration": 41.7,
    "formato": "normal: sin cámara detectada"
   }
  }
