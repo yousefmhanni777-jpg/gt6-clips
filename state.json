@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BlushingFaithfulSkirretNerfBlueBlaster-STX0Qu2H6sozD2Mm": {
-   "t": 1796191476.441799,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg enciende el caos del atraco en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/BlushingFaithfulSkirretNerfBlueBlaster-STX0Qu2H6sozD2Mm",
-   "login": "thegrefg",
-   "views": 77,
-   "duration": 59.9
-  },
   "AmazingGoodTortoiseFeelsBadMan-cxmpQggf1ZH2Pwwc": {
    "t": 1796192278.5422108,
    "streamer": "TheGrefg",
@@ -28749,6 +28737,19 @@
    "login": "staryuuki",
    "views": 6,
    "duration": 49.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HomelyJoyousFennelPlanking-UdS4J8dAU6iw5xiU": {
+   "t": 1797401185.0699177,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco con este momento épico",
+   "url": "https://www.twitch.tv/staryuuki/clip/HomelyJoyousFennelPlanking-UdS4J8dAU6iw5xiU",
+   "login": "staryuuki",
+   "views": 3,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
