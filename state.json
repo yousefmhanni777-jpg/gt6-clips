@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EnergeticPlayfulTruffleRaccAttack-BMnm8cPQ2f2ehTGd": {
-   "t": 1796231456.4543846,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Imantado reacciona a su fail épico en GTA 6",
-   "url": "https://www.twitch.tv/imantado/clip/EnergeticPlayfulTruffleRaccAttack-BMnm8cPQ2f2ehTGd",
-   "login": "imantado",
-   "views": 40,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "TacitInventiveRavenRedCoat-h2zmp_P-5wP8loeT": {
    "t": 1796231660.3383505,
    "streamer": "imantado",
@@ -28039,6 +28026,18 @@
    "views": 36,
    "duration": 47.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "UgliestScaryEagleStrawBeary-fnWpe4o-vhL35ydK": {
+   "t": 1797441163.0381937,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola suelta un discurso lleno de insultos",
+   "url": "https://www.twitch.tv/carola/clip/UgliestScaryEagleStrawBeary-fnWpe4o-vhL35ydK",
+   "login": "carola",
+   "views": 36,
+   "duration": 57.2
   }
  }
 }
