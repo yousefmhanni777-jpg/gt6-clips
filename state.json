@@ -1,46 +1,5 @@
 {
  "processed": {
-  "BloodyEnticingDonutCurseLit-587kvMCUs5cMVL0J": {
-   "t": 1796236784.4100425,
-   "streamer": "MenosTrece",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "MenosTrece reacciona a un salto loco en GTA VI",
-   "url": "https://www.twitch.tv/menostrece/clip/BloodyEnticingDonutCurseLit-587kvMCUs5cMVL0J",
-   "login": "menostrece",
-   "views": 23,
-   "duration": 46.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "JollyTubularKleeWutFace-ltgOrkN4UftLOBkP": {
-   "t": 1796236977.7349927,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "IlloJuan reacciona al glitch de Lucía Topless",
-   "url": "https://www.twitch.tv/illojuan/clip/JollyTubularKleeWutFace-ltgOrkN4UftLOBkP",
-   "login": "illojuan",
-   "views": 1005,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_JollyTubularKleeWutFace-ltgOrkN4UftLOBkP",
-   "tiktok_t": 1796236974.603997,
-   "tiktok_status": "publicado"
-  },
-  "DeterminedPatientLemurPeoplesChamp-ZHj16UdqZDg3AvTX": {
-   "t": 1796236980.8343306,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DeterminedPatientLemurPeoplesChamp-ZHj16UdqZDg3AvTX",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 32.8
-  },
   "ProductiveGleamingMangetoutHeyGirl-cbLdCoFYvQJpzV6s": {
    "t": 1796237087.8782985,
    "streamer": "Rubius",
@@ -27338,6 +27297,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SweetRefinedHawkTebowing-qvprlHlazd5gbv0u": {
+   "t": 1797446716.9430327,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan grita al capturar a Lori",
+   "url": "https://www.twitch.tv/illojuan/clip/SweetRefinedHawkTebowing-qvprlHlazd5gbv0u",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
