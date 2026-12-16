@@ -1,30 +1,5 @@
 {
  "processed": {
-  "DistinctMuddyDaikonSaltBae-Mzi2XSO6DEHSr_hQ": {
-   "t": 1796236222.5617745,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin GTA, solo charla loca",
-   "url": "https://www.twitch.tv/illojuan/clip/DistinctMuddyDaikonSaltBae-Mzi2XSO6DEHSr_hQ",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 40.1
-  },
-  "FurryLitigiousCarabeefImGlitch-3-CHGuKNzJTycI7T": {
-   "t": 1796236248.7270465,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "VEGETTA777 y su máximo nivel de musculación en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/FurryLitigiousCarabeefImGlitch-3-CHGuKNzJTycI7T",
-   "login": "vegetta777",
-   "views": 3,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "CrackyZanyPonyHumbleLife-6HHNZ2w-Hlv-EanA": {
    "t": 1796236356.5367095,
    "streamer": "Rubius",
@@ -27370,6 +27345,19 @@
    "login": "menostrece",
    "views": 24,
    "duration": 41.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConsiderateImportantMulePhilosoraptor-Bb67Xt5ZaeBfz4kp": {
+   "t": 1797445983.599458,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "MenosTrece se vuelve loco con un bug flotante",
+   "url": "https://www.twitch.tv/menostrece/clip/ConsiderateImportantMulePhilosoraptor-Bb67Xt5ZaeBfz4kp",
+   "login": "menostrece",
+   "views": 24,
+   "duration": 58.3,
    "formato": "normal: sin cámara detectada"
   }
  }
