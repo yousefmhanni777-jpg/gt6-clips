@@ -1,42 +1,5 @@
 {
  "processed": {
-  "TiredBoredMetalTwitchRaid-FvtbhNxfYCqas1k0": {
-   "t": 1796240626.1080618,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Rubius reacciona al bug de Lucía Aim Bot",
-   "url": "https://www.twitch.tv/rubius/clip/TiredBoredMetalTwitchRaid-FvtbhNxfYCqas1k0",
-   "login": "rubius",
-   "views": 20,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "OnerousPeppyOryxDAESuppy-GNk7xDDwOJ0OXVKm": {
-   "t": 1796240629.2772677,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "IlloJuan: No, no, no.",
-   "url": "https://www.twitch.tv/illojuan/clip/OnerousPeppyOryxDAESuppy-GNk7xDDwOJ0OXVKm",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 19.3
-  },
-  "IronicKathishPeafowlPanicVis-D4DiAnnfUvfwWHXn": {
-   "t": 1796240631.187789,
-   "streamer": "REVENANT",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "¿Qué pasa? Motero patatus",
-   "url": "https://www.twitch.tv/revenant/clip/IronicKathishPeafowlPanicVis-D4DiAnnfUvfwWHXn",
-   "login": "revenant",
-   "views": 6,
-   "duration": 13.2
-  },
   "CrunchyEsteemedDumplingsWTRuck-RwkEeoafhJQy6U3D": {
    "t": 1796240779.0672474,
    "streamer": "IlloJuan",
@@ -26669,6 +26632,19 @@
    "login": "menostrece",
    "views": 22,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ColdPlacidDogePRChase-nY5YbqLVBK0dk79G": {
+   "t": 1797450346.7030444,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan y sus primeras carreras épicas",
+   "url": "https://www.twitch.tv/illojuan/clip/ColdPlacidDogePRChase-nY5YbqLVBK0dk79G",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
