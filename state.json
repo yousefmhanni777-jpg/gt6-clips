@@ -1,42 +1,5 @@
 {
  "processed": {
-  "BloodyTiredOysterPunchTrees-r6JHUQx9mslVOMDp": {
-   "t": 1796239627.11062,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/BloodyTiredOysterPunchTrees-r6JHUQx9mslVOMDp",
-   "login": "rubius",
-   "views": 556,
-   "duration": 60
-  },
-  "BoredDeadBisonHoneyBadger-IdWetQM0Esv4Z_NS": {
-   "t": 1796239629.6702015,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius reacciona a GTA 6 en 2h7m22s",
-   "url": "https://www.twitch.tv/rubius/clip/BoredDeadBisonHoneyBadger-IdWetQM0Esv4Z_NS",
-   "login": "rubius",
-   "views": 556,
-   "duration": 30
-  },
-  "FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z": {
-   "t": 1796239675.4185,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6 y grita '¡Hostia, Rockstar!'",
-   "url": "https://www.twitch.tv/illojuan/clip/FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z",
-   "login": "illojuan",
-   "views": 34,
-   "duration": 43.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "ShakingSmilingAlfalfaMau5-TGB_ZDi49UapQjVU": {
    "t": 1796239782.6594284,
    "streamer": "Rubius",
@@ -26844,6 +26807,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ProductiveDarkLardGrammarKing-alneEt7KrpOTVMlj": {
+   "t": 1797449354.6165047,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "MenosTrece reacciona a GTA VI: ¡tremendo!",
+   "url": "https://www.twitch.tv/menostrece/clip/ProductiveDarkLardGrammarKing-alneEt7KrpOTVMlj",
+   "login": "menostrece",
+   "views": 22,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
