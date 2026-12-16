@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CredulousKawaiiTriangleFUNgineer-Zys54vtw1G4OmIkN": {
-   "t": 1796214265.5779426,
-   "streamer": "Lacy",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Lacy reacciona de forma inesperada a GTA 6",
-   "url": "https://www.twitch.tv/lacy/clip/CredulousKawaiiTriangleFUNgineer-Zys54vtw1G4OmIkN",
-   "login": "lacy",
-   "views": 28153,
-   "duration": 60
-  },
   "DifferentSullenReubenItsBoshyTime-K1Eo8-_fjY3ZqQan": {
    "t": 1796217866.7146416,
    "streamer": "Zoil",
@@ -28276,6 +28264,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 25.8
+  },
+  "CredulousKawaiiTriangleFUNgineer-Zys54vtw1G4OmIkN": {
+   "t": 1797423945.6234674,
+   "streamer": "Lacy",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Lacy se vuelve inesperadamente explícito",
+   "url": "https://www.twitch.tv/lacy/clip/CredulousKawaiiTriangleFUNgineer-Zys54vtw1G4OmIkN",
+   "login": "lacy",
+   "views": 28629,
+   "duration": 60
   }
  }
 }
