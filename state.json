@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StormyFrailRadicchioPeteZarollTie-4GkV93-Kq0M_IKc8": {
-   "t": 1796184589.0255833,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg se enoja con el rango psicópata",
-   "url": "https://www.twitch.tv/thegrefg/clip/StormyFrailRadicchioPeteZarollTie-4GkV93-Kq0M_IKc8",
-   "login": "thegrefg",
-   "views": 99,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnticingBumblingChoughSpicyBoy-H-7bdzDrizKfIc2P": {
    "t": 1796184786.9613922,
    "streamer": "TheGrefg",
@@ -29073,6 +29060,18 @@
    "views": 3,
    "duration": 30,
    "formato": "cara arriba"
+  },
+  "PiliableSassySproutCoolStoryBob-9a63vn31mtqq3X2V": {
+   "t": 1797394306.0186594,
+   "streamer": "elpanadero213",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "EL MEJOR TÍTULO PARA ESPANTAR GENTE (100% FAKE NO RIAL)",
+   "url": "https://www.twitch.tv/elpanadero213/clip/PiliableSassySproutCoolStoryBob-9a63vn31mtqq3X2V",
+   "login": "elpanadero213",
+   "views": 42,
+   "duration": 30
   }
  }
 }
