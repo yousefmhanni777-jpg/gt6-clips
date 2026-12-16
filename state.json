@@ -1,43 +1,5 @@
 {
  "processed": {
-  "PoisedCuteStinkbugDAESuppy-bboPtCpxNZK0DMUo": {
-   "t": 1796230424.169783,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Imantado suelta la carcajada más loca",
-   "url": "https://www.twitch.tv/imantado/clip/PoisedCuteStinkbugDAESuppy-bboPtCpxNZK0DMUo",
-   "login": "imantado",
-   "views": 37,
-   "duration": 46.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "CourteousSpotlessPlumEagleEye-jS21DDYQjuxf1k6M": {
-   "t": 1796230562.3724895,
-   "streamer": "imantado",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Imantado pierde la voz en GTA 6",
-   "url": "https://www.twitch.tv/imantado/clip/CourteousSpotlessPlumEagleEye-jS21DDYQjuxf1k6M",
-   "login": "imantado",
-   "views": 37,
-   "duration": 26.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "GlamorousBloodyTroutDatBoi-qsfxiuqne7Sc4gRy": {
-   "t": 1796230564.7004519,
-   "streamer": "imantado",
-   "status": "descartado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Imantado suelta una frase épica en vivo",
-   "url": "https://www.twitch.tv/imantado/clip/GlamorousBloodyTroutDatBoi-qsfxiuqne7Sc4gRy",
-   "login": "imantado",
-   "views": 37,
-   "duration": 20
-  },
   "VastJazzyHippoFrankerZ-IM29VsdT9bCBx3yG": {
    "t": 1796230705.74072,
    "streamer": "imantado",
@@ -28080,6 +28042,19 @@
    "login": "carola",
    "views": 32,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ToughTameHawkGingerPower-lgnehvVpPF4wz2VT": {
+   "t": 1797440253.6873157,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a los barrios de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/ToughTameHawkGingerPower-lgnehvVpPF4wz2VT",
+   "login": "carola",
+   "views": 34,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
