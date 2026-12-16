@@ -1,17 +1,5 @@
 {
  "processed": {
-  "OptimisticOddStarlingOhMyDog-Do6SCHTX-n5_zRZ1": {
-   "t": 1796253159.79356,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a la nueva gorra de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/OptimisticOddStarlingOhMyDog-Do6SCHTX-n5_zRZ1",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 44.5
-  },
   "CrowdedCleverRingBrokeBack-Dq43ECYFd9oJizNo": {
    "t": 1796253225.441442,
    "streamer": "juansguarnizo",
@@ -25743,6 +25731,19 @@
    "login": "roier",
    "views": 50,
    "duration": 29.9
+  },
+  "AlluringKawaiiIcecreamJebaited-E7KaCk5a1YmgNwMe": {
+   "t": 1797462820.7505026,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier descubre una posible prisión en GTA 6 👀",
+   "url": "https://www.twitch.tv/roier/clip/AlluringKawaiiIcecreamJebaited-E7KaCk5a1YmgNwMe",
+   "login": "roier",
+   "views": 51,
+   "duration": 20.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
