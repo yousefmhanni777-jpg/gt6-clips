@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AdventurousRealOkapiHeyGuys-BarUhmS5MIS7LIkG": {
-   "t": 1796254601.0924642,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "JuanSguarnizo reacciona a los easter eggs y misiones de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/AdventurousRealOkapiHeyGuys-BarUhmS5MIS7LIkG",
-   "login": "juansguarnizo",
-   "views": 115,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "OilyGoldenEndivePanicVis-Hd6qWU-FQvEVXuIa": {
    "t": 1796254665.151793,
    "streamer": "juansguarnizo",
@@ -25571,6 +25558,18 @@
    "views": 56,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TenderHandsomeButterPhilosoraptor-okZoQ7S7M2JQDBbv": {
+   "t": 1797464256.7810483,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/TenderHandsomeButterPhilosoraptor-okZoQ7S7M2JQDBbv",
+   "login": "roier",
+   "views": 57,
+   "duration": 29.9
   }
  }
 }
