@@ -1,30 +1,5 @@
 {
  "processed": {
-  "TameHyperHareTheTarFu-1cRLYO8aqgu2at4E": {
-   "t": 1796234027.9537654,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el chat",
-   "url": "https://www.twitch.tv/illojuan/clip/TameHyperHareTheTarFu-1cRLYO8aqgu2at4E",
-   "login": "illojuan",
-   "views": 708,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DelightfulUgliestFrogStrawBeary-q1e9BZV1Xk7YwLX9": {
-   "t": 1796234031.7060666,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el 'clover'!",
-   "url": "https://www.twitch.tv/illojuan/clip/DelightfulUgliestFrogStrawBeary-q1e9BZV1Xk7YwLX9",
-   "login": "illojuan",
-   "views": 708,
-   "duration": 30
-  },
   "TenderConfidentElkSaltBae-wMQM1BF76Tyqayys": {
    "t": 1796234120.5796404,
    "streamer": "Rubius",
@@ -27743,6 +27718,19 @@
    "login": "menostrece",
    "views": 23,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AttractiveFragileDeerKappaPride-ICfTqG8tMvn8S48D": {
+   "t": 1797443801.6431096,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "MenosTrece se vuelve loco en GTA VI 🌴",
+   "url": "https://www.twitch.tv/menostrece/clip/AttractiveFragileDeerKappaPride-ICfTqG8tMvn8S48D",
+   "login": "menostrece",
+   "views": 24,
+   "duration": 42,
    "formato": "normal: sin cámara detectada"
   }
  }
