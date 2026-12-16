@@ -1,34 +1,5 @@
 {
  "processed": {
-  "AmusedGiftedRadishChocolateRain-WclvuagibFWEFbaj": {
-   "t": 1796246567.882338,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "JuanSguarnizo reacciona a un atraco épico en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/AmusedGiftedRadishChocolateRain-WclvuagibFWEFbaj",
-   "login": "juansguarnizo",
-   "views": 106,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_AmusedGiftedRadishChocolateRain-WclvuagibFWEFbaj",
-   "tiktok_t": 1796246564.6755335,
-   "tiktok_status": "publicado"
-  },
-  "BashfulBraveFalconTakeNRG-hU16ZLaJtvT-l31_": {
-   "t": 1796246709.8198762,
-   "streamer": "Mictia00",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Mictia00 reacciona al frenazo inesperado",
-   "url": "https://www.twitch.tv/mictia00/clip/BashfulBraveFalconTakeNRG-hU16ZLaJtvT-l31_",
-   "login": "mictia00",
-   "views": 21,
-   "duration": 37.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "PrettyGiantLapwingKappa-g9vRQHsdy2m5Xx7Z": {
    "t": 1796246879.7112644,
    "streamer": "Mictia00",
@@ -26154,6 +26125,19 @@
    "login": "carola",
    "views": 55,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LivelyCrypticCamelYouWHY-rHwo9BYaes6Q_4Gj": {
+   "t": 1797456383.7111468,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos de GTA VI SANATORIUM",
+   "url": "https://www.twitch.tv/carola/clip/LivelyCrypticCamelYouWHY-rHwo9BYaes6Q_4Gj",
+   "login": "carola",
+   "views": 56,
+   "duration": 49.9,
    "formato": "normal: sin cámara detectada"
   }
  }
