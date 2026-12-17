@@ -23754,6 +23754,46 @@
    "views": 2,
    "duration": 15.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "TenaciousSaltyHumanGivePLZ-sxsm-QKysh_goHf6": {
+   "t": 1797544309.5417314,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se desahoga en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TenaciousSaltyHumanGivePLZ-sxsm-QKysh_goHf6",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SeductiveExuberantPresidentBuddhaBar-KwNa-X7sZbILPbPh": {
+   "t": 1797544436.0738752,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6: ¡no creerás esto!",
+   "url": "https://www.twitch.tv/illojuan/clip/SeductiveExuberantPresidentBuddhaBar-KwNa-X7sZbILPbPh",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_SeductiveExuberantPresidentBuddhaBar-KwNa-X7sZbILPbPh",
+   "tiktok_t": 1797544430.630006
+  },
+  "ConsiderateSpeedyDragonflySuperVinlin-3Q-BR2Rrk27KBFNo": {
+   "t": 1797544439.042102,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/ConsiderateSpeedyDragonflySuperVinlin-3Q-BR2Rrk27KBFNo",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 58.3
   }
  }
 }
