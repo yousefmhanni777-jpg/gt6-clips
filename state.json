@@ -1,12 +1,5 @@
 {
  "processed": {
-  "RichFaithfulEggnogCoolStoryBro-lG5gFFD2-G96TdL-": {
-   "t": 1796339801.7574902,
-   "streamer": "aldo_geo",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
-  },
   "TacitOpenChickpeaFUNgineer-NJ2QJWwqonHw4_aa": {
    "t": 1796339908.0857825,
    "streamer": "aldo_geo",
