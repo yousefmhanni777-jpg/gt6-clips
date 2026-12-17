@@ -23950,7 +23950,8 @@
    "duration": 43.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_LuckyShakingThymePartyTime-QkUrUfyh-QMPPSlx",
-   "tiktok_t": 1797527773.3643005
+   "tiktok_t": 1797527773.3643005,
+   "tiktok_status": "publicado"
   },
   "SquareGoldenRhinocerosSmoocherZ-qAFEDZKCW8GduFSn": {
    "t": 1797527934.6692789,
@@ -23989,6 +23990,44 @@
    "login": "illojuan",
    "views": 348,
    "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BitterImpossibleCurlewSquadGoals-FmlqNBpVTWggn8_e": {
+   "t": 1797528246.1294138,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a los Easter Eggs de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BitterImpossibleCurlewSquadGoals-FmlqNBpVTWggn8_e",
+   "login": "illojuan",
+   "views": 412,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmorphousSmokyWasabiPhilosoraptor-VDVlRWH0JDJpZu3P": {
+   "t": 1797528249.4518518,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan habla de la grabación del día 12",
+   "url": "https://www.twitch.tv/illojuan/clip/AmorphousSmokyWasabiPhilosoraptor-VDVlRWH0JDJpZu3P",
+   "login": "illojuan",
+   "views": 412,
+   "duration": 49.9
+  },
+  "FlirtyReliableCarabeefPeteZaroll-JIr42j2WVBymADst": {
+   "t": 1797528331.263868,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan descubre el duende navideño más raro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/FlirtyReliableCarabeefPeteZaroll-JIr42j2WVBymADst",
+   "login": "illojuan",
+   "views": 412,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
