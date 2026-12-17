@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GenerousCuriousOilCeilingCat-bRba7qNtwaFwedOF": {
-   "t": 1796265983.3793643,
-   "streamer": "ElFedelobo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "ElFedelobo rompe vidrio en GTA VI",
-   "url": "https://www.twitch.tv/elfedelobo/clip/GenerousCuriousOilCeilingCat-bRba7qNtwaFwedOF",
-   "login": "elfedelobo",
-   "views": 39,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArtsyAbnegateSnoodEagleEye-l0yO3PaU9E1kK0XL": {
    "t": 1796266557.7140434,
    "streamer": "aldo_geo",
@@ -24642,6 +24629,30 @@
    "views": 26,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "CulturedBreakableNostrilPrimeMe-P0Igw4Yy802ppZk-": {
+   "t": 1797475716.6744745,
+   "streamer": "auronplay",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "AuronPlay sin nada que decir...",
+   "url": "https://www.twitch.tv/auronplay/clip/CulturedBreakableNostrilPrimeMe-P0Igw4Yy802ppZk-",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30
+  },
+  "CrazyNaiveCarabeefVoteYea-7HIMzUEt4wXwNOHn": {
+   "t": 1797475719.2498462,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier sin voz: ¿qué pasó?",
+   "url": "https://www.twitch.tv/roier/clip/CrazyNaiveCarabeefVoteYea-7HIMzUEt4wXwNOHn",
+   "login": "roier",
+   "views": 53,
+   "duration": 30
   }
  }
 }
