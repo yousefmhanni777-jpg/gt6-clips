@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TacitOpenChickpeaFUNgineer-NJ2QJWwqonHw4_aa": {
-   "t": 1796339908.0857825,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Aldo_geo se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/TacitOpenChickpeaFUNgineer-NJ2QJWwqonHw4_aa",
-   "login": "aldo_geo",
-   "views": 65,
-   "duration": 30
-  },
   "SpikyPopularPartridgeTooSpicy-Kg3GnxD5fTH11sh9": {
    "t": 1796340256.063711,
    "streamer": "aldo_geo",
@@ -23595,6 +23583,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 25.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PiercingTenuousCookieCurseLit-m5gam7pPhr-EVAnU": {
+   "t": 1797549566.9952815,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan grita \"La verdadera libertad\"",
+   "url": "https://www.twitch.tv/illojuan/clip/PiercingTenuousCookieCurseLit-m5gam7pPhr-EVAnU",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
