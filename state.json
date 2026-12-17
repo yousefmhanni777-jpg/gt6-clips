@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SquareFreezingTireLitFam-9_5GV9O03Ct090Jt": {
-   "t": 1796328003.3125625,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO cierra el maletero de forma épica",
-   "url": "https://www.twitch.tv/djmariio/clip/SquareFreezingTireLitFam-9_5GV9O03Ct090Jt",
-   "login": "djmariio",
-   "views": 9,
-   "duration": 17.4,
-   "formato": "cara arriba"
-  },
   "TangibleHedonisticFlamingoTheTarFu-wFwmDNW0Q3UCo2ce": {
    "t": 1796328694.5997193,
    "streamer": "DjMaRiiO",
@@ -23873,6 +23860,18 @@
    "url": "https://www.twitch.tv/vegetta777/clip/BoldAltruisticHippoPartyTime-ZVmKIneNiejB2SQ7",
    "login": "vegetta777",
    "views": 48,
+   "duration": 30
+  },
+  "ConfidentExcitedFinchVoHiYo-AX5SPXbeIYKuYW7n": {
+   "t": 1797537641.0670424,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin nada que mostrar...",
+   "url": "https://www.twitch.tv/illojuan/clip/ConfidentExcitedFinchVoHiYo-AX5SPXbeIYKuYW7n",
+   "login": "illojuan",
+   "views": 5,
    "duration": 30
   }
  }
