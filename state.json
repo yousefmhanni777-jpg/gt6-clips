@@ -1,29 +1,5 @@
 {
  "processed": {
-  "EnchantingAntediluvianSoymilkRedCoat-xrebUiJjHaMnKlQl": {
-   "t": 1796338474.4459367,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Aldo_geo y su charla sin mucho drama",
-   "url": "https://www.twitch.tv/aldo_geo/clip/EnchantingAntediluvianSoymilkRedCoat-xrebUiJjHaMnKlQl",
-   "login": "aldo_geo",
-   "views": 63,
-   "duration": 60
-  },
-  "AggressiveCrowdedDotterelAliens-zsmWvCS6a13h4vmV": {
-   "t": 1796338477.0885491,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 0,
-   "cat": "otro",
-   "hook": "JUEVES CON J DE JUANIQUILACOPA BUILD BATTLE 3 + GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/AggressiveCrowdedDotterelAliens-zsmWvCS6a13h4vmV",
-   "login": "aldo_geo",
-   "views": 63,
-   "duration": 30
-  },
   "AgreeableIgnorantTarsierKappaRoss-9qXeoggyX2Gt0_aU": {
    "t": 1796338633.6955926,
    "streamer": "deusamir",
@@ -23675,6 +23651,19 @@
    "login": "illojuan",
    "views": 11,
    "duration": 24.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaintPopularFriseeMoreCowbell-QHwmaWfcxTlPutiK": {
+   "t": 1797548206.1380231,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la traición inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/FaintPopularFriseeMoreCowbell-QHwmaWfcxTlPutiK",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 25.2,
    "formato": "normal: sin cámara detectada"
   }
  }
