@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CautiousCloudyCatDancingBanana-fHDtCMxZP9eyFWXs": {
-   "t": 1796318016.3814607,
-   "streamer": "Alexby11",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Alexby11 suelta un comentario picante",
-   "url": "https://www.twitch.tv/alexby11/clip/CautiousCloudyCatDancingBanana-fHDtCMxZP9eyFWXs",
-   "login": "alexby11",
-   "views": 41,
-   "duration": 30
-  },
   "CoweringUninterestedWalletYouDontSay-oL3zbMaclEdwSZHE": {
    "t": 1796318781.643647,
    "streamer": "IlloJuan",
@@ -23948,6 +23936,21 @@
    "login": "illojuan",
    "views": 190,
    "duration": 49.9
+  },
+  "LuckyShakingThymePartyTime-QkUrUfyh-QMPPSlx": {
+   "t": 1797527775.3658967,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "IlloJuan prueba el nuevo control externo en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/LuckyShakingThymePartyTime-QkUrUfyh-QMPPSlx",
+   "login": "illojuan",
+   "views": 281,
+   "duration": 43.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_LuckyShakingThymePartyTime-QkUrUfyh-QMPPSlx",
+   "tiktok_t": 1797527773.3643005
   }
  }
 }
