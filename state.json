@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GoldenEncouragingVultureRickroll-raxj1NWLZ9quKOUL": {
-   "t": 1796271992.6111264,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/GoldenEncouragingVultureRickroll-raxj1NWLZ9quKOUL",
-   "login": "aldo_geo",
-   "views": 77,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "AmazingOptimisticKleeFutureMan-dQr6XcYQ4gCYUVEF": {
    "t": 1796272193.309903,
    "streamer": "TheGrefg",
@@ -24439,6 +24426,18 @@
    "views": 33,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CaringOutstandingPepperTebowing-x64KJ1JBpV0oKts4": {
+   "t": 1797481610.2877557,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "ElFedelobo reacciona a la muerte de Jason",
+   "url": "https://www.twitch.tv/elfedelobo/clip/CaringOutstandingPepperTebowing-x64KJ1JBpV0oKts4",
+   "login": "elfedelobo",
+   "views": 34,
+   "duration": 32.7
   }
  }
 }
