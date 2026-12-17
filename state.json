@@ -1,17 +1,5 @@
 {
  "processed": {
-  "StrongAffluentHippoOpieOP-LG6FmHx29IIU6Tkr": {
-   "t": 1796265416.3411336,
-   "streamer": "ElFedelobo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "ElFedelobo reacciona a GTA 6 en vivo",
-   "url": "https://www.twitch.tv/elfedelobo/clip/StrongAffluentHippoOpieOP-LG6FmHx29IIU6Tkr",
-   "login": "elfedelobo",
-   "views": 39,
-   "duration": 16.6
-  },
   "ShortDifficultFrogNinjaGrumpy-ykMOXwTmLzVVXp6a": {
    "t": 1796265697.2760122,
    "streamer": "IlloJuan",
@@ -24640,6 +24628,19 @@
    "login": "auronplay",
    "views": 3,
    "duration": 60
+  },
+  "BlazingAverageApeFloof-I7SAvrLQkRm9bHc4": {
+   "t": 1797475110.7317805,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier se desquita con el coche más feo de GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/BlazingAverageApeFloof-I7SAvrLQkRm9bHc4",
+   "login": "roier",
+   "views": 53,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
