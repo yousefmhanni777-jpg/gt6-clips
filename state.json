@@ -1,17 +1,5 @@
 {
  "processed": {
-  "UnusualKnottyFlamingoWow-ZWi-g0-ls4wmcd4J": {
-   "t": 1796277033.3598137,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Aldo_geo se queda sin energía en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/UnusualKnottyFlamingoWow-ZWi-g0-ls4wmcd4J",
-   "login": "aldo_geo",
-   "views": 3,
-   "duration": 39.4
-  },
   "HardGrossLampPJSugar-zV5yW4kNFLTT-bXK": {
    "t": 1796277104.364013,
    "streamer": "Staryuuki",
@@ -24184,6 +24172,19 @@
    "login": "elfedelobo",
    "views": 32,
    "duration": 30
+  },
+  "PowerfulTsundereIcecreamFloof-0Wvw8dUM7jiTXKp_": {
+   "t": 1797486761.7089317,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco buscando su coche en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/PowerfulTsundereIcecreamFloof-0Wvw8dUM7jiTXKp_",
+   "login": "staryuuki",
+   "views": 49,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
