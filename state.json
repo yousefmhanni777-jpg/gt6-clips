@@ -23781,7 +23781,8 @@
    "duration": 60,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SeductiveExuberantPresidentBuddhaBar-KwNa-X7sZbILPbPh",
-   "tiktok_t": 1797544430.630006
+   "tiktok_t": 1797544430.630006,
+   "tiktok_status": "publicado"
   },
   "ConsiderateSpeedyDragonflySuperVinlin-3Q-BR2Rrk27KBFNo": {
    "t": 1797544439.042102,
@@ -23820,6 +23821,18 @@
    "views": 2,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "VictoriousStrangeGarlicAllenHuhu-dUWaXeavQc6DcckE": {
+   "t": 1797544801.2646513,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve 'to cachondo' en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/VictoriousStrangeGarlicAllenHuhu-dUWaXeavQc6DcckE",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 41.7
   }
  }
 }
