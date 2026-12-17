@@ -1,18 +1,5 @@
 {
  "processed": {
-  "OpenGracefulButterBCWarrior-tL3_rC3vU_GxyhZx": {
-   "t": 1796278945.6180756,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg se enoja en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/OpenGracefulButterBCWarrior-tL3_rC3vU_GxyhZx",
-   "login": "thegrefg",
-   "views": 65,
-   "duration": 31.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpineyAlluringGerbilKappaPride-ebW_P2V9L2LwaQVp": {
    "t": 1796279572.9723687,
    "streamer": "Staryuuki",
@@ -24109,6 +24096,32 @@
    "login": "staryuuki",
    "views": 47,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ProtectiveOpenNightingaleFreakinStinkin-jv6AAZ_KuWjxKQDn": {
+   "t": 1797488829.369229,
+   "streamer": "auronplay",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "AuronPlay visita a sus huérfanos en GTA VI",
+   "url": "https://www.twitch.tv/auronplay/clip/ProtectiveOpenNightingaleFreakinStinkin-jv6AAZ_KuWjxKQDn",
+   "login": "auronplay",
+   "views": 2,
+   "duration": 30,
+   "formato": "cara arriba"
+  },
+  "PeppyArtsyDonutSmoocherZ-7PhjZHP_O1hiuBFc": {
+   "t": 1797488875.1285737,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki se emociona con la camiseta de Boca",
+   "url": "https://www.twitch.tv/staryuuki/clip/PeppyArtsyDonutSmoocherZ-7PhjZHP_O1hiuBFc",
+   "login": "staryuuki",
+   "views": 46,
+   "duration": 28.4,
    "formato": "normal: sin cámara detectada"
   }
  }
