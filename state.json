@@ -1,41 +1,5 @@
 {
  "processed": {
-  "TallCheerfulBatteryMVGame-QLBXb9ju7DoJ-1kp": {
-   "t": 1796257283.186886,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/TallCheerfulBatteryMVGame-QLBXb9ju7DoJ-1kp",
-   "login": "illojuan",
-   "views": 14,
-   "duration": 60
-  },
-  "ColdBetterCoffeeOpieOP-DoRpetw4xTkt2vwv": {
-   "t": 1796257286.190926,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a líneas extrañas",
-   "url": "https://www.twitch.tv/illojuan/clip/ColdBetterCoffeeOpieOP-DoRpetw4xTkt2vwv",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 32.6
-  },
-  "FilthyBoredSheepBuddhaBar-C7gkSCZmhvTshfqS": {
-   "t": 1796257289.1719687,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FilthyBoredSheepBuddhaBar-C7gkSCZmhvTshfqS",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "ExpensiveWanderingKaleHotPokket-7Etc1tc8F91l0y_D": {
    "t": 1796257394.2737634,
    "streamer": "Mictia00",
@@ -25266,6 +25230,19 @@
    "login": "roier",
    "views": 62,
    "duration": 30
+  },
+  "TangentialCharmingMelonTakeNRG-9v6b0SEQxOg1uPc9": {
+   "t": 1797467024.3407729,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier y la paloma que se vuelve loca",
+   "url": "https://www.twitch.tv/roier/clip/TangentialCharmingMelonTakeNRG-9v6b0SEQxOg1uPc9",
+   "login": "roier",
+   "views": 65,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
