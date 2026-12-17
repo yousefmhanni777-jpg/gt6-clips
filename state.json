@@ -24092,6 +24092,31 @@
    "views": 530,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CorrectObeseHeronKappa-KupJryqJI2o4HWy-": {
+   "t": 1797529223.2407088,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con PayPal en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CorrectObeseHeronKappa-KupJryqJI2o4HWy-",
+   "login": "illojuan",
+   "views": 530,
+   "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HeartlessJazzyCurryBleedPurple-xaG-c9Z40ZB1vqm8": {
+   "t": 1797529228.0732703,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan descubre el duende feísimo de Laponia",
+   "url": "https://www.twitch.tv/illojuan/clip/HeartlessJazzyCurryBleedPurple-xaG-c9Z40ZB1vqm8",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44
   }
  }
 }
