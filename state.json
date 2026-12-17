@@ -24415,6 +24415,18 @@
    "views": 34,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "DifferentDoubtfulLyrebirdKippa-w6srzpZw9gxcHWI-": {
+   "t": 1797482294.4354537,
+   "streamer": "ElFedelobo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Un ratito nomas...",
+   "url": "https://www.twitch.tv/elfedelobo/clip/DifferentDoubtfulLyrebirdKippa-w6srzpZw9gxcHWI-",
+   "login": "elfedelobo",
+   "views": 33,
+   "duration": 30
   }
  }
 }
