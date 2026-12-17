@@ -1,31 +1,5 @@
 {
  "processed": {
-  "AuspiciousPleasantTaroKappaClaus-CwNvtZ507PbzA_Bd": {
-   "t": 1796330592.0390458,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO descubre un bug al entrar en casa de Mandy",
-   "url": "https://www.twitch.tv/djmariio/clip/AuspiciousPleasantTaroKappaClaus-CwNvtZ507PbzA_Bd",
-   "login": "djmariio",
-   "views": 2,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
-  "NimbleAbnegateTitanKeepo-r6GgffT2chZTno0S": {
-   "t": 1796330655.1070688,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Carola se vuelve loca con GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/NimbleAbnegateTitanKeepo-r6GgffT2chZTno0S",
-   "login": "carola",
-   "views": 50,
-   "duration": 44.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "LuckyBrightVelociraptorFunRun--Be-0z41o5zOGutN": {
    "t": 1796330867.2332036,
    "streamer": "Carola",
@@ -23729,7 +23703,20 @@
    "duration": 13.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_AwkwardEphemeralDotterelPanicVis-ZmrL0KWKuDZ6M3QY",
-   "tiktok_t": 1797540078.1447294
+   "tiktok_t": 1797540078.1447294,
+   "tiktok_status": "publicado"
+  },
+  "SecretiveBraveElkPJSugar-zBL0SzKu--whH89v": {
+   "t": 1797540289.5288122,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "este clip me lo guardo para mi",
+   "url": "https://www.twitch.tv/illojuan/clip/SecretiveBraveElkPJSugar-zBL0SzKu--whH89v",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 12.9
   }
  }
 }
