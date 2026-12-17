@@ -1,18 +1,5 @@
 {
  "processed": {
-  "NaiveYummyPonyTBCheesePull-KphMglxENd6gqHUE": {
-   "t": 1796282098.9581847,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con la tortuga en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/NaiveYummyPonyTBCheesePull-KphMglxENd6gqHUE",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CloudyBashfulBeefKappaRoss-QhLJquKnbw7NeLvd": {
    "t": 1796284278.9389837,
    "streamer": "ElFedelobo",
@@ -24160,6 +24147,19 @@
    "login": "staryuuki",
    "views": 3,
    "duration": 34.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SuccessfulVastHeronSwiftRage-a_PKs7C1FbTNBc6W": {
+   "t": 1797491849.4014997,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve loco con los gatitos en GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/SuccessfulVastHeronSwiftRage-a_PKs7C1FbTNBc6W",
+   "login": "staryuuki",
+   "views": 45,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
