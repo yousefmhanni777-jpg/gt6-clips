@@ -1,31 +1,5 @@
 {
  "processed": {
-  "BrainyMildLlamaDeIlluminati-aqavC9LEGdUXjUPb": {
-   "t": 1796320057.3433769,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "¡Vegetta777 se vuelve DJ en la disco de GTA 6!",
-   "url": "https://www.twitch.tv/vegetta777/clip/BrainyMildLlamaDeIlluminati-aqavC9LEGdUXjUPb",
-   "login": "vegetta777",
-   "views": 82,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "CourteousSmoggyMarjoramNerfBlueBlaster--m6eDG3I_Y9-QIdO": {
-   "t": 1796320226.852074,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "DjMaRiiO descubre un bug para entrar a la casa de Mandy",
-   "url": "https://www.twitch.tv/djmariio/clip/CourteousSmoggyMarjoramNerfBlueBlaster--m6eDG3I_Y9-QIdO",
-   "login": "djmariio",
-   "views": 35,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "FairYawningOrangeSoonerLater-FnwVWAKb-CGmyRXp": {
    "t": 1796320294.2764633,
    "streamer": "DjMaRiiO",
@@ -24139,6 +24113,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BusyFurtiveApplePJSalt-_WzM3yT_J7z8uLup": {
+   "t": 1797529863.1904008,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta un fuerte insulto en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/BusyFurtiveApplePJSalt-_WzM3yT_J7z8uLup",
+   "login": "illojuan",
+   "views": 621,
+   "duration": 21.3
+  },
+  "ConfidentScaryHamsterNerfRedBlaster-gZbUeKCpCT7Q-Sna": {
+   "t": 1797529932.740183,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan agradece a la comunidad en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ConfidentScaryHamsterNerfRedBlaster-gZbUeKCpCT7Q-Sna",
+   "login": "illojuan",
+   "views": 621,
+   "duration": 49.9,
    "formato": "normal: sin cámara detectada"
   }
  }
