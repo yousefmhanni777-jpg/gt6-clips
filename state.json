@@ -1,18 +1,5 @@
 {
  "processed": {
-  "LovelyToughDotterelArgieB8-jdVcA8DVttBwp7VW": {
-   "t": 1796312788.5408137,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se mete en líos en Marruecos",
-   "url": "https://www.twitch.tv/illojuan/clip/LovelyToughDotterelArgieB8-jdVcA8DVttBwp7VW",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ObliviousResilientOxOMGScoots-FIz6z1CIYQakjBnz": {
    "t": 1796313451.1097617,
    "streamer": "IlloJuan",
@@ -24071,6 +24058,13 @@
    "views": 37,
    "duration": 46.8,
    "formato": "cara arriba"
+  },
+  "BenevolentPiercingNewtThunBeast-5s8u29hewpv-4HxR": {
+   "t": 1797522435.213323,
+   "streamer": "VEGETTA777",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
  }
 }
