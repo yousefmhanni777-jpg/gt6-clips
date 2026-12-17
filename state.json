@@ -24060,11 +24060,17 @@
    "formato": "cara arriba"
   },
   "BenevolentPiercingNewtThunBeast-5s8u29hewpv-4HxR": {
-   "t": 1797522435.213323,
+   "t": 1797522563.7764177,
    "streamer": "VEGETTA777",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "VEGETTA777 suelta una frase loca en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/BenevolentPiercingNewtThunBeast-5s8u29hewpv-4HxR",
+   "login": "vegetta777",
+   "views": 42,
+   "duration": 30.1,
+   "formato": "cara arriba"
   }
  }
 }
