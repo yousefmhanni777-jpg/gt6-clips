@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AstutePopularCroissantFutureMan-M0C0ZrMeuYkHyuyZ": {
-   "t": 1796265937.013109,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan suelta una tirada épica en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AstutePopularCroissantFutureMan-M0C0ZrMeuYkHyuyZ",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 24.7
-  },
   "GenerousCuriousOilCeilingCat-bRba7qNtwaFwedOF": {
    "t": 1796265983.3793643,
    "streamer": "ElFedelobo",
@@ -24640,6 +24628,19 @@
    "login": "elfedelobo",
    "views": 25,
    "duration": 26.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SeductiveLovelyHedgehogNononoCat-CqZR1c79NfVPs0xn": {
+   "t": 1797475610.9316342,
+   "streamer": "ElFedelobo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "ElFedelobo reacciona a la LUCÍA ruda en GTA VI",
+   "url": "https://www.twitch.tv/elfedelobo/clip/SeductiveLovelyHedgehogNononoCat-CqZR1c79NfVPs0xn",
+   "login": "elfedelobo",
+   "views": 26,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
