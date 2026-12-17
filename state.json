@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AmericanHelpfulChimpanzeeFeelsBadMan-tPtnQ6ZSD0sj7w-k": {
-   "t": 1796335509.2061164,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Carola comenta una canción misteriosa en GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/AmericanHelpfulChimpanzeeFeelsBadMan-tPtnQ6ZSD0sj7w-k",
-   "login": "carola",
-   "views": 52,
-   "duration": 30
-  },
   "CooperativeHomelyHorseCoolStoryBob-v1pblzpZtyxpG0Iz": {
    "t": 1796335613.9521587,
    "streamer": "Carola",
@@ -23870,6 +23858,30 @@
    "views": 2,
    "duration": 44,
    "formato": "normal: sin cámara detectada"
+  },
+  "HyperObservantAdminTheThing-CZTLTivd8WcEckQi": {
+   "t": 1797545196.112712,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una frase épica en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/HyperObservantAdminTheThing-CZTLTivd8WcEckQi",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 35.6
+  },
+  "RepleteAbstruseCiderTinyFace-aTumycTmpaUoD7Ho": {
+   "t": 1797545198.801179,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a polémicas del streaming",
+   "url": "https://www.twitch.tv/illojuan/clip/RepleteAbstruseCiderTinyFace-aTumycTmpaUoD7Ho",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
