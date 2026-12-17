@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CoweringUninterestedWalletYouDontSay-oL3zbMaclEdwSZHE": {
-   "t": 1796318781.643647,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el chori",
-   "url": "https://www.twitch.tv/illojuan/clip/CoweringUninterestedWalletYouDontSay-oL3zbMaclEdwSZHE",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 28,
-   "formato": "normal: sin cámara detectada"
-  },
   "TolerantCorrectFungusDancingBanana-_eU7hVximsiuPLI5": {
    "t": 1796318952.4225833,
    "streamer": "VEGETTA777",
@@ -24029,6 +24016,18 @@
    "views": 412,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "InspiringBenevolentPineappleVoteYea-_iwVBKS06esxHWE5": {
+   "t": 1797528440.827918,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12",
+   "url": "https://www.twitch.tv/illojuan/clip/InspiringBenevolentPineappleVoteYea-_iwVBKS06esxHWE5",
+   "login": "illojuan",
+   "views": 457,
+   "duration": 30
   }
  }
 }
