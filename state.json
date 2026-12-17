@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ResoluteGlamorousCatYee-KkbBFEGhR_1TAIbO": {
-   "t": 1796321687.7732236,
-   "streamer": "DjMaRiiO",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "DjMaRiiO lleva a un streamer en el maletero ¡Qué locura!",
-   "url": "https://www.twitch.tv/djmariio/clip/ResoluteGlamorousCatYee-KkbBFEGhR_1TAIbO",
-   "login": "djmariio",
-   "views": 47,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "FantasticNeighborlyGoblinNotLikeThis-hRob-BeD9nzF6bdL": {
    "t": 1796322779.0987785,
    "streamer": "DjMaRiiO",
@@ -24150,6 +24137,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BoringPluckyPresidentDatSheffy-gW4SjH16Jx18xKIR": {
+   "t": 1797531359.9579797,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan grita por una donación épica",
+   "url": "https://www.twitch.tv/illojuan/clip/BoringPluckyPresidentDatSheffy-gW4SjH16Jx18xKIR",
+   "login": "illojuan",
+   "views": 736,
+   "duration": 30
+  },
+  "OddEnticingChamoisMikeHogu-Nd5WSDSTDGFX8Wj-": {
+   "t": 1797531383.3859563,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "IlloJuan se emociona con la donación del chat",
+   "url": "https://www.twitch.tv/illojuan/clip/OddEnticingChamoisMikeHogu-Nd5WSDSTDGFX8Wj-",
+   "login": "illojuan",
+   "views": 51,
+   "duration": 14.3,
    "formato": "normal: sin cámara detectada"
   }
  }
