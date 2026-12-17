@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ArtsyAbnegateSnoodEagleEye-l0yO3PaU9E1kK0XL": {
-   "t": 1796266557.7140434,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo se vuelve loco con su moto en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/ArtsyAbnegateSnoodEagleEye-l0yO3PaU9E1kK0XL",
-   "login": "aldo_geo",
-   "views": 87,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "BashfulCourageousAlligatorDansGame-FTea9Jc-a16NuGYb": {
    "t": 1796266664.427089,
    "streamer": "aldo_geo",
@@ -24650,6 +24637,18 @@
    "cat": "otro",
    "hook": "Roier sin voz: ¿qué pasó?",
    "url": "https://www.twitch.tv/roier/clip/CrazyNaiveCarabeefVoteYea-7HIMzUEt4wXwNOHn",
+   "login": "roier",
+   "views": 53,
+   "duration": 30
+  },
+  "AgreeableNurturingHorseNononoCat-7e88S-NX78YstTwV": {
+   "t": 1797476225.9070377,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Roier suelta una explosión de insultos en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/AgreeableNurturingHorseNononoCat-7e88S-NX78YstTwV",
    "login": "roier",
    "views": 53,
    "duration": 30
