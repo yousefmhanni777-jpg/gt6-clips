@@ -1,18 +1,5 @@
 {
  "processed": {
-  "OutstandingRoundChoughOSfrog-tfQuBz1xPvarEG6t": {
-   "t": 1796345392.7681177,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Jason se enfada con Juan en GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/OutstandingRoundChoughOSfrog-tfQuBz1xPvarEG6t",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 34.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "DistinctCloudyGoatFeelsBadMan-GgcZsgEdBLuUQgmJ": {
    "t": 1796345532.7064967,
    "streamer": "TheGrefg",
@@ -23395,6 +23382,19 @@
    "login": "elvisayomastercard",
    "views": 63,
    "duration": 40.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaithfulSaltyJaguarLitty-sPOE0L_NCd9tOCL9": {
+   "t": 1797555112.0376484,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con el perfil criminal",
+   "url": "https://www.twitch.tv/illojuan/clip/FaithfulSaltyJaguarLitty-sPOE0L_NCd9tOCL9",
+   "login": "illojuan",
+   "views": 33,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
