@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ProudSuaveElephantKappaPride-MnzhOaUGF-A8tyz8": {
-   "t": 1796343508.6568096,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Aldo_geo sin nada destacable",
-   "url": "https://www.twitch.tv/aldo_geo/clip/ProudSuaveElephantKappaPride-MnzhOaUGF-A8tyz8",
-   "login": "aldo_geo",
-   "views": 66,
-   "duration": 60
-  },
   "OriginalHealthyCamelWutFace-ZflJ2tDAQfhhiGeE": {
    "t": 1796343648.1975586,
    "streamer": "TheGrefg",
@@ -23571,6 +23559,31 @@
    "login": "illojuan",
    "views": 155,
    "duration": 15.5
+  },
+  "PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi": {
+   "t": 1797553180.6267216,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con 'Lucía'",
+   "url": "https://www.twitch.tv/illojuan/clip/PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi",
+   "login": "illojuan",
+   "views": 762,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l": {
+   "t": 1797553182.7644346,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan menciona a Lucia sin más...",
+   "url": "https://www.twitch.tv/illojuan/clip/SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l",
+   "login": "illojuan",
+   "views": 236,
+   "duration": 12.2
   }
  }
 }
