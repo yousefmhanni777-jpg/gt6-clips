@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ModernGiftedSparrowShazBotstix-C4GDf1oUMZviYMVN": {
-   "t": 1796355640.7806315,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 4,
-   "cat": "otro",
-   "hook": "Aldo_geo reacciona a GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/ModernGiftedSparrowShazBotstix-C4GDf1oUMZviYMVN",
-   "login": "aldo_geo",
-   "views": 78,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "CogentResilientLorisCopyThis-3WInxvKjJ4ZqWA6K": {
    "t": 1796355823.7524905,
    "streamer": "aldo_geo",
@@ -22639,6 +22626,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LongCrepuscularDugongPermaSmug-A8ogqhPZaxymXKcF": {
+   "t": 1797565343.0931833,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al 'Cine' de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/LongCrepuscularDugongPermaSmug-A8ogqhPZaxymXKcF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 56.2,
    "formato": "normal: sin cámara detectada"
   }
  }
