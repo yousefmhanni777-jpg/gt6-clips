@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AbrasiveGoodMangetoutPraiseIt-VP44pRdz3VrB8QEK": {
-   "t": 1796355082.3074174,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "TheGrefg a los 13 años: ¡Increíble reacción!",
-   "url": "https://www.twitch.tv/thegrefg/clip/AbrasiveGoodMangetoutPraiseIt-VP44pRdz3VrB8QEK",
-   "login": "thegrefg",
-   "views": 91,
-   "duration": 59,
-   "formato": "normal: sin cámara detectada"
-  },
   "VictoriousBombasticPastaRickroll-82xZXhJDXxdc0mNd": {
    "t": 1796355268.3033426,
    "streamer": "aldo_geo",
@@ -22652,6 +22639,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PerfectRockyAnisePJSalt-nznhsj2ApyHG4o40": {
+   "t": 1797564870.6131253,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al GTA 6 Día 12",
+   "url": "https://www.twitch.tv/illojuan/clip/PerfectRockyAnisePJSalt-nznhsj2ApyHG4o40",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 59,
    "formato": "normal: sin cámara detectada"
   }
  }
