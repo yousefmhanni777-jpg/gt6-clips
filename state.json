@@ -1,30 +1,5 @@
 {
  "processed": {
-  "JazzyAntediluvianCheddarDatBoi-cmkGjOYyldgAgeL3": {
-   "t": 1796354350.3293314,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/JazzyAntediluvianCheddarDatBoi-cmkGjOYyldgAgeL3",
-   "login": "thegrefg",
-   "views": 92,
-   "duration": 59.9
-  },
-  "AggressiveFreezingDoveOptimizePrime-34IXgwAX0gxrHci9": {
-   "t": 1796354412.3153431,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 7,
-   "cat": "curiosidad",
-   "hook": "Aldo_geo descubre un easter egg épico en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/AggressiveFreezingDoveOptimizePrime-34IXgwAX0gxrHci9",
-   "login": "aldo_geo",
-   "views": 76,
-   "duration": 44.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "ProductiveTrappedTroutNononoCat-z7meaaLRt-tRW_Po": {
    "t": 1796354489.3231263,
    "streamer": "aldo_geo",
@@ -22639,6 +22614,45 @@
    "login": "illojuan",
    "views": 3,
    "duration": 15.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ZanyTenderKittenOneHand-Bq8wXKyVEU8CfHIF": {
+   "t": 1797564131.9146156,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan agradece a la comunidad en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ZanyTenderKittenOneHand-Bq8wXKyVEU8CfHIF",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PleasantBlatantPangolinPogChamp-rGXrZO5dxa7ZT628": {
+   "t": 1797564202.0795586,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre Easter Eggs en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/PleasantBlatantPangolinPogChamp-rGXrZO5dxa7ZT628",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObliviousHardChinchillaMikeHogu-e37AqrelaDh2Jy-v": {
+   "t": 1797564284.5990968,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan revela truco de pistola ganzúa",
+   "url": "https://www.twitch.tv/illojuan/clip/ObliviousHardChinchillaMikeHogu-e37AqrelaDh2Jy-v",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 51.4,
    "formato": "normal: sin cámara detectada"
   }
  }
