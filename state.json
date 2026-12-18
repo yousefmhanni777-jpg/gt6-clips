@@ -1,18 +1,5 @@
 {
  "processed": {
-  "NaiveDrabMochaHeyGirl-yobJfNmDz6qWpzgs": {
-   "t": 1796352642.7970924,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "TheGrefg se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/NaiveDrabMochaHeyGirl-yobJfNmDz6qWpzgs",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 55.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "FreezingAdorableWerewolfChefFrank-7RsCbfvAUpxiYULX": {
    "t": 1796352844.3159723,
    "streamer": "aldo_geo",
@@ -22715,6 +22702,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 30
+  },
+  "SolidOptimisticDragonAMPEnergyCherry-LfQo7o65lQGICCgC": {
+   "t": 1797562433.9169295,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SolidOptimisticDragonAMPEnergyCherry-LfQo7o65lQGICCgC",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
