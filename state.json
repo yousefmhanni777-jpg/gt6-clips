@@ -1,18 +1,5 @@
 {
  "processed": {
-  "OriginalHealthyCamelWutFace-ZflJ2tDAQfhhiGeE": {
-   "t": 1796343648.1975586,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "TheGrefg se queda sin palabras en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/OriginalHealthyCamelWutFace-ZflJ2tDAQfhhiGeE",
-   "login": "thegrefg",
-   "views": 64,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CleanWrongOysterHassaanChop-8DlS5HsdN5Jbr2Wc": {
    "t": 1796343686.8992467,
    "streamer": "aldo_geo",
@@ -23584,6 +23571,45 @@
    "login": "illojuan",
    "views": 236,
    "duration": 12.2
+  },
+  "GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7": {
+   "t": 1797553341.4149163,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a \"joer lucia\"",
+   "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7",
+   "login": "illojuan",
+   "views": 270,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RelentlessNiceCormorantUncleNox-c62UWsx76nAlYqJw": {
+   "t": 1797553390.106825,
+   "streamer": "jennsanli",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "jennsanli se vuelve loco en GTA6 #6",
+   "url": "https://www.twitch.tv/jennsanli/clip/RelentlessNiceCormorantUncleNox-c62UWsx76nAlYqJw",
+   "login": "jennsanli",
+   "views": 21,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObliqueManlyDiscFutureMan-gSzt6rwzL20tk6FM": {
+   "t": 1797553435.0108037,
+   "streamer": "jennsanli",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "jennsanli no quería atropellarlos y acaba en caos 🤣",
+   "url": "https://www.twitch.tv/jennsanli/clip/ObliqueManlyDiscFutureMan-gSzt6rwzL20tk6FM",
+   "login": "jennsanli",
+   "views": 7,
+   "duration": 27.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
