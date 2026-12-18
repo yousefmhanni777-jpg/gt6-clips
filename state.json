@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EasyTangiblePepperoniTinyFace-IrKUndEtE2Qj7fpF": {
-   "t": 1796346681.1585436,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo reacciona al GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/EasyTangiblePepperoniTinyFace-IrKUndEtE2Qj7fpF",
-   "login": "aldo_geo",
-   "views": 70,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "PoliteShakingMinkTBTacoRight-pJzHCtrQ_nHMDwA4": {
    "t": 1796346792.9515784,
    "streamer": "TheGrefg",
@@ -23208,6 +23195,32 @@
    "login": "illojuan",
    "views": 33,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "MotionlessAmorphousMonitorFailFish-pmlu_OGQD06PrpZE": {
+   "t": 1797556385.776094,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco por el tren en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MotionlessAmorphousMonitorFailFish-pmlu_OGQD06PrpZE",
+   "login": "illojuan",
+   "views": 72,
+   "duration": 36.2,
+   "formato": "normal: sin cámara detectada"
+  },
+  "InexpensiveAntsyOysterMcaT-kFvXlKoxvCkiUg9j": {
+   "t": 1797556418.104284,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al Big Smoke en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/InexpensiveAntsyOysterMcaT-kFvXlKoxvCkiUg9j",
+   "login": "illojuan",
+   "views": 51,
+   "duration": 26.4,
    "formato": "normal: sin cámara detectada"
   }
  }
