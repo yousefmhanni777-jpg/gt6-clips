@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DrabFuriousMacaroniHoneyBadger-9WoSiPqDGPFm0qqs": {
-   "t": 1796355456.5783992,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Aldo_geo reacciona al GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/DrabFuriousMacaroniHoneyBadger-9WoSiPqDGPFm0qqs",
-   "login": "aldo_geo",
-   "views": 84,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ModernGiftedSparrowShazBotstix-C4GDf1oUMZviYMVN": {
    "t": 1796355640.7806315,
    "streamer": "aldo_geo",
@@ -22639,6 +22626,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 59,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AttractiveFunnyPeafowlWoofer-pCkbyNhK26ia5jWD": {
+   "t": 1797565150.707261,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre trucos de sigilo en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AttractiveFunnyPeafowlWoofer-pCkbyNhK26ia5jWD",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44,
    "formato": "normal: sin cámara detectada"
   }
  }
