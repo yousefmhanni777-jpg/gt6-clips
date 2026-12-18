@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObliqueTastySpindleUWot-NxljwYtpDK3QeBXw": {
-   "t": 1796356015.3094726,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo se vuelve loco en el Build Battle 3",
-   "url": "https://www.twitch.tv/aldo_geo/clip/ObliqueTastySpindleUWot-NxljwYtpDK3QeBXw",
-   "login": "aldo_geo",
-   "views": 77,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "LittleViscousTruffleJonCarnage-Qf5CTI3ORforQhsO": {
    "t": 1796356067.277251,
    "streamer": "Mictia00",
@@ -22616,6 +22603,18 @@
    "views": 2,
    "duration": 50,
    "formato": "normal: sin cámara detectada"
+  },
+  "MushyArborealDogYouDontSay-lbeB2FWp9JQxrwiH": {
+   "t": 1797565654.0212212,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se enoja en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MushyArborealDogYouDontSay-lbeB2FWp9JQxrwiH",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
