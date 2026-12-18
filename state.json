@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SparklySweetPineappleBudBlast-pPJ5VesvVpv36uh4": {
-   "t": 1796348654.1677213,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 4,
-   "cat": "otro",
-   "hook": "Aldo_geo reacciona al GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/SparklySweetPineappleBudBlast-pPJ5VesvVpv36uh4",
-   "login": "aldo_geo",
-   "views": 75,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "MagnificentRichParrotOneHand-1RyrliIGqlT5QlDJ": {
    "t": 1796348943.5266297,
    "streamer": "aldo_geo",
@@ -23027,6 +23014,44 @@
    "views": 51,
    "duration": 26.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "UninterestedSecretiveWalletCoolStoryBro-TEyluQMGIvfM6XzD": {
+   "t": 1797558309.609711,
+   "streamer": "pacodelmazo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Pacodelmazo se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/UninterestedSecretiveWalletCoolStoryBro-TEyluQMGIvfM6XzD",
+   "login": "pacodelmazo",
+   "views": 28,
+   "duration": 37.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OnerousDeliciousWoodpeckerTheTarFu-ytcOaosizDdN3EQS": {
+   "t": 1797558348.3610027,
+   "streamer": "pacodelmazo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡Pacodelmazo grita que GTA 6 es juego de playa!",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/OnerousDeliciousWoodpeckerTheTarFu-ytcOaosizDdN3EQS",
+   "login": "pacodelmazo",
+   "views": 13,
+   "duration": 36.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TiredOptimisticMilkWTRuck-L6oXAE0T4uNM_C9_": {
+   "t": 1797558350.8115015,
+   "streamer": "pacodelmazo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Pacodelmazo: ¡ESTOY JUGANDO A LA PELOTAAA!",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/TiredOptimisticMilkWTRuck-L6oXAE0T4uNM_C9_",
+   "login": "pacodelmazo",
+   "views": 5,
+   "duration": 32.9
   }
  }
 }
