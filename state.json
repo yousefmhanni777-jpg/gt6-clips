@@ -1,18 +1,5 @@
 {
  "processed": {
-  "FrozenApatheticCakePJSugar-mlj1Pj2CMq4eqYl1": {
-   "t": 1796397048.4622025,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Vegetta777 vive el robo más épico en GTA 6!",
-   "url": "https://www.twitch.tv/vegetta777/clip/FrozenApatheticCakePJSugar-mlj1Pj2CMq4eqYl1",
-   "login": "vegetta777",
-   "views": 55,
-   "duration": 58,
-   "formato": "cara arriba"
-  },
   "IncredulousApatheticCamelCmonBruh-FaXZBQcD151Opv6s": {
    "t": 1796397190.359543,
    "streamer": "VEGETTA777",
@@ -22289,6 +22276,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 20.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TenaciousAlertNeanderthalTBCheesePull-9VF_uA1baV7O_L_M": {
+   "t": 1797606756.223501,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "IlloJuan deja todo tirado en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TenaciousAlertNeanderthalTBCheesePull-9VF_uA1baV7O_L_M",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 13.4,
    "formato": "normal: sin cámara detectada"
   }
  }
