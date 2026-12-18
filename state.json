@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HungryAliveCougarBudBlast-zu6CORcJgXsQWNJL": {
-   "t": 1796342239.447707,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el chat",
-   "url": "https://www.twitch.tv/illojuan/clip/HungryAliveCougarBudBlast-zu6CORcJgXsQWNJL",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BlueNurturingLyrebirdPastaThat-ca-tTKAVvUxzigAc": {
-   "t": 1796342242.3817265,
-   "streamer": "aldo_geo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Aldo_geo se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/BlueNurturingLyrebirdPastaThat-ca-tTKAVvUxzigAc",
-   "login": "aldo_geo",
-   "views": 68,
-   "duration": 59.9
-  },
   "CheerfulDiligentBaconBloodTrail-WokcS1JJTrBwwMAX": {
    "t": 1796342415.7667234,
    "streamer": "TheGrefg",
@@ -23657,6 +23632,32 @@
    "login": "illojuan",
    "views": 777,
    "duration": 29.3,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs": {
+   "t": 1797552008.6983616,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs",
+   "login": "illojuan",
+   "views": 161,
+   "duration": 36.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmilingObliqueZucchiniWoofer-O2QrD18fegae5sq0": {
+   "t": 1797552034.1956499,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan odia a Jason y no sabes por qué",
+   "url": "https://www.twitch.tv/illojuan/clip/SmilingObliqueZucchiniWoofer-O2QrD18fegae5sq0",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 13.8,
    "formato": "normal: sin cámara detectada"
   }
  }
