@@ -1,31 +1,5 @@
 {
  "processed": {
-  "TenderRenownedTeaCoolStoryBro-wkDtBBuDTPSDwfR1": {
-   "t": 1796414835.8519433,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Deusamir reacciona al gran final de GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/TenderRenownedTeaCoolStoryBro-wkDtBBuDTPSDwfR1",
-   "login": "deusamir",
-   "views": 20,
-   "duration": 41.6,
-   "formato": "cara arriba"
-  },
-  "ZealousSuaveToothDoubleRainbow-Sg8DKMUPFMqFNvQG": {
-   "t": 1796414889.0079806,
-   "streamer": "deusamir",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Deusamir grita por su biberón en GTA 6",
-   "url": "https://www.twitch.tv/deusamir/clip/ZealousSuaveToothDoubleRainbow-Sg8DKMUPFMqFNvQG",
-   "login": "deusamir",
-   "views": 20,
-   "duration": 45.7,
-   "formato": "cara arriba"
-  },
   "YummyGrotesquePrariedogTBCheesePull-wM7a94F9W-LKQI9A": {
    "t": 1796415204.176388,
    "streamer": "TheGrefg",
@@ -22152,7 +22126,8 @@
    "duration": 19.7,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_ViscousUninterestedBisonSwiftRage-GkA1jReT2FOv3qpy",
-   "tiktok_t": 1797624096.9156146
+   "tiktok_t": 1797624096.9156146,
+   "tiktok_status": "publicado"
   }
  }
 }
