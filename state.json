@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS": {
-   "t": 1796366621.8803864,
-   "streamer": "KaiCenat",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Kai Cenat reacciona sin decir nada",
-   "url": "https://www.twitch.tv/kaicenat/clip/TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS",
-   "login": "kaicenat",
-   "views": 15456,
-   "duration": 30
-  },
   "PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j": {
    "t": 1796368089.4950693,
    "streamer": "auronplay",
@@ -22276,6 +22264,18 @@
    "url": "https://www.twitch.tv/illojuan/clip/PunchyPiercingToadDoggo-cptvpKkzEjCXbJvB",
    "login": "illojuan",
    "views": 3,
+   "duration": 30
+  },
+  "TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS": {
+   "t": 1797576327.8735132,
+   "streamer": "KaiCenat",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Kai Cenat agradece al chat",
+   "url": "https://www.twitch.tv/kaicenat/clip/TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS",
+   "login": "kaicenat",
+   "views": 15578,
    "duration": 30
   }
  }
