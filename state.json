@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ProductiveTrappedTroutNononoCat-z7meaaLRt-tRW_Po": {
-   "t": 1796354489.3231263,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo se vuelve loco con GTA 6 y el chat",
-   "url": "https://www.twitch.tv/aldo_geo/clip/ProductiveTrappedTroutNononoCat-z7meaaLRt-tRW_Po",
-   "login": "aldo_geo",
-   "views": 76,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AltruisticScarySushiSaltBae-Zq6Uowhs0EJDkIg5": {
-   "t": 1796354775.7641532,
-   "streamer": "aldo_geo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Aldo_geo reacciona a GTA 6",
-   "url": "https://www.twitch.tv/aldo_geo/clip/AltruisticScarySushiSaltBae-Zq6Uowhs0EJDkIg5",
-   "login": "aldo_geo",
-   "views": 78,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "GoldenTiredSlothOhMyDog-CwrPGBjuzlBn89re": {
    "t": 1796354967.095203,
    "streamer": "TheGrefg",
@@ -22653,6 +22627,44 @@
    "login": "illojuan",
    "views": 2,
    "duration": 51.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HumbleColdToothKappaRoss-ytVHNpqaDYzF8lx7": {
+   "t": 1797564438.087024,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se descontrola con la dualidad del hombre",
+   "url": "https://www.twitch.tv/illojuan/clip/HumbleColdToothKappaRoss-ytVHNpqaDYzF8lx7",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ManlySuaveChickenWow-nZyy4rvbm4a7ghOo": {
+   "t": 1797564441.3886852,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ManlySuaveChickenWow-nZyy4rvbm4a7ghOo",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 26.2
+  },
+  "SecretiveImpossibleTubersSeemsGood-LnAUuAAkWJXDJAvG": {
+   "t": 1797564520.8302355,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre herramientas secretas en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SecretiveImpossibleTubersSeemsGood-LnAUuAAkWJXDJAvG",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
