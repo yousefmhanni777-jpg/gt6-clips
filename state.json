@@ -1,42 +1,5 @@
 {
  "processed": {
-  "DeliciousFamousBoarGivePLZ-2lggZGIVNDsYG3bH": {
-   "t": 1796356433.2953846,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "TheGrefg en GTA 6: ¡Misión de rastreo!",
-   "url": "https://www.twitch.tv/thegrefg/clip/DeliciousFamousBoarGivePLZ-2lggZGIVNDsYG3bH",
-   "login": "thegrefg",
-   "views": 84,
-   "duration": 59.9
-  },
-  "DrabArborealChipmunkChocolateRain-kcxOLY3uYSkCBA8j": {
-   "t": 1796356435.730591,
-   "streamer": "Mictia00",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Mictia00 habla de su hambre",
-   "url": "https://www.twitch.tv/mictia00/clip/DrabArborealChipmunkChocolateRain-kcxOLY3uYSkCBA8j",
-   "login": "mictia00",
-   "views": 25,
-   "duration": 30
-  },
-  "ColdbloodedGlutenFreePlumBIRB-ZrbvTjj4Djx5IY0B": {
-   "t": 1796356473.3431282,
-   "streamer": "llegacharlie",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "Jason robando en GTA 6, ¡no te lo pierdas!",
-   "url": "https://www.twitch.tv/llegacharlie/clip/ColdbloodedGlutenFreePlumBIRB-ZrbvTjj4Djx5IY0B",
-   "login": "llegacharlie",
-   "views": 21,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "RoundWildPoultryTebowing-J-9I5uynBZ_Yh-Yf": {
    "t": 1796356641.1584396,
    "streamer": "aldo_geo",
@@ -22597,6 +22560,19 @@
    "cat": "reaccion",
    "hook": "IlloJuan reacciona a GTA 6 a las 3 a.m.",
    "url": "https://www.twitch.tv/illojuan/clip/CautiousHappyTaroDansGame-iEUVXHyq7csVm3Ff",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ObedientBombasticHornetStinkyCheese-nF0d--IIuSdOcNoK": {
+   "t": 1797566168.1320965,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a un momento épico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ObedientBombasticHornetStinkyCheese-nF0d--IIuSdOcNoK",
    "login": "illojuan",
    "views": 2,
    "duration": 30,
