@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ThirstyOutstandingCiderAMPEnergyCherry-FD6Inof1PN1JqRL2": {
-   "t": 1796399297.034798,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "VEGETTA777 se mete en el charco de GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/ThirstyOutstandingCiderAMPEnergyCherry-FD6Inof1PN1JqRL2",
-   "login": "vegetta777",
-   "views": 72,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "FrozenEagerGrouseNerfBlueBlaster-r4-N3c25T0ZgL8WJ": {
    "t": 1796401797.314219,
    "streamer": "IlloJuan",
@@ -22263,6 +22250,19 @@
    "login": "menostrece",
    "views": 24,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DarlingBlatantTireSwiftRage-Sk8EmFNxA-4GyTUm": {
+   "t": 1797608991.615187,
+   "streamer": "MenosTrece",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "MenosTrece grita: ¡Se viene el Atraco Gordo!",
+   "url": "https://www.twitch.tv/menostrece/clip/DarlingBlatantTireSwiftRage-Sk8EmFNxA-4GyTUm",
+   "login": "menostrece",
+   "views": 25,
+   "duration": 36.4,
    "formato": "normal: sin cámara detectada"
   }
  }
