@@ -1,19 +1,5 @@
 {
  "processed": {
-  "InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X": {
-   "t": 1796370208.352463,
-   "streamer": "ohnePixel",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "Streamer ohnePixel descubre un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/ohnepixel/clip/InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X",
-   "login": "ohnepixel",
-   "views": 9350,
-   "duration": 25.6,
-   "lang": "en",
-   "title": "gta-6-text-bug"
-  },
   "AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38": {
    "t": 1796373527.3341315,
    "streamer": "PietSmiet",
@@ -22339,6 +22325,20 @@
    "views": 4,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X": {
+   "t": 1797579920.5111842,
+   "streamer": "ohnePixel",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "¡ohnePixel descubre un bug loco en GTA 6!",
+   "url": "https://www.twitch.tv/ohnepixel/clip/InnocentArtsyHyenaOhMyDog--9COXVqc1TGfCb5X",
+   "login": "ohnepixel",
+   "views": 9453,
+   "duration": 25.6,
+   "lang": "en",
+   "title": "gta-6-text-bug"
   }
  }
 }
