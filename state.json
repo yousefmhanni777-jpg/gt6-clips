@@ -1,19 +1,5 @@
 {
  "processed": {
-  "UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu": {
-   "t": 1796365797.2686546,
-   "streamer": "Clix",
-   "status": "guardado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Clix se vuelve loco con el monstruo de GTA 6",
-   "url": "https://www.twitch.tv/clix/clip/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
-   "login": "clix",
-   "views": 70298,
-   "duration": 30,
-   "lang": "en",
-   "title": "Wtf"
-  },
   "TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS": {
    "t": 1796366621.8803864,
    "streamer": "KaiCenat",
@@ -22267,6 +22253,18 @@
    "views": 4,
    "duration": 22.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu": {
+   "t": 1797575494.5612326,
+   "streamer": "Clix",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Clix reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/clix/clip/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
+   "login": "clix",
+   "views": 71570,
+   "duration": 30
   }
  }
 }
