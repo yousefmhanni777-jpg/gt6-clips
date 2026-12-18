@@ -22289,6 +22289,13 @@
    "login": "illojuan",
    "views": 2,
    "duration": 37.8
+  },
+  "ThankfulCulturedPrariedogFeelsBadMan-1IRmQ01whveTjOs2": {
+   "t": 1797577642.8155239,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
