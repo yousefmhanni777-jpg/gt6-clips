@@ -22243,6 +22243,19 @@
    "views": 2,
    "duration": 22.2,
    "formato": "normal: sin cámara detectada"
+  },
+  "PeppySplendidWaspBCouch-Dlu4OK5uLRudVwZl": {
+   "t": 1797572181.3779943,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se desconcentra en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/PeppySplendidWaspBCouch-Dlu4OK5uLRudVwZl",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 28.6,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
