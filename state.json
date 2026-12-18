@@ -22256,6 +22256,18 @@
    "views": 2,
    "duration": 28.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "FurtiveOddSheepPlanking-KjF_FWHKK0exJ4uj": {
+   "t": 1797572288.4468958,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin nada interesante",
+   "url": "https://www.twitch.tv/illojuan/clip/FurtiveOddSheepPlanking-KjF_FWHKK0exJ4uj",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
