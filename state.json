@@ -1,17 +1,5 @@
 {
  "processed": {
-  "UgliestHeadstrongPresidentBIRB-i72WlK8MKrwuqKMp": {
-   "t": 1796358409.588566,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "TheGrefg reacciona a GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/UgliestHeadstrongPresidentBIRB-i72WlK8MKrwuqKMp",
-   "login": "thegrefg",
-   "views": 79,
-   "duration": 59.9
-  },
   "EsteemedCheerfulMageTTours-3J6aDj7M6u3vxaYC": {
    "t": 1796358474.2249815,
    "streamer": "TheGrefg",
@@ -22350,6 +22338,31 @@
    "cat": "reaccion",
    "hook": "IlloJuan reacciona a un momento épico en GTA 6",
    "url": "https://www.twitch.tv/illojuan/clip/ObedientBombasticHornetStinkyCheese-nF0d--IIuSdOcNoK",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EndearingEncouragingCattleCoolCat-zX2uLmQzI8jDuOzn": {
+   "t": 1797568049.605266,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Jason boping that",
+   "url": "https://www.twitch.tv/illojuan/clip/EndearingEncouragingCattleCoolCat-zX2uLmQzI8jDuOzn",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 27.2
+  },
+  "TolerantPeacefulWolfDatBoi-Oj4085NalAy1mVbD": {
+   "t": 1797568091.650129,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "curiosidad",
+   "hook": "IlloJuan descubre trucos secretos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TolerantPeacefulWolfDatBoi-Oj4085NalAy1mVbD",
    "login": "illojuan",
    "views": 2,
    "duration": 30,
