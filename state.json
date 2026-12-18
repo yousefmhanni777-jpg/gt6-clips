@@ -22265,10 +22265,10 @@
    "duration": 37.8
   },
   "ThankfulCulturedPrariedogFeelsBadMan-1IRmQ01whveTjOs2": {
-   "t": 1797577642.8155239,
+   "t": 1797578272.6873198,
    "streamer": "IlloJuan",
    "status": "error",
-   "tries": 1,
+   "tries": 2,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   "ExpensiveCogentElephantTooSpicy-wUJ6tAMnDBOk9sKD": {
@@ -22308,6 +22308,18 @@
    "views": 2,
    "duration": 38.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "PowerfulCrepuscularAdminRiPepperonis-N9mQB3odW7Sis4y-": {
+   "t": 1797578275.0349514,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan habla de Clover y su extraña Navidad",
+   "url": "https://www.twitch.tv/illojuan/clip/PowerfulCrepuscularAdminRiPepperonis-N9mQB3odW7Sis4y-",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
