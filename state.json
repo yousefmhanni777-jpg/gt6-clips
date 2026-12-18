@@ -22265,11 +22265,17 @@
    "duration": 37.8
   },
   "ThankfulCulturedPrariedogFeelsBadMan-1IRmQ01whveTjOs2": {
-   "t": 1797578272.6873198,
+   "t": 1797578706.0167885,
    "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 2,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a donaciones épicas",
+   "url": "https://www.twitch.tv/illojuan/clip/ThankfulCulturedPrariedogFeelsBadMan-1IRmQ01whveTjOs2",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 44.1,
+   "formato": "normal: sin cámara detectada"
   },
   "ExpensiveCogentElephantTooSpicy-wUJ6tAMnDBOk9sKD": {
    "t": 1797577746.8331366,
