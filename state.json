@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FunScaryAntLeeroyJenkins-j42ifoettyCF5pAs": {
-   "t": 1796434858.1334124,
-   "streamer": "AriGameplays",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "AriGameplays se pierde con su elfo dormido",
-   "url": "https://www.twitch.tv/arigameplays/clip/FunScaryAntLeeroyJenkins-j42ifoettyCF5pAs",
-   "login": "arigameplays",
-   "views": 5,
-   "duration": 60
-  },
   "AbstemiousCulturedElephantANELE-MVktYYQZGI1Ny7SC": {
    "t": 1796435203.572096,
    "streamer": "Roier",
@@ -21135,6 +21123,18 @@
    "url": "https://www.twitch.tv/elfedelobo/clip/BoldLazyJuiceMikeHogu-VdmOnDXWMcvxyOG9",
    "login": "elfedelobo",
    "views": 23,
+   "duration": 30
+  },
+  "BreakableAmusedSquidPJSugar-ZFi97dwtkd4hmoce": {
+   "t": 1797644516.9652317,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 reacciona a algo inesperado",
+   "url": "https://www.twitch.tv/mictia00/clip/BreakableAmusedSquidPJSugar-ZFi97dwtkd4hmoce",
+   "login": "mictia00",
+   "views": 22,
    "duration": 30
   }
  }
