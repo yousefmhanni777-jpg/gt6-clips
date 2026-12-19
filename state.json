@@ -1,30 +1,5 @@
 {
  "processed": {
-  "CleverEmpathicDonkeyDxCat-AIZR1GNVoyzVrtMn": {
-   "t": 1796500618.9243948,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el 39% de progreso",
-   "url": "https://www.twitch.tv/illojuan/clip/CleverEmpathicDonkeyDxCat-AIZR1GNVoyzVrtMn",
-   "login": "illojuan",
-   "views": 870,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "InexpensiveColorfulBulgogiFutureMan-Lqq76dDL8fYoHBC4": {
-   "t": 1796500622.9386187,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "39% DE PROGRESO 🔥 CON DOS COJONAZOS 🦍 LOS DESAPARECIDOS 👨‍👨‍👧 SPEEDRUN 🏃🏻‍♂️ - Grand Theft Auto VI #9",
-   "url": "https://www.twitch.tv/illojuan/clip/InexpensiveColorfulBulgogiFutureMan-Lqq76dDL8fYoHBC4",
-   "login": "illojuan",
-   "views": 870,
-   "duration": 30
-  },
   "AggressiveProudClipsdadDeIlluminati-puuuxFcpwdHed56S": {
    "t": 1796500690.5136433,
    "streamer": "IlloJuan",
@@ -19835,6 +19810,30 @@
    "views": 2,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "MagnificentSecretiveLaptopCorgiDerp-xNE1cfZB_9gw2w36": {
+   "t": 1797710281.8820417,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "bug",
+   "hook": "IlloJuan se vuelve loco con un bug de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/MagnificentSecretiveLaptopCorgiDerp-xNE1cfZB_9gw2w36",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 44.5
+  },
+  "CoyApatheticSoymilkPipeHype-YffeizoN5NVFcjN6": {
+   "t": 1797710285.026652,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco en Leónida",
+   "url": "https://www.twitch.tv/illojuan/clip/CoyApatheticSoymilkPipeHype-YffeizoN5NVFcjN6",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60
   }
  }
 }
