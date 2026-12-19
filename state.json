@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SpotlessFantasticFiddleheads4Head-jzkvjXCZVtMyj_--": {
-   "t": 1796501761.635,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el 39% de progreso",
-   "url": "https://www.twitch.tv/illojuan/clip/SpotlessFantasticFiddleheads4Head-jzkvjXCZVtMyj_--",
-   "login": "illojuan",
-   "views": 881,
-   "duration": 59,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpinelessSpeedyDragonflyPeteZarollTie-FFQbD52ol_xiZoTz": {
    "t": 1796501953.675302,
    "streamer": "IlloJuan",
@@ -19771,6 +19758,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 25,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AgitatedPolishedTomatoTebowing-pjPGDX_AEBzobQJD": {
+   "t": 1797711505.7708654,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco en Leónida",
+   "url": "https://www.twitch.tv/illojuan/clip/AgitatedPolishedTomatoTebowing-pjPGDX_AEBzobQJD",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
