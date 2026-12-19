@@ -1,21 +1,5 @@
 {
  "processed": {
-  "WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR": {
-   "t": 1796499602.0240295,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan lucha por donar y se vuelve épico",
-   "url": "https://www.twitch.tv/illojuan/clip/WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR",
-   "login": "illojuan",
-   "views": 818,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_WiseTangentialChickpeaWutFace-aSIgrLo3iVMbxWIR",
-   "tiktok_t": 1796499599.673433,
-   "tiktok_status": "publicado"
-  },
   "TastyTardyMallardPupper-UyJqcccXEvah0BG5": {
    "t": 1796499749.37067,
    "streamer": "IlloJuan",
@@ -19925,6 +19909,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RefinedResoluteSageGrammarKing-uS3JOsBJKFftgJS4": {
+   "t": 1797709271.5887303,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan planea atracos gigantes en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/RefinedResoluteSageGrammarKing-uS3JOsBJKFftgJS4",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
