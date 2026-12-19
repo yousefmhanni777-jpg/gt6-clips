@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SincereFantasticJellyfishTooSpicy-RELJfmt67BpjpfnI": {
-   "t": 1796496832.1194313,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan habla de la vida de Guille",
-   "url": "https://www.twitch.tv/illojuan/clip/SincereFantasticJellyfishTooSpicy-RELJfmt67BpjpfnI",
-   "login": "illojuan",
-   "views": 608,
-   "duration": 30
-  },
   "ArborealSpoopyHedgehogBigBrother-IzwdpuXNt-PHcPvJ": {
    "t": 1796497037.1070912,
    "streamer": "IlloJuan",
@@ -20079,6 +20067,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 25
+  },
+  "AmusedSpeedyAlfalfaCharlietheUnicorn-3t571C6IPgPSHSHw": {
+   "t": 1797706511.7268496,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco y dice 'moriste en Madrid'",
+   "url": "https://www.twitch.tv/illojuan/clip/AmusedSpeedyAlfalfaCharlietheUnicorn-3t571C6IPgPSHSHw",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 24.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
