@@ -20431,11 +20431,17 @@
    "formato": "normal: sin cámara detectada"
   },
   "LachrymoseAttractiveDugongChefFrank-gip2iNoTA7GOt6gl": {
-   "t": 1797669352.6226604,
+   "t": 1797669494.5824172,
    "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 2,
-   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/LachrymoseAttractiveDugongChefFrank-gip2iNoTA7GOt6gl",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   },
   "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
    "t": 1797668913.140962,
