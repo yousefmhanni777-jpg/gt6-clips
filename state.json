@@ -20431,10 +20431,10 @@
    "formato": "normal: sin cámara detectada"
   },
   "LachrymoseAttractiveDugongChefFrank-gip2iNoTA7GOt6gl": {
-   "t": 1797668911.529813,
+   "t": 1797669352.6226604,
    "streamer": "IlloJuan",
    "status": "error",
-   "tries": 1,
+   "tries": 2,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
