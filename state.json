@@ -1,19 +1,5 @@
 {
  "processed": {
-  "WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP": {
-   "t": 1796449063.1827643,
-   "streamer": "leva2k",
-   "status": "guardado",
-   "score": 2,
-   "cat": "bug",
-   "hook": "Баг в ГТА 6",
-   "url": "https://www.twitch.tv/leva2k/clip/WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP",
-   "login": "leva2k",
-   "views": 30078,
-   "duration": 29.9,
-   "lang": "ru",
-   "title": "Баг в ГТА 6"
-  },
   "ToughDeafSaladNerfRedBlaster-40Kkaq78dGa3Z_l0": {
    "t": 1796450682.8876145,
    "streamer": "Douglassola",
@@ -20431,6 +20417,20 @@
    "login": "staryuuki",
    "views": 12,
    "duration": 30
+  },
+  "WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP": {
+   "t": 1797658690.5869625,
+   "streamer": "leva2k",
+   "status": "guardado",
+   "score": 3,
+   "cat": "bug",
+   "hook": "Leva2k reacciona con un fuerte insulto en ruso",
+   "url": "https://www.twitch.tv/leva2k/clip/WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP",
+   "login": "leva2k",
+   "views": 30751,
+   "duration": 29.9,
+   "lang": "ru",
+   "title": "Баг в ГТА 6"
   }
  }
 }
