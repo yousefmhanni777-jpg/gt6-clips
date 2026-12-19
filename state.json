@@ -1,18 +1,5 @@
 {
  "processed": {
-  "LovelyAdventurousRaisinDogFace-0VfvYFG_Fu0KbO2N": {
-   "t": 1796495335.272437,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con 39% de progreso",
-   "url": "https://www.twitch.tv/illojuan/clip/LovelyAdventurousRaisinDogFace-0VfvYFG_Fu0KbO2N",
-   "login": "illojuan",
-   "views": 272,
-   "duration": 49.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "KnottySarcasticBurritoBigBrother-hkdx-5S0r39vXwmA": {
    "t": 1796495410.6402972,
    "streamer": "IlloJuan",
@@ -20166,6 +20153,35 @@
    "views": 5,
    "duration": 47.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "AssiduousAliveBeaverCorgiDerp-BdzFtgCzG9mMyH-3": {
+   "t": 1797705074.232867,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco por el sombrero de Arthur",
+   "url": "https://www.twitch.tv/illojuan/clip/AssiduousAliveBeaverCorgiDerp-BdzFtgCzG9mMyH-3",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 35.8,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_AssiduousAliveBeaverCorgiDerp-BdzFtgCzG9mMyH-3",
+   "tiktok_t": 1797705070.8794532
+  },
+  "SlickBlindingRaccoonDoggo-Avx1trJb4C9QQVKg": {
+   "t": 1797705428.865632,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "MagnificentBlushingHornetBrokeBack-oK94JWZnVH7zXi2U": {
+   "t": 1797705778.9106696,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
