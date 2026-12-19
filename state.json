@@ -1,30 +1,5 @@
 {
  "processed": {
-  "RelentlessPopularDoveLitty-_xn3EWdguaI3Y7GF": {
-   "t": 1796504778.2871542,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/illojuan/clip/RelentlessPopularDoveLitty-_xn3EWdguaI3Y7GF",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LivelySpineySandpiperCoolCat-xHB4NHzMDszDZGGa": {
-   "t": 1796504884.2066414,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Carrera no?",
-   "url": "https://www.twitch.tv/illojuan/clip/LivelySpineySandpiperCoolCat-xHB4NHzMDszDZGGa",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 30
-  },
   "SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw": {
    "t": 1796505066.8539908,
    "streamer": "IlloJuan",
@@ -19705,6 +19680,32 @@
    "login": "illojuan",
    "views": 5,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StylishJazzyGrassNerfRedBlaster-aFzv4HJPJAma2HGU": {
+   "t": 1797714639.3559551,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan enloquece en Leónida: 100K recaudados",
+   "url": "https://www.twitch.tv/illojuan/clip/StylishJazzyGrassNerfRedBlaster-aFzv4HJPJAma2HGU",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConsiderateSavageMomDansGame-hw0XOAMz3vvoZ3DK": {
+   "t": 1797714713.6472008,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en Leónida",
+   "url": "https://www.twitch.tv/illojuan/clip/ConsiderateSavageMomDansGame-hw0XOAMz3vvoZ3DK",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 44,
    "formato": "normal: sin cámara detectada"
   }
  }
