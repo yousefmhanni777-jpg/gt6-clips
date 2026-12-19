@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AmusedTacitHeronPicoMause-VgMZFubHUs5Q7qDz": {
-   "t": 1796498910.763007,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al día 9 de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AmusedTacitHeronPicoMause-VgMZFubHUs5Q7qDz",
-   "login": "illojuan",
-   "views": 705,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "PricklyEnergeticLapwingJebaited-KJEZJGrDtOHnmuny": {
    "t": 1796499107.81832,
    "streamer": "IlloJuan",
@@ -19939,6 +19926,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 60
+  },
+  "SquarePopularSquidStrawBeary-Ak5WjACPow-EkOUa": {
+   "t": 1797708614.9792566,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con la máscara de viejo",
+   "url": "https://www.twitch.tv/illojuan/clip/SquarePopularSquidStrawBeary-Ak5WjACPow-EkOUa",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
