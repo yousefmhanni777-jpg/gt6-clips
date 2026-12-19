@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BumblingDelightfulFoxKlappa--guBc3vxam5SGUEi": {
-   "t": 1796514129.5391526,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a un spoiler de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BumblingDelightfulFoxKlappa--guBc3vxam5SGUEi",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "GrotesqueLightVanillaKAPOW-I4e01WRBAmvsWWF5": {
    "t": 1796514474.3015585,
    "streamer": "IlloJuan",
@@ -19349,6 +19336,19 @@
    "login": "roier",
    "views": 49,
    "duration": 38.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CharmingPrettySwallowPRChase-YKtn3vEs75zbDGUv": {
+   "t": 1797723873.7676675,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan y su amigo el esquizofrénico",
+   "url": "https://www.twitch.tv/illojuan/clip/CharmingPrettySwallowPRChase-YKtn3vEs75zbDGUv",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 39.3,
    "formato": "normal: sin cámara detectada"
   }
  }
