@@ -1,17 +1,5 @@
 {
  "processed": {
-  "InterestingTangibleLaptopAMPTropPunch-vlklACpWJM36OEHR": {
-   "t": 1796497452.5777314,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco diciendo 'soy de Rosario'",
-   "url": "https://www.twitch.tv/illojuan/clip/InterestingTangibleLaptopAMPTropPunch-vlklACpWJM36OEHR",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30
-  },
   "ClearSpunkyFloofBIRB-m8JBgt3KZy9G_b3Z": {
    "t": 1796497825.6962945,
    "streamer": "IlloJuan",
@@ -20028,6 +20016,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 16.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "HonestHumbleQueleaMcaT-7KLLjYElin50iqUp": {
+   "t": 1797707224.5835495,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco en Leónida – ¡100K recaudados!",
+   "url": "https://www.twitch.tv/illojuan/clip/HonestHumbleQueleaMcaT-7KLLjYElin50iqUp",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 50,
    "formato": "normal: sin cámara detectada"
   }
  }
