@@ -1,18 +1,5 @@
 {
  "processed": {
-  "OriginalSingleSquidRlyTho-Dp_H-lunyYZoyIQh": {
-   "t": 1796512496.7046342,
-   "streamer": "Roier",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Roier se enfada por su lore en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/OriginalSingleSquidRlyTho-Dp_H-lunyYZoyIQh",
-   "login": "roier",
-   "views": 60,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnchantingImportantGarageBCouch-7t1kr3BowEmZc-pq": {
    "t": 1796512684.9790401,
    "streamer": "Roier",
@@ -19542,6 +19529,19 @@
    "login": "cristinini",
    "views": 22,
    "duration": 13.8
+  },
+  "CallousRockyDolphinOptimizePrime-FJgY1dI2m8pVAk5P": {
+   "t": 1797722230.4497037,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a la música bloqueada en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CallousRockyDolphinOptimizePrime-FJgY1dI2m8pVAk5P",
+   "login": "illojuan",
+   "views": 8,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
