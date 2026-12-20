@@ -1,43 +1,5 @@
 {
  "processed": {
-  "CrowdedAlertGorillaJonCarnage-GHG5smP8dDKW1I4Z": {
-   "t": 1796583520.1989202,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco al salir a la superficie",
-   "url": "https://www.twitch.tv/illojuan/clip/CrowdedAlertGorillaJonCarnage-GHG5smP8dDKW1I4Z",
-   "login": "illojuan",
-   "views": 777,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LazyObservantPancakeLitty-bS032WpDjaR4jFdu": {
-   "t": 1796583627.953638,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se desata con la locura de los precios",
-   "url": "https://www.twitch.tv/illojuan/clip/LazyObservantPancakeLitty-bS032WpDjaR4jFdu",
-   "login": "illojuan",
-   "views": 777,
-   "duration": 50
-  },
-  "PiercingBoringChipmunkNomNom-LT8yu1ajmCinzx4Q": {
-   "t": 1796583664.8270245,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco en el día 10 de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/PiercingBoringChipmunkNomNom-LT8yu1ajmCinzx4Q",
-   "login": "illojuan",
-   "views": 777,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CreativeHardPhoneBloodTrail-0sxhIs3So0R1oLBY": {
    "t": 1796583815.2677054,
    "streamer": "IlloJuan",
@@ -18911,6 +18873,18 @@
    "login": "juansguarnizo",
    "views": 87,
    "duration": 30
+  },
+  "TawdryShinyGarageAMPEnergyCherry-78vTFYRArRhqkZqz": {
+   "t": 1797793292.4657412,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "juansguarnizo reacciona al caos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TawdryShinyGarageAMPEnergyCherry-78vTFYRArRhqkZqz",
+   "login": "juansguarnizo",
+   "views": 87,
+   "duration": 29.9
   }
  }
 }
