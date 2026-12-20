@@ -1,42 +1,5 @@
 {
  "processed": {
-  "AnnoyingFancyNarwhalPhilosoraptor-RT-akZpQZVn9g7qC": {
-   "t": 1796585568.5397933,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a su décimo día en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AnnoyingFancyNarwhalPhilosoraptor-RT-akZpQZVn9g7qC",
-   "login": "illojuan",
-   "views": 907,
-   "duration": 30
-  },
-  "MildAntsyGoblinRlyTho-LZ4I3U5uqewKSIN1": {
-   "t": 1796585616.9256063,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve Cristiano en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/MildAntsyGoblinRlyTho-LZ4I3U5uqewKSIN1",
-   "login": "illojuan",
-   "views": 907,
-   "duration": 30.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "OpenRelatedNikudonFailFish-vKpdI2RR4WGKM2su": {
-   "t": 1796585619.9773817,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan habla de viajar en Miami",
-   "url": "https://www.twitch.tv/illojuan/clip/OpenRelatedNikudonFailFish-vKpdI2RR4WGKM2su",
-   "login": "illojuan",
-   "views": 907,
-   "duration": 46.7
-  },
   "SingleSpotlessSpindleTheThing-hzS-x0fvTW2iBsNp": {
    "t": 1796585815.4550605,
    "streamer": "IlloJuan",
@@ -18821,6 +18784,19 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_GenerousEasyBurritoNononoCat-HC_IouP-0X8sfTAW",
    "tiktok_t": 1797795187.1901455
+  },
+  "SneakyNaiveDragonPeteZarollTie-O61Z3PpNBmI671gL": {
+   "t": 1797795332.735232,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona al final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SneakyNaiveDragonPeteZarollTie-O61Z3PpNBmI671gL",
+   "login": "juansguarnizo",
+   "views": 89,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
