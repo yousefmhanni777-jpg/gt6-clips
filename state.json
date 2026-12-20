@@ -1,31 +1,5 @@
 {
  "processed": {
-  "RichBraveCobraNinjaGrumpy-LwkLThCbbk0DkTzR": {
-   "t": 1796583054.9658806,
-   "streamer": "LRU_ROSE",
-   "status": "guardado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "LRU_ROSE descubre un bug millonario en GTA 6",
-   "url": "https://www.twitch.tv/lru_rose/clip/RichBraveCobraNinjaGrumpy-LwkLThCbbk0DkTzR",
-   "login": "lru_rose",
-   "views": 395,
-   "duration": 30,
-   "lang": "ru",
-   "title": "баг на миллион WW"
-  },
-  "TrappedEncouragingMomPipeHype-IslG8A6zhuppI97p": {
-   "t": 1796583261.6374729,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan dice solo 'hola'… ¿qué pasa?",
-   "url": "https://www.twitch.tv/illojuan/clip/TrappedEncouragingMomPipeHype-IslG8A6zhuppI97p",
-   "login": "illojuan",
-   "views": 767,
-   "duration": 32.2
-  },
   "FastFamousGazelleFrankerZ-F68eCBfWsJeofU-D": {
    "t": 1796583293.7810621,
    "streamer": "IlloJuan",
@@ -18924,6 +18898,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SourSpicySoymilkStoneLightning-D6ijUyO8GPsbYCWE": {
+   "t": 1797792907.6313524,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo reacciona al final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SourSpicySoymilkStoneLightning-D6ijUyO8GPsbYCWE",
+   "login": "juansguarnizo",
+   "views": 88,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
