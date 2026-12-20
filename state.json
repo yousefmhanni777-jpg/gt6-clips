@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SplendidCautiousCourgetteTriHard-53uoDH4HppHlL88z": {
-   "t": 1796583485.348456,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan en el día 10 de GTA 6: ¡no creerás su reacción!",
-   "url": "https://www.twitch.tv/illojuan/clip/SplendidCautiousCourgetteTriHard-53uoDH4HppHlL88z",
-   "login": "illojuan",
-   "views": 777,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CrowdedAlertGorillaJonCarnage-GHG5smP8dDKW1I4Z": {
    "t": 1796583520.1989202,
    "streamer": "IlloJuan",
@@ -18886,6 +18873,44 @@
    "views": 88,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "SecretivePiercingSushiCoolCat-5EmTl4Zrqgh3E8MO": {
+   "t": 1797793147.1834753,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco y dice \"Se viene\"",
+   "url": "https://www.twitch.tv/illojuan/clip/SecretivePiercingSushiCoolCat-5EmTl4Zrqgh3E8MO",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 28.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConsiderateMoldyAubergineKlappa-9B7qz1qKDU6sQvRT": {
+   "t": 1797793182.5596693,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona al final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ConsiderateMoldyAubergineKlappa-9B7qz1qKDU6sQvRT",
+   "login": "juansguarnizo",
+   "views": 87,
+   "duration": 39.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IronicSpunkyBobaHeyGuys-SSEV1HmgLsSpVh59": {
+   "t": 1797793185.0168207,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Juansguarnizo reacciona al final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/IronicSpunkyBobaHeyGuys-SSEV1HmgLsSpVh59",
+   "login": "juansguarnizo",
+   "views": 87,
+   "duration": 30
   }
  }
 }
