@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SuperRelentlessSandstormTTours-mqqsv2v_iZZqWzFW": {
-   "t": 1796595143.7793162,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "AuronPlay persigue a Jason, ¡no te lo pierdas!",
-   "url": "https://www.twitch.tv/auronplay/clip/SuperRelentlessSandstormTTours-mqqsv2v_iZZqWzFW",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 23.8,
-   "formato": "cara arriba"
-  },
   "PerfectEntertainingAlbatrossANELE-IAJh6VK4KdpmSd_B": {
    "t": 1796596386.0859778,
    "streamer": "IlloJuan",
@@ -18749,6 +18736,18 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/IgnorantCrazyLegHotPokket-eU-Vz1FO9l0Ns-0K",
    "login": "juansguarnizo",
    "views": 3,
+   "duration": 30
+  },
+  "ElatedFaithfulPrariedogOSkomodo-a14IwT9IyP0FiPii": {
+   "t": 1797804789.7777095,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "¡JuanSGuarnizo reacciona a GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ElatedFaithfulPrariedogOSkomodo-a14IwT9IyP0FiPii",
+   "login": "juansguarnizo",
+   "views": 78,
    "duration": 30
   }
  }
