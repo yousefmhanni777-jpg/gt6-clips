@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BelovedBenevolentRuffYouWHY-XiN-WdI6wHinu74e": {
-   "t": 1796599546.4210489,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin palabras...",
-   "url": "https://www.twitch.tv/illojuan/clip/BelovedBenevolentRuffYouWHY-XiN-WdI6wHinu74e",
-   "login": "illojuan",
-   "views": 974,
-   "duration": 30
-  },
   "IronicSpunkyNarwhalCclamChamp-KTYtv1vWttHj0ZJu": {
    "t": 1796599985.160359,
    "streamer": "IlloJuan",
@@ -18762,6 +18750,31 @@
    "views": 26,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "DreamyMotionlessJalapenoCurseLit-uqZUgvE24VBFU-Pv": {
+   "t": 1797809266.0156906,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSGuarnizo se vuelve loco en GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DreamyMotionlessJalapenoCurseLit-uqZUgvE24VBFU-Pv",
+   "login": "juansguarnizo",
+   "views": 76,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LightGrossBatMVGame-BqXUJz60kMtlYsIJ": {
+   "t": 1797809268.2987869,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "Mictia00 solo dice \"Oh\" y la gente se vuelve loca",
+   "url": "https://www.twitch.tv/mictia00/clip/LightGrossBatMVGame-BqXUJz60kMtlYsIJ",
+   "login": "mictia00",
+   "views": 27,
+   "duration": 24.4
   }
  }
 }
