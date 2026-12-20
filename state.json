@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BoldKawaiiParrotMVGame-feRma7JwL1aN9CVK": {
-   "t": 1796589067.2984996,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "AuronPlay reacciona a la loca del diablo",
-   "url": "https://www.twitch.tv/auronplay/clip/BoldKawaiiParrotMVGame-feRma7JwL1aN9CVK",
-   "login": "auronplay",
-   "views": 5,
-   "duration": 30
-  },
   "BreakableSucculentFrogFutureMan-a0Jq8t_sDOgevT-T": {
    "t": 1796589580.2067518,
    "streamer": "IlloJuan",
@@ -18659,6 +18647,19 @@
    "login": "juansguarnizo",
    "views": 89,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RudeCleanNostrilDBstyle-Bl2eZKnlk_ST2V3m": {
+   "t": 1797798745.5530827,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuansGuarnizo se enfurece en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RudeCleanNostrilDBstyle-Bl2eZKnlk_ST2V3m",
+   "login": "juansguarnizo",
+   "views": 88,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
