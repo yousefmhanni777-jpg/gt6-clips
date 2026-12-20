@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SingleSpotlessSpindleTheThing-hzS-x0fvTW2iBsNp": {
-   "t": 1796585815.4550605,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan celebra un cumple épico en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SingleSpotlessSpindleTheThing-hzS-x0fvTW2iBsNp",
-   "login": "illojuan",
-   "views": 925,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "RudeComfortableTriangleSoonerLater-3pEOnUwqYCmv4zNW": {
    "t": 1796585869.4426365,
    "streamer": "IlloJuan",
@@ -18783,7 +18770,8 @@
    "duration": 60,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_GenerousEasyBurritoNononoCat-HC_IouP-0X8sfTAW",
-   "tiktok_t": 1797795187.1901455
+   "tiktok_t": 1797795187.1901455,
+   "tiktok_status": "publicado"
   },
   "SneakyNaiveDragonPeteZarollTie-O61Z3PpNBmI671gL": {
    "t": 1797795332.735232,
@@ -18796,6 +18784,19 @@
    "login": "juansguarnizo",
    "views": 89,
    "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RichCovertHedgehogTebowing-8a0DbtaOdZUXqVHn": {
+   "t": 1797795466.9767406,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Reacción épica de juansguarnizo a GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RichCovertHedgehogTebowing-8a0DbtaOdZUXqVHn",
+   "login": "juansguarnizo",
+   "views": 89,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
