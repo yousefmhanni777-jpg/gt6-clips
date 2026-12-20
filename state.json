@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ColdbloodedPunchySquidBIRB-AWsTasMtxgD2KJ3J": {
-   "t": 1796584998.8258984,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con su mando roto",
-   "url": "https://www.twitch.tv/illojuan/clip/ColdbloodedPunchySquidBIRB-AWsTasMtxgD2KJ3J",
-   "login": "illojuan",
-   "views": 858,
-   "duration": 49.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "AlertSeductiveToothNotLikeThis-BVdy5G8yQM-bxXNv": {
    "t": 1796585053.2353988,
    "streamer": "IlloJuan",
@@ -18843,6 +18830,19 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/SmellySmoothStinkbugCopyThis-G5AnuXf_zvJuFTGs",
    "login": "juansguarnizo",
    "views": 90,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrepuscularIgnorantStinkbugTheRinger-xvmN7Tsoa_VLMSHf": {
+   "t": 1797794666.6978102,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo reacciona al final de GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrepuscularIgnorantStinkbugTheRinger-xvmN7Tsoa_VLMSHf",
+   "login": "juansguarnizo",
+   "views": 88,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
