@@ -1,46 +1,5 @@
 {
  "processed": {
-  "PhilanthropicKathishDogeTriHard-8WDbJ6fJvETGgyAq": {
-   "t": 1796584799.0352151,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "otro",
-   "hook": "Steven Bauer aparece en GTA 6 con IlloJuan",
-   "url": "https://www.twitch.tv/illojuan/clip/PhilanthropicKathishDogeTriHard-8WDbJ6fJvETGgyAq",
-   "login": "illojuan",
-   "views": 848,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB": {
-   "t": 1796584836.21852,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco en el día 10 de GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB",
-   "login": "illojuan",
-   "views": 848,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_DaintyBlitheBeeRuleFive-2zgFUiASw2eKsfhB",
-   "tiktok_t": 1796584834.6781325,
-   "tiktok_status": "publicado"
-  },
-  "NurturingReliableSalmonThunBeast-jAx_kOjXvX2x5PDr": {
-   "t": 1796584838.27876,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan sin voz: ¿qué pasó?",
-   "url": "https://www.twitch.tv/illojuan/clip/NurturingReliableSalmonThunBeast-jAx_kOjXvX2x5PDr",
-   "login": "illojuan",
-   "views": 848,
-   "duration": 30
-  },
   "ColdbloodedPunchySquidBIRB-AWsTasMtxgD2KJ3J": {
    "t": 1796584998.8258984,
    "streamer": "IlloJuan",
@@ -18858,6 +18817,32 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/HorribleUglyHyenaTBTacoLeft-OPDL9HpNir7w1jWB",
    "login": "juansguarnizo",
    "views": 87,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DarkCrepuscularAlbatrossRitzMitz-eih5SFgLYKDh4a7K": {
+   "t": 1797794500.309925,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "¡JuanSguarnizo se vuelve loco con el helicóptero!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/DarkCrepuscularAlbatrossRitzMitz-eih5SFgLYKDh4a7K",
+   "login": "juansguarnizo",
+   "views": 90,
+   "duration": 42.1,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SmellySmoothStinkbugCopyThis-G5AnuXf_zvJuFTGs": {
+   "t": 1797794529.5407226,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo reacciona al final épico de GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmellySmoothStinkbugCopyThis-G5AnuXf_zvJuFTGs",
+   "login": "juansguarnizo",
+   "views": 90,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
