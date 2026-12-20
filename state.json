@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BumblingManlyLobsterMoreCowbell-pJd6Clm0hGk03lls": {
-   "t": 1796581118.109772,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a la historia del día 10",
-   "url": "https://www.twitch.tv/illojuan/clip/BumblingManlyLobsterMoreCowbell-pJd6Clm0hGk03lls",
-   "login": "illojuan",
-   "views": 392,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "RepleteAffluentCardWoofer-clVZ7CEJCPrJZ93t": {
    "t": 1796581302.3825083,
    "streamer": "IlloJuan",
@@ -19059,6 +19046,21 @@
    "views": 5,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "FuriousSuaveOxCclamChamp-2DRXpaOcrmqRHH6N": {
+   "t": 1797790864.2996058,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan y los policías ciegos en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/FuriousSuaveOxCclamChamp-2DRXpaOcrmqRHH6N",
+   "login": "illojuan",
+   "views": 7,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_FuriousSuaveOxCclamChamp-2DRXpaOcrmqRHH6N",
+   "tiktok_t": 1797790861.503311
   }
  }
 }
