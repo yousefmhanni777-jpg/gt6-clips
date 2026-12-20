@@ -18728,6 +18728,31 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SolidBoxyHippoGivePLZ-fQw8Wjla2krWvaVd",
    "tiktok_t": 1797804111.6231582
+  },
+  "SpunkyFilthyMochaDancingBanana-zk_KPzpPb1_XmAxM": {
+   "t": 1797804220.21286,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "JuanSGuarnizo reacciona a GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SpunkyFilthyMochaDancingBanana-zk_KPzpPb1_XmAxM",
+   "login": "juansguarnizo",
+   "views": 80,
+   "duration": 30
+  },
+  "GrossWimpyWoodpeckerDendiFace-z4cma84fpBy1SkGZ": {
+   "t": 1797804249.5827107,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/GrossWimpyWoodpeckerDendiFace-z4cma84fpBy1SkGZ",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 18.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
