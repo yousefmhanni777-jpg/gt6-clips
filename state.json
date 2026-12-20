@@ -1,18 +1,5 @@
 {
  "processed": {
-  "WanderingWiseCookieKeyboardCat-euoyyE1hqbNGxT9V": {
-   "t": 1796597843.8365345,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con la isla salvaje",
-   "url": "https://www.twitch.tv/illojuan/clip/WanderingWiseCookieKeyboardCat-euoyyE1hqbNGxT9V",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "DiligentStrangeSnailPeoplesChamp-ivgGWx6FKPA-FuN5": {
    "t": 1796597881.4836874,
    "streamer": "IlloJuan",
@@ -18775,6 +18762,19 @@
    "login": "mictia00",
    "views": 25,
    "duration": 29.8
+  },
+  "CarefulSpikyLapwingBuddhaBar-E6uHMQMqrgcwQMI4": {
+   "t": 1797807495.31773,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "gracioso",
+   "hook": "¡JuanSGuarnizo reacciona a la moda de GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CarefulSpikyLapwingBuddhaBar-E6uHMQMqrgcwQMI4",
+   "login": "juansguarnizo",
+   "views": 75,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
