@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ScaryPlayfulSparrowChefFrank-uvsa0o5q5LWGckq5": {
-   "t": 1796597438.8175926,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con un \"pedazo de polla\"",
-   "url": "https://www.twitch.tv/illojuan/clip/ScaryPlayfulSparrowChefFrank-uvsa0o5q5LWGckq5",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 20.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "AmusedJollyFinchPoooound-TEpa4-R4b4P6lbJM": {
    "t": 1796597441.2433233,
    "streamer": "IlloJuan",
@@ -18824,6 +18811,18 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/SincereRelentlessReindeerFunRun-ayWJwYbFPn1G-T5q",
    "login": "juansguarnizo",
    "views": 77,
+   "duration": 30
+  },
+  "RelatedPlayfulSpindleBleedPurple-zHZBX3KTZ-9r1Gki": {
+   "t": 1797807053.9168432,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con estos comentarios?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RelatedPlayfulSpindleBleedPurple-zHZBX3KTZ-9r1Gki",
+   "login": "juansguarnizo",
+   "views": 76,
    "duration": 30
   }
  }
