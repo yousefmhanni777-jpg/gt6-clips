@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MoralAmorphousPorcupineSoonerLater-ZoGuOjME7SS7CEvE": {
-   "t": 1796523602.5486581,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el \"Perro Tapia\"",
-   "url": "https://www.twitch.tv/illojuan/clip/MoralAmorphousPorcupineSoonerLater-ZoGuOjME7SS7CEvE",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 18.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnchantingChillyDunlinBrainSlug-L0lml5Th167vqGTf": {
    "t": 1796524962.3066695,
    "streamer": "Roier",
@@ -19168,6 +19155,19 @@
    "login": "elisawaves",
    "views": 42,
    "duration": 37.8,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlumpIncredulousMonitorYouWHY-ykVaKGY4Q5GmMuVz": {
+   "t": 1797733384.1820745,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier enloquece con un bug inesperado",
+   "url": "https://www.twitch.tv/roier/clip/PlumpIncredulousMonitorYouWHY-ykVaKGY4Q5GmMuVz",
+   "login": "roier",
+   "views": 57,
+   "duration": 53.2,
    "formato": "normal: sin cámara detectada"
   }
  }
