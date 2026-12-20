@@ -1,29 +1,5 @@
 {
  "processed": {
-  "AmusedJollyFinchPoooound-TEpa4-R4b4P6lbJM": {
-   "t": 1796597441.2433233,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AmusedJollyFinchPoooound-TEpa4-R4b4P6lbJM",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 60
-  },
-  "BlitheDreamyHawkArsonNoSexy-Pk5PLkjP9vgGnkQb": {
-   "t": 1796597443.7114165,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan se vuelve filosófico en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BlitheDreamyHawkArsonNoSexy-Pk5PLkjP9vgGnkQb",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 60
-  },
   "SavageOptimisticMangetoutPhilosoraptor-I2dF-Z3C_4LaU0NA": {
    "t": 1796597546.8447485,
    "streamer": "IlloJuan",
@@ -18824,6 +18800,18 @@
    "login": "juansguarnizo",
    "views": 76,
    "duration": 30
+  },
+  "BoredSquareNikudonKeepo-TFZO5ouHeiMWOlMr": {
+   "t": 1797807158.9765716,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 habla de IA en GTA",
+   "url": "https://www.twitch.tv/mictia00/clip/BoredSquareNikudonKeepo-TFZO5ouHeiMWOlMr",
+   "login": "mictia00",
+   "views": 25,
+   "duration": 29.8
   }
  }
 }
