@@ -18889,6 +18889,44 @@
    "views": 27,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "EntertainingSmellyLemurWOOP-ArBmWlxk2UQwJOVK": {
+   "t": 1797810944.0126579,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se ría a lo loco en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/EntertainingSmellyLemurWOOP-ArBmWlxk2UQwJOVK",
+   "login": "juansguarnizo",
+   "views": 96,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WittySmellyGrasshopperOpieOP-rpYH4b5rLqkIwRm2": {
+   "t": 1797810988.8393593,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSGuarnizo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/WittySmellyGrasshopperOpieOP-rpYH4b5rLqkIwRm2",
+   "login": "juansguarnizo",
+   "views": 96,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EnergeticGentlePandaMrDestructoid-PCo3kvufaFDdVdRY": {
+   "t": 1797810991.9567404,
+   "streamer": "Mictia00",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Mictia00 reacciona a GTA 6",
+   "url": "https://www.twitch.tv/mictia00/clip/EnergeticGentlePandaMrDestructoid-PCo3kvufaFDdVdRY",
+   "login": "mictia00",
+   "views": 26,
+   "duration": 60
   }
  }
 }
