@@ -13,43 +13,6 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   },
-  "LaconicLovelySwanLitFam-Q7TDgTTtTXJI89pc": {
-   "t": 1796584218.2255664,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve Trevor en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/LaconicLovelySwanLitFam-Q7TDgTTtTXJI89pc",
-   "login": "illojuan",
-   "views": 816,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BelovedScaryRuffSSSsss-1EcPJAXANnv1Ziqa": {
-   "t": 1796584222.3820837,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan promociona Cameo sin GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BelovedScaryRuffSSSsss-1EcPJAXANnv1Ziqa",
-   "login": "illojuan",
-   "views": 816,
-   "duration": 44
-  },
-  "TemperedCourteousTortoiseVoteYea-YR3n0na4jzLH98Ft": {
-   "t": 1796584224.4287424,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "troll",
-   "url": "https://www.twitch.tv/auronplay/clip/TemperedCourteousTortoiseVoteYea-YR3n0na4jzLH98Ft",
-   "login": "auronplay",
-   "views": 4,
-   "duration": 30
-  },
   "PhilanthropicKathishDogeTriHard-8WDbJ6fJvETGgyAq": {
    "t": 1796584799.0352151,
    "streamer": "IlloJuan",
@@ -18845,6 +18808,32 @@
    "login": "juansguarnizo",
    "views": 89,
    "duration": 30
+  },
+  "MiniatureRoundSwanFreakinStinkin-8DsRS_IYWmqql-YQ": {
+   "t": 1797793987.936078,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al primer trabajito",
+   "url": "https://www.twitch.tv/illojuan/clip/MiniatureRoundSwanFreakinStinkin-8DsRS_IYWmqql-YQ",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AmazingSpoopyArugulaShadyLulu-9Pvv_br7legYQoVN": {
+   "t": 1797794017.3552167,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo reacciona al caos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AmazingSpoopyArugulaShadyLulu-9Pvv_br7legYQoVN",
+   "login": "juansguarnizo",
+   "views": 87,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
