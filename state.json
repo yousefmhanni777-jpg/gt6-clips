@@ -18727,7 +18727,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SolidBoxyHippoGivePLZ-fQw8Wjla2krWvaVd",
-   "tiktok_t": 1797804111.6231582
+   "tiktok_t": 1797804111.6231582,
+   "tiktok_status": "publicado"
   },
   "SpunkyFilthyMochaDancingBanana-zk_KPzpPb1_XmAxM": {
    "t": 1797804220.21286,
@@ -18753,6 +18754,18 @@
    "views": 3,
    "duration": 18.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "IgnorantCrazyLegHotPokket-eU-Vz1FO9l0Ns-0K": {
+   "t": 1797804380.620101,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en GTA VI?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/IgnorantCrazyLegHotPokket-eU-Vz1FO9l0Ns-0K",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30
   }
  }
 }
