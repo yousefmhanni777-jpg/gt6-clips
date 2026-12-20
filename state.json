@@ -1,43 +1,5 @@
 {
  "processed": {
-  "CreativeHardPhoneBloodTrail-0sxhIs3So0R1oLBY": {
-   "t": 1796583815.2677054,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA 6: ¡qué locura!",
-   "url": "https://www.twitch.tv/illojuan/clip/CreativeHardPhoneBloodTrail-0sxhIs3So0R1oLBY",
-   "login": "illojuan",
-   "views": 792,
-   "duration": 43.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "SuaveAttractiveEggnogWow-eBrunKUbSPtXKjc6": {
-   "t": 1796583863.6956472,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se queja de los precios en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SuaveAttractiveEggnogWow-eBrunKUbSPtXKjc6",
-   "login": "illojuan",
-   "views": 792,
-   "duration": 44,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HorribleBumblingMagpieTakeNRG-HU8Vj7eei-5hO5Q0": {
-   "t": 1796583867.8888478,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se desquicia con los saludos pagados",
-   "url": "https://www.twitch.tv/illojuan/clip/HorribleBumblingMagpieTakeNRG-HU8Vj7eei-5hO5Q0",
-   "login": "illojuan",
-   "views": 792,
-   "duration": 60
-  },
   "GoldenRepleteFinchFailFish-wTLhnM7A9tKmOXcK": {
    "t": 1796584359.991777,
    "streamer": "IlloJuan",
@@ -18884,6 +18846,18 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/TawdryShinyGarageAMPEnergyCherry-78vTFYRArRhqkZqz",
    "login": "juansguarnizo",
    "views": 87,
+   "duration": 29.9
+  },
+  "BlazingExcitedLEDKappaPride-VWomKLrOHhLe5riH": {
+   "t": 1797793502.4184668,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BlazingExcitedLEDKappaPride-VWomKLrOHhLe5riH",
+   "login": "juansguarnizo",
+   "views": 88,
    "duration": 29.9
   }
  }
