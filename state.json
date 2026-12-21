@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CrazyVictoriousCobblerSaltBae-DKHj_wifwZVnN64V": {
-   "t": 1796669206.728485,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/CrazyVictoriousCobblerSaltBae-DKHj_wifwZVnN64V",
-   "login": "juansguarnizo",
-   "views": 119,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SwissColdGrouseDxCat-gCKXHxtbtSy-vsj9": {
    "t": 1796669264.1750326,
    "streamer": "Carola",
@@ -18288,6 +18275,19 @@
    "login": "carola",
    "views": 59,
    "duration": 12.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LittleBlushingHamsterSwiftRage-oQr6t3f3ktzrTS3z": {
+   "t": 1797878933.894728,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con el lado oscuro de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/LittleBlushingHamsterSwiftRage-oQr6t3f3ktzrTS3z",
+   "login": "carola",
+   "views": 57,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
