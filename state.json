@@ -1,18 +1,5 @@
 {
  "processed": {
-  "RockySaltySnailKAPOW-9KAks0NBz85dF_3x": {
-   "t": 1796670302.8924885,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve loco con la 'Salida Perfecta' 💯",
-   "url": "https://www.twitch.tv/rubius/clip/RockySaltySnailKAPOW-9KAks0NBz85dF_3x",
-   "login": "rubius",
-   "views": 5,
-   "duration": 54,
-   "formato": "cara arriba"
-  },
   "OddTsundereVanillaTwitchRaid-G6MkQQ3Aua2CyJ0S": {
    "t": 1796670410.179452,
    "streamer": "TheGrefg",
@@ -18312,6 +18299,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 39.2
+  },
+  "AstuteHumbleTeaPRChase--K1dSuDdp-ohTbv_": {
+   "t": 1797879940.7171369,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se emociona con una donación inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/AstuteHumbleTeaPRChase--K1dSuDdp-ohTbv_",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 38.8
   }
  }
 }
