@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TransparentDeterminedPeppermintDAESuppy-wNTo80LvulJVYlxI": {
-   "t": 1796684562.4882963,
-   "streamer": "Cristinini",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Cristinini sin nada interesante...",
-   "url": "https://www.twitch.tv/cristinini/clip/TransparentDeterminedPeppermintDAESuppy-wNTo80LvulJVYlxI",
-   "login": "cristinini",
-   "views": 21,
-   "duration": 22.4
-  },
   "KawaiiUninterestedCougarFUNgineer-HRVMJaMMVSHXLZr2": {
    "t": 1796684872.334654,
    "streamer": "juansguarnizo",
@@ -17158,6 +17146,19 @@
    "login": "juansguarnizo",
    "views": 100,
    "duration": 30
+  },
+  "TacitHeadstrongGrassCurseLit-s9Z6mH9M60SwBD7G": {
+   "t": 1797894240.1393833,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡Juansguarnizo se vuelve loco en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TacitHeadstrongGrassCurseLit-s9Z6mH9M60SwBD7G",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
