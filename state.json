@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SparklingDiligentTarsierRlyTho-hwNYvpWqTpahl-C4": {
-   "t": 1796685102.1758707,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius y la gaviota suicida: ¿qué pasó?",
-   "url": "https://www.twitch.tv/rubius/clip/SparklingDiligentTarsierRlyTho-hwNYvpWqTpahl-C4",
-   "login": "rubius",
-   "views": 7,
-   "duration": 16.2,
-   "formato": "cara arriba"
-  },
   "IronicSavageHawkTTours-lYV3lhPKgtgwHogX": {
    "t": 1796685574.815692,
    "streamer": "juansguarnizo",
@@ -17209,6 +17196,19 @@
    "login": "roier",
    "views": 56,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ExuberantFitOctopusArgieB8-8HMsEMxjui001RCx": {
+   "t": 1797894784.2783527,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Roier se vuelve ninja en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ExuberantFitOctopusArgieB8-8HMsEMxjui001RCx",
+   "login": "roier",
+   "views": 57,
+   "duration": 29.9,
    "formato": "normal: sin cámara detectada"
   }
  }
