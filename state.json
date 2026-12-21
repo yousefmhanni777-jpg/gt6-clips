@@ -18237,6 +18237,46 @@
    "views": 57,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "InventiveLongSpaghettiANELE-WNenA6bvHH4jI21q": {
+   "t": 1797879344.4934897,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se distrae con un porro en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/InventiveLongSpaghettiANELE-WNenA6bvHH4jI21q",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "AlluringConsiderateLobsterCorgiDerp-PbR1LyPAU-GGTvDi": {
+   "t": 1797879391.9694917,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se emociona con una donación inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/AlluringConsiderateLobsterCorgiDerp-PbR1LyPAU-GGTvDi",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WealthyHorribleLapwingDxAbomb-L86bZSDDEd9dlBpj": {
+   "t": 1797879426.741655,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan se vuelve loco con un bug de $13 y 2000 años",
+   "url": "https://www.twitch.tv/illojuan/clip/WealthyHorribleLapwingDxAbomb-L86bZSDDEd9dlBpj",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 22.7,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_WealthyHorribleLapwingDxAbomb-L86bZSDDEd9dlBpj",
+   "tiktok_t": 1797879423.6860826
   }
  }
 }
