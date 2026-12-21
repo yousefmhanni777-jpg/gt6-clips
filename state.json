@@ -17159,6 +17159,43 @@
    "views": 101,
    "duration": 59.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "IntelligentDeterminedCarabeefOMGScoots-g7FPlmt0RMa89Ijb": {
+   "t": 1797894378.4435778,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona sin filtro",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/IntelligentDeterminedCarabeefOMGScoots-g7FPlmt0RMa89Ijb",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 32.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ShinyPuzzledOrcaPermaSmug-R1WMIp4SNwaGZb9I": {
+   "t": 1797894381.763579,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier enloquece con la navidad en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ShinyPuzzledOrcaPermaSmug-R1WMIp4SNwaGZb9I",
+   "login": "roier",
+   "views": 57,
+   "duration": 59.9
+  },
+  "ApatheticPowerfulPizzaTinyFace-EdbDoZ_AAxaWkxpW": {
+   "t": 1797894384.8520963,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Roier muestra su outfit completo en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ApatheticPowerfulPizzaTinyFace-EdbDoZ_AAxaWkxpW",
+   "login": "roier",
+   "views": 57,
+   "duration": 30
   }
  }
 }
