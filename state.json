@@ -1,33 +1,5 @@
 {
  "processed": {
-  "LongPopularCattlePicoMause-sFE1IFe0rwSHsPWb": {
-   "t": 1796671804.8285882,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "TheGrefg se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/LongPopularCattlePicoMause-sFE1IFe0rwSHsPWb",
-   "login": "thegrefg",
-   "views": 93,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_LongPopularCattlePicoMause-sFE1IFe0rwSHsPWb",
-   "tiktok_t": 1796671799.3859427,
-   "tiktok_status": "publicado"
-  },
-  "ImpossiblePlumpAlbatrossWutFace-ARljzHlXx8iEMNQV": {
-   "t": 1796671809.5055163,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius pregunta sin parar: ¿Pau?",
-   "url": "https://www.twitch.tv/rubius/clip/ImpossiblePlumpAlbatrossWutFace-ARljzHlXx8iEMNQV",
-   "login": "rubius",
-   "views": 5,
-   "duration": 30
-  },
   "VastIntelligentIcecreamSeemsGood-46OxGmrOqABnWTSx": {
    "t": 1796671887.0499654,
    "streamer": "juansguarnizo",
@@ -18171,6 +18143,19 @@
    "login": "carola",
    "views": 61,
    "duration": 30
+  },
+  "BraveAstuteSardinePeoplesChamp-2uW5wbA6HPyNh87k": {
+   "t": 1797881557.9696808,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Carola rescata a Rafa en GTA 6: ¡qué locura!",
+   "url": "https://www.twitch.tv/carola/clip/BraveAstuteSardinePeoplesChamp-2uW5wbA6HPyNh87k",
+   "login": "carola",
+   "views": 64,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
