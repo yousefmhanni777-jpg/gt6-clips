@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ProtectiveResourcefulJackalDatBoi-s5wLJUbBehbKTimD": {
-   "t": 1796668088.7743616,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "juansguarnizo prueba looks en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ProtectiveResourcefulJackalDatBoi-s5wLJUbBehbKTimD",
-   "login": "juansguarnizo",
-   "views": 116,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnticingEphemeralSrirachaPipeHype-zGN7Tcheqv8sxnC2": {
    "t": 1796668142.2753215,
    "streamer": "Carola",
@@ -18305,6 +18292,30 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "OutstandingStrongGoshawkKeepo-_bZfZWgw87oSo_nI": {
+   "t": 1797877720.1051478,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "gracioso",
+   "hook": "Carola reacciona sin filtro a GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/OutstandingStrongGoshawkKeepo-_bZfZWgw87oSo_nI",
+   "login": "carola",
+   "views": 56,
+   "duration": 39.9
+  },
+  "GoldenEntertainingBeeTriHard-cDAw_mhHoeyFrjkT": {
+   "t": 1797877722.8706856,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "sigilo",
+   "url": "https://www.twitch.tv/carola/clip/GoldenEntertainingBeeTriHard-cDAw_mhHoeyFrjkT",
+   "login": "carola",
+   "views": 56,
+   "duration": 39.9
   }
  }
 }
