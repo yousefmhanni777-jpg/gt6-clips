@@ -1,43 +1,5 @@
 {
  "processed": {
-  "InnocentDarlingLasagnaNomNom-uC1vgibxAiLvxwOm": {
-   "t": 1796672164.4371293,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg descubre un alijo loco en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/InnocentDarlingLasagnaNomNom-uC1vgibxAiLvxwOm",
-   "login": "thegrefg",
-   "views": 97,
-   "duration": 58.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "StylishAbrasiveVelociraptorCurseLit-AW-mCftz_fsBOzTK": {
-   "t": 1796672225.4993958,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius busca el ángulo perfecto en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/StylishAbrasiveVelociraptorCurseLit-AW-mCftz_fsBOzTK",
-   "login": "rubius",
-   "views": 39,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "EsteemedPlausibleTroutHeyGuys-EKUr9lUEuUSjrgW1": {
-   "t": 1796672228.5837216,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo se vuelve loco con la poli!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/EsteemedPlausibleTroutHeyGuys-EKUr9lUEuUSjrgW1",
-   "login": "juansguarnizo",
-   "views": 115,
-   "duration": 48.5
-  },
   "RelentlessEnticingDinosaurRedCoat-iJDsKIaIzA0Q-3SA": {
    "t": 1796672336.8141577,
    "streamer": "juansguarnizo",
@@ -18155,6 +18117,19 @@
    "login": "carola",
    "views": 62,
    "duration": 55.5,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TenderFastCoyoteMVGame-LeEDYEJzX-ZCwK7y": {
+   "t": 1797881983.2155025,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el tren en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/TenderFastCoyoteMVGame-LeEDYEJzX-ZCwK7y",
+   "login": "carola",
+   "views": 64,
+   "duration": 59.9,
    "formato": "normal: sin cámara detectada"
   }
  }
