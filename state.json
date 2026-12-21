@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ResoluteCaringSharkBudBlast-BBZuN53p9oR3KiMx": {
-   "t": 1796669782.8981156,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay se vuelve loco con la cabra en GTA 6",
-   "url": "https://www.twitch.tv/auronplay/clip/ResoluteCaringSharkBudBlast-BBZuN53p9oR3KiMx",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 43.4,
-   "formato": "cara arriba"
-  },
-  "CharmingRockyShingleJKanStyle-ApBYlIRk2pBWtbph": {
-   "t": 1796669869.2305882,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se vuelve loco con la mamá de la mamá",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/CharmingRockyShingleJKanStyle-ApBYlIRk2pBWtbph",
-   "login": "juansguarnizo",
-   "views": 117,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "GoldenBlindingKimchiKappaWealth-1JBdMKgtlBuzweBP": {
    "t": 1796670052.2773807,
    "streamer": "Carola",
@@ -18277,6 +18251,44 @@
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_WealthyHorribleLapwingDxAbomb-L86bZSDDEd9dlBpj",
    "tiktok_t": 1797879423.6860826
+  },
+  "CrackyHeartlessBaboonMcaT-OvHRtbQUOimiFaV9": {
+   "t": 1797879531.1338298,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan habla de Clover en Navidad",
+   "url": "https://www.twitch.tv/illojuan/clip/CrackyHeartlessBaboonMcaT-OvHRtbQUOimiFaV9",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "AmusedSlickBadgerAMPEnergyCherry-nnNrLjRvGQVHh5cR": {
+   "t": 1797879567.9521768,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la tarjeta misteriosa",
+   "url": "https://www.twitch.tv/illojuan/clip/AmusedSlickBadgerAMPEnergyCherry-nnNrLjRvGQVHh5cR",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SlickGrotesqueButterNerfRedBlaster-83nqMa2wIJdAh4RK": {
+   "t": 1797879620.1574981,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve detective en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SlickGrotesqueButterNerfRedBlaster-83nqMa2wIJdAh4RK",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 38.4,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
