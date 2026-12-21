@@ -1,31 +1,5 @@
 {
  "processed": {
-  "SparklyFuriousWatermelonNinjaGrumpy-5Hja7SD9Rl5SfjY4": {
-   "t": 1796668755.8002803,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Carola grita '¡Ay noo!' en GTA 6",
-   "url": "https://www.twitch.tv/carola/clip/SparklyFuriousWatermelonNinjaGrumpy-5Hja7SD9Rl5SfjY4",
-   "login": "carola",
-   "views": 73,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "InnocentJoyousWatermelonTheThing-OZm4iC6vCbXT_fRb": {
-   "t": 1796669004.3778293,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Carola se vuelve loca en GTA VI",
-   "url": "https://www.twitch.tv/carola/clip/InnocentJoyousWatermelonTheThing-OZm4iC6vCbXT_fRb",
-   "login": "carola",
-   "views": 75,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SmellyInexpensiveLlamaSpicyBoy--K-gMgzg9YfIiUsG": {
    "t": 1796669158.5172858,
    "streamer": "juansguarnizo",
@@ -18315,6 +18289,19 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "CrazyFriendlyEndiveBigBrother-Tsuez4nvd87R0E47": {
+   "t": 1797878667.333364,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona en casa de Ibai",
+   "url": "https://www.twitch.tv/carola/clip/CrazyFriendlyEndiveBigBrother-Tsuez4nvd87R0E47",
+   "login": "carola",
+   "views": 59,
+   "duration": 12.7,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
