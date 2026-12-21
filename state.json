@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BrainyHeadstrongAnacondaTBCheesePull-cvE6xEkq8Gvjs_O7": {
-   "t": 1796602002.9700725,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan: 'No te preocupes' y nos sorprende",
-   "url": "https://www.twitch.tv/illojuan/clip/BrainyHeadstrongAnacondaTBCheesePull-cvE6xEkq8Gvjs_O7",
-   "login": "illojuan",
-   "views": 55,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "CoweringSmoggyPoxCurseLit-M2GCPlYsW0AkY_jc": {
    "t": 1796602436.6153386,
    "streamer": "IlloJuan",
@@ -18976,6 +18963,19 @@
    "login": "mictia00",
    "views": 3,
    "duration": 30
+  },
+  "IcyFastSmoothieMoreCowbell-F6XPW-2gxFi4Jhvh": {
+   "t": 1797811737.045349,
+   "streamer": "Mictia00",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Mictia00 y Rocco: ¡una reacción épica!",
+   "url": "https://www.twitch.tv/mictia00/clip/IcyFastSmoothieMoreCowbell-F6XPW-2gxFi4Jhvh",
+   "login": "mictia00",
+   "views": 26,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
