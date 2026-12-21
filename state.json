@@ -1,18 +1,5 @@
 {
  "processed": {
-  "GoldenBlindingKimchiKappaWealth-1JBdMKgtlBuzweBP": {
-   "t": 1796670052.2773807,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "Carola se vuelve loca con su 'Mami está viniendo'",
-   "url": "https://www.twitch.tv/carola/clip/GoldenBlindingKimchiKappaWealth-1JBdMKgtlBuzweBP",
-   "login": "carola",
-   "views": 72,
-   "duration": 51.7,
-   "formato": "normal: sin cámara detectada"
-  },
   "SourAgreeableClipsdadKeyboardCat-9Dr870lX0ZnLDvNE": {
    "t": 1796670138.5616572,
    "streamer": "Carola",
@@ -18250,7 +18237,8 @@
    "duration": 22.7,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_WealthyHorribleLapwingDxAbomb-L86bZSDDEd9dlBpj",
-   "tiktok_t": 1797879423.6860826
+   "tiktok_t": 1797879423.6860826,
+   "tiktok_status": "publicado"
   },
   "CrackyHeartlessBaboonMcaT-OvHRtbQUOimiFaV9": {
    "t": 1797879531.1338298,
@@ -18289,6 +18277,42 @@
    "views": 2,
    "duration": 38.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "ExcitedDoubtfulDelicataCurseLit-exwPfPwIaAIXkqwt": {
+   "t": 1797879726.3439665,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se descontrola por los niños",
+   "url": "https://www.twitch.tv/illojuan/clip/ExcitedDoubtfulDelicataCurseLit-exwPfPwIaAIXkqwt",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.4
+  },
+  "IcyObliviousBobaSmoocherZ-c2eONUbNpRD0L9ie": {
+   "t": 1797879729.1042733,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un porro y se descontrola",
+   "url": "https://www.twitch.tv/illojuan/clip/IcyObliviousBobaSmoocherZ-c2eONUbNpRD0L9ie",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30.6
+  },
+  "EagerOptimisticShallotWow-WMW349RpkaMB1YRE": {
+   "t": 1797879731.3367662,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan prueba la cámara virtual en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/EagerOptimisticShallotWow-WMW349RpkaMB1YRE",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 29.9
   }
  }
 }
