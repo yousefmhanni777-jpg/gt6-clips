@@ -18308,6 +18308,13 @@
    "login": "carola",
    "views": 56,
    "duration": 29.9
+  },
+  "TransparentUgliestGoldfishStoneLightning-KHPZlkfZ962StE1l": {
+   "t": 1797878548.376735,
+   "streamer": "Carola",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
