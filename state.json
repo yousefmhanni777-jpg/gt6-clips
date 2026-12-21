@@ -1,17 +1,5 @@
 {
  "processed": {
-  "SneakyTsundereSwordLitty-dHxpgrOesCiG95OS": {
-   "t": 1796682709.1901977,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Rubius sin palabras: ¿qué pasa?",
-   "url": "https://www.twitch.tv/rubius/clip/SneakyTsundereSwordLitty-dHxpgrOesCiG95OS",
-   "login": "rubius",
-   "views": 35,
-   "duration": 16.3
-  },
   "ComfortableHungryToothCoolCat-NN1SGgYYvVumRJsh": {
    "t": 1796682862.7196825,
    "streamer": "TheGrefg",
@@ -17288,6 +17276,18 @@
    "login": "juansguarnizo",
    "views": 98,
    "duration": 22.2
+  },
+  "HappyPoisedLampKappa-EWkORCE3uzL7Ftmk": {
+   "t": 1797892338.248804,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo reacciona a su final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/HappyPoisedLampKappa-EWkORCE3uzL7Ftmk",
+   "login": "juansguarnizo",
+   "views": 98,
+   "duration": 29.9
   }
  }
 }
