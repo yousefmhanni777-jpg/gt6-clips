@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AthleticViscousKeyboardDatSheffy-J-Ak820I9WnTgee_": {
-   "t": 1796685857.9045215,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "juansguarnizo reacciona al caos en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/AthleticViscousKeyboardDatSheffy-J-Ak820I9WnTgee_",
-   "login": "juansguarnizo",
-   "views": 102,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "GracefulBusyAlbatrossDansGame-CVY8jjUO-OUs1_kT": {
    "t": 1796686316.3080075,
    "streamer": "Rubius",
@@ -17210,6 +17197,31 @@
    "views": 58,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "NurturingDeadNewtUWot-WRB1yaAsFfVRbCPw": {
+   "t": 1797895502.8616185,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo se vuelve loco con su daiquiri de fresa",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NurturingDeadNewtUWot-WRB1yaAsFfVRbCPw",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PlumpInterestingSalmonSquadGoals-lA0xsjMRBa5QTqt9": {
+   "t": 1797895505.6220877,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo reacciona con un baile inesperado",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/PlumpInterestingSalmonSquadGoals-lA0xsjMRBa5QTqt9",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30
   }
  }
 }
