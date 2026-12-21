@@ -1,17 +1,5 @@
 {
  "processed": {
-  "KawaiiUninterestedCougarFUNgineer-HRVMJaMMVSHXLZr2": {
-   "t": 1796684872.334654,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "JuanSguarnizo reacciona al caos de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/KawaiiUninterestedCougarFUNgineer-HRVMJaMMVSHXLZr2",
-   "login": "juansguarnizo",
-   "views": 102,
-   "duration": 30
-  },
   "SparklingDiligentTarsierRlyTho-hwNYvpWqTpahl-C4": {
    "t": 1796685102.1758707,
    "streamer": "Rubius",
@@ -17196,6 +17184,32 @@
    "login": "roier",
    "views": 57,
    "duration": 30
+  },
+  "OilyPrettiestSowMoreCowbell--t6M2KAe8YoZMNK8": {
+   "t": 1797894517.223573,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo muestra su final épico de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/OilyPrettiestSowMoreCowbell--t6M2KAe8YoZMNK8",
+   "login": "juansguarnizo",
+   "views": 100,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ToughTolerantTaroSMOrc-o1XlSa9EaqB4HBSh": {
+   "t": 1797894545.3699446,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Roier muestra su IQ máximo en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/ToughTolerantTaroSMOrc-o1XlSa9EaqB4HBSh",
+   "login": "roier",
+   "views": 56,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
