@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BeautifulPiercingLaptopDAESuppy-YSJmed5aNlVS3ziT": {
-   "t": 1796673725.5972729,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Carola reacciona a un momento inesperado en GTA 6",
-   "url": "https://www.twitch.tv/carola/clip/BeautifulPiercingLaptopDAESuppy-YSJmed5aNlVS3ziT",
-   "login": "carola",
-   "views": 61,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "BoredDeliciousGrasshopperRalpherZ-ZfKr_yVNSEuG6mHu": {
-   "t": 1796673834.0133817,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "TheGrefg comenta el tiempo de la misión",
-   "url": "https://www.twitch.tv/thegrefg/clip/BoredDeliciousGrasshopperRalpherZ-ZfKr_yVNSEuG6mHu",
-   "login": "thegrefg",
-   "views": 105,
-   "duration": 29.9
-  },
   "IntelligentBlushingLegFailFish-yZ6Dxp4rwFpn8-Qi": {
    "t": 1796673938.3673873,
    "streamer": "TheGrefg",
@@ -17930,6 +17905,13 @@
    "views": 64,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SillyUninterestedOysterRaccAttack-PNQiO8xfuifLf-LU": {
+   "t": 1797883797.357461,
+   "streamer": "Carola",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
