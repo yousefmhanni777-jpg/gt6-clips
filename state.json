@@ -17210,6 +17210,31 @@
    "views": 57,
    "duration": 29.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "SullenVenomousFloofTBTacoRight-pmPo4Wt-6lpjVta1": {
+   "t": 1797894918.9702444,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Roier se vuelve loco con Nicole en GTA 6",
+   "url": "https://www.twitch.tv/roier/clip/SullenVenomousFloofTBTacoRight-pmPo4Wt-6lpjVta1",
+   "login": "roier",
+   "views": 58,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "StormyFamousPangolinWow-mb43HtnqolFrIT3N": {
+   "t": 1797894922.3940332,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Roier canta Navidad en GTA 6 🎄",
+   "url": "https://www.twitch.tv/roier/clip/StormyFamousPangolinWow-mb43HtnqolFrIT3N",
+   "login": "roier",
+   "views": 58,
+   "duration": 26.8
   }
  }
 }
