@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SourAgreeableClipsdadKeyboardCat-9Dr870lX0ZnLDvNE": {
-   "t": 1796670138.5616572,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Carola grita \"¡Los aliens!\" en GTA 6",
-   "url": "https://www.twitch.tv/carola/clip/SourAgreeableClipsdadKeyboardCat-9Dr870lX0ZnLDvNE",
-   "login": "carola",
-   "views": 72,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "RockySaltySnailKAPOW-9KAks0NBz85dF_3x": {
    "t": 1796670302.8924885,
    "streamer": "Rubius",
@@ -18313,6 +18300,18 @@
    "login": "illojuan",
    "views": 2,
    "duration": 29.9
+  },
+  "PricklyThankfulPastaDatSheffy-XuMt8xF0UIJWFCR9": {
+   "t": 1797879835.83519,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a una donación inesperada",
+   "url": "https://www.twitch.tv/illojuan/clip/PricklyThankfulPastaDatSheffy-XuMt8xF0UIJWFCR9",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 39.2
   }
  }
 }
