@@ -1,37 +1,5 @@
 {
  "processed": {
-  "TenaciousTenaciousClipsdadShazBotstix-h_s2NYUSMwmlb9Fd": {
-   "t": 1796668435.7489302,
-   "streamer": "Carola",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  "BlatantObliviousTeaKeyboardCat-8p59a9UYIe5T72rG": {
-   "t": 1796668456.8052452,
-   "streamer": "Carola",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Carola se vuelve loca con GTA 6",
-   "url": "https://www.twitch.tv/carola/clip/BlatantObliviousTeaKeyboardCat-8p59a9UYIe5T72rG",
-   "login": "carola",
-   "views": 75,
-   "duration": 13,
-   "formato": "normal: sin cámara detectada"
-  },
-  "CreativeAttractiveDunlinWoofer-wKdwzswrBPItzRi1": {
-   "t": 1796668460.730626,
-   "streamer": "Carola",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Carola y la extraña misión 'goo mision'",
-   "url": "https://www.twitch.tv/carola/clip/CreativeAttractiveDunlinWoofer-wKdwzswrBPItzRi1",
-   "login": "carola",
-   "views": 75,
-   "duration": 42.5
-  },
   "SparklyFuriousWatermelonNinjaGrumpy-5Hja7SD9Rl5SfjY4": {
    "t": 1796668755.8002803,
    "streamer": "Carola",
@@ -18316,6 +18284,30 @@
    "views": 56,
    "duration": 17.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "WonderfulJoyousYakinikuRalpherZ-Msika-zq-ZyvJAyr": {
+   "t": 1797878112.6464252,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con un 'tigre chihuahua'",
+   "url": "https://www.twitch.tv/carola/clip/WonderfulJoyousYakinikuRalpherZ-Msika-zq-ZyvJAyr",
+   "login": "carola",
+   "views": 56,
+   "duration": 30
+  },
+  "GoldenBlightedBatteryHeyGuys-RV2wyPX_3fsjV9IQ": {
+   "t": 1797878115.030523,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/GoldenBlightedBatteryHeyGuys-RV2wyPX_3fsjV9IQ",
+   "login": "carola",
+   "views": 56,
+   "duration": 29.9
   }
  }
 }
