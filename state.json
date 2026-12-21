@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DirtyVibrantWatercressRitzMitz-QMpWSstkPRqQoky-": {
-   "t": 1796674858.8410742,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "TheGrefg se vuelve loco con tacos y tokens",
-   "url": "https://www.twitch.tv/thegrefg/clip/DirtyVibrantWatercressRitzMitz-QMpWSstkPRqQoky-",
-   "login": "thegrefg",
-   "views": 106,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "DullRamshackleShrewPogChamp-kYS_BbrQj5xS0Uu_": {
    "t": 1796674980.9084268,
    "streamer": "Rubius",
@@ -17784,6 +17771,21 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "AmusedPluckyPigCharlieBitMe-u776NVtjT6ndj_j-": {
+   "t": 1797884550.989369,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA VI: ¡momentos locos!",
+   "url": "https://www.twitch.tv/carola/clip/AmusedPluckyPigCharlieBitMe-u776NVtjT6ndj_j-",
+   "login": "carola",
+   "views": 64,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_AmusedPluckyPigCharlieBitMe-u776NVtjT6ndj_j-",
+   "tiktok_t": 1797884545.556451
   }
  }
 }
