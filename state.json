@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DiligentBillowingCurlewCurseLit-e6csyLVDZDSRLKvD": {
-   "t": 1796681480.1836724,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "TheGrefg reacciona al gran final de GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/DiligentBillowingCurlewCurseLit-e6csyLVDZDSRLKvD",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "BlightedAttractiveMangoCorgiDerp-lyLni-UPi2I3-vEs": {
    "t": 1796681610.7910485,
    "streamer": "TheGrefg",
@@ -17310,6 +17297,21 @@
    "login": "juansguarnizo",
    "views": 91,
    "duration": 40
+  },
+  "UglyImpossibleAniseNinjaGrumpy-Imv8Ddbwm7sxyM0H": {
+   "t": 1797891246.0796707,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juan Guarnizo planea el robo de joyería épico",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/UglyImpossibleAniseNinjaGrumpy-Imv8Ddbwm7sxyM0H",
+   "login": "juansguarnizo",
+   "views": 91,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_UglyImpossibleAniseNinjaGrumpy-Imv8Ddbwm7sxyM0H",
+   "tiktok_t": 1797891243.7561638
   }
  }
 }
