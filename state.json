@@ -1,17 +1,5 @@
 {
  "processed": {
-  "OddTsundereVanillaTwitchRaid-G6MkQQ3Aua2CyJ0S": {
-   "t": 1796670410.179452,
-   "streamer": "TheGrefg",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "TheGrefg pierde la cabeza en GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/OddTsundereVanillaTwitchRaid-G6MkQQ3Aua2CyJ0S",
-   "login": "thegrefg",
-   "views": 91,
-   "duration": 44.9
-  },
   "IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe": {
    "t": 1796670563.2467518,
    "streamer": "Rubius",
@@ -18311,6 +18299,19 @@
    "login": "illojuan",
    "views": 2,
    "duration": 38.8
+  },
+  "ScrumptiousPerfectTigerMrDestructoid-Ex-uQSXHjvXrxHBP": {
+   "t": 1797880072.4090328,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con la tarjeta y Clover",
+   "url": "https://www.twitch.tv/illojuan/clip/ScrumptiousPerfectTigerMrDestructoid-Ex-uQSXHjvXrxHBP",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 24.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
