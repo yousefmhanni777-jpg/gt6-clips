@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU": {
-   "t": 1796671000.1267757,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius grita 'pon el focus' y se vuelve loco",
-   "url": "https://www.twitch.tv/rubius/clip/ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU",
-   "login": "rubius",
-   "views": 293,
-   "duration": 13.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "KitschyArbitraryDogeHoneyBadger-gM5qMPIlw0DmYB1i": {
    "t": 1796671109.4253712,
    "streamer": "Rubius",
@@ -18248,6 +18235,18 @@
    "views": 2,
    "duration": 24.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "ProudBoxyPicklesBibleThump-M_bI_3GYQxH9LXq1": {
+   "t": 1797880684.614361,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve loco con la tarjeta misteriosa",
+   "url": "https://www.twitch.tv/illojuan/clip/ProudBoxyPicklesBibleThump-M_bI_3GYQxH9LXq1",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
