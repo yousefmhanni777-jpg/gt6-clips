@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SpinelessAmazingGerbilPhilosoraptor-fWHsdSXyLojEht4b": {
-   "t": 1796683773.5632772,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "TheGrefg se vuelve loco con GTA 90%",
-   "url": "https://www.twitch.tv/thegrefg/clip/SpinelessAmazingGerbilPhilosoraptor-fWHsdSXyLojEht4b",
-   "login": "thegrefg",
-   "views": 97,
-   "duration": 41.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "LazyBrainyFrogUWot-1tT4COjW_sZb4Ihm": {
    "t": 1796683916.7729828,
    "streamer": "TheGrefg",
@@ -17210,6 +17197,19 @@
    "login": "juansguarnizo",
    "views": 101,
    "duration": 17.6
+  },
+  "SmokySuaveWaterJKanStyle-Epe1MMW_gS1nqvhY": {
+   "t": 1797893448.788234,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo se vuelve loco con Jason!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SmokySuaveWaterJKanStyle-Epe1MMW_gS1nqvhY",
+   "login": "juansguarnizo",
+   "views": 97,
+   "duration": 27.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
