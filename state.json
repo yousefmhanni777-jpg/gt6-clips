@@ -1,18 +1,5 @@
 {
  "processed": {
-  "MagnificentTriangularGoshawkSoonerLater-L0Ark0YOsQecH8QI": {
-   "t": 1796682960.9425995,
-   "streamer": "TheGrefg",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "TheGrefg enloquece con GTA 6",
-   "url": "https://www.twitch.tv/thegrefg/clip/MagnificentTriangularGoshawkSoonerLater-L0Ark0YOsQecH8QI",
-   "login": "thegrefg",
-   "views": 3,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "SneakyGrotesqueTriangleBatChest-OY880vnHkQZTjNtE": {
    "t": 1796683068.4620843,
    "streamer": "Rubius",
@@ -17263,6 +17250,43 @@
    "login": "juansguarnizo",
    "views": 98,
    "duration": 29.9
+  },
+  "CallousFaintStarlingDxCat-YTHQaugOxj33waRl": {
+   "t": 1797892683.1812243,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo reacciona a su final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CallousFaintStarlingDxCat-YTHQaugOxj33waRl",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "UglyToughDragonflyDendiFace-FQz3gob9hnOxW70M": {
+   "t": 1797892685.7578378,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo grita su final de GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/UglyToughDragonflyDendiFace-FQz3gob9hnOxW70M",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 30
+  },
+  "SilkyRelentlessShrimpEagleEye-ywTawIDm4bxOMoJI": {
+   "t": 1797892688.2027743,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "¡JuanSguarnizo pierde la cabeza en GTA 6!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SilkyRelentlessShrimpEagleEye-ywTawIDm4bxOMoJI",
+   "login": "juansguarnizo",
+   "views": 101,
+   "duration": 17.6
   }
  }
 }
