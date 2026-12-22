@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CreativeWealthyOwlDAESuppy-l8XcIU4C8AYKGzeB": {
-   "t": 1796760334.5611105,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona al GTA Killer y la fecha de lanzamiento",
-   "url": "https://www.twitch.tv/illojuan/clip/CreativeWealthyOwlDAESuppy-l8XcIU4C8AYKGzeB",
-   "login": "illojuan",
-   "views": 8,
-   "duration": 12.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "EnticingGleamingHummingbirdMau5-hRSFSjBJQj9fp8e1": {
    "t": 1796760443.7957397,
    "streamer": "juansguarnizo",
@@ -17439,6 +17426,18 @@
    "login": "carola",
    "views": 40,
    "duration": 22.7
+  },
+  "AggressiveMushyPidgeonArsonNoSexy-6xa8NsAuvY5McTa1": {
+   "t": 1797970016.3374417,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola reacciona a GTA 6 en directo",
+   "url": "https://www.twitch.tv/carola/clip/AggressiveMushyPidgeonArsonNoSexy-6xa8NsAuvY5McTa1",
+   "login": "carola",
+   "views": 40,
+   "duration": 30
   }
  }
 }
