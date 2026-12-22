@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SleepyLitigiousAlfalfaAllenHuhu-pNQLn9VanzGZ_5dj": {
-   "t": 1796763643.9645214,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "juansguarnizo reacciona a GTA VI en vivo",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/SleepyLitigiousAlfalfaAllenHuhu-pNQLn9VanzGZ_5dj",
-   "login": "juansguarnizo",
-   "views": 92,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "AttractiveTiredPizzaCeilingCat-8jkxmrcJnWBt-w4s": {
    "t": 1796763691.033806,
    "streamer": "Mictia00",
@@ -17223,7 +17210,8 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
-   "tiktok_t": 1797972974.264258
+   "tiktok_t": 1797972974.264258,
+   "tiktok_status": "publicado"
   },
   "InspiringShinyGuanacoDoggo-wEd4XKnyV3FlAErJ": {
    "t": 1797973002.0455549,
@@ -17249,6 +17237,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EphemeralColdGrassFailFish-AJKtMz7pm2GTdjU-": {
+   "t": 1797973334.8140569,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/EphemeralColdGrassFailFish-AJKtMz7pm2GTdjU-",
+   "login": "carola",
+   "views": 39,
+   "duration": 44,
    "formato": "normal: sin cámara detectada"
   }
  }
