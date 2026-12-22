@@ -1,31 +1,5 @@
 {
  "processed": {
-  "CrypticTsundereSowNononoCat-E7i2W90Zcsf1YqP4": {
-   "t": 1796692457.2985365,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona: ¿Qué ha pasado?",
-   "url": "https://www.twitch.tv/rubius/clip/CrypticTsundereSowNononoCat-E7i2W90Zcsf1YqP4",
-   "login": "rubius",
-   "views": 19,
-   "duration": 15.4,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ": {
-   "t": 1796692432.643779,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius intenta romper récord de canastas en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ",
-   "login": "rubius",
-   "views": 22,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArtsyCovertPorcupinePeteZaroll-HXnFp14XbWwgdRWs": {
    "t": 1796692587.546912,
    "streamer": "Rubius",
@@ -17073,6 +17047,18 @@
    "views": 66,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TalentedRenownedClipsmomSquadGoals-vhBNFKq3F8dxkcLW": {
+   "t": 1797902140.8742504,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier reacciona a GTA VI #12",
+   "url": "https://www.twitch.tv/roier/clip/TalentedRenownedClipsmomSquadGoals-vhBNFKq3F8dxkcLW",
+   "login": "roier",
+   "views": 74,
+   "duration": 30
   }
  }
 }
