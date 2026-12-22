@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ClearLaconicWerewolfPraiseIt-aB-luwqFdGDUk6qi": {
-   "t": 1796761550.239133,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se distrae y pierde la partida",
-   "url": "https://www.twitch.tv/illojuan/clip/ClearLaconicWerewolfPraiseIt-aB-luwqFdGDUk6qi",
-   "login": "illojuan",
-   "views": 71,
-   "duration": 12.2,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PolishedPopularSlothTinyFace-mk3vCl1itaG3t9_T": {
-   "t": 1796761601.559799,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a los regalos del chat",
-   "url": "https://www.twitch.tv/illojuan/clip/PolishedPopularSlothTinyFace-mk3vCl1itaG3t9_T",
-   "login": "illojuan",
-   "views": 56,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ElatedGracefulTirePhilosoraptor-T0zCXs-xy8cBb6rN": {
    "t": 1796761657.8736477,
    "streamer": "IlloJuan",
@@ -17338,6 +17312,45 @@
    "login": "carola",
    "views": 40,
    "duration": 30
+  },
+  "UnusualAntsyButterBloodTrail-YbbUEG828wrqNrWm": {
+   "t": 1797971311.2696362,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve ambidiestro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/UnusualAntsyButterBloodTrail-YbbUEG828wrqNrWm",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TallBelovedFriseeLeeroyJenkins-qFA0aF5DsWHzTBul": {
+   "t": 1797971362.497652,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/TallBelovedFriseeLeeroyJenkins-qFA0aF5DsWHzTBul",
+   "login": "carola",
+   "views": 43,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SparklyNicePicklesTakeNRG-hfwoMxVFhD9ZLeSx": {
+   "t": 1797971395.8234353,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Carola descubre un bug en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/SparklyNicePicklesTakeNRG-hfwoMxVFhD9ZLeSx",
+   "login": "carola",
+   "views": 43,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
