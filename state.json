@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ArtsyBlightedMushroomVoteNay-QF581pmBCWJ89BsW": {
-   "t": 1796749153.3552916,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "chrome",
-   "url": "https://www.twitch.tv/illojuan/clip/ArtsyBlightedMushroomVoteNay-QF581pmBCWJ89BsW",
-   "login": "illojuan",
-   "views": 515,
-   "duration": 19.9
-  },
-  "SparklyComfortableWaffleFunRun-67hXp9vjPjFZV5yF": {
-   "t": 1796749204.8671608,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con su PC en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SparklyComfortableWaffleFunRun-67hXp9vjPjFZV5yF",
-   "login": "illojuan",
-   "views": 515,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "GlutenFreeCoyGarageMikeHogu-_Pp6lkYhiZHRSJQM": {
    "t": 1796749257.5493212,
    "streamer": "IlloJuan",
@@ -17036,6 +17011,19 @@
    "login": "vegetta777",
    "views": 51,
    "duration": 30
+  },
+  "InnocentSparklyDurianOpieOP-LJN_Ha26kbZGc-j4": {
+   "t": 1797958852.2691643,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 7,
+   "cat": "curiosidad",
+   "hook": "Vegetta777 roba coche blindado en GTA 6",
+   "url": "https://www.twitch.tv/vegetta777/clip/InnocentSparklyDurianOpieOP-LJN_Ha26kbZGc-j4",
+   "login": "vegetta777",
+   "views": 51,
+   "duration": 31.2,
+   "formato": "cara arriba"
   }
  }
 }
