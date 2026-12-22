@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ComfortableMagnificentRutabagaPrimeMe-EsKCnu0WjjRmDnI8": {
-   "t": 1796688492.377641,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se descontrola en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/ComfortableMagnificentRutabagaPrimeMe-EsKCnu0WjjRmDnI8",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 60
-  },
   "SourEvilCourgetteTheRinger-N9QddghrwV-_-FTr": {
    "t": 1796688732.9769535,
    "streamer": "Rubius",
@@ -17159,6 +17147,32 @@
    "login": "juansguarnizo",
    "views": 106,
    "duration": 30
+  },
+  "AdventurousCloudyTermiteOSkomodo-P0g2uLhu-rsQ7aAz": {
+   "t": 1797898329.882363,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo descubre 3 km bajo el agua en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AdventurousCloudyTermiteOSkomodo-P0g2uLhu-rsQ7aAz",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 40,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SolidCourteousChimpanzeeOptimizePrime-lO7IfwllpEUpIvuT": {
+   "t": 1797898360.0824344,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo comparte su final épico en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SolidCourteousChimpanzeeOptimizePrime-lO7IfwllpEUpIvuT",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
