@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DepressedApatheticGarbageHumbleLife-r28KToqe0ZQog66H": {
-   "t": 1796773677.1219857,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se vuelve loco en misiones principales de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/DepressedApatheticGarbageHumbleLife-r28KToqe0ZQog66H",
-   "login": "juansguarnizo",
-   "views": 103,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "PolishedCloudyMonitorSoBayed-VkdaX-Cl1SKYfhqk": {
    "t": 1796774321.2084615,
    "streamer": "juansguarnizo",
@@ -17188,6 +17175,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 30
+  },
+  "AlertGoodCarrotDatBoi-8R-RqC5llEunP-l5": {
+   "t": 1797983501.6447175,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al trailer de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AlertGoodCarrotDatBoi-8R-RqC5llEunP-l5",
+   "login": "illojuan",
+   "views": 672,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
