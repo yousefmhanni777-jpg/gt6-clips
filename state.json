@@ -17169,6 +17169,26 @@
    "login": "illojuan",
    "views": 574,
    "duration": 30
+  },
+  "AuspiciousBitterAsparagusThisIsSparta-_kXmk7VwCK-Je_ME": {
+   "t": 1797963398.8697922,
+   "streamer": "VEGETTA777",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "GorgeousEphemeralPartridgeCharlieBitMe-QhTV6qnXMb2GpjEw": {
+   "t": 1797963433.2316902,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola reacciona a los puros de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/GorgeousEphemeralPartridgeCharlieBitMe-QhTV6qnXMb2GpjEw",
+   "login": "carola",
+   "views": 36,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
