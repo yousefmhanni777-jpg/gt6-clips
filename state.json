@@ -17403,6 +17403,44 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "HardBovineOysterLeeroyJenkins-8VVmGz1y3vstXklZ": {
+   "t": 1797980268.7089121,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al RED HULK en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/HardBovineOysterLeeroyJenkins-8VVmGz1y3vstXklZ",
+   "login": "illojuan",
+   "views": 768,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GenerousBoxyWasabiOptimizePrime-mBuuDujYzHN0Gn0B": {
+   "t": 1797980313.4766667,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "IlloJuan se enfada con la plantación de fresas",
+   "url": "https://www.twitch.tv/illojuan/clip/GenerousBoxyWasabiOptimizePrime-mBuuDujYzHN0Gn0B",
+   "login": "illojuan",
+   "views": 768,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DoubtfulSmellyRadicchioBIRB-xAOLLY3bd0zv2Rle": {
+   "t": 1797980315.8972602,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6: ¡no lo crees!",
+   "url": "https://www.twitch.tv/illojuan/clip/DoubtfulSmellyRadicchioBIRB-xAOLLY3bd0zv2Rle",
+   "login": "illojuan",
+   "views": 768,
+   "duration": 49.9
   }
  }
 }
