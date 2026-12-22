@@ -1,18 +1,5 @@
 {
  "processed": {
-  "EnticingHungryPeachFUNgineer-dmi-26VvtokDmMqJ": {
-   "t": 1796760206.986614,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "JuanSguarnizo reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/EnticingHungryPeachFUNgineer-dmi-26VvtokDmMqJ",
-   "login": "juansguarnizo",
-   "views": 92,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "CreativeWealthyOwlDAESuppy-l8XcIU4C8AYKGzeB": {
    "t": 1796760334.5611105,
    "streamer": "IlloJuan",
@@ -17440,6 +17427,18 @@
    "views": 41,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CreativeTastyShieldWTRuck-kqA1IFsyzq-2X083": {
+   "t": 1797969910.6912215,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola reacciona a GTA 6 y dice: \"¡Atentos a esto!\"",
+   "url": "https://www.twitch.tv/carola/clip/CreativeTastyShieldWTRuck-kqA1IFsyzq-2X083",
+   "login": "carola",
+   "views": 40,
+   "duration": 22.7
   }
  }
 }
