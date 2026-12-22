@@ -17129,6 +17129,18 @@
    "views": 62,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "OddPoorSageDatSheffy-fBJo-ON2M57aVY4J": {
+   "t": 1797915762.6861453,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/OddPoorSageDatSheffy-fBJo-ON2M57aVY4J",
+   "login": "aldo_geo",
+   "views": 62,
+   "duration": 30
   }
  }
 }
