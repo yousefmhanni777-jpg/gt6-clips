@@ -1,31 +1,5 @@
 {
  "processed": {
-  "StormyRealCaterpillarPJSalt-voxLcTpp0BXNCmCw": {
-   "t": 1796767723.9301457,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "Juan mejora su conducción en GTA 6",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/StormyRealCaterpillarPJSalt-voxLcTpp0BXNCmCw",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LovelyObedientChipmunkKAPOW-S7W7khW-O5tF4Fce": {
-   "t": 1796767749.5879369,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "juansguarnizo reacciona al polémico comentario del chat",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/LovelyObedientChipmunkKAPOW-S7W7khW-O5tF4Fce",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 14,
-   "formato": "normal: sin cámara detectada"
-  },
   "SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv": {
    "t": 1796767894.3046527,
    "streamer": "IlloJuan",
@@ -17359,6 +17333,19 @@
    "login": "carola",
    "views": 38,
    "duration": 49.8
+  },
+  "BraveProductiveAsteriskDendiFace-rBT0szX9GA8W8u_6": {
+   "t": 1797977433.380564,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al GTA 6 y te deja sin palabras",
+   "url": "https://www.twitch.tv/carola/clip/BraveProductiveAsteriskDendiFace-rBT0szX9GA8W8u_6",
+   "login": "carola",
+   "views": 38,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
