@@ -1,18 +1,5 @@
 {
  "processed": {
-  "TenderOddKaleImGlitch-mVaFzhvu4gO64nwW": {
-   "t": 1796690754.1913228,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Rubius se vuelve parkour en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/TenderOddKaleImGlitch-mVaFzhvu4gO64nwW",
-   "login": "rubius",
-   "views": 14,
-   "duration": 29,
-   "formato": "normal: sin cámara detectada"
-  },
   "GrotesqueSavoryGoatWholeWheat-vE-zgQTMsIYTIJK0": {
    "t": 1796691843.4631407,
    "streamer": "Rubius",
@@ -17057,6 +17044,31 @@
    "cat": "bug",
    "hook": "Roier atrapado en GTA 6: ¡no se abre!",
    "url": "https://www.twitch.tv/roier/clip/FilthyMoldyToothKappaPride-ZyF5f12WBOKfXHQ4",
+   "login": "roier",
+   "views": 67,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TallPuzzledChoughVoteYea-rgaqMc9rvVm-_8Im": {
+   "t": 1797900512.6635966,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier intenta entender GTA VI",
+   "url": "https://www.twitch.tv/roier/clip/TallPuzzledChoughVoteYea-rgaqMc9rvVm-_8Im",
+   "login": "roier",
+   "views": 67,
+   "duration": 30
+  },
+  "RichHandsomeCrocodileCharlieBitMe-31TAlJwrhQW9vHeQ": {
+   "t": 1797900557.5369258,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Roier reacciona a Squirtles en GTA VI",
+   "url": "https://www.twitch.tv/roier/clip/RichHandsomeCrocodileCharlieBitMe-31TAlJwrhQW9vHeQ",
    "login": "roier",
    "views": 67,
    "duration": 30,
