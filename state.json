@@ -17320,6 +17320,45 @@
    "views": 2,
    "duration": 53.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "BoredCuteHamsterANELE-p5db1YrgyHO6P2Xl": {
+   "t": 1797977274.068776,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BoredCuteHamsterANELE-p5db1YrgyHO6P2Xl",
+   "login": "illojuan",
+   "views": 790,
+   "duration": 44,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_BoredCuteHamsterANELE-p5db1YrgyHO6P2Xl",
+   "tiktok_t": 1797977272.2250087
+  },
+  "CrispyModernLyrebirdTooSpicy-lzQjfozjeJ7VTi0S": {
+   "t": 1797977276.6165645,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "auta",
+   "url": "https://www.twitch.tv/carola/clip/CrispyModernLyrebirdTooSpicy-lzQjfozjeJ7VTi0S",
+   "login": "carola",
+   "views": 38,
+   "duration": 43.5
+  },
+  "AbnegateHonorableBarracudaArgieB8-fzPPwXdQrg4-tL2A": {
+   "t": 1797977279.2916055,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola reacciona a GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/AbnegateHonorableBarracudaArgieB8-fzPPwXdQrg4-tL2A",
+   "login": "carola",
+   "views": 38,
+   "duration": 49.8
   }
  }
 }
