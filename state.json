@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DiligentAntediluvianTardigradeWow-HDEyszHpdAqCIsxi": {
-   "t": 1796762942.2817576,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan pierde los nervios en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DiligentAntediluvianTardigradeWow-HDEyszHpdAqCIsxi",
-   "login": "illojuan",
-   "views": 101,
-   "duration": 17.3
-  },
   "AntsyComfortableDotterelPanicBasket-8LQjt7mrtfl_QC35": {
    "t": 1796762995.682501,
    "streamer": "Mictia00",
@@ -17261,6 +17249,19 @@
    "login": "carola",
    "views": 3,
    "duration": 20.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FaintAssiduousInternPoooound-eZ1tsWup2rT8onCE": {
+   "t": 1797972657.2976801,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el \"jimny\"",
+   "url": "https://www.twitch.tv/carola/clip/FaintAssiduousInternPoooound-eZ1tsWup2rT8onCE",
+   "login": "carola",
+   "views": 42,
+   "duration": 41.9,
    "formato": "normal: sin cámara detectada"
   }
  }
