@@ -1,31 +1,5 @@
 {
  "processed": {
-  "GoodBadDunlinKeepo-48p3QIClHoFAQd1U": {
-   "t": 1796759671.2850978,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "juansguarnizo se vuelve loco con GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/GoodBadDunlinKeepo-48p3QIClHoFAQd1U",
-   "login": "juansguarnizo",
-   "views": 94,
-   "duration": 39.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "CarelessBloodyHummingbirdPeteZarollTie-gTENzJM1_3qONxOX": {
-   "t": 1796759732.4465184,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "juansguarnizo reacciona a misiones principales en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/CarelessBloodyHummingbirdPeteZarollTie-gTENzJM1_3qONxOX",
-   "login": "juansguarnizo",
-   "views": 94,
-   "duration": 40,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpineyCulturedSwallowRitzMitz-7-jUKyJPSyfZXNRw": {
    "t": 1796759840.12378,
    "streamer": "IlloJuan",
@@ -17454,6 +17428,18 @@
    "login": "carola",
    "views": 41,
    "duration": 46.4
+  },
+  "EndearingEmpathicAmazonSoBayed-7-WY6A2IOBsOVLOS": {
+   "t": 1797969358.7377698,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/EndearingEmpathicAmazonSoBayed-7-WY6A2IOBsOVLOS",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
