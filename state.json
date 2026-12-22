@@ -17140,6 +17140,31 @@
    "login": "aldo_geo",
    "views": 62,
    "duration": 30
+  },
+  "ArtsyGoodCiderPJSalt-ZVWTp6rvoH3XkR2A": {
+   "t": 1797916967.196251,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ArtsyGoodCiderPJSalt-ZVWTp6rvoH3XkR2A",
+   "login": "aldo_geo",
+   "views": 61,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ReliableWonderfulAppleDxAbomb-n3kYr0u6p2ReNwap": {
+   "t": 1797916969.6348002,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona al sonido de la radio",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ReliableWonderfulAppleDxAbomb-n3kYr0u6p2ReNwap",
+   "login": "aldo_geo",
+   "views": 61,
+   "duration": 30
   }
  }
 }
