@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AnnoyingCogentAppleTBCheesePull-wN7WWARPrt2Q5hQ0": {
-   "t": 1796765772.1896832,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se vuelve loco con la misión de GTA 6",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/AnnoyingCogentAppleTBCheesePull-wN7WWARPrt2Q5hQ0",
-   "login": "juansguarnizo",
-   "views": 3,
-   "duration": 52.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "IncredulousObliviousHornetHeyGuys-81zlqtDfslPunv1Z": {
    "t": 1796765921.963834,
    "streamer": "Mictia00",
@@ -17260,6 +17247,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 60
+  },
+  "WimpyZealousReindeerDxCat-2b0cYYgC4r6SRe1M": {
+   "t": 1797975540.5029027,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve sigilosa en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/WimpyZealousReindeerDxCat-2b0cYYgC4r6SRe1M",
+   "login": "carola",
+   "views": 37,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
