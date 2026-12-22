@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ViscousSincereGrouseMoreCowbell-zUyMrCKSuXzT5ZDw": {
-   "t": 1796766923.883981,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el botón misterioso",
-   "url": "https://www.twitch.tv/illojuan/clip/ViscousSincereGrouseMoreCowbell-zUyMrCKSuXzT5ZDw",
-   "login": "illojuan",
-   "views": 10,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "AthleticJoyousCheesecakeYee-R60PDYZ1Xn6baxzz": {
    "t": 1796767092.1846519,
    "streamer": "juansguarnizo",
@@ -17308,6 +17295,18 @@
    "views": 40,
    "duration": 40.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "FaithfulDeliciousGalagoOSsloth-daYu1QliL6pskDzr": {
+   "t": 1797976674.7398272,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola en modo loco: ¿qué pasa aquí?",
+   "url": "https://www.twitch.tv/carola/clip/FaithfulDeliciousGalagoOSsloth-daYu1QliL6pskDzr",
+   "login": "carola",
+   "views": 39,
+   "duration": 30
   }
  }
 }
