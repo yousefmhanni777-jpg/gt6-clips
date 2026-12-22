@@ -1,21 +1,5 @@
 {
  "processed": {
-  "SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv": {
-   "t": 1796767894.3046527,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan promete 200 subs en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv",
-   "login": "illojuan",
-   "views": 54,
-   "duration": 16.3,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_SarcasticInexpensiveKiwiPhilosoraptor-3RX8AurWUBNRmCPv",
-   "tiktok_t": 1796767892.503433,
-   "tiktok_status": "publicado"
-  },
   "ShySeductivePeppermintPJSugar-7Uv-5s1jdbaflVh7": {
    "t": 1796767940.317968,
    "streamer": "juansguarnizo",
@@ -17308,7 +17292,8 @@
    "duration": 44,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_BoredCuteHamsterANELE-p5db1YrgyHO6P2Xl",
-   "tiktok_t": 1797977272.2250087
+   "tiktok_t": 1797977272.2250087,
+   "tiktok_status": "publicado"
   },
   "CrispyModernLyrebirdTooSpicy-lzQjfozjeJ7VTi0S": {
    "t": 1797977276.6165645,
@@ -17346,6 +17331,18 @@
    "views": 38,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "CoweringAntsyHorseTwitchRPG-35YvoYxokGIizn3i": {
+   "t": 1797977541.8117433,
+   "streamer": "pacodelmazo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Pacodelmazo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/CoweringAntsyHorseTwitchRPG-35YvoYxokGIizn3i",
+   "login": "pacodelmazo",
+   "views": 20,
+   "duration": 29.9
   }
  }
 }
