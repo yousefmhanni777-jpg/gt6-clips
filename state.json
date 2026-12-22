@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AdorableSpikyAlpacaKappaClaus-qr4ECe5Jq8yms2SF": {
-   "t": 1796749045.7955134,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA VI",
-   "url": "https://www.twitch.tv/illojuan/clip/AdorableSpikyAlpacaKappaClaus-qr4ECe5Jq8yms2SF",
-   "login": "illojuan",
-   "views": 455,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
   "ArtsyBlightedMushroomVoteNay-QF581pmBCWJ89BsW": {
    "t": 1796749153.3552916,
    "streamer": "IlloJuan",
@@ -17035,7 +17022,8 @@
    "duration": 39.9,
    "formato": "cara arriba",
    "tiktok_req": "tt_PrettiestEntertainingSnailMrDestructoid-iYFYjrPR1ftCYnKq",
-   "tiktok_t": 1797958500.863282
+   "tiktok_t": 1797958500.863282,
+   "tiktok_status": "publicado"
   },
   "HedonisticSuperHorseGrammarKing-LM-jLPNLLfBnL4Jn": {
    "t": 1797958609.2493355,
