@@ -1,31 +1,5 @@
 {
  "processed": {
-  "PlainBrightCheddarYee-884urwE2l-PCJlnQ": {
-   "t": 1796754880.501205,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona como un gentleman",
-   "url": "https://www.twitch.tv/illojuan/clip/PlainBrightCheddarYee-884urwE2l-PCJlnQ",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 14.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DeafHonestFishUncleNox-CL7CBkAj_DmfE9bD": {
-   "t": 1796755018.3564556,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan grita al no frenar en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/DeafHonestFishUncleNox-CL7CBkAj_DmfE9bD",
-   "login": "illojuan",
-   "views": 1039,
-   "duration": 24.1,
-   "formato": "normal: sin cámara detectada"
-  },
   "SucculentEnchantingLarkMcaT-YSlYmho0o-IRdK5x": {
    "t": 1796755142.3059185,
    "streamer": "IlloJuan",
@@ -17284,6 +17258,42 @@
    "login": "illojuan",
    "views": 644,
    "duration": 49.9
+  },
+  "ArbitraryVibrantSandstormDendiFace-afpGUFIvSHjI33nw": {
+   "t": 1797964642.5213928,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "factous",
+   "url": "https://www.twitch.tv/illojuan/clip/ArbitraryVibrantSandstormDendiFace-afpGUFIvSHjI33nw",
+   "login": "illojuan",
+   "views": 675,
+   "duration": 26.1
+  },
+  "NastyPlausibleDragonWoofer-r0mJ58u0rVHeerjG": {
+   "t": 1797964644.9325016,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con IlloJuan?",
+   "url": "https://www.twitch.tv/illojuan/clip/NastyPlausibleDragonWoofer-r0mJ58u0rVHeerjG",
+   "login": "illojuan",
+   "views": 675,
+   "duration": 35.5
+  },
+  "ResilientPolishedReubenFutureMan-5YwiuYYHBPg3F6m-": {
+   "t": 1797964647.9491415,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ResilientPolishedReubenFutureMan-5YwiuYYHBPg3F6m-",
+   "login": "illojuan",
+   "views": 675,
+   "duration": 20.9
   }
  }
 }
