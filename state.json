@@ -17102,6 +17102,37 @@
    "login": "illojuan",
    "views": 520,
    "duration": 30
+  },
+  "UnusualDiligentMonkeyAsianGlow-N8rZuNzg023kAzSH": {
+   "t": 1797962296.542364,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se pierde en el chat de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/UnusualDiligentMonkeyAsianGlow-N8rZuNzg023kAzSH",
+   "login": "illojuan",
+   "views": 520,
+   "duration": 50
+  },
+  "TrustworthyBovineWormCeilingCat-aDZZfgZXRpoP8EG8": {
+   "t": 1797962298.31652,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa en GTA 6?",
+   "url": "https://www.twitch.tv/illojuan/clip/TrustworthyBovineWormCeilingCat-aDZZfgZXRpoP8EG8",
+   "login": "illojuan",
+   "views": 520,
+   "duration": 30
+  },
+  "CautiousIncredulousSalsifyBlargNaut-QQIXaIyE02gTTWmj": {
+   "t": 1797962619.1187484,
+   "streamer": "VEGETTA777",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
