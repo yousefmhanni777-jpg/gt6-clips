@@ -1,17 +1,5 @@
 {
  "processed": {
-  "RenownedBlitheSkirretVoHiYo-S3iybAOFEGC8bOnx": {
-   "t": 1796757309.376054,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "JuanSguarnizo sin nada que mostrar...",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/RenownedBlitheSkirretVoHiYo-S3iybAOFEGC8bOnx",
-   "login": "juansguarnizo",
-   "views": 74,
-   "duration": 30
-  },
   "HonestBrightZebraNotATK-tYLtzjSqM7l2i8QN": {
    "t": 1796757355.8772733,
    "streamer": "juansguarnizo",
@@ -17500,6 +17488,18 @@
    "cat": "otro",
    "hook": "IlloJuan habla de IA, no GTA",
    "url": "https://www.twitch.tv/illojuan/clip/AstuteObliqueDonkeyPlanking-vkbxnAmP0d2S15aP",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
+  },
+  "HotCovertMagpieGOWSkull-C4zzf_H41a9tiq-d": {
+   "t": 1797966941.4500334,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan se descontrola en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/HotCovertMagpieGOWSkull-C4zzf_H41a9tiq-d",
    "login": "illojuan",
    "views": 2,
    "duration": 30
