@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AmazingSpikyLapwingPRChase-Z0QdEvOdTVMcnEXT": {
-   "t": 1796750724.14909,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se descontrola hablando de Red Dead 2",
-   "url": "https://www.twitch.tv/illojuan/clip/AmazingSpikyLapwingPRChase-Z0QdEvOdTVMcnEXT",
-   "login": "illojuan",
-   "views": 753,
-   "duration": 52.6,
-   "formato": "normal: sin cámara detectada"
-  },
   "JazzyTriangularThymeVoteNay-yPiY-FwZOewF_PUQ": {
    "t": 1796751192.4378023,
    "streamer": "IlloJuan",
@@ -16946,6 +16933,43 @@
    "login": "illojuan",
    "views": 287,
    "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BloodyOpenJayUWot-VAwgY8j3Ol6V-UFT": {
+   "t": 1797960461.2200532,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta un comentario polémico en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BloodyOpenJayUWot-VAwgY8j3Ol6V-UFT",
+   "login": "illojuan",
+   "views": 287,
+   "duration": 44
+  },
+  "MuddyBoringKathyPanicBasket-tO78nZB8hBcWyXyj": {
+   "t": 1797960464.5902588,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan se descontrola en vivo",
+   "url": "https://www.twitch.tv/illojuan/clip/MuddyBoringKathyPanicBasket-tO78nZB8hBcWyXyj",
+   "login": "illojuan",
+   "views": 287,
+   "duration": 49.9
+  },
+  "CharmingObesePorpoisePupper-BAgSnpXhNS5B7TG-": {
+   "t": 1797960510.3023157,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan descubre una extraña gravedad en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CharmingObesePorpoisePupper-BAgSnpXhNS5B7TG-",
+   "login": "illojuan",
+   "views": 287,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
