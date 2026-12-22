@@ -1,18 +1,5 @@
 {
  "processed": {
-  "DeafSuccessfulSamosaShadyLulu-KCk3_ty5F_8iyWj0": {
-   "t": 1796769222.3168056,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con la mendiga",
-   "url": "https://www.twitch.tv/illojuan/clip/DeafSuccessfulSamosaShadyLulu-KCk3_ty5F_8iyWj0",
-   "login": "illojuan",
-   "views": 37,
-   "duration": 19,
-   "formato": "normal: sin cámara detectada"
-  },
   "FlirtyDistinctLobsterMau5-L-6tTNr2WG1uwJiA": {
    "t": 1796769536.5208147,
    "streamer": "IlloJuan",
@@ -17404,6 +17391,18 @@
    "views": 790,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ManlySillyCoffeeCharlieBitMe-VMx8_JamhcN9mi8x": {
+   "t": 1797978927.5177758,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan revela un secreto inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/ManlySillyCoffeeCharlieBitMe-VMx8_JamhcN9mi8x",
+   "login": "illojuan",
+   "views": 779,
+   "duration": 30
   }
  }
 }
