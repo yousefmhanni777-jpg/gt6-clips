@@ -1,18 +1,5 @@
 {
  "processed": {
-  "QuaintGeniusMacaroniHassanChop-PAwTpIj8vNLEjYg7": {
-   "t": 1796773159.011085,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/QuaintGeniusMacaroniHassanChop-PAwTpIj8vNLEjYg7",
-   "login": "illojuan",
-   "views": 6,
-   "duration": 29.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "ProtectivePlacidCroissantCoolStoryBro-3IKv8wom1UdHCdYs": {
    "t": 1796773264.643693,
    "streamer": "IlloJuan",
@@ -17251,6 +17238,18 @@
    "views": 5,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "LachrymoseEphemeralMoonTBTacoRight-eJz8LbFYUOKclOhV": {
+   "t": 1797982867.5590878,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un comentario inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/LachrymoseEphemeralMoonTBTacoRight-eJz8LbFYUOKclOhV",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 30
   }
  }
 }
