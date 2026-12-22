@@ -1,30 +1,5 @@
 {
  "processed": {
-  "IntelligentCrazySalsifyTBCheesePull-Ak1bCFIBrlLiUyBO": {
-   "t": 1796752788.1523788,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve 'insensible' en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/IntelligentCrazySalsifyTBCheesePull-Ak1bCFIBrlLiUyBO",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 20.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "InexpensiveGentleAsparagusPipeHype-fL7BinIum5XxelV6": {
-   "t": 1796752793.0797904,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "IlloJuan se queja del GTA 6: ¿aburrido?",
-   "url": "https://www.twitch.tv/illojuan/clip/InexpensiveGentleAsparagusPipeHype-fL7BinIum5XxelV6",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60
-  },
   "SleepyInnocentPeanutSuperVinlin-j5Y08cKpL07vqpi1": {
    "t": 1796753672.1232555,
    "streamer": "IlloJuan",
@@ -17133,6 +17108,31 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "EnticingSeductiveAlligatorPermaSmug-eVzhvWfyT22GAAay": {
+   "t": 1797962723.1486979,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasó con IlloJuan?",
+   "url": "https://www.twitch.tv/illojuan/clip/EnticingSeductiveAlligatorPermaSmug-eVzhvWfyT22GAAay",
+   "login": "illojuan",
+   "views": 8,
+   "duration": 30
+  },
+  "UnusualShyTruffleWOOP-CKEH_gXF68p9MQ1D": {
+   "t": 1797962755.4215631,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/UnusualShyTruffleWOOP-CKEH_gXF68p9MQ1D",
+   "login": "carola",
+   "views": 37,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
