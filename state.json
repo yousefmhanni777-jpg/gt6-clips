@@ -17123,6 +17123,18 @@
    "views": 3,
    "duration": 43.1,
    "formato": "normal: sin cámara detectada"
+  },
+  "AverageRudeLionBudStar-FhXzJNnE0ucdvXFe": {
+   "t": 1797944395.8332856,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasó?",
+   "url": "https://www.twitch.tv/illojuan/clip/AverageRudeLionBudStar-FhXzJNnE0ucdvXFe",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
