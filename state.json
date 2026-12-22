@@ -1,18 +1,5 @@
 {
  "processed": {
-  "CrepuscularMoralYamTBTacoRight-qa3gARTPZT8H4rRt": {
-   "t": 1796766181.6228375,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco en Madrid",
-   "url": "https://www.twitch.tv/illojuan/clip/CrepuscularMoralYamTBTacoRight-qa3gARTPZT8H4rRt",
-   "login": "illojuan",
-   "views": 11,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "SmellyCuriousVulturePanicBasket-TYFQZ_oWGkR0AMaB": {
    "t": 1796766539.485905,
    "streamer": "juansguarnizo",
@@ -17284,6 +17271,30 @@
    "views": 21,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "AverageBillowingStorkDancingBaby-mxbM6bVIEZPDZZn7": {
+   "t": 1797975916.9543352,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué está pasando en GTA 6?",
+   "url": "https://www.twitch.tv/carola/clip/AverageBillowingStorkDancingBaby-mxbM6bVIEZPDZZn7",
+   "login": "carola",
+   "views": 38,
+   "duration": 49
+  },
+  "LazyFlirtyPineappleUncleNox-qIaUXc6dNCtS0TN-": {
+   "t": 1797975920.119881,
+   "streamer": "pacodelmazo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "gracioso",
+   "hook": "¡Reacción sexual en GTA 6!",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/LazyFlirtyPineappleUncleNox-qIaUXc6dNCtS0TN-",
+   "login": "pacodelmazo",
+   "views": 21,
+   "duration": 50.8
   }
  }
 }
