@@ -17222,6 +17222,31 @@
    "login": "illojuan",
    "views": 636,
    "duration": 44
+  },
+  "HorribleJoyousJackalDAESuppy-Qo6kwhc6cutwl3k4": {
+   "t": 1797964055.1927614,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan habla de IA, no GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/HorribleJoyousJackalDAESuppy-Qo6kwhc6cutwl3k4",
+   "login": "illojuan",
+   "views": 650,
+   "duration": 30
+  },
+  "BlitheSmoggyWallabyKippa-P2D2dc72QuDNxnpz": {
+   "t": 1797964099.2031403,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al 'bug' de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/BlitheSmoggyWallabyKippa-P2D2dc72QuDNxnpz",
+   "login": "carola",
+   "views": 39,
+   "duration": 41.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
