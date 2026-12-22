@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StupidInventivePresidentMoreCowbell-2-f6WfcOnh_KrrD2": {
-   "t": 1796750001.0194674,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a los trolls del chat",
-   "url": "https://www.twitch.tv/illojuan/clip/StupidInventivePresidentMoreCowbell-2-f6WfcOnh_KrrD2",
-   "login": "illojuan",
-   "views": 674,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "BloodyBrainyFlamingoDAESuppy-T_6qlwycA0VqFjPS": {
    "t": 1796750065.4821053,
    "streamer": "IlloJuan",
@@ -16959,6 +16946,43 @@
    "views": 51,
    "duration": 31.2,
    "formato": "cara arriba"
+  },
+  "CreativeDiligentChoughPupper-_3tUMFjlAdQmfs_C": {
+   "t": 1797959672.571518,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan dice solo 'Buenas tardes'…",
+   "url": "https://www.twitch.tv/illojuan/clip/CreativeDiligentChoughPupper-_3tUMFjlAdQmfs_C",
+   "login": "illojuan",
+   "views": 143,
+   "duration": 44
+  },
+  "HonestTacitClipsdadSpicyBoy-DBwugkyUTgvnq3m9": {
+   "t": 1797959741.7964137,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan muestra el mejor atraco en Vice City",
+   "url": "https://www.twitch.tv/illojuan/clip/HonestTacitClipsdadSpicyBoy-DBwugkyUTgvnq3m9",
+   "login": "illojuan",
+   "views": 143,
+   "duration": 43.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AcceptableAmusedLasagnaRaccAttack-3XwpNpdaARsJAvpj": {
+   "t": 1797959743.8839676,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan muestra el teaser del día 14 en Vice City",
+   "url": "https://www.twitch.tv/illojuan/clip/AcceptableAmusedLasagnaRaccAttack-3XwpNpdaARsJAvpj",
+   "login": "illojuan",
+   "views": 143,
+   "duration": 50
   }
  }
 }
