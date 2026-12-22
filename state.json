@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ElatedGracefulTirePhilosoraptor-T0zCXs-xy8cBb6rN": {
-   "t": 1796761657.8736477,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se culpa al chat por su don",
-   "url": "https://www.twitch.tv/illojuan/clip/ElatedGracefulTirePhilosoraptor-T0zCXs-xy8cBb6rN",
-   "login": "illojuan",
-   "views": 27,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "JoyousBusyLatteBlargNaut-iPsx5aUXZBkGzgKt": {
    "t": 1796761900.052222,
    "streamer": "IlloJuan",
@@ -17350,6 +17337,19 @@
    "login": "carola",
    "views": 43,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "GeniusSuccessfulVanillaUnSane-VD46ImdpMIrUeukE": {
+   "t": 1797971520.4458961,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola acelera a lo loco en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/GeniusSuccessfulVanillaUnSane-VD46ImdpMIrUeukE",
+   "login": "carola",
+   "views": 3,
+   "duration": 20.4,
    "formato": "normal: sin cámara detectada"
   }
  }
