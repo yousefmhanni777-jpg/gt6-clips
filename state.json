@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ThoughtfulVictoriousQueleaChocolateRain-FTnKNbLI6NoXfIe7": {
-   "t": 1796694034.085463,
-   "streamer": "auronplay",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "AuronPlay y el misterioso conjunto de Lucía",
-   "url": "https://www.twitch.tv/auronplay/clip/ThoughtfulVictoriousQueleaChocolateRain-FTnKNbLI6NoXfIe7",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
   "AlluringBlueStinkbugMau5-qUtN3FmmaOHbssX3": {
    "t": 1796696721.5705252,
    "streamer": "ElFedelobo",
@@ -17046,6 +17033,43 @@
    "views": 128,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ScrumptiousIronicHerbsGingerPower-1NfmZ6tl9uG-Yb7z": {
+   "t": 1797903693.691697,
+   "streamer": "Roier",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Roier intenta hacer pizza en GTA VI",
+   "url": "https://www.twitch.tv/roier/clip/ScrumptiousIronicHerbsGingerPower-1NfmZ6tl9uG-Yb7z",
+   "login": "roier",
+   "views": 71,
+   "duration": 29.9
+  },
+  "AlluringLongFishPlanking-tkAXJaJdBD8pRK1g": {
+   "t": 1797903723.1474988,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "¡JuansGuarnizo se enloquece con GTA VI!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AlluringLongFishPlanking-tkAXJaJdBD8pRK1g",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ThoughtfulAttractiveCucumberBleedPurple-TJ3qvw59seOGTfjO": {
+   "t": 1797903726.0565877,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "¡JuansGuarnizo reacciona a un momento épico!",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/ThoughtfulAttractiveCucumberBleedPurple-TJ3qvw59seOGTfjO",
+   "login": "juansguarnizo",
+   "views": 3,
+   "duration": 21.1
   }
  }
 }
