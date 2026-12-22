@@ -1,18 +1,5 @@
 {
  "processed": {
-  "BusyAmorphousWitchPlanking-nLEgZzRbBowkr2f8": {
-   "t": 1796759173.4132621,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "JuanSguarnizo se vuelve loco en misiones principales",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/BusyAmorphousWitchPlanking-nLEgZzRbBowkr2f8",
-   "login": "juansguarnizo",
-   "views": 98,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "GoodBadDunlinKeepo-48p3QIClHoFAQd1U": {
    "t": 1796759671.2850978,
    "streamer": "juansguarnizo",
@@ -17406,6 +17393,43 @@
    "login": "carola",
    "views": 41,
    "duration": 39.9
+  },
+  "AbnegateAuspiciousDunlinDeIlluminati-SDiwC0spdDKjEloA": {
+   "t": 1797968790.8164306,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola pregunta: ¿De Gref?",
+   "url": "https://www.twitch.tv/carola/clip/AbnegateAuspiciousDunlinDeIlluminati-SDiwC0spdDKjEloA",
+   "login": "carola",
+   "views": 41,
+   "duration": 29.9
+  },
+  "AntediluvianHilariousAxePRChase-0Dh_Q6zzAsgiPzLN": {
+   "t": 1797968792.8053176,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "Carola se enfada en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/AntediluvianHilariousAxePRChase-0Dh_Q6zzAsgiPzLN",
+   "login": "carola",
+   "views": 41,
+   "duration": 39.9
+  },
+  "StylishFairPrariedogDAESuppy-YDCo1x1-E2n0nrDw": {
+   "t": 1797968838.246835,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos de \"2 pcs\"",
+   "url": "https://www.twitch.tv/carola/clip/StylishFairPrariedogDAESuppy-YDCo1x1-E2n0nrDw",
+   "login": "carola",
+   "views": 41,
+   "duration": 39.8,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
