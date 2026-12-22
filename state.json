@@ -1,42 +1,5 @@
 {
  "processed": {
-  "SpineyUglyPandaKreygasm-F5UHE8S4fOgusHzO": {
-   "t": 1796756845.9362898,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "IlloJuan y el helicóptero que nadie esperaba",
-   "url": "https://www.twitch.tv/illojuan/clip/SpineyUglyPandaKreygasm-F5UHE8S4fOgusHzO",
-   "login": "illojuan",
-   "views": 1092,
-   "duration": 16.3
-  },
-  "DeafDiligentPeafowl4Head-0v3RXSAZMKcSF7J3": {
-   "t": 1796756895.5816178,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con la \"gafada\"",
-   "url": "https://www.twitch.tv/illojuan/clip/DeafDiligentPeafowl4Head-0v3RXSAZMKcSF7J3",
-   "login": "illojuan",
-   "views": 426,
-   "duration": 35,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DifficultUninterestedDinosaurPraiseIt-MJ4M0K0-_L0O5IQ3": {
-   "t": 1796756898.077079,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "IlloJuan pide Ariana Grande en el chat",
-   "url": "https://www.twitch.tv/illojuan/clip/DifficultUninterestedDinosaurPraiseIt-MJ4M0K0-_L0O5IQ3",
-   "login": "illojuan",
-   "views": 75,
-   "duration": 25.8
-  },
   "RenownedBlitheSkirretVoHiYo-S3iybAOFEGC8bOnx": {
    "t": 1796757309.376054,
    "streamer": "juansguarnizo",
@@ -17478,6 +17441,18 @@
    "url": "https://www.twitch.tv/illojuan/clip/ColorfulDelightfulWaterOSsloth-IoT9le1IjT0RpnzH",
    "login": "illojuan",
    "views": 722,
+   "duration": 30
+  },
+  "SpoopyCuriousPigFailFish-OzpVSL51LqiAUqdC": {
+   "t": 1797966529.92139,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6 y dice 'Miau'",
+   "url": "https://www.twitch.tv/illojuan/clip/SpoopyCuriousPigFailFish-OzpVSL51LqiAUqdC",
+   "login": "illojuan",
+   "views": 2,
    "duration": 30
   }
  }
