@@ -1,17 +1,5 @@
 {
  "processed": {
-  "ZanyHumbleGoshawkSpicyBoy-74EseIp9cp_wJF4X": {
-   "t": 1796771236.4367206,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Juan se vuelve loco en GTA 6",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ZanyHumbleGoshawkSpicyBoy-74EseIp9cp_wJF4X",
-   "login": "juansguarnizo",
-   "views": 101,
-   "duration": 30.8
-  },
   "AwkwardHomelyMarjoramVoteYea-0KB6wem5SSFhhUr_": {
    "t": 1796771579.8910415,
    "streamer": "juansguarnizo",
@@ -17403,6 +17391,19 @@
    "login": "illojuan",
    "views": 768,
    "duration": 49.9
+  },
+  "TenaciousAdorableAardvarkHotPokket-n-qljpgoW3Xqq_b7": {
+   "t": 1797981030.5257945,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan se vuelve Hulk Rojo en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TenaciousAdorableAardvarkHotPokket-n-qljpgoW3Xqq_b7",
+   "login": "illojuan",
+   "views": 29,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
