@@ -1,30 +1,5 @@
 {
  "processed": {
-  "WanderingTalentedBurritoFunRun-YgrAT6gRpWcZh0uo": {
-   "t": 1796693146.0761075,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius reacciona a un glitch inesperado",
-   "url": "https://www.twitch.tv/rubius/clip/WanderingTalentedBurritoFunRun-YgrAT6gRpWcZh0uo",
-   "login": "rubius",
-   "views": 59,
-   "duration": 19,
-   "formato": "normal: sin cámara detectada"
-  },
-  "DoubtfulHeartlessHumanPlanking--5nPZoxIoY8Zq4tL": {
-   "t": 1796693147.8278992,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "Sony te silenciará 🤫",
-   "url": "https://www.twitch.tv/rubius/clip/DoubtfulHeartlessHumanPlanking--5nPZoxIoY8Zq4tL",
-   "login": "rubius",
-   "views": 40,
-   "duration": 12.7
-  },
   "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq": {
    "t": 1796693591.4582367,
    "streamer": "Rubius",
@@ -17032,6 +17007,19 @@
    "login": "juansguarnizo",
    "views": 125,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "NiceArbitraryBaboonKevinTurtle-5qRInSTVTwvBMmGv": {
+   "t": 1797902934.9524734,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juan se pone triste por el final",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/NiceArbitraryBaboonKevinTurtle-5qRInSTVTwvBMmGv",
+   "login": "juansguarnizo",
+   "views": 132,
+   "duration": 54.6,
    "formato": "normal: sin cámara detectada"
   }
  }
