@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FuriousSparklingCurlewPJSalt-nuUxxUhSfEX-WMBB": {
-   "t": 1796688385.8716004,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "asiempezo",
-   "url": "https://www.twitch.tv/illojuan/clip/FuriousSparklingCurlewPJSalt-nuUxxUhSfEX-WMBB",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 60
-  },
   "ComfortableMagnificentRutabagaPrimeMe-EsKCnu0WjjRmDnI8": {
    "t": 1796688492.377641,
    "streamer": "IlloJuan",
@@ -17159,6 +17147,18 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "MiniatureShortCobraTBTacoRight-4UJcmYUeSosyyVJm": {
+   "t": 1797898072.969601,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "JuanSguarnizo revisa sus estadísticas en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/MiniatureShortCobraTBTacoRight-4UJcmYUeSosyyVJm",
+   "login": "juansguarnizo",
+   "views": 106,
+   "duration": 30
   }
  }
 }
