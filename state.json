@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FuriousEntertainingPassionfruitMVGame-tV9Wh_A5VATvF2d_": {
-   "t": 1796750445.0107138,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "batman",
-   "url": "https://www.twitch.tv/illojuan/clip/FuriousEntertainingPassionfruitMVGame-tV9Wh_A5VATvF2d_",
-   "login": "illojuan",
-   "views": 734,
-   "duration": 60
-  },
   "FunHotWerewolfPastaThat-wldDhP9UrxIYalQ-": {
    "t": 1796750635.0980155,
    "streamer": "IlloJuan",
@@ -16933,6 +16921,31 @@
    "login": "illojuan",
    "views": 143,
    "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RealBlindingNoodleArgieB8-Yb5iKllYQRMnvEYG": {
+   "t": 1797960128.9049063,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta un comentario polémico",
+   "url": "https://www.twitch.tv/illojuan/clip/RealBlindingNoodleArgieB8-Yb5iKllYQRMnvEYG",
+   "login": "illojuan",
+   "views": 240,
+   "duration": 49.9
+  },
+  "EagerBenevolentGaurPhilosoraptor-cKV-EYHIQdORM2gz": {
+   "t": 1797960186.9067833,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el equipo A",
+   "url": "https://www.twitch.tv/carola/clip/EagerBenevolentGaurPhilosoraptor-cKV-EYHIQdORM2gz",
+   "login": "carola",
+   "views": 4,
+   "duration": 41.1,
    "formato": "normal: sin cámara detectada"
   }
  }
