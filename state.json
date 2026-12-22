@@ -1,34 +1,5 @@
 {
  "processed": {
-  "EndearingPeppySashimiDuDudu-5TLHR-q-PO0B8DOM": {
-   "t": 1796763437.0163298,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡JuanSguarnizo se vuelve loco en GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/EndearingPeppySashimiDuDudu-5TLHR-q-PO0B8DOM",
-   "login": "juansguarnizo",
-   "views": 88,
-   "duration": 30.5,
-   "formato": "normal: sin cámara detectada",
-   "tiktok_req": "tt_EndearingPeppySashimiDuDudu-5TLHR-q-PO0B8DOM",
-   "tiktok_t": 1796763435.1137028,
-   "tiktok_status": "publicado"
-  },
-  "ConcernedFreezingToothGOWSkull-g6w7gF_I8uhbGXCe": {
-   "t": 1796763492.6925504,
-   "streamer": "Mictia00",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Mictia00 se vuelve loco con GTA VI",
-   "url": "https://www.twitch.tv/mictia00/clip/ConcernedFreezingToothGOWSkull-g6w7gF_I8uhbGXCe",
-   "login": "mictia00",
-   "views": 21,
-   "duration": 37.5,
-   "formato": "normal: sin cámara detectada"
-  },
   "SleepyLitigiousAlfalfaAllenHuhu-pNQLn9VanzGZ_5dj": {
    "t": 1796763643.9645214,
    "streamer": "juansguarnizo",
@@ -17265,6 +17236,19 @@
    "login": "carola",
    "views": 41,
    "duration": 15.6,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PrettyRichChickpeaFeelsBadMan-fEymIN_lgrQTnyTB": {
+   "t": 1797973160.6703403,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a GTA 6: ¡LOCURA!",
+   "url": "https://www.twitch.tv/illojuan/clip/PrettyRichChickpeaFeelsBadMan-fEymIN_lgrQTnyTB",
+   "login": "illojuan",
+   "views": 4,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
