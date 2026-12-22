@@ -17367,6 +17367,18 @@
    "views": 790,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "TastyConfidentOrangeTwitchRaid-yLKPZ13BhoGRTXOs": {
+   "t": 1797978660.1182368,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona al mejor atraco",
+   "url": "https://www.twitch.tv/illojuan/clip/TastyConfidentOrangeTwitchRaid-yLKPZ13BhoGRTXOs",
+   "login": "illojuan",
+   "views": 14,
+   "duration": 18.1
   }
  }
 }
