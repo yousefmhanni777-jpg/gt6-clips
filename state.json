@@ -16979,6 +16979,31 @@
    "views": 36,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ApatheticPoorPigStoneLightning-UwM0TAREw2LR5nPv": {
+   "t": 1797961586.08393,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve loco con el Lexus LFA",
+   "url": "https://www.twitch.tv/illojuan/clip/ApatheticPoorPigStoneLightning-UwM0TAREw2LR5nPv",
+   "login": "illojuan",
+   "views": 451,
+   "duration": 18.7,
+   "formato": "normal: sin cámara detectada"
+  },
+  "DifferentCheerfulTildePJSalt--m1lIKUSImzRD7oE": {
+   "t": 1797961589.1121418,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "se pusi raro esto",
+   "url": "https://www.twitch.tv/carola/clip/DifferentCheerfulTildePJSalt--m1lIKUSImzRD7oE",
+   "login": "carola",
+   "views": 37,
+   "duration": 59.9
   }
  }
 }
