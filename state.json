@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ObservantVainNuggetsFailFish-7hd4WXSzL9WYyNZp": {
-   "t": 1796688919.1815803,
-   "streamer": "Rubius",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Rubius busca el try perfecto en GTA 6",
-   "url": "https://www.twitch.tv/rubius/clip/ObservantVainNuggetsFailFish-7hd4WXSzL9WYyNZp",
-   "login": "rubius",
-   "views": 5,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "BetterTardyIguanaRitzMitz-ymMf59DttJT_zP53": {
    "t": 1796689005.0345874,
    "streamer": "IlloJuan",
@@ -17134,6 +17121,19 @@
    "login": "juansguarnizo",
    "views": 106,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "CrazyAlluringRavenOMGScoots-KjnQPvxleQJA3Yzf": {
+   "t": 1797898844.8879206,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "otro",
+   "hook": "JuanSguarnizo y su vecino en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/CrazyAlluringRavenOMGScoots-KjnQPvxleQJA3Yzf",
+   "login": "juansguarnizo",
+   "views": 107,
+   "duration": 42.8,
    "formato": "normal: sin cámara detectada"
   }
  }
