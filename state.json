@@ -1,31 +1,5 @@
 {
  "processed": {
-  "CrispyPopularGuanacoJKanStyle-syOpxVXOpYCKeZfA": {
-   "t": 1796755688.7915337,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el truco definitivo",
-   "url": "https://www.twitch.tv/illojuan/clip/CrispyPopularGuanacoJKanStyle-syOpxVXOpYCKeZfA",
-   "login": "illojuan",
-   "views": 4,
-   "duration": 50,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ArtisticWrongMacaroniMikeHogu-2MJisenfeKB5mChG": {
-   "t": 1796755718.2092035,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con el martillo en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/ArtisticWrongMacaroniMikeHogu-2MJisenfeKB5mChG",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 17.2,
-   "formato": "normal: sin cámara detectada"
-  },
   "SpineyUglyPandaKreygasm-F5UHE8S4fOgusHzO": {
    "t": 1796756845.9362898,
    "streamer": "IlloJuan",
@@ -17357,6 +17331,30 @@
    "login": "illojuan",
    "views": 692,
    "duration": 30
+  },
+  "AuspiciousCrepuscularEmuOneHand-tzXMOkRQvmSaC_ZN": {
+   "t": 1797965398.8207762,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan sorprende en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AuspiciousCrepuscularEmuOneHand-tzXMOkRQvmSaC_ZN",
+   "login": "illojuan",
+   "views": 692,
+   "duration": 30
+  },
+  "BraveSolidFriesGrammarKing-1d9MNhDl864y3e3U": {
+   "t": 1797965401.9072037,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BraveSolidFriesGrammarKing-1d9MNhDl864y3e3U",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 50
   }
  }
 }
