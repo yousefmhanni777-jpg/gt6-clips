@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AssiduousLongMosquitoSuperVinlin-3auy9Gd719LgnUgn": {
-   "t": 1796709608.8238173,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Staryuuki grita 'SOY UN TIMÓN' y no podrás parar de reír",
-   "url": "https://www.twitch.tv/staryuuki/clip/AssiduousLongMosquitoSuperVinlin-3auy9Gd719LgnUgn",
-   "login": "staryuuki",
-   "views": 52,
-   "duration": 21.4,
-   "formato": "normal: sin cámara detectada"
-  },
   "GenerousDelightfulBasenjiGrammarKing-JLPyNLydSDYk5k7G": {
    "t": 1796710313.427823,
    "streamer": "Staryuuki",
@@ -17137,6 +17124,18 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/AmazonianAnnoyingGalagoHassanChop-pSEUg8igJgreYTkN",
    "login": "aldo_geo",
    "views": 57,
+   "duration": 30
+  },
+  "ObliqueSuperLardJebaited-6MGJ4YAMXxNDxbZD": {
+   "t": 1797919267.2784598,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan reacciona a GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ObliqueSuperLardJebaited-6MGJ4YAMXxNDxbZD",
+   "login": "illojuan",
+   "views": 2,
    "duration": 30
   }
  }
