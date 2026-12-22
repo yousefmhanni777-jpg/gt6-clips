@@ -1,30 +1,5 @@
 {
  "processed": {
-  "BloodyBrainyFlamingoDAESuppy-T_6qlwycA0VqFjPS": {
-   "t": 1796750065.4821053,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "IlloJuan logra un aterrizaje perfecto en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/BloodyBrainyFlamingoDAESuppy-T_6qlwycA0VqFjPS",
-   "login": "illojuan",
-   "views": 674,
-   "duration": 38.8,
-   "formato": "normal: sin cámara detectada"
-  },
-  "HotSpineyPigeonDoggo-9Phzbqyo2SrHI3Aq": {
-   "t": 1796750069.8930676,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan se vuelve loco con el Viterlo",
-   "url": "https://www.twitch.tv/illojuan/clip/HotSpineyPigeonDoggo-9Phzbqyo2SrHI3Aq",
-   "login": "illojuan",
-   "views": 674,
-   "duration": 60
-  },
   "OilyUglyCougarTheTarFu-a6jLOBlIqjk6H4dk": {
    "t": 1796750330.1357126,
    "streamer": "IlloJuan",
@@ -16983,6 +16958,19 @@
    "login": "illojuan",
    "views": 143,
    "duration": 50
+  },
+  "BumblingAuspiciousHornetGingerPower-49ya8GqAv8AE-qS9": {
+   "t": 1797959918.0950232,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/BumblingAuspiciousHornetGingerPower-49ya8GqAv8AE-qS9",
+   "login": "illojuan",
+   "views": 143,
+   "duration": 49.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
