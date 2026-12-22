@@ -1,68 +1,5 @@
 {
  "processed": {
-  "JazzyTriangularThymeVoteNay-yPiY-FwZOewF_PUQ": {
-   "t": 1796751192.4378023,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan descubre su alma gemela musical en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/JazzyTriangularThymeVoteNay-yPiY-FwZOewF_PUQ",
-   "login": "illojuan",
-   "views": 3,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "WiseAlertWeaselNomNom-_rEr4tLmImPpM9Fw": {
-   "t": 1796751451.2310517,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/WiseAlertWeaselNomNom-_rEr4tLmImPpM9Fw",
-   "login": "illojuan",
-   "views": 822,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "PlumpRoughMouseSoBayed-XDpD5mmLlHG6VVeq": {
-   "t": 1796751559.0026543,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "COMO JUAN!!???",
-   "url": "https://www.twitch.tv/illojuan/clip/PlumpRoughMouseSoBayed-XDpD5mmLlHG6VVeq",
-   "login": "illojuan",
-   "views": 59,
-   "duration": 15.7
-  },
-  "HedonisticPoisedClipzShazBotstix-1fgtoaHBcMC65_Xt": {
-   "t": 1796751595.2733955,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona y se vuelve de puta madre",
-   "url": "https://www.twitch.tv/illojuan/clip/HedonisticPoisedClipzShazBotstix-1fgtoaHBcMC65_Xt",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 19.7,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AggressiveUgliestOstrichOneHand-RNeGbo5Rf1cDH4K7": {
-   "t": 1796751730.0106053,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 5,
-   "cat": "otro",
-   "hook": "IlloJuan descubre una canción inesperada en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/AggressiveUgliestOstrichOneHand-RNeGbo5Rf1cDH4K7",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 30
-  },
   "IntelligentCrazySalsifyTBCheesePull-Ak1bCFIBrlLiUyBO": {
    "t": 1796752788.1523788,
    "streamer": "IlloJuan",
@@ -17003,6 +16940,44 @@
    "login": "illojuan",
    "views": 340,
    "duration": 43.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "EagerRepleteOpossumKippa-fpqGMUpyRr_nK2z4": {
+   "t": 1797961410.7579968,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/illojuan/clip/EagerRepleteOpossumKippa-fpqGMUpyRr_nK2z4",
+   "login": "illojuan",
+   "views": 451,
+   "duration": 30
+  },
+  "HotPowerfulMartenAMPTropPunch-6axj77kP2wxl1804": {
+   "t": 1797961426.8567624,
+   "streamer": "VEGETTA777",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "¡VEGETTA777 y el coche blindado dorado!",
+   "url": "https://www.twitch.tv/vegetta777/clip/HotPowerfulMartenAMPTropPunch-6axj77kP2wxl1804",
+   "login": "vegetta777",
+   "views": 45,
+   "duration": 12.6,
+   "formato": "cara arriba"
+  },
+  "SmoggyDiligentFungusCorgiDerp-Ma_cha_acVyjD_W9": {
+   "t": 1797961460.675029,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca con el dron",
+   "url": "https://www.twitch.tv/carola/clip/SmoggyDiligentFungusCorgiDerp-Ma_cha_acVyjD_W9",
+   "login": "carola",
+   "views": 36,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
