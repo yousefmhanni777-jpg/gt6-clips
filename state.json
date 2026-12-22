@@ -17028,6 +17028,43 @@
    "login": "illojuan",
    "views": 500,
    "duration": 49.9
+  },
+  "HealthyDistinctSpiderOMGScoots--prj9z48BkWGZ1Oc": {
+   "t": 1797961995.2141883,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "IlloJuan se descontrola en Vice City",
+   "url": "https://www.twitch.tv/illojuan/clip/HealthyDistinctSpiderOMGScoots--prj9z48BkWGZ1Oc",
+   "login": "illojuan",
+   "views": 500,
+   "duration": 59.9
+  },
+  "EnticingAbstruseMarjoramTF2John-YQSeGKgIaqagLzE1": {
+   "t": 1797961998.5206525,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "IlloJuan revela su documental de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/EnticingAbstruseMarjoramTF2John-YQSeGKgIaqagLzE1",
+   "login": "illojuan",
+   "views": 500,
+   "duration": 59.9
+  },
+  "ConcernedYummyChinchillaYouWHY-lv8z1hMiHCyri5qk": {
+   "t": 1797962034.7760549,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al nuevo GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/ConcernedYummyChinchillaYouWHY-lv8z1hMiHCyri5qk",
+   "login": "illojuan",
+   "views": 500,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
