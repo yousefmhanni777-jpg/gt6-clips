@@ -1,17 +1,5 @@
 {
  "processed": {
-  "RacySavageMagpieArsonNoSexy-cMJuOO4Q2326BkLg": {
-   "t": 1796690599.3767488,
-   "streamer": "Rubius",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "Rubius reacciona a una captura inesperada",
-   "url": "https://www.twitch.tv/rubius/clip/RacySavageMagpieArsonNoSexy-cMJuOO4Q2326BkLg",
-   "login": "rubius",
-   "views": 6,
-   "duration": 30
-  },
   "TenderOddKaleImGlitch-mVaFzhvu4gO64nwW": {
    "t": 1796690754.1913228,
    "streamer": "Rubius",
@@ -17047,6 +17035,31 @@
    "login": "juansguarnizo",
    "views": 116,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "SparklyBigBatPanicBasket-pjyIUUR30C7T6yoy": {
+   "t": 1797900358.809087,
+   "streamer": "juansguarnizo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "¿Qué pasa con esta frase?",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/SparklyBigBatPanicBasket-pjyIUUR30C7T6yoy",
+   "login": "juansguarnizo",
+   "views": 118,
+   "duration": 29.3
+  },
+  "FilthyMoldyToothKappaPride-ZyF5f12WBOKfXHQ4": {
+   "t": 1797900406.4077091,
+   "streamer": "Roier",
+   "status": "enviado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "Roier atrapado en GTA 6: ¡no se abre!",
+   "url": "https://www.twitch.tv/roier/clip/FilthyMoldyToothKappaPride-ZyF5f12WBOKfXHQ4",
+   "login": "roier",
+   "views": 67,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
