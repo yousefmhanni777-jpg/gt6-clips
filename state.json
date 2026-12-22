@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SullenGoldenBeanTakeNRG-9nhLXBaxsLIAHHHd": {
-   "t": 1796708924.5602758,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Staryuuki acaricia a Tobby y se vuelve cómico",
-   "url": "https://www.twitch.tv/staryuuki/clip/SullenGoldenBeanTakeNRG-9nhLXBaxsLIAHHHd",
-   "login": "staryuuki",
-   "views": 50,
-   "duration": 41.3,
-   "formato": "normal: sin cámara detectada"
-  },
   "ClearSarcasticCoffeeBlargNaut-Fa68rqrXunJrXPTQ": {
    "t": 1796709167.3222032,
    "streamer": "Staryuuki",
@@ -17163,6 +17150,19 @@
    "url": "https://www.twitch.tv/aldo_geo/clip/BashfulSmallSwordKippa-pFLNH1rm8WAyCEvh",
    "login": "aldo_geo",
    "views": 57,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "IncredulousFlirtyRamenWholeWheat-Td377HY6NqYXaysA": {
+   "t": 1797918714.0669296,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Aldo_geo se vuelve loco con el ruido del juego",
+   "url": "https://www.twitch.tv/aldo_geo/clip/IncredulousFlirtyRamenWholeWheat-Td377HY6NqYXaysA",
+   "login": "aldo_geo",
+   "views": 56,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
