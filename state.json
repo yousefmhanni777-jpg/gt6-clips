@@ -16971,6 +16971,39 @@
    "views": 287,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "SnappyProductiveSwordBatChest-fkYv9yiEagW9byeB": {
+   "t": 1797960895.0099308,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan suelta una frase épica en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/SnappyProductiveSwordBatChest-fkYv9yiEagW9byeB",
+   "login": "illojuan",
+   "views": 340,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "OpenSpeedyMallardDeIlluminati-U9v2cD8eziGc4VCn": {
+   "t": 1797961252.402451,
+   "streamer": "IlloJuan",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "RefinedCallousFriesAMPEnergyCherry-AqwgbJBQ0_1o6uG8": {
+   "t": 1797961306.0786142,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "IlloJuan se vuelve narcisista con su nuevo emote",
+   "url": "https://www.twitch.tv/illojuan/clip/RefinedCallousFriesAMPEnergyCherry-AqwgbJBQ0_1o6uG8",
+   "login": "illojuan",
+   "views": 340,
+   "duration": 43.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
