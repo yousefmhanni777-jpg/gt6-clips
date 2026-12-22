@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ConcernedAbnegateMonitorBlargNaut-SuNvcQ4HzofZuiPS": {
-   "t": 1796772471.7203062,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 3,
-   "cat": "otro",
-   "hook": "JuanSguarnizo suelta una frase polémica en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ConcernedAbnegateMonitorBlargNaut-SuNvcQ4HzofZuiPS",
-   "login": "juansguarnizo",
-   "views": 98,
-   "duration": 30
-  },
-  "ExpensiveSoftFishSpicyBoy-ic1AzwAMT1GCvbVo": {
-   "t": 1796772504.3113556,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 4,
-   "cat": "reaccion",
-   "hook": "juansguarnizo reacciona a GTA VI: misión épica",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ExpensiveSoftFishSpicyBoy-ic1AzwAMT1GCvbVo",
-   "login": "juansguarnizo",
-   "views": 98,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "ShakingBlightedHamsterAllenHuhu-uP3FuBEqf83sAuSn": {
    "t": 1796772644.6993122,
    "streamer": "juansguarnizo",
@@ -17312,6 +17287,19 @@
    "login": "illojuan",
    "views": 718,
    "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TriangularNaiveMeatloafYouDontSay-wIogM5RkiDaB27OE": {
+   "t": 1797982229.9059448,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "IlloJuan reacciona al altobug de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/TriangularNaiveMeatloafYouDontSay-wIogM5RkiDaB27OE",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
