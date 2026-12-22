@@ -1,30 +1,5 @@
 {
  "processed": {
-  "HappyFairCarrotSuperVinlin-J26RxtRgovymHI7Z": {
-   "t": 1796763173.1536076,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "JuanSguarnizo reacciona a la locura de GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/HappyFairCarrotSuperVinlin-J26RxtRgovymHI7Z",
-   "login": "juansguarnizo",
-   "views": 90,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "LachrymoseHardCobblerAMPEnergy-vF3Yq5N5n-DF3OID": {
-   "t": 1796763281.4342895,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "IlloJuan suelta una tirada explosiva",
-   "url": "https://www.twitch.tv/illojuan/clip/LachrymoseHardCobblerAMPEnergy-vF3Yq5N5n-DF3OID",
-   "login": "illojuan",
-   "views": 27,
-   "duration": 18.7
-  },
   "EndearingPeppySashimiDuDudu-5TLHR-q-PO0B8DOM": {
    "t": 1796763437.0163298,
    "streamer": "juansguarnizo",
@@ -17262,6 +17237,34 @@
    "login": "carola",
    "views": 42,
    "duration": 33.4,
+   "formato": "normal: sin cámara detectada"
+  },
+  "KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX": {
+   "t": 1797972975.8584576,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona a un perro en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
+   "tiktok_t": 1797972974.264258
+  },
+  "InspiringShinyGuanacoDoggo-wEd4XKnyV3FlAErJ": {
+   "t": 1797973002.0455549,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Carola se queda sin control en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/InspiringShinyGuanacoDoggo-wEd4XKnyV3FlAErJ",
+   "login": "carola",
+   "views": 41,
+   "duration": 15.6,
    "formato": "normal: sin cámara detectada"
   }
  }
