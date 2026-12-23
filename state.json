@@ -1,18 +1,5 @@
 {
  "processed": {
-  "QuaintRamshackleRabbitDerp-quxKqNHireFIYVKh": {
-   "t": 1796797120.2549958,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 7,
-   "cat": "gracioso",
-   "hook": "Staryuuki se vuelve loco con 'Mujer, mi comida'",
-   "url": "https://www.twitch.tv/staryuuki/clip/QuaintRamshackleRabbitDerp-quxKqNHireFIYVKh",
-   "login": "staryuuki",
-   "views": 50,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "FunnyExuberantNostrilPastaThat-4V6R7NM6V5llj27_": {
    "t": 1796797277.3286855,
    "streamer": "jennsanli",
@@ -16553,6 +16540,19 @@
    "url": "https://www.twitch.tv/staryuuki/clip/SuaveEasyBearDerp-soDy5Mdz5YAtA6Qd",
    "login": "staryuuki",
    "views": 3,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PerfectOptimisticBasenjiVoHiYo-8vj_JdSdpLSQFZkA": {
+   "t": 1798006834.403101,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Staryuuki se vuelve loco con su pistola chiquita",
+   "url": "https://www.twitch.tv/staryuuki/clip/PerfectOptimisticBasenjiVoHiYo-8vj_JdSdpLSQFZkA",
+   "login": "staryuuki",
+   "views": 48,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
