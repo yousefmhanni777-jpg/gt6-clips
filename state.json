@@ -1,18 +1,5 @@
 {
  "processed": {
-  "HumbleCovertWormGingerPower-aebNenAYnZYRiSYL": {
-   "t": 1796781694.0720208,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo se vuelve loco con GTA 6!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/HumbleCovertWormGingerPower-aebNenAYnZYRiSYL",
-   "login": "juansguarnizo",
-   "views": 103,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "PricklyMiniatureLlamaLitty-OnswABd_M0ec44cz": {
    "t": 1796781856.4775221,
    "streamer": "juansguarnizo",
@@ -16701,6 +16688,18 @@
    "login": "illojuan",
    "views": 3,
    "duration": 44
+  },
+  "AmusedAgitatedYogurtHeyGuys-SmtY4Ke1nrzuSdOT": {
+   "t": 1797991314.714753,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan suelta un momento muy subido de tono",
+   "url": "https://www.twitch.tv/illojuan/clip/AmusedAgitatedYogurtHeyGuys-SmtY4Ke1nrzuSdOT",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 50
   }
  }
 }
