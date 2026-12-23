@@ -1,31 +1,5 @@
 {
  "processed": {
-  "ArborealFamousLampThunBeast-nA_drDH9I-zjjC78": {
-   "t": 1796830059.490513,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "VEGETTA777 reacciona a un momento loco en GTA 6",
-   "url": "https://www.twitch.tv/vegetta777/clip/ArborealFamousLampThunBeast-nA_drDH9I-zjjC78",
-   "login": "vegetta777",
-   "views": 43,
-   "duration": 30,
-   "formato": "cara arriba"
-  },
-  "BoringPlumpNightingalePeteZarollTie-olXSqe5rHzuZf2su": {
-   "t": 1796830116.7099113,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "gracioso",
-   "hook": "Vegetta777 se topa con una bici inesperada",
-   "url": "https://www.twitch.tv/vegetta777/clip/BoringPlumpNightingalePeteZarollTie-olXSqe5rHzuZf2su",
-   "login": "vegetta777",
-   "views": 43,
-   "duration": 60,
-   "formato": "cara arriba"
-  },
   "EnergeticTardyPineappleDuDudu-6bNOKSX5uezMpRtV": {
    "t": 1796830167.8033063,
    "streamer": "VEGETTA777",
@@ -16490,7 +16464,8 @@
    "duration": 23.6,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SourGentleSpiderPicoMause-Ii8kwAL93HndkjMJ",
-   "tiktok_t": 1798039564.4572785
+   "tiktok_t": 1798039564.4572785,
+   "tiktok_status": "publicado"
   }
  }
 }
