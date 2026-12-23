@@ -1,12 +1,5 @@
 {
  "processed": {
-  "TalentedLovelyPenguinLitFam-oMImUE9lV21To6PA": {
-   "t": 1796809530.239893,
-   "streamer": "IlloJuan",
-   "status": "error",
-   "tries": 3,
-   "error": "yt-dlp falló:\nERROR: unable to download video data: HTTP Error 404: Not Found\n"
-  },
   "MotionlessArbitraryStarOSkomodo-xsm2tJxjLNta_tVx": {
    "t": 1796811132.949377,
    "streamer": "IlloJuan",
