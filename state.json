@@ -1,30 +1,5 @@
 {
  "processed": {
-  "ScrumptiousSincereSoymilkOMGScoots-jQPGtz0JdwbnQjrP": {
-   "t": 1796779287.038458,
-   "streamer": "IlloJuan",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "¿Qué pasa con IlloJuan? 🤔",
-   "url": "https://www.twitch.tv/illojuan/clip/ScrumptiousSincereSoymilkOMGScoots-jQPGtz0JdwbnQjrP",
-   "login": "illojuan",
-   "views": 810,
-   "duration": 50
-  },
-  "ThoughtfulHilariousDoveDancingBanana-Ureuy9K8FDv1f6i0": {
-   "t": 1796779335.4577067,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "¡JuanSGuarnizo en modo furia GTA VI!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ThoughtfulHilariousDoveDancingBanana-Ureuy9K8FDv1f6i0",
-   "login": "juansguarnizo",
-   "views": 95,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "TrustworthyPreciousStinkbugOSkomodo--E4GJvWFTTJtynoL": {
    "t": 1796779541.5729737,
    "streamer": "IlloJuan",
@@ -16822,6 +16797,19 @@
    "url": "https://www.twitch.tv/illojuan/clip/HedonisticSpikyJayKappa--mnsONAb2qY_oL8g",
    "login": "illojuan",
    "views": 578,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PowerfulCrispyRutabagaNononoCat-7zO5eBDi06FXjKi8": {
+   "t": 1797988986.5806139,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan sufre un ataque de muñeca en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/PowerfulCrispyRutabagaNononoCat-7zO5eBDi06FXjKi8",
+   "login": "illojuan",
+   "views": 568,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
