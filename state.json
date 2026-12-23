@@ -1,19 +1,5 @@
 {
  "processed": {
-  "PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3": {
-   "t": 1796799852.2706614,
-   "streamer": "everybodyh8zlee",
-   "status": "guardado",
-   "score": 2,
-   "cat": "bug",
-   "hook": "EverybodyH8zLee sorprende con un glitch inesperado",
-   "url": "https://www.twitch.tv/everybodyh8zlee/clip/PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3",
-   "login": "everybodyh8zlee",
-   "views": 53,
-   "duration": 29.8,
-   "lang": "en",
-   "title": "I Am The First Player In The World To Glitch Gloves Onto Outfit #EveryBodyH8zLeeI"
-  },
   "CleanOddPanBibleThump-wGddnpbwjXWsAWXM": {
    "t": 1796800192.8013844,
    "streamer": "nezumivy",
@@ -16606,6 +16592,30 @@
    "views": 43,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "BitterAgreeableEelStinkyCheese-zQDoXqWHmGZyWP2M": {
+   "t": 1798009545.9113684,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Staryuuki reacciona a GTA 6 en 60s",
+   "url": "https://www.twitch.tv/staryuuki/clip/BitterAgreeableEelStinkyCheese-zQDoXqWHmGZyWP2M",
+   "login": "staryuuki",
+   "views": 43,
+   "duration": 60
+  },
+  "SmilingHungryFrogTwitchRPG-1u-CDh40CIMSMUS0": {
+   "t": 1798009548.2229688,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Staryuuki sorprende con algo inesperado",
+   "url": "https://www.twitch.tv/staryuuki/clip/SmilingHungryFrogTwitchRPG-1u-CDh40CIMSMUS0",
+   "login": "staryuuki",
+   "views": 43,
+   "duration": 60
   }
  }
 }
