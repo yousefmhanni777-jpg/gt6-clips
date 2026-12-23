@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SillyOilyCheetahPraiseIt-MFdt-1OYSAijc-ss": {
-   "t": 1796782570.6057484,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "JuansGuarnizo se descontrola en GTA VI",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/SillyOilyCheetahPraiseIt-MFdt-1OYSAijc-ss",
-   "login": "juansguarnizo",
-   "views": 100,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "TentativeAlertWatermelonGingerPower-7pFpdHgp9PUfopcy": {
-   "t": 1796782573.408462,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "GTA VI, DÍA DE MISIONES PRINCIPALES 😛",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/TentativeAlertWatermelonGingerPower-7pFpdHgp9PUfopcy",
-   "login": "juansguarnizo",
-   "views": 100,
-   "duration": 30
-  },
   "RepleteRockySrirachaNotATK-F5F-hyYUZP-XAa65": {
    "t": 1796782720.9037585,
    "streamer": "juansguarnizo",
@@ -16674,6 +16649,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 44,
+   "formato": "normal: sin cámara detectada"
+  },
+  "AnimatedSavoryCormorantOpieOP-L4cTHYvm8ePt70vd": {
+   "t": 1797992316.8011746,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona a la locura de GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/AnimatedSavoryCormorantOpieOP-L4cTHYvm8ePt70vd",
+   "login": "illojuan",
+   "views": 12,
+   "duration": 53,
    "formato": "normal: sin cámara detectada"
   }
  }
