@@ -16642,6 +16642,18 @@
    "views": 43,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "PoisedSullenJalapenoSeemsGood-LQwl1Phkh2BS32oB": {
+   "t": 1798010280.6986747,
+   "streamer": "Staryuuki",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Staryuuki reacciona a GTA 6",
+   "url": "https://www.twitch.tv/staryuuki/clip/PoisedSullenJalapenoSeemsGood-LQwl1Phkh2BS32oB",
+   "login": "staryuuki",
+   "views": 43,
+   "duration": 60
   }
  }
 }
