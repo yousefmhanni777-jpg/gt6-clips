@@ -1,43 +1,5 @@
 {
  "processed": {
-  "FunnyBlueStarlingKeyboardCat-qzNk4WjhfEh9_4Ig": {
-   "t": 1796777831.1986005,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan reacciona a GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/FunnyBlueStarlingKeyboardCat-qzNk4WjhfEh9_4Ig",
-   "login": "illojuan",
-   "views": 869,
-   "duration": 49.9,
-   "formato": "normal: sin cámara detectada"
-  },
-  "GrossWildAntWoofer-6HQKZ_Q677rj2wya": {
-   "t": 1796777833.702952,
-   "streamer": "juansguarnizo",
-   "status": "descartado",
-   "score": 1,
-   "cat": "otro",
-   "hook": "¿Qué pasó en GTA 6?",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/GrossWildAntWoofer-6HQKZ_Q677rj2wya",
-   "login": "juansguarnizo",
-   "views": 96,
-   "duration": 30
-  },
-  "FrailStupidJalapenoBudStar-fh_SzXteuVF6DVCy": {
-   "t": 1796777893.2857506,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 5,
-   "cat": "gracioso",
-   "hook": "¡JuanSGuarnizo se ríe con la policía!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/FrailStupidJalapenoBudStar-fh_SzXteuVF6DVCy",
-   "login": "juansguarnizo",
-   "views": 96,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "ConfidentTawdryNewtPrimeMe-8PttT0V5dd5DghnC": {
    "t": 1796778052.9465148,
    "streamer": "juansguarnizo",
@@ -16973,6 +16935,19 @@
    "login": "illojuan",
    "views": 615,
    "duration": 50,
+   "formato": "normal: sin cámara detectada"
+  },
+  "WimpyDeafHareTooSpicy-Fi_FlfeOunJJ0oA-": {
+   "t": 1797987557.1206188,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al mejor atraco en Vice City",
+   "url": "https://www.twitch.tv/illojuan/clip/WimpyDeafHareTooSpicy-Fi_FlfeOunJJ0oA-",
+   "login": "illojuan",
+   "views": 578,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
