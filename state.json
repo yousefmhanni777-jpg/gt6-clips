@@ -1,18 +1,5 @@
 {
  "processed": {
-  "UninterestedEphemeralHamburgerWholeWheat-tM_hfLgv8Vg96W0Z": {
-   "t": 1796855354.8974,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 6,
-   "cat": "curiosidad",
-   "hook": "IlloJuan descubre un Easter Egg de RDR2 en GTA 6",
-   "url": "https://www.twitch.tv/illojuan/clip/UninterestedEphemeralHamburgerWholeWheat-tM_hfLgv8Vg96W0Z",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 45.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "RefinedBoldOcelotWoofer-XX0_3aIL-K0BnhP3": {
    "t": 1796855392.4701493,
    "streamer": "juansguarnizo",
@@ -15222,6 +15209,18 @@
    "views": 4,
    "duration": 53.8,
    "formato": "normal: sin cámara detectada"
+  },
+  "WimpySmilingTigerCeilingCat-kvaEwKcE232CfAkR": {
+   "t": 1798064981.9509764,
+   "streamer": "pacodelmazo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Pacodelmazo reacciona a GTA 6",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/WimpySmilingTigerCeilingCat-kvaEwKcE232CfAkR",
+   "login": "pacodelmazo",
+   "views": 20,
+   "duration": 30
   }
  }
 }
