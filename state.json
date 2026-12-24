@@ -14552,6 +14552,19 @@
    "views": 47,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TolerantKindPeanutOSkomodo-hdmh4s1boU4MSjuj": {
+   "t": 1798093887.8807306,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Aldo_geo se vuelve loco en su miércoles de locura",
+   "url": "https://www.twitch.tv/aldo_geo/clip/TolerantKindPeanutOSkomodo-hdmh4s1boU4MSjuj",
+   "login": "aldo_geo",
+   "views": 52,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
