@@ -14553,6 +14553,18 @@
    "views": 52,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "GorgeousSleepyDiscLeeroyJenkins-g8e120HshKESWBxO": {
+   "t": 1798094760.721691,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "MIÉRCOLES CON M DE MAMACITA, DÓNDE ESTÁ SANTA CLAUS?, GEO POSADA, DÍA 3",
+   "url": "https://www.twitch.tv/aldo_geo/clip/GorgeousSleepyDiscLeeroyJenkins-g8e120HshKESWBxO",
+   "login": "aldo_geo",
+   "views": 51,
+   "duration": 30
   }
  }
 }
