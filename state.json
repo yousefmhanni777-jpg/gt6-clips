@@ -14565,6 +14565,31 @@
    "login": "aldo_geo",
    "views": 51,
    "duration": 30
+  },
+  "SilkyCrackyJalapenoDoritosChip-7A1F2HVcbuTXfMDk": {
+   "t": 1798094958.118455,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "MIÉRCOLES CON M DE MAMACITA, DÓNDE ESTÁ SANTA CLAUS?, GEO POSADA, DÍA 3",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SilkyCrackyJalapenoDoritosChip-7A1F2HVcbuTXfMDk",
+   "login": "aldo_geo",
+   "views": 50,
+   "duration": 30
+  },
+  "ResilientArbitraryLadiesSwiftRage-urG7MaCzHPP59ws7": {
+   "t": 1798094995.3145459,
+   "streamer": "aldo_geo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Aldo_geo reacciona a la misión de robos a joyerías",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ResilientArbitraryLadiesSwiftRage-urG7MaCzHPP59ws7",
+   "login": "aldo_geo",
+   "views": 50,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
