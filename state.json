@@ -1,18 +1,5 @@
 {
  "processed": {
-  "ConcernedBeautifulOkapiSeemsGood-rxS7pBB6Oka7BE8T": {
-   "t": 1796865190.4471588,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡JuanSguarnizo termina GTA VI y se vuelve loco!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ConcernedBeautifulOkapiSeemsGood-rxS7pBB6Oka7BE8T",
-   "login": "juansguarnizo",
-   "views": 120,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "TrappedLaconicWalletCmonBruh-pw4_GLxJ2dXmi_cQ": {
    "t": 1796865608.7299824,
    "streamer": "juansguarnizo",
@@ -14975,6 +14962,19 @@
    "login": "illojuan",
    "views": 3,
    "duration": 12.8
+  },
+  "CulturedOptimisticYogurtMcaT-YEDzvS3MfSdJvYC1": {
+   "t": 1798074908.4692807,
+   "streamer": "IlloJuan",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "IlloJuan reacciona al \"buen arte\" en GTA 6",
+   "url": "https://www.twitch.tv/illojuan/clip/CulturedOptimisticYogurtMcaT-YEDzvS3MfSdJvYC1",
+   "login": "illojuan",
+   "views": 5,
+   "duration": 25.5,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
