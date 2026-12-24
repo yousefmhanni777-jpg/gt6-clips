@@ -14989,6 +14989,18 @@
    "views": 41,
    "duration": 25.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "AstuteDreamyWheelDogFace-hzRF9V7uuYcDWzt6": {
+   "t": 1798074379.8385086,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 2,
+   "cat": "reaccion",
+   "hook": "IlloJuan reacciona al choque inesperado",
+   "url": "https://www.twitch.tv/illojuan/clip/AstuteDreamyWheelDogFace-hzRF9V7uuYcDWzt6",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 12.8
   }
  }
 }
