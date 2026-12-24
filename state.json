@@ -14590,6 +14590,30 @@
    "views": 50,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "ShinyCarefulRutabagaRuleFive-M5jDDxeEO2-kmFLq": {
+   "t": 1798095577.1625175,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo sin voz: ¿qué pasa?",
+   "url": "https://www.twitch.tv/aldo_geo/clip/ShinyCarefulRutabagaRuleFive-M5jDDxeEO2-kmFLq",
+   "login": "aldo_geo",
+   "views": 49,
+   "duration": 30
+  },
+  "SuperRudeBatteryKreygasm-ml00bTxQBQOQOhaY": {
+   "t": 1798095580.5067048,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Aldo_geo suelta algo inesperado",
+   "url": "https://www.twitch.tv/aldo_geo/clip/SuperRudeBatteryKreygasm-ml00bTxQBQOQOhaY",
+   "login": "aldo_geo",
+   "views": 49,
+   "duration": 45.7
   }
  }
 }
