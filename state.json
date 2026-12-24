@@ -14652,6 +14652,13 @@
    "views": 43,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "WiseFurtiveTapirOptimizePrime-TXlLn6RNpEMRrgGx": {
+   "t": 1798099473.8624334,
+   "streamer": "aldo_geo",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
