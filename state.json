@@ -1,19 +1,5 @@
 {
  "processed": {
-  "NimbleBreakableSashimiOSkomodo-U2N2CyddVjE3-F1y": {
-   "t": 1796880282.7854884,
-   "streamer": "bratishkinOFF",
-   "status": "guardado",
-   "score": 2,
-   "cat": "bug",
-   "hook": "Streamer ruso suelta un montón de palabrotas",
-   "url": "https://www.twitch.tv/bratishkinoff/clip/NimbleBreakableSashimiOSkomodo-U2N2CyddVjE3-F1y",
-   "login": "bratishkinoff",
-   "views": 13560,
-   "duration": 38,
-   "lang": "ru",
-   "title": "Багоюз года WW"
-  },
   "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX": {
    "t": 1796881402.9927442,
    "streamer": "jennsanli",
@@ -14411,6 +14397,20 @@
    "views": 3,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "NimbleBreakableSashimiOSkomodo-U2N2CyddVjE3-F1y": {
+   "t": 1798089970.7566526,
+   "streamer": "bratishkinOFF",
+   "status": "guardado",
+   "score": 6,
+   "cat": "bug",
+   "hook": "Streamer ruso muestra el bug del año en GTA 6",
+   "url": "https://www.twitch.tv/bratishkinoff/clip/NimbleBreakableSashimiOSkomodo-U2N2CyddVjE3-F1y",
+   "login": "bratishkinoff",
+   "views": 13705,
+   "duration": 38,
+   "lang": "ru",
+   "title": "Багоюз года WW"
   }
  }
 }
