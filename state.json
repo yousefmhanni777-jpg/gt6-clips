@@ -1,17 +1,5 @@
 {
  "processed": {
-  "AlertProductiveNuggetsUncleNox-HY98Y0CB1rZpZz5P": {
-   "t": 1796873161.3520222,
-   "streamer": "auronplay",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Auronplay en GTA VI sin sentido",
-   "url": "https://www.twitch.tv/auronplay/clip/AlertProductiveNuggetsUncleNox-HY98Y0CB1rZpZz5P",
-   "login": "auronplay",
-   "views": 2,
-   "duration": 30
-  },
   "SleepyDiligentOkapiStrawBeary-k7ufh1cTTibWTiyd": {
    "t": 1796873677.5422845,
    "streamer": "juansguarnizo",
@@ -14448,6 +14436,18 @@
    "views": 2,
    "duration": 21.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "SuperOddEggplantWutFace-tYCScHVmin3HYOuN": {
+   "t": 1798082839.1330547,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "IlloJuan muestra el mejor atraco del día 14",
+   "url": "https://www.twitch.tv/illojuan/clip/SuperOddEggplantWutFace-tYCScHVmin3HYOuN",
+   "login": "illojuan",
+   "views": 2,
+   "duration": 30
   }
  }
 }
