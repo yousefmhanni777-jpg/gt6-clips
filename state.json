@@ -1,31 +1,5 @@
 {
  "processed": {
-  "TubularHealthyCrabsDoggo-zy2rlvnyUUWEB7VG": {
-   "t": 1796864551.2410738,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo se vuelve loco en GTA VI!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/TubularHealthyCrabsDoggo-zy2rlvnyUUWEB7VG",
-   "login": "juansguarnizo",
-   "views": 134,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
-  "ImpossibleHelpfulKimchiAliens-sMsvtGy01N5QqZfZ": {
-   "t": 1796864638.451468,
-   "streamer": "juansguarnizo",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Juansguarnizo reacciona al final del cap 4!",
-   "url": "https://www.twitch.tv/juansguarnizo/clip/ImpossibleHelpfulKimchiAliens-sMsvtGy01N5QqZfZ",
-   "login": "juansguarnizo",
-   "views": 134,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
   "LongFineBeanWOOP-bdI3ItkMP8QHE6h5": {
    "t": 1796864892.4828265,
    "streamer": "juansguarnizo",
@@ -15001,6 +14975,19 @@
    "login": "illojuan",
    "views": 4,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "ConfidentPuzzledBubbleteaKappaPride-fVh0rFozAXFlDP4H": {
+   "t": 1798074278.0460176,
+   "streamer": "pacodelmazo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "¡Pacodelmazo se vuelve loco en GTA 6!",
+   "url": "https://www.twitch.tv/pacodelmazo/clip/ConfidentPuzzledBubbleteaKappaPride-fVh0rFozAXFlDP4H",
+   "login": "pacodelmazo",
+   "views": 41,
+   "duration": 25.7,
    "formato": "normal: sin cámara detectada"
   }
  }
