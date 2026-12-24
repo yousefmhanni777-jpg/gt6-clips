@@ -14672,6 +14672,18 @@
    "views": 40,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
+  },
+  "FineHyperVampireGrammarKing-7b1imDm-I0cOqWn3": {
+   "t": 1798101074.27406,
+   "streamer": "aldo_geo",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "MIÉRCOLES CON M DE MAMACITA, DÓNDE ESTÁ SANTA CLAUS?, GEO POSADA, DÍA 3",
+   "url": "https://www.twitch.tv/aldo_geo/clip/FineHyperVampireGrammarKing-7b1imDm-I0cOqWn3",
+   "login": "aldo_geo",
+   "views": 37,
+   "duration": 30
   }
  }
 }
