@@ -14482,6 +14482,18 @@
    "views": 65,
    "duration": 40,
    "formato": "normal: sin cámara detectada"
+  },
+  "GoodCrispyLasagnaCurseLit-2i907ebHaUzye9jC": {
+   "t": 1798137121.906463,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola suelta una de sus mejores tiradas en vivo",
+   "url": "https://www.twitch.tv/carola/clip/GoodCrispyLasagnaCurseLit-2i907ebHaUzye9jC",
+   "login": "carola",
+   "views": 65,
+   "duration": 40
   }
  }
 }
