@@ -1,17 +1,5 @@
 {
  "processed": {
-  "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX": {
-   "t": 1796881402.9927442,
-   "streamer": "jennsanli",
-   "status": "descartado",
-   "score": 3,
-   "cat": "gracioso",
-   "hook": "Jennsanli suelta una charla caótica en GTA 6",
-   "url": "https://www.twitch.tv/jennsanli/clip/BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX",
-   "login": "jennsanli",
-   "views": 40,
-   "duration": 30
-  },
   "RockyJazzyBananaStinkyCheese-r2tHz1e3qllbwkEZ": {
    "t": 1796884271.6271822,
    "streamer": "Staryuuki",
@@ -14436,6 +14424,32 @@
    "login": "staryuuki",
    "views": 52,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PuzzledGlamorousGooseBigBrother-bqccGYJy4V2hKHQ7": {
+   "t": 1798091219.4651814,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco sin poder correr",
+   "url": "https://www.twitch.tv/staryuuki/clip/PuzzledGlamorousGooseBigBrother-bqccGYJy4V2hKHQ7",
+   "login": "staryuuki",
+   "views": 51,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "LongAbstruseOctopusKippa-aRLFsBE8IHaLDGB5": {
+   "t": 1798091310.032284,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco en GTA 6 😳",
+   "url": "https://www.twitch.tv/staryuuki/clip/LongAbstruseOctopusKippa-aRLFsBE8IHaLDGB5",
+   "login": "staryuuki",
+   "views": 51,
+   "duration": 60,
    "formato": "normal: sin cámara detectada"
   }
  }
