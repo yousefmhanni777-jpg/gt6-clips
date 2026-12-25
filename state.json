@@ -14569,7 +14569,8 @@
    "duration": 59.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_FaintUninterestedQuailBIRB-RwaT4qvfp313JRUw",
-   "tiktok_t": 1798217256.9508812
+   "tiktok_t": 1798217256.9508812,
+   "tiktok_status": "publicado"
   },
   "TenaciousEmpathicBaconKappaPride-UXeRmbDZV7gUagDg": {
    "t": 1798217409.4468265,
@@ -14582,6 +14583,19 @@
    "login": "carola",
    "views": 60,
    "duration": 42,
+   "formato": "normal: sin cámara detectada"
+  },
+  "InquisitiveVivaciousPistachioUWot-XrHL5NKDHclEWBrv": {
+   "t": 1798217556.4459832,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola grita al salvarnos en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/InquisitiveVivaciousPistachioUWot-XrHL5NKDHclEWBrv",
+   "login": "carola",
+   "views": 60,
+   "duration": 38.2,
    "formato": "normal: sin cámara detectada"
   }
  }
