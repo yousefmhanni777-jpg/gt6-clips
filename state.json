@@ -14385,6 +14385,25 @@
    "duration": 20.7,
    "lang": "ru",
    "title": "вова багоюзер"
+  },
+  "HorribleHelpfulGerbilNotLikeThis-5XjTXgHgCYDMD30S": {
+   "t": 1798214528.9507604,
+   "streamer": "Carola",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "LaconicGloriousSquidTBTacoRight-DUWiVgeMViiOCuf4": {
+   "t": 1798214531.431054,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola suelta una frase polémica en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/LaconicGloriousSquidTBTacoRight-DUWiVgeMViiOCuf4",
+   "login": "carola",
+   "views": 47,
+   "duration": 39.9
   }
  }
 }
