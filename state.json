@@ -14555,6 +14555,21 @@
    "views": 60,
    "duration": 46.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "FaintUninterestedQuailBIRB-RwaT4qvfp313JRUw": {
+   "t": 1798217259.5314476,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a GTA 6 y el chat grita \"rocco nos ayuda\"",
+   "url": "https://www.twitch.tv/carola/clip/FaintUninterestedQuailBIRB-RwaT4qvfp313JRUw",
+   "login": "carola",
+   "views": 60,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada",
+   "tiktok_req": "tt_FaintUninterestedQuailBIRB-RwaT4qvfp313JRUw",
+   "tiktok_t": 1798217256.9508812
   }
  }
 }
