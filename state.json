@@ -14467,6 +14467,18 @@
    "views": 54,
    "duration": 39.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "SuccessfulSmoothChoughRlyTho-P24qBaBfhF_4HtIu": {
+   "t": 1798215792.3085763,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola reacciona a un momento inesperado",
+   "url": "https://www.twitch.tv/carola/clip/SuccessfulSmoothChoughRlyTho-P24qBaBfhF_4HtIu",
+   "login": "carola",
+   "views": 54,
+   "duration": 30
   }
  }
 }
