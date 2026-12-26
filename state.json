@@ -1,30 +1,5 @@
 {
  "processed": {
-  "SincereJoyousBearNerfBlueBlaster-pghuEPTt_ksR3faW": {
-   "t": 1797052062.189893,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Staryuuki se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/staryuuki/clip/SincereJoyousBearNerfBlueBlaster-pghuEPTt_ksR3faW",
-   "login": "staryuuki",
-   "views": 61,
-   "duration": 60,
-   "formato": "normal: sin cámara detectada"
-  },
-  "RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu": {
-   "t": 1797052264.6189475,
-   "streamer": "yourragegaming",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "BRO WTF",
-   "url": "https://www.twitch.tv/yourragegaming/clip/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
-   "login": "yourragegaming",
-   "views": 79,
-   "duration": 60
-  },
   "LittleObservantEggplantShadyLulu-VUbIk0DTIh16r6v-": {
    "t": 1797052567.1942558,
    "streamer": "Staryuuki",
@@ -14550,6 +14525,18 @@
    "views": 3,
    "duration": 46.5,
    "formato": "normal: sin cámara detectada"
+  },
+  "YummyUglyFoxFutureMan-8wgohINRv1eWIkSJ": {
+   "t": 1798261883.3295705,
+   "streamer": "nezumivy",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "🌟CENANDO Y JUGANDO GTA VI🌟",
+   "url": "https://www.twitch.tv/nezumivy/clip/YummyUglyFoxFutureMan-8wgohINRv1eWIkSJ",
+   "login": "nezumivy",
+   "views": 23,
+   "duration": 29.9
   }
  }
 }
