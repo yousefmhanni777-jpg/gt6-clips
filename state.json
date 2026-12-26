@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AgitatedSillyLegWow-t4xcoo31K3aaIRf2": {
-   "t": 1797114756.118343,
-   "streamer": "Cristinini",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Cristinini se vuelve loco con civiles en GTA 6",
-   "url": "https://www.twitch.tv/cristinini/clip/AgitatedSillyLegWow-t4xcoo31K3aaIRf2",
-   "login": "cristinini",
-   "views": 24,
-   "duration": 46.7,
-   "formato": "normal: sin cámara detectada"
-  },
   "ResoluteBlightedPistachioVoteNay-mhlPaL3dt58TDoe5": {
    "t": 1797115192.7307208,
    "streamer": "Cristinini",
@@ -15351,6 +15338,19 @@
    "login": "juansguarnizo",
    "views": 3,
    "duration": 25.1
+  },
+  "AbstruseRichMosquitoDatBoi-oBuNw0v1gjCes4y3": {
+   "t": 1798324489.485468,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo desata caos y mitos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AbstruseRichMosquitoDatBoi-oBuNw0v1gjCes4y3",
+   "login": "juansguarnizo",
+   "views": 74,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
