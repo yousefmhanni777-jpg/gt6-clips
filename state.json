@@ -1,18 +1,5 @@
 {
  "processed": {
-  "StupidFilthyVultureDerp-F9hS6bfkW-rxNuSD": {
-   "t": 1797117460.1353855,
-   "streamer": "Roier",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "Roier se vuelve loco con su coche en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/StupidFilthyVultureDerp-F9hS6bfkW-rxNuSD",
-   "login": "roier",
-   "views": 50,
-   "duration": 48.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "TangentialCallousAubergineM4xHeh-Itbb8RRrzwy_Lefg": {
    "t": 1797117696.183743,
    "streamer": "Roier",
@@ -15377,6 +15364,31 @@
    "login": "juansguarnizo",
    "views": 76,
    "duration": 60,
+   "formato": "normal: sin cámara detectada"
+  },
+  "PoliteSpookyAubergineOptimizePrime-vcnNcrZWhjCxjW9g": {
+   "t": 1798327131.7400687,
+   "streamer": "IlloJuan",
+   "status": "descartado",
+   "score": 1,
+   "cat": "otro",
+   "hook": "a",
+   "url": "https://www.twitch.tv/illojuan/clip/PoliteSpookyAubergineOptimizePrime-vcnNcrZWhjCxjW9g",
+   "login": "illojuan",
+   "views": 3,
+   "duration": 30
+  },
+  "AltruisticSeductiveFoxPraiseIt-D4d5nng6WiV9J2wL": {
+   "t": 1798327170.7955682,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Juansguarnizo se descontrola en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/AltruisticSeductiveFoxPraiseIt-D4d5nng6WiV9J2wL",
+   "login": "juansguarnizo",
+   "views": 77,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
