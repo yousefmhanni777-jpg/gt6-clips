@@ -14771,6 +14771,43 @@
    "views": 59,
    "duration": 51.7,
    "formato": "normal: sin cámara detectada"
+  },
+  "LongCuriousKiwiRickroll-956zYiRVC8lhKP01": {
+   "t": 1798309879.0299113,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Carola se vuelve loco en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/LongCuriousKiwiRickroll-956zYiRVC8lhKP01",
+   "login": "carola",
+   "views": 59,
+   "duration": 48
+  },
+  "EmpathicIgnorantSageSMOrc-zLz1ZIdxFqB_z49k": {
+   "t": 1798309881.283866,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "Carola y su viernes de Reddit en GTA VI",
+   "url": "https://www.twitch.tv/carola/clip/EmpathicIgnorantSageSMOrc-zLz1ZIdxFqB_z49k",
+   "login": "carola",
+   "views": 59,
+   "duration": 30
+  },
+  "RacyExcitedMeatloafPJSalt-95kyADnXUKmpEDOK": {
+   "t": 1798309951.3978431,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "Carola se vuelve loca salvando el furgón",
+   "url": "https://www.twitch.tv/carola/clip/RacyExcitedMeatloafPJSalt-95kyADnXUKmpEDOK",
+   "login": "carola",
+   "views": 59,
+   "duration": 60,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
