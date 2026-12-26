@@ -14873,6 +14873,31 @@
    "login": "illojuan",
    "views": 2,
    "duration": 30
+  },
+  "DistinctTangibleDillWow-Tj2KouQJ8dzYP9Ty": {
+   "t": 1798311470.202505,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Carola se vuelve loca con GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/DistinctTangibleDillWow-Tj2KouQJ8dzYP9Ty",
+   "login": "carola",
+   "views": 60,
+   "duration": 47.2
+  },
+  "SlickPlausibleNightingaleNinjaGrumpy-JuLvequuYkzuPPb-": {
+   "t": 1798311525.3200777,
+   "streamer": "Carola",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Carola reacciona a la escena épica de GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/SlickPlausibleNightingaleNinjaGrumpy-JuLvequuYkzuPPb-",
+   "login": "carola",
+   "views": 60,
+   "duration": 45.2,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
