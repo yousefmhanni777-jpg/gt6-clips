@@ -1,18 +1,5 @@
 {
  "processed": {
-  "SucculentIntelligentStapleCurseLit-ARP3PX_GfGKf_u1N": {
-   "t": 1797100941.8387353,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 4,
-   "cat": "gracioso",
-   "hook": "IlloJuan se vuelve loco con los limones",
-   "url": "https://www.twitch.tv/illojuan/clip/SucculentIntelligentStapleCurseLit-ARP3PX_GfGKf_u1N",
-   "login": "illojuan",
-   "views": 5,
-   "duration": 39.8,
-   "formato": "normal: sin cámara detectada"
-  },
   "VastGiantBeeDancingBanana-NQRLo_AzDPVnQBYc": {
    "t": 1797107465.8184342,
    "streamer": "Mictia00",
@@ -14833,6 +14820,18 @@
    "views": 59,
    "duration": 48.6,
    "formato": "normal: sin cámara detectada"
+  },
+  "ObedientFrozenSowDxCat-2xMpNyYzatAmrY28": {
+   "t": 1798310768.1733065,
+   "streamer": "Carola",
+   "status": "descartado",
+   "score": 5,
+   "cat": "reaccion",
+   "hook": "Carola reacciona al caos en GTA 6",
+   "url": "https://www.twitch.tv/carola/clip/ObedientFrozenSowDxCat-2xMpNyYzatAmrY28",
+   "login": "carola",
+   "views": 59,
+   "duration": 60
   }
  }
 }
