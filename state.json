@@ -15079,7 +15079,8 @@
    "duration": 29.9,
    "formato": "normal: sin cámara detectada",
    "tiktok_req": "tt_SecretiveSavageDootDancingBaby-1edZ5SXM4ClamSKc",
-   "tiktok_t": 1798315716.8926277
+   "tiktok_t": 1798315716.8926277,
+   "tiktok_status": "publicado"
   },
   "CrunchyJollyCheetahAMPTropPunch-Wie0vR73YkyNVTyq": {
    "t": 1798315864.515593,
@@ -15092,6 +15093,19 @@
    "login": "juansguarnizo",
    "views": 70,
    "duration": 29.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "FreezingChillyPepperoniHoneyBadger-wHrWs2pVZsu-dh9v": {
+   "t": 1798316016.796432,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 5,
+   "cat": "gracioso",
+   "hook": "Juansguarnizo se ríe de los hongos en GTA 6",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/FreezingChillyPepperoniHoneyBadger-wHrWs2pVZsu-dh9v",
+   "login": "juansguarnizo",
+   "views": 70,
+   "duration": 36.1,
    "formato": "normal: sin cámara detectada"
   }
  }
