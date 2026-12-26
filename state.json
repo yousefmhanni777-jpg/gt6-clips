@@ -14629,6 +14629,18 @@
    "views": 3,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "SolidCrowdedEggBudBlast-hZLO5Js6xNhRVHCJ": {
+   "t": 1798267051.8965309,
+   "streamer": "nezumivy",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "c:",
+   "url": "https://www.twitch.tv/nezumivy/clip/SolidCrowdedEggBudBlast-hZLO5Js6xNhRVHCJ",
+   "login": "nezumivy",
+   "views": 20,
+   "duration": 14.4
   }
  }
 }
