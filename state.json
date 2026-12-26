@@ -1,18 +1,5 @@
 {
  "processed": {
-  "PleasantUgliestWhaleRalpherZ-TRcZssueiKlg37H4": {
-   "t": 1797054110.1989753,
-   "streamer": "Staryuuki",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Staryuuki se vuelve loco con un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/staryuuki/clip/PleasantUgliestWhaleRalpherZ-TRcZssueiKlg37H4",
-   "login": "staryuuki",
-   "views": 60,
-   "duration": 59.9,
-   "formato": "normal: sin cámara detectada"
-  },
   "GoldenVastFungusAliens-wXJFXeDAsjlHQHsY": {
    "t": 1797057933.0630763,
    "streamer": "auronplay",
@@ -14550,6 +14537,19 @@
    "login": "staryuuki",
    "views": 60,
    "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
+  },
+  "KawaiiMistySashimiThisIsSparta-MtKltvsCj5CPfghf": {
+   "t": 1798263938.3879993,
+   "streamer": "nezumivy",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Nezumivy reacciona al caos en GTA VI",
+   "url": "https://www.twitch.tv/nezumivy/clip/KawaiiMistySashimiThisIsSparta-MtKltvsCj5CPfghf",
+   "login": "nezumivy",
+   "views": 22,
+   "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
  }
