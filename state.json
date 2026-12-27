@@ -1,19 +1,5 @@
 {
  "processed": {
-  "OddThirstyDogGingerPower-OmMkSCgY13J6-fQS": {
-   "t": 1797197947.6046648,
-   "streamer": "parkercant",
-   "status": "guardado",
-   "score": 7,
-   "cat": "reaccion",
-   "hook": "Parkercant se vuelve loco con GTA 6",
-   "url": "https://www.twitch.tv/parkercant/clip/OddThirstyDogGingerPower-OmMkSCgY13J6-fQS",
-   "login": "parkercant",
-   "views": 26214,
-   "duration": 60,
-   "lang": "en",
-   "title": "wtf cuh"
-  },
   "SweetMoldyEelPMSTwin-WnXEOSLEgHkqxFHt": {
    "t": 1797207567.1819255,
    "streamer": "Cristinini",
@@ -14168,6 +14154,20 @@
    "views": 43,
    "duration": 47.3,
    "formato": "normal: sin cámara detectada"
+  },
+  "OddThirstyDogGingerPower-OmMkSCgY13J6-fQS": {
+   "t": 1798407570.7920704,
+   "streamer": "parkercant",
+   "status": "guardado",
+   "score": 7,
+   "cat": "gracioso",
+   "hook": "Parkercant se vuelve loco con GTA 6",
+   "url": "https://www.twitch.tv/parkercant/clip/OddThirstyDogGingerPower-OmMkSCgY13J6-fQS",
+   "login": "parkercant",
+   "views": 26452,
+   "duration": 60,
+   "lang": "en",
+   "title": "wtf cuh"
   }
  }
 }
