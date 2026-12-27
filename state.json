@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TrustworthyMistyHabaneroKeepo-KfWK49jKEf9uDTyl": {
-   "t": 1797124214.492566,
-   "streamer": "Roier",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Roier suelta una explosión de insultos en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/TrustworthyMistyHabaneroKeepo-KfWK49jKEf9uDTyl",
-   "login": "roier",
-   "views": 69,
-   "duration": 60
-  },
   "TenaciousRealTofuDancingBanana-u4nqen9JUaBXsGja": {
    "t": 1797126296.5761812,
    "streamer": "Roier",
@@ -15133,6 +15121,19 @@
    "login": "juansguarnizo",
    "views": 69,
    "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlightedSmilingCheetahBloodTrail-8IpU8pMsWtI34hV8": {
+   "t": 1798333853.871415,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "gracioso",
+   "hook": "JuanSguarnizo huye de la poli a ritmo lento 😂",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BlightedSmilingCheetahBloodTrail-8IpU8pMsWtI34hV8",
+   "login": "juansguarnizo",
+   "views": 105,
+   "duration": 21.4,
    "formato": "normal: sin cámara detectada"
   }
  }
