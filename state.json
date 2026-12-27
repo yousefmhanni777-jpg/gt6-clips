@@ -1,18 +1,5 @@
 {
  "processed": {
-  "AntediluvianTalentedSquirrelYee-wbGP5dKjtgF2PI0B": {
-   "t": 1797121245.592336,
-   "streamer": "Roier",
-   "status": "enviado",
-   "score": 6,
-   "cat": "bug",
-   "hook": "Roier muestra un bug épico en GTA 6",
-   "url": "https://www.twitch.tv/roier/clip/AntediluvianTalentedSquirrelYee-wbGP5dKjtgF2PI0B",
-   "login": "roier",
-   "views": 67,
-   "duration": 30,
-   "formato": "normal: sin cámara detectada"
-  },
   "LitigiousColdPepperoniBabyRage-GyK_DGYmRo1crVDi": {
    "t": 1797121490.9000723,
    "streamer": "Roier",
@@ -15246,6 +15233,45 @@
    "url": "https://www.twitch.tv/juansguarnizo/clip/GoodTenaciousPeanutTTours-pOUh2Vw-9YP9SdDY",
    "login": "juansguarnizo",
    "views": 71,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "TallCoyFloofChefFrank-Og_-mVny15obKy99": {
+   "t": 1798330988.8322275,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo caza mitos y desata caos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/TallCoyFloofChefFrank-Og_-mVny15obKy99",
+   "login": "juansguarnizo",
+   "views": 69,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "BlightedStupidNuggetsKeyboardCat-vSoDVZtQAT4-ahZz": {
+   "t": 1798331034.4699872,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "JuanSguarnizo desata el caos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/BlightedStupidNuggetsKeyboardCat-vSoDVZtQAT4-ahZz",
+   "login": "juansguarnizo",
+   "views": 69,
+   "duration": 30,
+   "formato": "normal: sin cámara detectada"
+  },
+  "RoughSteamySnoodImGlitch-VqMato7aHFAaegA_": {
+   "t": 1798331080.880505,
+   "streamer": "juansguarnizo",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "juansguarnizo desata el caos en GTA VI",
+   "url": "https://www.twitch.tv/juansguarnizo/clip/RoughSteamySnoodImGlitch-VqMato7aHFAaegA_",
+   "login": "juansguarnizo",
+   "views": 69,
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   }
