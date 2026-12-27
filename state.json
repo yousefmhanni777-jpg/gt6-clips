@@ -1,17 +1,5 @@
 {
  "processed": {
-  "FlaccidVivaciousSpiderPlanking-vljjzLIjm8emaiCC": {
-   "t": 1797145384.07882,
-   "streamer": "Staryuuki",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Staryuuki se vuelve loco con un viejo",
-   "url": "https://www.twitch.tv/staryuuki/clip/FlaccidVivaciousSpiderPlanking-vljjzLIjm8emaiCC",
-   "login": "staryuuki",
-   "views": 48,
-   "duration": 38.4
-  },
   "PuzzledSpinelessGerbilRaccAttack-r8zzRqf9UavhFJlf": {
    "t": 1797145739.8491638,
    "streamer": "Staryuuki",
@@ -14969,6 +14957,19 @@
    "login": "staryuuki",
    "views": 3,
    "duration": 60
+  },
+  "HealthyDarkWombatNononoCat-FUHj6ToL31mG7QKg": {
+   "t": 1798355118.0746949,
+   "streamer": "Staryuuki",
+   "status": "enviado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Staryuuki se vuelve loco en GTA 6 😳",
+   "url": "https://www.twitch.tv/staryuuki/clip/HealthyDarkWombatNononoCat-FUHj6ToL31mG7QKg",
+   "login": "staryuuki",
+   "views": 52,
+   "duration": 59.9,
+   "formato": "normal: sin cámara detectada"
   }
  }
 }
