@@ -1,25 +1,5 @@
 {
  "processed": {
-  "ZealousExpensiveFoxRalpherZ-8HjElW4LV3QqjuWj": {
-   "t": 1797179261.2927938,
-   "streamer": "VEGETTA777",
-   "status": "error",
-   "tries": 1,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  "AnnoyingAmericanCormorantFloof-CTF-MmrwPXe8BnDd": {
-   "t": 1797179315.245396,
-   "streamer": "VEGETTA777",
-   "status": "enviado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "¡Vegetta777 persigue los animales más raros en GTA 6!",
-   "url": "https://www.twitch.tv/vegetta777/clip/AnnoyingAmericanCormorantFloof-CTF-MmrwPXe8BnDd",
-   "login": "vegetta777",
-   "views": 65,
-   "duration": 47.4,
-   "formato": "cara arriba"
-  },
   "MildTalentedEggnogCeilingCat-eO6vVs3tyXl9Lpgv": {
    "t": 1797179349.201571,
    "streamer": "IlloJuan",
