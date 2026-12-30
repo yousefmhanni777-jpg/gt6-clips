@@ -1,17 +1,5 @@
 {
  "processed": {
-  "DifferentSullenReubenItsBoshyTime-K1Eo8-_fjY3ZqQan": {
-   "t": 1797427487.686273,
-   "streamer": "Zoil",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Zoil reacciona al caos de GTA 6",
-   "url": "https://www.twitch.tv/zoil/clip/DifferentSullenReubenItsBoshyTime-K1Eo8-_fjY3ZqQan",
-   "login": "zoil",
-   "views": 68537,
-   "duration": 29.9
-  },
   "StylishExpensiveHerdRiPepperonis-GCALZdUTNc8PXXy3": {
    "t": 1797435839.2950382,
    "streamer": "IlloJuan",
@@ -13990,6 +13978,20 @@
    "views": 2,
    "duration": 28.9,
    "formato": "normal: sin cámara detectada"
+  },
+  "DifferentSullenReubenItsBoshyTime-K1Eo8-_fjY3ZqQan": {
+   "t": 1798637179.8315763,
+   "streamer": "Zoil",
+   "status": "guardado",
+   "score": 7,
+   "cat": "reaccion",
+   "hook": "Zoil reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/zoil/clip/DifferentSullenReubenItsBoshyTime-K1Eo8-_fjY3ZqQan",
+   "login": "zoil",
+   "views": 69059,
+   "duration": 29.9,
+   "lang": "en",
+   "title": "wtf"
   }
  }
 }
