@@ -1,17 +1,5 @@
 {
  "processed": {
-  "PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB": {
-   "t": 1797453470.5648239,
-   "streamer": "stableronaldo",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Streamer sin nada interesante",
-   "url": "https://www.twitch.tv/stableronaldo/clip/PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB",
-   "login": "stableronaldo",
-   "views": 7391,
-   "duration": 22.2
-  },
   "FilthyAbnegateBearPhilosoraptor-WYQjDC8FsFphgDwJ": {
    "t": 1797453891.1598833,
    "streamer": "Carola",
@@ -13717,6 +13705,20 @@
    "login": "menostrece",
    "views": 29,
    "duration": 30
+  },
+  "PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB": {
+   "t": 1798663158.3615234,
+   "streamer": "stableronaldo",
+   "status": "guardado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Stableronaldo reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/stableronaldo/clip/PlainHotRadicchioNononoCat-d9e8eYnuZ_5eNySB",
+   "login": "stableronaldo",
+   "views": 7420,
+   "duration": 22.2,
+   "lang": "en",
+   "title": "wtf"
   }
  }
 }
