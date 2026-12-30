@@ -13851,6 +13851,18 @@
    "views": 2,
    "duration": 17.4,
    "formato": "normal: sin cámara detectada"
+  },
+  "AmusedIcyOwlNononoCat-oSpm2dnhaRXJOpC2": {
+   "t": 1798653116.7590117,
+   "streamer": "MenosTrece",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "MenosTrece se pregunta: ¿Valdrá más ahora?",
+   "url": "https://www.twitch.tv/menostrece/clip/AmusedIcyOwlNononoCat-oSpm2dnhaRXJOpC2",
+   "login": "menostrece",
+   "views": 28,
+   "duration": 24.4
   }
  }
 }
