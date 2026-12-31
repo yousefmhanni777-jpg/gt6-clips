@@ -13213,6 +13213,13 @@
    "views": 42,
    "duration": 60,
    "formato": "normal: sin cámara detectada"
+  },
+  "TangentialInexpensiveShingleDatSheffy-dQ36Xq0LtzJNnAcS": {
+   "t": 1798704353.356245,
+   "streamer": "Staryuuki",
+   "status": "error",
+   "tries": 1,
+   "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
  }
 }
