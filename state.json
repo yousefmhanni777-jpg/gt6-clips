@@ -13012,6 +13012,18 @@
    "status": "error",
    "tries": 1,
    "error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  "AwkwardSpotlessSushiRedCoat-GJQE2Oid04KK1KUa": {
+   "t": 1798735613.9730434,
+   "streamer": "MenosTrece",
+   "status": "descartado",
+   "score": 2,
+   "cat": "otro",
+   "hook": "MenosTrece inicia su fin de año en Miami",
+   "url": "https://www.twitch.tv/menostrece/clip/AwkwardSpotlessSushiRedCoat-GJQE2Oid04KK1KUa",
+   "login": "menostrece",
+   "views": 34,
+   "duration": 29.9
   }
  }
 }
