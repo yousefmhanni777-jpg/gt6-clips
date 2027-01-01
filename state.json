@@ -1,32 +1,5 @@
 {
  "processed": {
-  "CarefulSparklingOxPartyTime-fydSkvaZ94WDnmfp": {
-   "t": 1797583303.7988653,
-   "streamer": "IlloJuan",
-   "status": "enviado",
-   "score": 5,
-   "cat": "reaccion",
-   "hook": "IlloJuan y la dualidad del hombre",
-   "url": "https://www.twitch.tv/illojuan/clip/CarefulSparklingOxPartyTime-fydSkvaZ94WDnmfp",
-   "login": "illojuan",
-   "views": 2,
-   "duration": 42.2,
-   "formato": "normal: sin cámara detectada"
-  },
-  "AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38": {
-   "t": 1797583306.1323988,
-   "streamer": "PietSmiet",
-   "status": "guardado",
-   "score": 7,
-   "cat": "bug",
-   "hook": "PietSmiet descubre el primer bug en GTA 6",
-   "url": "https://www.twitch.tv/pietsmiet/clip/AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38",
-   "login": "pietsmiet",
-   "views": 17595,
-   "duration": 18,
-   "lang": "de",
-   "title": "erster bug in GTA6"
-  },
   "GeniusHappyCookieWholeWheat-ycx2UAFgtgFJxOQ_": {
    "t": 1797583412.9458263,
    "streamer": "Marlon",
@@ -11106,6 +11079,20 @@
    "duration": 25.6,
    "lang": "en",
    "title": "gta-6-text-bug"
+  },
+  "AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38": {
+   "t": 1798792959.4757082,
+   "streamer": "PietSmiet",
+   "status": "guardado",
+   "score": 7,
+   "cat": "bug",
+   "hook": "PietSmiet descubre el primer bug en GTA 6",
+   "url": "https://www.twitch.tv/pietsmiet/clip/AdorableThirstyAyeaye4Head-tf7jXNV9NKnkDc38",
+   "login": "pietsmiet",
+   "views": 17751,
+   "duration": 18,
+   "lang": "de",
+   "title": "erster bug in GTA6"
   }
  }
 }
