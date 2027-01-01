@@ -1,17 +1,5 @@
 {
  "processed": {
-  "CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy": {
-   "t": 1797583518.960988,
-   "streamer": "KaiCenat",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Kai Cenat reacciona a GTA 6",
-   "url": "https://www.twitch.tv/kaicenat/clip/CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy",
-   "login": "kaicenat",
-   "views": 8074,
-   "duration": 30
-  },
   "TangibleTangentialBubbleteaSuperVinlin-11tX2jFD-4JM8U7f": {
    "t": 1797583933.8775523,
    "streamer": "KaiCenat",
@@ -11093,6 +11081,20 @@
    "duration": 30,
    "lang": "en",
    "title": "WTF"
+  },
+  "CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy": {
+   "t": 1798793157.9530764,
+   "streamer": "KaiCenat",
+   "status": "guardado",
+   "score": 4,
+   "cat": "reaccion",
+   "hook": "Kai Cenat reacciona a GTA 6: ¡Oh wow!",
+   "url": "https://www.twitch.tv/kaicenat/clip/CrypticCrazyDiscJKanStyle-M-oh5ixRnwgFqIgy",
+   "login": "kaicenat",
+   "views": 8099,
+   "duration": 30,
+   "lang": "en",
+   "title": "HEY WTF YOOO!"
   }
  }
 }
