@@ -1,17 +1,5 @@
 {
  "processed": {
-  "UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu": {
-   "t": 1797575494.5612326,
-   "streamer": "Clix",
-   "status": "descartado",
-   "score": 3,
-   "cat": "reaccion",
-   "hook": "Clix reacciona a un momento inesperado",
-   "url": "https://www.twitch.tv/clix/clip/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
-   "login": "clix",
-   "views": 71570,
-   "duration": 30
-  },
   "PunchyPiercingToadDoggo-cptvpKkzEjCXbJvB": {
    "t": 1797575809.7997038,
    "streamer": "IlloJuan",
@@ -11218,6 +11206,18 @@
    "login": "menostrece",
    "views": 35,
    "duration": 12
+  },
+  "UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu": {
+   "t": 1798785143.0179543,
+   "streamer": "Clix",
+   "status": "descartado",
+   "score": 3,
+   "cat": "reaccion",
+   "hook": "Clix reacciona a algo inesperado en GTA 6",
+   "url": "https://www.twitch.tv/clix/clip/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
+   "login": "clix",
+   "views": 72221,
+   "duration": 30
   }
  }
 }
