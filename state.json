@@ -1,17 +1,5 @@
 {
  "processed": {
-  "TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS": {
-   "t": 1797576327.8735132,
-   "streamer": "KaiCenat",
-   "status": "descartado",
-   "score": 2,
-   "cat": "otro",
-   "hook": "Kai Cenat agradece al chat",
-   "url": "https://www.twitch.tv/kaicenat/clip/TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS",
-   "login": "kaicenat",
-   "views": 15578,
-   "duration": 30
-  },
   "HeartlessRelentlessMochaJebaited-X3VQoRY3GtjXPX9K": {
    "t": 1797577090.4025397,
    "streamer": "IlloJuan",
@@ -11205,6 +11193,18 @@
    "url": "https://www.twitch.tv/clix/clip/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
    "login": "clix",
    "views": 72221,
+   "duration": 30
+  },
+  "TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS": {
+   "t": 1798786016.8914776,
+   "streamer": "KaiCenat",
+   "status": "descartado",
+   "score": 3,
+   "cat": "otro",
+   "hook": "Kai Cenat reacciona sin palabras a GTA 6",
+   "url": "https://www.twitch.tv/kaicenat/clip/TubularAwkwardFrogPanicBasket-16J-tuUOS6Kxw8bS",
+   "login": "kaicenat",
+   "views": 15595,
    "duration": 30
   }
  }
