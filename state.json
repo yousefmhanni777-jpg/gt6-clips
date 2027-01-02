@@ -13,20 +13,6 @@
    "duration": 30,
    "formato": "normal: sin cámara detectada"
   },
-  "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
-   "t": 1797668913.140962,
-   "streamer": "KaiCenat",
-   "status": "guardado",
-   "score": 6,
-   "cat": "reaccion",
-   "hook": "Kai Cenat reacciona a GTA 6: ¡momento inesperado!",
-   "url": "https://www.twitch.tv/kaicenat/clip/VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded",
-   "login": "kaicenat",
-   "views": 38920,
-   "duration": 12.4,
-   "lang": "en",
-   "title": "KAI WTF"
-  },
   "StrangeCrepuscularWolfAMPTropPunch-Y0YPMLmk3g9J14ee": {
    "t": 1797682496.2584598,
    "streamer": "IlloJuan",
@@ -10511,6 +10497,20 @@
    "duration": 8.4,
    "lang": "es",
    "title": "Primer bug"
+  },
+  "VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded": {
+   "t": 1798878607.9355323,
+   "streamer": "KaiCenat",
+   "status": "guardado",
+   "score": 6,
+   "cat": "reaccion",
+   "hook": "Kai Cenat reacciona al caos de GTA 6",
+   "url": "https://www.twitch.tv/kaicenat/clip/VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded",
+   "login": "kaicenat",
+   "views": 39178,
+   "duration": 12.4,
+   "lang": "en",
+   "title": "KAI WTF"
   }
  }
 }
