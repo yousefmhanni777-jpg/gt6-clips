@@ -1,19 +1,5 @@
 {
  "processed": {
-  "WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP": {
-   "t": 1797658690.5869625,
-   "streamer": "leva2k",
-   "status": "guardado",
-   "score": 3,
-   "cat": "bug",
-   "hook": "Leva2k reacciona con un fuerte insulto en ruso",
-   "url": "https://www.twitch.tv/leva2k/clip/WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP",
-   "login": "leva2k",
-   "views": 30751,
-   "duration": 29.9,
-   "lang": "ru",
-   "title": "Баг в ГТА 6"
-  },
   "BrightBoredCormorantMcaT-a9PVi6MTm5WLULGk": {
    "t": 1797658837.9150813,
    "streamer": "IlloJuan",
@@ -10549,6 +10535,20 @@
    "duration": 30,
    "lang": "en",
    "title": "game breaking bug that’s definitely getting patched"
+  },
+  "WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP": {
+   "t": 1798868383.4836543,
+   "streamer": "leva2k",
+   "status": "guardado",
+   "score": 3,
+   "cat": "bug",
+   "hook": "Баг в ГТА 6",
+   "url": "https://www.twitch.tv/leva2k/clip/WildConfidentAmazonCeilingCat-9OBbM1TnHKFzmoeP",
+   "login": "leva2k",
+   "views": 31196,
+   "duration": 29.9,
+   "lang": "ru",
+   "title": "Баг в ГТА 6"
   }
  }
 }
